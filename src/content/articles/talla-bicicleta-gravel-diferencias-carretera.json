@@ -1,0 +1,203 @@
+{
+  "id": 85,
+  "slug": "talla-bicicleta-gravel-diferencias-carretera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Cómo Elegir Talla de Bicicleta Gravel: Diferencias Frente a Carretera",
+  "metaDescription": "Por qué las bicicletas gravel tienen mayor distancia entre ejes, Stack más alto y potencias más cortas que una bicicleta de carretera.",
+  "primaryKeyword": "talla bicicleta gravel diferencias carretera",
+  "secondaryKeywords": [
+    "talla bicicleta gravel diferencias carretera espana",
+    "talla bicicleta gravel diferencias carretera latinoamerica",
+    "guia practica talla bicicleta gravel diferencias carretera"
+  ],
+  "amazonBrandsModels": [
+    "Redshift ShockStop Stem",
+    "Shimano PD-M520"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Gravel / Bikepacking / All-Road",
+    "sizingStandard": "Stack +15–25 mm | Potencia 70–90 mm",
+    "compatibility": "Neumáticos 38–50 mm | Manillar con Flare",
+    "keyAlert": "Si estás entre dos tallas en gravel, elige la menor si buscas agilidad en senderos o la mayor si priorizas estabilidad con alforjas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque tu talla nominal en gravel (S, M, L o 52, 54, 56) suele coincidir con la de carretera, la geometría cambia por completo: una gravel tiene un Stack entre 15 y 25 mm más alto para ir más erguido, un tubo superior ligeramente más largo compensado con potencias cortas de 70 a 90 mm y mayor distancia entre ejes. Si dudas entre dos tallas, baja una para pistas técnicas y sube para rutas largas de bikepacking.",
+  "products": [
+    {
+      "name": "Redshift ShockStop Stem",
+      "badge": "Mejora clave de ergonomía en gravel",
+      "bestFor": "Ciclistas de gravel que sufren dolor de muñecas, cuello o necesitan ajustar el alcance (Reach)",
+      "priceRange": "155 – 185 € / $",
+      "keySpecs": [
+        "Hasta 20 mm de recorrido de suspensión mediante elastómeros intercambiables",
+        "Disponible en longitudes de 55, 70, 80, 90, 100, 110 y 120 mm",
+        "Ángulos de +6° o +30° para elevar el manillar si el cuadro es bajo",
+        "Compatible con manillares estándar de 31,8 mm"
+      ],
+      "pros": [
+        "Filtra vibraciones de alta frecuencia en pistas de grava rizada",
+        "Permite corregir con precisión un cuadro ligeramente largo o bajo",
+        "Mantenimiento prácticamente nulo sin pérdida de rigidez lateral al esprintar"
+      ],
+      "cons": [
+        "Añade unos 120–140 g respecto a una potencia rígida ligera",
+        "Requiere dedicar unos minutos a probar la dureza de elastómeros según tu peso"
+      ],
+      "analysis": "La potencia Redshift ShockStop es una de las mejoras más efectivas cuando ajustas la talla y el puesto de conducción de una bicicleta de gravel. Más allá de absorber hasta el 70% de los impactos secos en pistas rotas, su variedad de longitudes cortas (desde 55 a 90 mm) permite afinar el alcance total si tu cuadro gravel te queda un par de centímetros largo, mientras que la opción de +6° o +30° ayuda a ganar altura frontal sin tener que cambiar de cuadro.",
+      "queryES": "Redshift ShockStop potencia gravel",
+      "queryUS": "Redshift ShockStop suspension stem"
+    },
+    {
+      "name": "Shimano PD-M520",
+      "badge": "Pedal todoterreno indestructible",
+      "bestFor": "Todo tipo de ciclistas de gravel y MTB que buscan fiabilidad en barro y tierra",
+      "priceRange": "35 – 48 € / $",
+      "keySpecs": [
+        "Sistema SPD de doble cara con evacuación abierta de barro",
+        "Tensión de desenganche regulable por ambos lados",
+        "Eje de acero cromoly con rodamientos sellados",
+        "Peso: 380 g el par (incluye calas SM-SH51)"
+      ],
+      "pros": [
+        "Relación durabilidad-precio imbatible en el mercado",
+        "No acumula barro ni arena al echar pie a tierra en subidas rotas",
+        "Soporta miles de kilómetros sin holguras con mínimo mantenimiento"
+      ],
+      "cons": [
+        "Plataforma de apoyo pequeña si usas zapatillas de suela blanda",
+        "Algo más pesado que los pedales XT o XTR de gama alta"
+      ],
+      "analysis": "En gravel nunca debes montar pedales de carretera si vas a pisar tierra o grava suelta, porque las calas plásticas resbalan y se obstruyen al instante. El Shimano PD-M520 es la referencia universal para gravel gracias a su diseño abierto que expulsa el barro cada vez que enganchas la zapatilla. Recuerda además que los pedales SPD permiten retrasar ligeramente más la cala y ofrecen un ajuste sencillo para compensar pequeñas variaciones de postura en terrenos irregulares.",
+      "queryES": "Shimano PD-M520 pedales mtb gravel",
+      "queryUS": "Shimano PD-M520 SPD pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-es-igual-talla-gravel-carretera",
+      "heading": "Por qué una talla 54 de gravel no mide igual que una 54 de carretera",
+      "level": 2,
+      "paragraphs": [
+        "Muchos ciclistas que dan el salto desde el asfalto cometen el error de comprar exactamente la misma talla numérica pensando que tendrán la misma postura. Sin embargo, las marcas diseñan los cuadros de gravel con una filosofía geométrica distinta, pensada para mantener el control cuando la rueda delantera pierde tracción sobre grava suelta, baches o raíces.",
+        "En comparación con una bicicleta de carretera escaladora o aero de la misma talla nominal, la bicicleta de gravel presenta un ángulo de dirección más relajado (entre 70° y 71,5° frente a los 73° habituales en ruta), un eje de pedalier ligeramente más bajo para bajar el centro de gravedad y unas vainas traseras más largas para alojar cubiertas de 40 a 50 mm con paso libre para el barro."
+      ],
+      "bullets": [
+        "Stack más alto: el manillar queda entre 15 y 25 mm más arriba para aliviar cuello y lumbares.",
+        "Reach del cuadro similar o mayor, pero compensado con potencias de 70 a 90 mm (frente a 100–120 mm en carretera).",
+        "Distancia entre ejes (Wheelbase) entre 4 y 6 cm más larga para dar estabilidad en bajadas rápidas."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-geometria-carretera-gravel",
+      "heading": "Tabla comparativa: geometría media en talla M / 54 (Carretera vs Gravel)",
+      "level": 2,
+      "paragraphs": [
+        "Para visualizar dónde están las diferencias reales que afectan a cómo te sientes sobre la bicicleta, esta tabla compara las cotas promedio de una talla M / 54 estándar para un ciclista de entre 1,73 m y 1,79 m."
+      ],
+      "table": {
+        "caption": "Diferencias geométricas típicas entre una bici de carretera y una gravel en talla M (54)",
+        "headers": [
+          "Parámetro geométrico",
+          "Carretera Racing / Endurance",
+          "Gravel Estándar / Aventura",
+          "Impacto en tu talla y postura"
+        ],
+        "rows": [
+          [
+            "Stack (altura frontal)",
+            "540 – 565 mm",
+            "570 – 595 mm",
+            "Postura más erguida y cómoda en baches"
+          ],
+          [
+            "Reach (alcance del cuadro)",
+            "380 – 390 mm",
+            "385 – 400 mm",
+            "Se compensa con potencia más corta"
+          ],
+          [
+            "Longitud de potencia de serie",
+            "100 – 110 mm",
+            "70 – 90 mm",
+            "Dirección más viva y control en tierra"
+          ],
+          [
+            "Ángulo de dirección",
+            "72,5° – 73,5°",
+            "70,0° – 71,5°",
+            "Evita que la rueda se cierre en arena"
+          ],
+          [
+            "Distancia entre ejes",
+            "980 – 1.000 mm",
+            "1.025 – 1.055 mm",
+            "Mayor aplomo y menor roce punta-rueda"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-potencia-corta-y-reach",
+      "heading": "El secreto del Reach largo con potencia corta (y el problema del toe-overlap)",
+      "level": 2,
+      "paragraphs": [
+        "Si miras la ficha técnica de marcas modernas como Canyon (Grizl), Specialized (Diverge) o Trek (Checkpoint), notarás que su Reach parece sorprendentemente largo para su talla. Esto responde a una tendencia heredada del MTB moderno: alargar el tubo superior para adelantar la rueda delantera y luego montar de serie una potencia de 70 u 80 mm.",
+        "Este diseño cumple dos funciones vitales. Primero, te coloca centrado entre ambas ruedas para mejorar el agarre delantero en curvas de grava sin sentir que vas volcado sobre el eje. Segundo, aleja la rueda delantera de la puntera de tus zapatillas para evitar el molesto toe-overlap (que la punta del pie golpee la cubierta al girar cerrado a baja velocidad), un problema muy peligroso cuando llevas cubiertas anchas de 45 mm."
+      ],
+      "callout": {
+        "label": "Regla de ajuste en gravel",
+        "text": "Mide tu alcance total sumando Reach del cuadro + longitud de potencia. Si en carretera llevas 385 mm + 100 mm (485 mm totales), en gravel busca un conjunto cercano a 470–480 mm para ir algo más recogido y controlar mejor los baches."
+      }
+    },
+    {
+      "id": "como-decidir-entre-dos-tallas",
+      "heading": "Qué hacer si estás exactamente entre dos tallas de gravel",
+      "level": 2,
+      "paragraphs": [
+        "Es muy frecuente quedar justo en la frontera entre dos tallas (por ejemplo, medir 1,78 m y dudar entre una M y una L). A diferencia de la carretera, donde la decisión suele basarse en tu flexibilidad lumbar, en gravel conviene decidir según el tipo de rutas que vayas a hacer.",
+        "Elige la talla más pequeña si tus rutas incluyen senderos revirados, subidas técnicas con piedra suelta o conducción estilo MTB, ya que un cuadro más compacto ofrece mayor espacio libre sobre el tubo horizontal (Standover) si tienes que echar pie a tierra de golpe. Por el contrario, opta por la talla superior si haces pistas rápidas interminables, cicloturismo o bikepacking con bolsas en el triángulo delantero, donde un cuadro más grande aporta más espacio para bidones y mayor estabilidad direccional."
+      ]
+    },
+    {
+      "id": "impacto-manillar-flare-altura-sillin",
+      "heading": "Altura del sillín y ancho de manillar con Flare",
+      "level": 2,
+      "paragraphs": [
+        "Una vez elegida la talla del cuadro, traslada tu altura de sillín desde tu bici de carretera multiplicando tu entrepierna por 0,885 como punto de partida, aunque muchos ciclistas de gravel bajan entre 3 y 5 mm el sillín para facilitar el apoyo del pie en zonas rotas y permitir que las rodillas absorban mejor los baches.",
+        "Ten en cuenta también el ancho y el flare (apertura inferior hacia fuera) del manillar. Un manillar gravel de 42 o 44 cm arriba que se abre hasta 48–50 cm en las puntas inferiores aumenta la palanca de control en descensos técnicos, pero recuerda no pasarte de anchura en la parte superior de las manetas para no abrir en exceso los hombros durante jornadas de cinco horas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo elegir la misma talla en bicicleta gravel que en carretera?",
+      "answer": "En la mayoría de marcas mantendrás la misma talla nominal (por ejemplo, M o 54), pero nunca debes esperar las mismas medidas exactas de tubo superior o potencia. Verifica siempre la tabla de Stack y Reach de la marca y confirma que tu entrepierna deja al menos 3–4 cm libres sobre el tubo horizontal."
+    },
+    {
+      "question": "¿Por qué las bicicletas de gravel llevan potencias tan cortas?",
+      "answer": "Las potencias de 70 a 90 mm compensan un Reach de cuadro más largo y colocan tus manos más cerca del eje de dirección, haciendo que la bicicleta responda de forma rápida y predecible al esquivar piedras o baches sobre terreno suelto."
+    },
+    {
+      "question": "¿Cómo influye el tamaño de cubierta en la talla de la bicicleta gravel?",
+      "answer": "Una cubierta de 45 mm añade unos 15–20 mm más de radio externo que una cubierta de carretera de 28 mm, elevando ligeramente la altura total del cuadro respecto al suelo (Standover) y acercando el neumático a tus punteras al girar. Por eso es importante no elegir un cuadro demasiado justo de entrepierna."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "pro-bike-tool-llave-dinamometrica-analisis"
+  ],
+  "wordCount": 1482,
+  "readTime": "8 min de lectura"
+}

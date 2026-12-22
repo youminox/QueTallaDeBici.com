@@ -1,0 +1,184 @@
+{
+  "id": 122,
+  "slug": "bicicleta-para-personas-altas-mas-190-cm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Cómo Elegir Bicicleta si Mides Más de 1,90 m (Tallas XL, XXL y Límite de Peso)",
+  "metaDescription": "Qué revisar en cuadros XL/XXL, longitud de tija de 400 mm, bielas de 175 mm y resistencia de ruedas de 32-36 radios para ciclistas altos.",
+  "primaryKeyword": "bicicleta para personas altas mas 190 cm",
+  "secondaryKeywords": [
+    "bicicleta para personas altas mas 190 cm espana",
+    "bicicleta para personas altas mas 190 cm latinoamerica",
+    "guia practica bicicleta para personas altas mas 190 cm"
+  ],
+  "amazonBrandsModels": [
+    "SR Suntour SP12 NCX",
+    "Brooks England B17"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana",
+    "sizingStandard": "Tallas XL / XXL (58–64 cm carretera | 21\"–23\" MTB)",
+    "compatibility": "Tija 400 mm | Bielas 175 mm | Ruedas 29\" / 700c de 32–36 radios",
+    "keyAlert": "Verifica siempre la altura máxima de inserción de la tija del sillín y el límite de peso total (ciclista + bici) especificado por el fabricante."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si mides más de 1,90 m necesitas obligatoriamente un cuadro talla XL o XXL (58–62 cm en carretera y 21–23 pulgadas en MTB) con ruedas de 29\" o 700c, evitando modelos de talla única que obligan a sacar la tija por encima del límite seguro. Revisa tres puntos críticos: que la tija mida al menos 400 mm, montar bielas de 175 mm si tu entrepierna supera los 90 cm y elegir ruedas robustas de 32 o 36 radios.",
+  "products": [
+    {
+      "name": "SR Suntour SP12 NCX",
+      "badge": "Tija 400 mm con Confort",
+      "bestFor": "Ciclistas altos en urbana, gravel o e-bike que necesitan tija larga y absorción",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Disponible en versión extralarga de 400 mm de longitud",
+        "Retroceso de 25 mm que ayuda a centrar el peso en cuadros XL",
+        "Muelle calibrable para soportar ciclistas de hasta 100–120 kg (muelle duro opcional)",
+        "Diámetros compatibles 27,2 mm y 31,6 mm"
+      ],
+      "pros": [
+        "Sus 400 mm de largo dan margen para entrepiernas de más de 90 cm sin riesgo de partir el cuadro",
+        "El muelle duro opcional evita hacer tope en baches si superas los 95 kg",
+        "Alivia la fatiga lumbar típica de llevar mucha tija fuera del cuadro"
+      ],
+      "cons": [
+        "Con el muelle estándar de fábrica puede resultar algo blanda por encima de 95 kg",
+        "Aporta unos 450 g extra respecto a una tija rígida"
+      ],
+      "analysis": "Los ciclistas de más de 1,90 m suelen llevar el sillín muy alto, generando una gran palanca sobre el tubo vertical y sufriendo golpes secos en la zona lumbar. La versión de 400 mm de la SR Suntour SP12 NCX permite mantener una inserción profunda y segura dentro del cuadro mientras filtra vibraciones mediante su paralelogramo, especialmente si se combina con el muelle duro para pesos altos.",
+      "queryES": "SR Suntour SP12 NCX 400 mm tija suspension",
+      "queryUS": "SR Suntour SP12 NCX 400mm suspension seatpost"
+    },
+    {
+      "name": "Brooks England B17",
+      "badge": "Sillín Resistente Raíles Acero",
+      "bestFor": "Ciclistas altos y pesados (>90 kg) que buscan durabilidad y soporte ancho",
+      "priceRange": "115 – 145 € / $",
+      "keySpecs": [
+        "Ancho generoso de 175 mm adaptado a isquiones anchos",
+        "Raíles de acero cromado de alta resistencia estructural",
+        "Cuero natural curtido que se moldea progresivamente a tu anatomía",
+        "Largo de 275 mm con amplio margen de ajuste longitudinal"
+      ],
+      "pros": [
+        "Los raíles de acero no sufren fatiga prematura bajo pesos de 100–120 kg",
+        "Ancho ideal para ciclistas de complexión grande en postura urbana o trekking",
+        "Dura décadas con un mínimo mantenimiento anual de grasa"
+      ],
+      "cons": [
+        "Requiere unas 15–20 salidas de rodaje hasta ablandarse",
+        "No debe dejarse mojar bajo lluvia sin funda protectora"
+      ],
+      "analysis": "Muchos sillines deportivos ligeros con carcasa de plástico fina y raíles huecos flexan o crujen cuando el ciclista supera los 95 kg. El Brooks B17 ofrece una estructura de acero macizo y una plataforma de 175 mm que reparte la presión isquiática con una solidez inigualable para cicloturismo, gravel tranquilo o desplazamientos diarios.",
+      "queryES": "Brooks England B17 sillin cuero bicicleta",
+      "queryUS": "Brooks England B17 leather bike saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-talla-xl-xxl-no-basta-mirar-etiqueta",
+      "heading": "Por qué debes mirar el Stack, el Reach y la longitud de tija",
+      "level": 2,
+      "paragraphs": [
+        "A partir de 1,90 m, el mercado de bicicletas económicas se estrecha drásticamente. Muchas marcas de Amazon etiquetan como 'XL' cuadros con tubo vertical de 50 cm que en realidad corresponden a una talla L estándar, esperando que el usuario saque la tija al máximo. El problema es biomecánico y estructural: si llevas el sillín muy alto y la pipa de dirección del cuadro es corta (Stack bajo), el manillar quedará 12 o 15 centímetros por debajo del sillín, forzándote a doblar la espalda en exceso.",
+        "Además, sacar una tija de 350 mm por encima de la línea de inserción mínima (MINIMUM INSERT) reduce el apoyo dentro del tubo vertical y actúa como una palanca capaz de fisurar las soldaduras de aluminio o el carbono del cuadro en el primer bache fuerte."
+      ]
+    },
+    {
+      "id": "tabla-tallas-mas-190-cm",
+      "heading": "Guía de tallas reales para estaturas de 1,90 a 2,05 m",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar cualquier bicicleta nueva, contrasta las medidas reales de la geometría frente a esta tabla orientativa para estaturas altas:"
+      ],
+      "table": {
+        "caption": "Medidas recomendadas de cuadro y componentes para ciclistas > 1,90 m",
+        "headers": [
+          "Parámetro",
+          "1,90 – 1,95 m (XL)",
+          "1,96 – 2,05 m (XXL)",
+          "Nota técnica"
+        ],
+        "rows": [
+          [
+            "Carretera / Gravel (cm)",
+            "58 – 60 cm",
+            "61 – 64 cm",
+            "Priorizar geometría Gran Fondo (Stack >610 mm)"
+          ],
+          [
+            "MTB 29\" (pulgadas)",
+            "21\" – 21,5\" (XL)",
+            "22\" – 23\" (XXL)",
+            "Reach mínimo recomendado 485–510 mm"
+          ],
+          [
+            "Tija de sillín",
+            "400 mm mínimo",
+            "400 – 450 mm",
+            "Mínimo 100 mm insertados dentro del cuadro"
+          ],
+          [
+            "Ancho de manillar",
+            "440 mm (ruta) / 780 mm (MTB)",
+            "440–460 mm / 780–800 mm",
+            "Acorde al ancho real de hombros"
+          ],
+          [
+            "Longitud de bielas",
+            "172,5 – 175 mm",
+            "175 mm",
+            "Evitar <170 mm si entrepierna >92 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "resistencia-ruedas-radios-y-limite-peso",
+      "heading": "Ruedas de 32–36 radios y límite de peso total",
+      "level": 2,
+      "paragraphs": [
+        "Una persona de 1,95 m de complexión atlética pesa con facilidad entre 90 y 110 kg, a los que hay que sumar el peso de la bicicleta, agua y mochila. Las ruedas ultraligeras de carretera de 20 o 24 radios suelen descentrarse o partir radios en el lado del cassette bajo cargas elevadas y torsión de pedaleo fuerte.",
+        "Busca siempre llantas de aluminio de doble pared con al menos 32 radios (36 radios en bicis urbanas o cicloturismo) y verifica en la ficha técnica el peso máximo autorizado del sistema (habitualmente 120 kg en marcas estándar y hasta 135–150 kg en bicicletas trekking o e-bikes reforzadas). En frenos, si pesas más de 95 kg, prioriza frenos de disco hidráulicos con rotores de 180 mm delante para evitar sobrecalentamientos en bajadas."
+      ],
+      "bullets": [
+        "Ruedas de 29\" / 700c obligatorias: además de rodar mejor, mantienen la estética y proporciones equilibradas en cuadros XL/XXL.",
+        "Cubiertas más anchas (28–32 mm en carretera, 2.35\" en MTB): permiten rodar con algo menos de presión sin sufrir llantazos."
+      ],
+      "callout": {
+        "label": "Cómo ganar altura de manillar en un cuadro XL justo",
+        "text": "Si tu cuadro XL tiene el manillar demasiado bajo, nunca uses un alargador de tubo de dirección barato en horquillas de carbono. En horquillas de aluminio o acero puedes invertir una potencia de +17° o montar un manillar de doble altura (riser bar) de 25–35 mm."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué marcas fabrican tallas XXL reales por encima de 1,95 m?",
+      "answer": "Marcas como Trek (talla XXL / 62 cm), Canyon (2XL en carretera y MTB), Specialized (S6 / 61 cm), Cube (talla 62 / 23\") y algunas bicicletas híbridas alemanas de trekking llegan hasta 2,02–2,05 m sin forzar la tija. En Amazon, revisa siempre la tabla de geometría en centímetros antes de fiarte solo de la letra XL."
+    },
+    {
+      "question": "¿Puedo usar una bicicleta plegable de rueda de 20 pulgadas si mido 1,92 m?",
+      "answer": "Depende del modelo. La mayoría de plegables económicas tienen tijas cortas que se quedan pequeñas a partir de 1,82 m, pero modelos específicos como Dahon, Tern o Brompton (con tija telescópica extendida) admiten sin problema ciclistas de hasta 1,95–2,00 m."
+    },
+    {
+      "question": "¿Es malo llevar el manillar varios centímetros más bajo que el sillín si soy muy alto?",
+      "answer": "En ciclismo deportivo de carretera es normal llevar entre 6 y 10 cm de caída sillín-manillar por la mayor longitud de brazos. Sin embargo, si supera los 12–14 cm y no tienes mucha flexibilidad isquiotibial, acabarás con dolor lumbar y cervical; en ese caso busca un cuadro de geometría Endurance con pipa alta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio"
+  ],
+  "wordCount": 1175,
+  "readTime": "6 min de lectura"
+}

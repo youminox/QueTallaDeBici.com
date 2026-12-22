@@ -1,0 +1,198 @@
+{
+  "id": 37,
+  "slug": "normativa-bicicleta-electrica-espana-epac-vs-america",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Normativa de Bicicletas Eléctricas: EPAC 250W en España/UE vs Clases 1-3 en América",
+  "metaDescription": "Diferencias legales exactas entre bicicletas EPAC sin matrícula (250W, corte a 25 km/h sin acelerador) en España/Europa y las leyes Class 1, 2 y 3 en EE. UU. y Latam.",
+  "primaryKeyword": "normativa bicicleta electrica espana epac vs america",
+  "secondaryKeywords": [
+    "normativa bicicleta electrica espana epac vs america espana",
+    "normativa bicicleta electrica espana epac vs america latinoamerica",
+    "guia practica normativa bicicleta electrica espana epac vs america"
+  ],
+  "amazonBrandsModels": [
+    "Hitway BK5",
+    "Abus HUD-Y Ace"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Movilidad Eléctrica / E-Bike Urbana y Plegable",
+    "sizingStandard": "Europa (EPAC): ≤ 250 W + corte 25 km/h | USA/Latam: Class 1, 2 y 3",
+    "compatibility": "Norma europea EN 15194 y clasificaciones estatales americanas",
+    "keyAlert": "En España y la UE, cualquier bici con acelerador independiente o motor de más de 250 W se considera ciclomotor (requiere matrícula, seguro y permiso)."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España y toda la Unión Europea, una bicicleta eléctrica legal sin matrícula ni seguro (EPAC / pedelec) debe tener una potencia nominal máxima de 250 W, cortar la asistencia al alcanzar 25 km/h y asistir únicamente mientras pedaleas (sin acelerador de puño). En Estados Unidos y gran parte de Latinoamérica existen tres clases hasta 750 W: Class 1 (20 mph/32 km/h sin acelerador), Class 2 (con acelerador hasta 20 mph) y Class 3 (hasta 28 mph/45 km/h).",
+  "products": [
+    {
+      "name": "Hitway BK5",
+      "badge": "Cumple normativa EPAC UE",
+      "bestFor": "Desplazamientos urbanos legales en España y Europa sin necesidad de matrícula",
+      "priceRange": "520 – 650 € / $",
+      "keySpecs": [
+        "Motor de 250 W nominales con corte progresivo a 25 km/h",
+        "Batería extraíble de 36 V / 8,4 Ah (302 Wh) con llave",
+        "Plegable en cuadro, potencia y pedales para subir a transporte público",
+        "Luces delantera y trasera integradas y homologación CE"
+      ],
+      "pros": [
+        "Cumple estrictamente los requisitos de bicicleta EPAC en España",
+        "Precio accesible y mantenimiento sencillo con frenos de disco mecánicos"
+      ],
+      "cons": [
+        "Peso de unos 23 kg que se nota al subir escaleras",
+        "Autonomía justa (30–45 km) si usas el nivel máximo en cuestas"
+      ],
+      "analysis": "Al comprar una e-bike en Amazon es fundamental verificar que el modelo vendido en España esté limitado de fábrica a 250 W y carezca de acelerador activo. La Hitway BK5 es una de las opciones plegables urbanas más vendidas precisamente porque ofrece asistencia exclusivamente al pedaleo hasta 25 km/h dentro del marco legal EPAC, permitiendo circular por carriles bici y calzadas urbanas sin seguro obligatorio ni matriculación.",
+      "queryES": "Hitway BK5 bicicleta electrica plegable 250W",
+      "queryUS": "Hitway BK5 folding electric bike"
+    },
+    {
+      "name": "Abus HUD-Y Ace",
+      "badge": "Protección urbana recomendada",
+      "bestFor": "Ciclistas urbanos y usuarios de e-bike que buscan visibilidad trasera activa",
+      "priceRange": "95 – 125 € / $",
+      "keySpecs": [
+        "Luz LED trasera magnética recargable por USB integrada en el casco",
+        "Ajuste Zoom Ace Urban compatible con coletas y gafas",
+        "Visera integrada para proteger de sol o lluvia ligera",
+        "Cierre magnético Fidlock muy cómodo con una mano"
+      ],
+      "pros": [
+        "Excelente visibilidad nocturna a la altura de los ojos del tráfico",
+        "Certificación de seguridad europea EN 1078 muy robusta"
+      ],
+      "cons": [
+        "No cuenta con homologación NTA 8776 específica para Speed Pedelecs de 45 km/h"
+      ],
+      "analysis": "Aunque en España el casco urbano solo es obligatorio en vías interurbanas y para menores de 16 años, circular en bicicleta eléctrica a 25 km/h constantes multiplica la energía de cualquier impacto frente a una bici convencional. El Abus HUD-Y Ace aporta una luz trasera USB situada en un punto alto muy visible entre coches y un cierre magnético Fidlock rápido para trayectos diarios.",
+      "queryES": "Abus HUD-Y Ace casco bicicleta urbano",
+      "queryUS": "Abus HUD-Y Ace urban bike helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-epac-espana-union-europea",
+      "heading": "Qué exige exactamente la ley en España y la UE para ser una bicicleta EPAC",
+      "level": 2,
+      "paragraphs": [
+        "La Dirección General de Tráfico (DGT) y la directiva europea (Reglamento UE 168/2013 y norma EN 15194) equiparan a efectos legales una bicicleta eléctrica EPAC (Electronically Power Assisted Cycle) con una bicicleta tradicional siempre que cumpla tres condiciones simultáneas e inviolables.",
+        "Primero, la potencia nominal continua del motor no puede superar los 250 vatios. Segundo, la asistencia eléctrica debe disminuir progresivamente y cortarse por completo al superar los 25 km/h (a partir de ahí puedes ir más rápido, pero solo con la fuerza de tus piernas). Tercero, el motor solo puede activarse cuando estás pedaleando; únicamente se permite un modo de asistencia al caminar (walk assist) limitado a 6 km/h sin dar pedales."
+      ],
+      "bullets": [
+        "No requiere matrícula, permiso de conducir, ITV ni seguro obligatorio de ciclomotor.",
+        "Puede circular por carriles bici, vías verdes y zonas urbanas exactamente igual que una bici muscular.",
+        "Debe contar con timbre, frenos en ambas ruedas y luces/catadióptricos para circular de noche."
+      ]
+    },
+    {
+      "id": "peligros-de-aceleradores-y-speed-pedelecs",
+      "heading": "Aceleradores, motores de 500W/750W y Speed Pedelecs (45 km/h) en Europa",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al comprar por internet en España es adquirir una bicicleta eléctrica importada o pensada para el mercado estadounidense con motor de 500 W o 750 W y gatillo acelerador en el manillar. En territorio europeo, ese vehículo deja de ser una bicicleta y pasa a clasificarse legalmente como ciclomotor de categoría L1e.",
+        "Circular con una bicicleta deslimitada, con acelerador funcional o con motor superior a 250 W (como las Speed Pedelecs de 45 km/h) sin haberla matriculado, asegurado y sin llevar casco homologado de ciclomotor ni permiso AM/B conlleva multas importantes (habitualmente entre 500 € y 1.000 €) y la posible inmovilización del vehículo por la policía."
+      ],
+      "callout": {
+        "label": "Alerta al comprar en Amazon",
+        "text": "Si compras desde España o Europa, verifica que el anuncio especifique «250W EPAC» y que no incluya acelerador conectado (algunas marcas envían el puño desmontado en la caja: instalarlo convierte tu bici en ilegal en vía pública)."
+      }
+    },
+    {
+      "id": "sistema-class-1-2-3-en-eeuu-y-latinoamerica",
+      "heading": "Cómo funciona la normativa Class 1, Class 2 y Class 3 en EE. UU. y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Al otro lado del Atlántico el enfoque regulatorio es mucho más permisivo en potencia y velocidad. En la mayoría de estados de Estados Unidos y Canadá se aplica el sistema estándar de tres clases, todas ellas con un límite de potencia de motor de hasta 750 vatios (1 caballo de fuerza).",
+        "En Latinoamérica la regulación varía por país y ciudad: en países como México (CDMX), Colombia o Chile, las bicicletas con asistencia hasta 25 km/h y baja potencia suelen asimilarse a bicicletas convencionales en ciclovías, mientras que vehículos con acelerador y velocidades mayores se regulan como ciclomotores eléctricos según ordenanzas municipales."
+      ],
+      "table": {
+        "caption": "Comparativa legal: EPAC Europa vs. Clases 1, 2 y 3 en EE. UU.",
+        "headers": [
+          "Categoría / Región",
+          "Potencia máx.",
+          "Velocidad de corte",
+          "¿Permite acelerador?",
+          "Requisitos habituales"
+        ],
+        "rows": [
+          [
+            "EPAC (España y UE)",
+            "250 W",
+            "25 km/h",
+            "No (solo walk 6 km/h)",
+            "Ninguno (tratada como bici normal)"
+          ],
+          [
+            "Speed Pedelec L1e-B (UE)",
+            "Hasta 4.000 W",
+            "45 km/h",
+            "Según homologación",
+            "Matrícula, seguro, permiso AM/B, casco"
+          ],
+          [
+            "Class 1 (EE. UU.)",
+            "750 W",
+            "20 mph (32 km/h)",
+            "No (solo pedaleo)",
+            "Acceso libre a la mayoría de carriles bici"
+          ],
+          [
+            "Class 2 (EE. UU.)",
+            "750 W",
+            "20 mph (32 km/h)",
+            "Sí (acelerador)",
+            "Permitida en vías urbanas; restringida en algunos senderos"
+          ],
+          [
+            "Class 3 (EE. UU.)",
+            "750 W",
+            "28 mph (45 km/h)",
+            "No (solo pedaleo)",
+            "Edad mínima (16+), casco obligatorio, fuera de aceras"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-potencia-nominal-y-pico",
+      "heading": "Potencia nominal vs. potencia pico: por qué una 250W puede subir cuestas",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente teme que 250 W legales en España no sean suficientes para subir cuestas pronunciadas. Sin embargo, la normativa europea regula la potencia nominal continua (la que el motor puede sostener durante largos periodos sin sobrecalentarse), no la potencia pico momentánea.",
+        "Un motor central de marca reconocida (Bosch, Shimano, Yamaha o Brose) homologado como 250 W nominales puede entregar puntualmente entre 500 y 650 vatios pico y entre 60 y 85 Nm de par motor al arrancar en una rampa del 15 %. Por eso una EPAC legal de calidad sube cualquier puerto con solvencia sin incumplir la ley."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio tener un seguro para conducir una bicicleta eléctrica de 250W en España?",
+      "answer": "Actualmente no es obligatorio para una bicicleta EPAC estándar de 250 W y corte a 25 km/h (salvo ordenanzas muy específicas o flotas de alquiler), aunque sí es muy recomendable contar con un seguro de responsabilidad civil familiar o ciclista por si causas daños a terceros."
+    },
+    {
+      "question": "¿Puedo llevar una bicicleta eléctrica Class 2 de EE. UU. (750W) en un carril bici español?",
+      "answer": "No legalmente. Al superar los 250 W y contar con acelerador, en España no se considera una bicicleta sino un ciclomotor no homologado para circular por carriles bici ni vías públicas sin matriculación y seguro."
+    },
+    {
+      "question": "¿Qué pasa si supero los 25 km/h bajando una cuesta con una EPAC legal?",
+      "answer": "No ocurre nada ilegal ni el motor frena la bicicleta. Simplemente el motor deja de asistir al llegar a 25 km/h y la bicicleta sigue rodando por pura inercia o por tu propio pedaleo, exactamente igual que una bicicleta sin motor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "como-elegir-talla-bicicleta-electrica-ebike",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas"
+  ],
+  "wordCount": 1268,
+  "readTime": "7 min de lectura"
+}

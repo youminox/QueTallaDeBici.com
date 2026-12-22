@@ -1,0 +1,242 @@
+{
+  "id": 82,
+  "slug": "mejores-ciclocomputadores-gps-baratos-menos-100",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Mejores Ciclocomputadores GPS Baratos por Menos de 100 €/$ en Amazon",
+  "metaDescription": "Los mejores GPS económicos con sincronización a Strava y sensores ANT+/BLE por debajo de 100 €/$: iGPSPORT BSC100S, BSC200, CooSpo BC200 y Sigma ROX 4.0.",
+  "primaryKeyword": "mejores ciclocomputadores gps baratos menos 100",
+  "secondaryKeywords": [
+    "mejores ciclocomputadores gps baratos menos 100 espana",
+    "mejores ciclocomputadores gps baratos menos 100 latinoamerica",
+    "comparativa mejores ciclocomputadores gps baratos menos 100 amazon"
+  ],
+  "amazonBrandsModels": [
+    "iGPSPORT BSC100S",
+    "iGPSPORT BSC200",
+    "CooSpo BC200",
+    "Sigma ROX 4.0"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Entrenamiento",
+    "sizingStandard": "Pantalla 2,4\"–2,6\" · Autonomía 25–40 horas",
+    "compatibility": "ANT+ & Bluetooth BLE · Strava / TrainingPeaks · Soporte cuarto de vuelta",
+    "keyAlert": "Si buscas seguir rutas GPX en pantalla con indicaciones de giro, prioriza modelos con navegación breadcrumb como el BSC200."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por menos de 100 €/$, el iGPSPORT BSC200 es la compra más completa gracias a su navegación de rutas GPX, carga USB-C y compatibilidad total ANT+/BLE con potenciómetros. Si no necesitas seguir tracks y solo quieres registrar datos y subirlos a Strava con 40 horas de batería, el iGPSPORT BSC100S ofrece el mejor precio; el Sigma ROX 4.0 destaca en soporte e-bike y altitud barométrica.",
+  "comparisonTable": {
+    "caption": "Comparativa de ciclocomputadores GPS económicos por debajo de 100 €/$",
+    "headers": [
+      "Modelo",
+      "Pantalla",
+      "Autonomía",
+      "Navegación GPX",
+      "Sensores / Conexión"
+    ],
+    "rows": [
+      [
+        "iGPSPORT BSC200",
+        "2,5\" monocromo",
+        "30 horas (USB-C)",
+        "Sí (track + giros)",
+        "ANT+ & BLE (incluye potenciómetro)"
+      ],
+      [
+        "iGPSPORT BSC100S",
+        "2,6\" monocromo",
+        "40 horas (USB-C)",
+        "No",
+        "ANT+ & BLE (incluye potenciómetro)"
+      ],
+      [
+        "CooSpo BC200",
+        "2,6\" monocromo",
+        "36 horas (Micro-USB)",
+        "No",
+        "ANT+ & BLE (incluye potenciómetro)"
+      ],
+      [
+        "Sigma ROX 4.0",
+        "2,4\" alto contraste",
+        "25 horas (USB-C)",
+        "Indicaciones vía app Komoot",
+        "ANT+ & BLE (sin potenciómetro, sí e-bike)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "iGPSPORT BSC200",
+      "badge": "Mejor calidad-precio con navegación",
+      "bestFor": "Ciclistas de carretera y gravel que siguen rutas GPX sin gastar en un Garmin",
+      "priceRange": "65 – 85 € / $",
+      "keySpecs": [
+        "Pantalla monocroma de 2,5 pulgadas con vidrio antirreflejos y retroiluminación automática",
+        "Navegación de rutas mediante línea de seguimiento (breadcrumb) e indicaciones de giro",
+        "Compatible con sensores ANT+ y Bluetooth: pulso, cadencia, velocidad, potenciómetro y radar",
+        "Batería de 30 horas reales con puerto de carga USB-C y resistencia IPX7"
+      ],
+      "pros": [
+        "Incluye seguimiento de rutas GPX en un rango de precio inferior a 90 €/$",
+        "Compatible incluso con radares traseros tipo Garmin Varia",
+        "Carga rápida USB-C y soporte estándar tipo cuarto de vuelta Garmin"
+      ],
+      "cons": [
+        "No muestra mapas topográficos completos con nombres de calles",
+        "La app móvil es funcional pero menos pulida que Garmin Connect"
+      ],
+      "analysis": "El iGPSPORT BSC200 ha redefinido lo que se puede exigir a un ciclocomputador por debajo de 100 €/$. Su gran baza frente a los modelos básicos es la capacidad de cargar archivos GPX desde la aplicación móvil o plataformas como Strava y Komoot para seguir el trazado en pantalla con avisos de desvío. Aunque utiliza una línea de ruta sobre fondo blanco sin cartografía de calles, resulta más que suficiente para no perderse en cruces de carretera ni en pistas de gravel. Además, conecta mediante ANT+ y Bluetooth con bandas de pulso, sensores de cadencia, medidores de potencia y luces radar traseras. Sus 30 horas de autonomía y el conector USB-C eliminan la dependencia de cables antiguos, convirtiéndolo en la opción más equilibrada para entrenar y explorar rutas nuevas.",
+      "queryES": "iGPSPORT BSC200 ciclocomputador gps",
+      "queryUS": "iGPSPORT BSC200 GPS bike computer"
+    },
+    {
+      "name": "iGPSPORT BSC100S",
+      "badge": "Mejor opción ultrabarata",
+      "bestFor": "Ciclistas que solo quieren medir velocidad, desnivel, pulso y subir a Strava",
+      "priceRange": "38 – 50 € / $",
+      "keySpecs": [
+        "Pantalla de 2,6 pulgadas con hasta 40 datos configurables en 4 páginas",
+        "Autonomía líder de 40 horas con carga mediante USB-C",
+        "Recepción multiconstelación GPS, BeiDou, GLONASS, Galileo y QZSS",
+        "Soporte completo ANT+ y BLE para pulso, cadencia, velocidad y potencia"
+      ],
+      "pros": [
+        "Precio imbatible por debajo de 50 €/$ con soporte USB-C",
+        "40 horas de batería reales para olvidarse del cargador semanas enteras",
+        "Lectura nítida a pleno sol sin reflejos molestos"
+      ],
+      "cons": [
+        "Carece de navegación de rutas GPX",
+        "No incluye altímetro barométrico tan fino como gamas superiores"
+      ],
+      "analysis": "Si ya conoces tus carreteras habituales o sales en grupeta y únicamente necesitas sustituir el móvil en el manillar por un dispositivo fiable, el iGPSPORT BSC100S es difícil de superar en valor por euro invertido. Por menos de la mitad del límite de 100 €/$, ofrece una pantalla generosa de 2,6 pulgadas con números grandes, conectividad con cinco sistemas satelitales para no perder señal bajo árboles y compatibilidad total con potenciómetros ANT+, algo impensable hace unos años en este escalón de precio. Su batería alcanza las 40 horas de uso continuo, y al finalizar la ruta sincroniza automáticamente con Strava o TrainingPeaks desde el teléfono. Es el primer GPS ideal para carretera, rodillo o bicicleta urbana.",
+      "queryES": "iGPSPORT BSC100S ciclocomputador gps",
+      "queryUS": "iGPSPORT BSC100S GPS bike computer"
+    },
+    {
+      "name": "CooSpo BC200",
+      "badge": "Mejor personalización de pantalla",
+      "bestFor": "Quienes entrenan por zonas de pulso o potencia y quieren muchos datos a la vista",
+      "priceRange": "55 – 70 € / $",
+      "keySpecs": [
+        "Pantalla FSTN de 2,6 pulgadas con hasta 9 campos de datos por página (5 páginas)",
+        "Altímetro barométrico integrado para datos precisos de pendiente y desnivel",
+        "Batería de 36 horas de autonomía con resistencia al agua IP67",
+        "Compatible con sensores ANT+ y Bluetooth (incluidos potenciómetros)"
+      ],
+      "pros": [
+        "Permite configurar hasta 70 métricas distintas distribuidas en 5 pantallas",
+        "Botones físicos grandes fáciles de pulsar con guantes largos de invierno",
+        "Suele incluir soporte adelantado de manillar en varios packs de Amazon"
+      ],
+      "cons": [
+        "Utiliza puerto Micro-USB en lugar de USB-C",
+        "Sin función de seguimiento de rutas GPX"
+      ],
+      "analysis": "El CooSpo BC200 compite directamente en claridad visual y capacidad de personalización para entrenamiento estructurado. Frente a otros ciclocomputadores económicos que limitan las cuadrículas a cuatro o cinco datos fijos, aquí puedes desplegar hasta nueve métricas simultáneas en su pantalla antirreflejos de 2,6 pulgadas, incluyendo porcentaje de pendiente instantáneo gracias a su barómetro interno, zonas de frecuencia cardíaca y potencia normalizada. Los botones laterales ofrecen un clic marcado que se agradece al rodar con guantes térmicos o bajo lluvia. Su único punto rezagado respecto a los modelos más recientes es mantener la toma Micro-USB, aunque con 36 horas de autonomía rara vez tendrás que enchufarlo.",
+      "queryES": "CooSpo BC200 ciclocomputador gps",
+      "queryUS": "CooSpo BC200 GPS cycling computer"
+    },
+    {
+      "name": "Sigma ROX 4.0",
+      "badge": "Mejor para E-Bikes y ecosistema europeo",
+      "bestFor": "Usuarios de bicicletas eléctricas y cicloturistas que usan Komoot",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Pantalla de 2,4 pulgadas de alto contraste con círculo rojo superior (Red Circle)",
+        "Sensor barométrico de altitud integrado y autonomía de 25 horas (USB-C)",
+        "Compatible con E-Bikes (muestra batería, nivel de asistencia y autonomía)",
+        "Indicaciones giro a giro conectadas con la app Komoot o Sigma Ride"
+      ],
+      "pros": [
+        "Integración nativa con motores de bicicletas eléctricas compatibles",
+        "Aplicación Sigma Ride muy estable, intuitiva y en español cuidado",
+        "Soporte técnico y garantía europea sólida"
+      ],
+      "cons": [
+        "No es compatible con medidores de potencia (potenciómetros)",
+        "La navegación giro a giro depende de llevar el móvil conectado en el bolsillo"
+      ],
+      "analysis": "El Sigma ROX 4.0 aporta la fiabilidad de una marca alemana clásica adaptada al segmento económico. Su diseño destaca por el característico 'Red Circle' en la esquina superior derecha, un indicador gráfico que resalta la frecuencia cardíaca, el nivel de asistencia de una e-bike o las flechas de dirección cuando lo enlazas con Komoot en tu smartphone. Incluye barómetro real para calcular con precisión los metros de desnivel acumulado y admite sensores de velocidad, cadencia y pulso mediante ANT+ y Bluetooth. Aunque no soporta potenciómetros ni almacena tracks de forma autónoma sin teléfono como el BSC200, resulta excelente para usuarios de bicicletas eléctricas, cicloturistas y quienes valoran una aplicación móvil limpia y sin traducciones confusas.",
+      "queryES": "Sigma ROX 4.0 ciclocomputador gps",
+      "queryUS": "Sigma ROX 4.0 GPS bike computer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-ofrece-gps-menos-100",
+      "heading": "Qué esperar (y qué no) de un ciclocomputador GPS por menos de 100 €/$",
+      "level": 2,
+      "paragraphs": [
+        "Hasta hace poco, gastar menos de 100 €/$ significaba conformarse con un cuentakilómetros básico con imán en el radio. Hoy, la llegada de procesadores de bajo consumo y pantallas monocromas de alto contraste ha democratizado funciones que antes eran exclusivas de gamas de 250 €/$: grabación multipantalla, barómetro de altitud, recepción simultánea de múltiples satélites y subida automática de actividades a Strava.",
+        "Sin embargo, este presupuesto marca una frontera técnica clara en la navegación. Ningún modelo por debajo de 100 €/$ incluye mapas topográficos a color con recalculo automático de ruta al instante si te equivocas de calle. En su lugar, los mejores modelos ofrecen seguimiento sobre una línea en blanco (breadcrumb) o indicaciones de giro asistidas por el teléfono móvil."
+      ],
+      "bullets": [
+        "Sí tendrás: 25–40 h de batería, lectura perfecta al sol, sincronización Strava y sensores ANT+/BLE.",
+        "No tendrás: pantalla táctil a color, mapas callejeros completos ni métricas avanzadas de recuperación Garmin/Wahoo.",
+        "Atención al soporte: todos estos modelos utilizan anclaje de cuarto de vuelta compatible con soportes adelantados estándar."
+      ]
+    },
+    {
+      "id": "compatibilidad-sensores-ant-ble",
+      "heading": "Sensores ANT+ y Bluetooth: el detalle clave si entrenas con potenciómetro o rodillo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todos los modelos analizados registran velocidad y distancia mediante GPS, la señal satelital puede fallar en túneles, cañones estrechos o bosques muy cerrados. Conectar un sensor de velocidad en el buje y una banda pectoral de frecuencia cardíaca multiplica la precisión de tus entrenamientos. Para ello necesitas que el ciclocomputador cuente con doble protocolo ANT+ y Bluetooth Low Energy (BLE).",
+        "Si utilizas potenciómetro o tienes pensado entrenar en un rodillo inteligente (entrenador indoor), revisa la ficha técnica con lupa. Mientras que los iGPSPORT BSC100S, BSC200 y el CooSpo BC200 reciben datos de potencia por ANT+ sin problemas, otros modelos económicos como el Sigma ROX 4.0 omiten el perfil de potencia para diferenciarse de sus hermanos mayores."
+      ],
+      "callout": {
+        "label": "Consejo de conectividad",
+        "text": "Prioriza emparejar tus sensores externos por ANT+ con el ciclocomputador; así dejas libre el canal Bluetooth del sensor para enlazarlo con tu móvil o rodillo."
+      }
+    },
+    {
+      "id": "gps-economico-vs-movil-manillar",
+      "heading": "Por qué un GPS barato supera a llevar el smartphone en el manillar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos ciclistas dudan entre comprar un GPS de 60 €/$ o usar un soporte para el teléfono. El problema del móvil en el manillar es triple: la batería se agota en 3 o 4 horas con la pantalla encendida al máximo brillo, el sol directo vuelve ilegible el panel OLED y las vibraciones constantes en pistas de MTB o asfalto rugoso terminan dañando el estabilizador óptico de la cámara.",
+        "Un ciclocomputador económico pesa alrededor de 65 gramos, soporta lluvia intensa (certificación IPX7), resiste caídas habituales y te garantiza volver a casa con el teléfono al 100 % de batería para cualquier emergencia. En rutas largas de verano o invierno extremo, la diferencia en fiabilidad es total."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor GPS barato según tu tipo de rutas",
+    "paragraphs": [
+      "La decisión entre estos cuatro modelos se resuelve respondiendo a dos preguntas rápidas: ¿descargas rutas GPX de internet para descubrir carreteras nuevas? y ¿entrenas con potenciómetro? Si la respuesta a la primera es sí, el iGPSPORT BSC200 es la compra más inteligente del mercado por debajo de 100 €/$, ya que añade el seguimiento de track y te avisa en los desvíos.",
+      "Si solo buscas registrar tus salidas habituales, ver el pulso y subir los kilómetros a Strava gastando lo mínimo posible, el iGPSPORT BSC100S te ofrece 40 horas de autonomía y USB-C por menos de la mitad de ese presupuesto. Reserva el CooSpo BC200 para quienes priorizan ver nueve datos por pantalla con barómetro integrado, y el Sigma ROX 4.0 si pedaleas en bicicleta eléctrica compatible y quieres ver batería y asistencia directamente en el manillar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los ciclocomputadores iGPSPORT y CooSpo se sincronizan automáticamente con Strava?",
+      "answer": "Sí. Una vez vinculas tu cuenta de Strava dentro de la aplicación oficial (iGPSPORT App o CooSpoRide), al terminar cada salida y guardar la actividad se transfiere por Bluetooth al móvil y se sube automáticamente a Strava en pocos segundos."
+    },
+    {
+      "question": "¿Necesito comprar sensores aparte para que marque velocidad y distancia?",
+      "answer": "No es obligatorio. Todos estos modelos calculan la velocidad, distancia, ruta y desnivel directamente mediante su receptor GPS interno. Solo necesitarás sensores externos si quieres medir cadencia de pedaleo, frecuencia cardíaca o potencia en vatios."
+    },
+    {
+      "question": "¿Sirven los soportes adelantados de Garmin para estos GPS baratos?",
+      "answer": "Sí. Tanto iGPSPORT como CooSpo y Sigma (en la serie ROX actual) utilizan el estándar de anclaje de cuarto de vuelta compatible con la mayoría de soportes adelantados tipo Garmin del mercado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "elite-suito-t-rodillo-inteligente-analisis"
+  ],
+  "wordCount": 1816,
+  "readTime": "9 min de lectura"
+}

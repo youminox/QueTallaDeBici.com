@@ -1,0 +1,184 @@
+{
+  "id": 105,
+  "slug": "como-ajustar-correas-casco-bicicleta-correctamente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Cómo Ajustar las Correas y la Ruleta de tu Casco en 4 Pasos Seguros",
+  "metaDescription": "Regla de los dos dedos sobre la ceja, triángulo en Y bajo las orejas y holgura correcta bajo la barbilla para que el casco no se desplace.",
+  "primaryKeyword": "como ajustar correas casco bicicleta correctamente",
+  "secondaryKeywords": [
+    "como ajustar correas casco bicicleta correctamente espana",
+    "como ajustar correas casco bicicleta correctamente latinoamerica",
+    "guia practica como ajustar correas casco bicicleta correctamente"
+  ],
+  "amazonBrandsModels": [
+    "Giro Agilis MIPS",
+    "Giro Fixture MIPS II"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana",
+    "sizingStandard": "Regla 2-2-2 (2 dedos sobre cejas, Y bajo oreja, 1–2 dedos barbilla)",
+    "compatibility": "Cierres de hebilla estándar, dial occipital 360° y divisores laterales",
+    "keyAlert": "Un casco inclinado hacia atrás deja la frente descubierta justo donde se producen más del 60 % de los impactos frontales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar un casco de bicicleta de forma segura aplica la regla 2-2-1: primero colócalo totalmente horizontal a dos dedos por encima de las cejas; segundo, ajusta la ruleta trasera (dial occipital) hasta que no se mueva al agitar la cabeza; tercero, sitúa las hebillas divisoras en forma de 'Y' justo debajo del lóbulo de cada oreja; y cuarto, abrocha la correa dejando espacio para un máximo de un dedo bajo la barbilla.",
+  "products": [
+    {
+      "name": "Giro Agilis MIPS",
+      "badge": "Carretera y Gravel seguro",
+      "bestFor": "Ciclistas de carretera, gravel y ciudad que buscan ajuste occipital Roc Loc 5.5 preciso",
+      "priceRange": "85 – 115 € / $",
+      "keySpecs": [
+        "Sistema de retención Roc Loc 5.5 MIPS regulable en tensión y altura",
+        "Tecnología MIPS integrada para reducir fuerzas rotacionales",
+        "32 aberturas de ventilación Wind Tunnel",
+        "Correas finas y ligeras con divisores de bloqueo rápido"
+      ],
+      "pros": [
+        "Dial trasero regulable en altura vertical en la nuca para evitar molestias con gafas",
+        "Muy ventilado y ligero (~280 g en talla M)",
+        "Cobertura trasera extendida hacia el hueso occipital"
+      ],
+      "cons": [
+        "Las correas finas requieren revisar que no queden retorcidas al ponértelo",
+        "Sin visera desmontable para MTB cerrado"
+      ],
+      "analysis": "El Giro Agilis MIPS destaca precisamente por la facilidad con la que permite clavar el ajuste del casco sin puntos de presión. Su sistema Roc Loc 5.5 no solo aprieta la circunferencia mediante la ruleta trasera, sino que permite subir o bajar la cuna occipital en varios clics para abrazar justo la base del cráneo. Esto evita que el casco cabecee sobre los baches incluso si aún no has tensado al máximo el barboquejo.",
+      "queryES": "Giro Agilis MIPS casco bicicleta",
+      "queryUS": "Giro Agilis MIPS road bike helmet"
+    },
+    {
+      "name": "Giro Fixture MIPS II",
+      "badge": "Mejor MTB calidad-precio",
+      "bestFor": "Ciclistas de montaña y uso recreativo que buscan cobertura trasera y visera",
+      "priceRange": "65 – 85 € / $",
+      "keySpecs": [
+        "Carcasa In-Mold con cobertura profunda de nuca y sienes",
+        "Sistema MIPS integrado y ajuste Universal Fit (54–61 cm)",
+        "Visera Snap-Fit 2 desmontable sin herramientas",
+        "Almohadillas de secado rápido y correas suaves"
+      ],
+      "pros": [
+        "Excelente relación seguridad-precio con protección MIPS real",
+        "Ajuste muy rápido mediante ruleta Roc Loc Sport",
+        "Compatible con coletas gracias a su abertura trasera amplia"
+      ],
+      "cons": [
+        "Talla única Universal Fit algo voluminosa en cabezas muy pequeñas (< 53 cm)",
+        "Divisores laterales básicos que conviene fijar bien tras el primer ajuste"
+      ],
+      "analysis": "El Giro Fixture MIPS II es uno de los cascos más recomendados para quienes empiezan en MTB o rutas mixtas y necesitan un ajuste sencillo sin complicaciones de tallas intermedias. Su dial trasero Roc Loc Sport ofrece un rango amplio de regulación de 54 a 61 cm y un clic firme que no se afloja con las vibraciones del sendero. Además, sus correas quedan bien separadas del lóbulo de la oreja si dedicas dos minutos a centrar los divisores en Y.",
+      "queryES": "Giro Fixture MIPS II casco MTB",
+      "queryUS": "Giro Fixture MIPS II mountain bike helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-1-nivelacion-frente",
+      "heading": "Paso 1: Nivelación horizontal y la regla de los dos dedos sobre la ceja",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más grave y frecuente en carretera y ciudad es llevar el casco echado hacia la nuca como si fuera una gorra de paseo. Si sufres una caída hacia delante —lo más habitual al frenar fuerte o chocar con un obstáculo—, un casco inclinado hacia atrás deja expuesta la frente y el hueso frontal queda sin protección EPS.",
+        "Coloca el casco totalmente plano respecto al suelo. Mide con tus dedos índice y corazón juntos por encima de las cejas: el borde delantero del casco debe quedar a unos 2 centímetros (entre uno y dos dedos) de las cejas, nunca más arriba ni tapando el campo de visión."
+      ],
+      "callout": {
+        "label": "Prueba rápida sin abrochar",
+        "text": "Antes de abrochar la hebilla de la barbilla, ajusta la ruleta trasera e inclina la cabeza hacia abajo agitándola con fuerza: un casco bien ajustado no debe caerse."
+      }
+    },
+    {
+      "id": "paso-2-ruleta-occipital-altura",
+      "heading": "Paso 2: Ajuste de la ruleta trasera (dial occipital) y altura de la nuca",
+      "level": 2,
+      "paragraphs": [
+        "La ruleta trasera cumple la función de abrazar el contorno del cráneo para que el casco no baile lateralmente ni se deslice hacia delante. Gírala en sentido horario hasta sentir una sujeción firme y uniforme alrededor de la cabeza, pero sin llegar a notar latidos en las sienes ni dolor de cabeza tras diez minutos.",
+        "Muchos ciclistas desconocen que la mayoría de cascos de gama media y alta permiten mover verticalmente la cuna de la ruleta hacia arriba o abajo (en 3 o 4 posiciones). Bájala hasta que apoye justo debajo de la protuberancia occipital en la base del cráneo; si llevas pelo largo recogido, ajústala para dejar espacio a la coleta sin forzar la inclinación."
+      ]
+    },
+    {
+      "id": "paso-3-triangulo-en-y-orejas",
+      "heading": "Paso 3: Cómo colocar el triángulo en 'Y' bajo las orejas",
+      "level": 2,
+      "paragraphs": [
+        "Las correas laterales bajan desde el interior del casco y se unen en un divisor plástico (triángulo en Y) antes de continuar bajo la mandíbula. Si ese divisor queda demasiado bajo junto a la garganta, las correas quedarán sueltas en caso de impacto y el casco podrá girar hacia atrás.",
+        "Abre la pestaña de bloqueo del divisor lateral (si tu casco la tiene) o deslízalo manualmente hasta que el vértice donde se juntan las dos cintas quede justo por debajo del lóbulo de la oreja, sin pellizcarla. Comprueba frente a un espejo que la cinta delantera baje recta y la trasera quede tensa sin holguras."
+      ],
+      "table": {
+        "caption": "Checklist de verificación de ajuste del casco (Regla 2-2-1)",
+        "headers": [
+          "Punto de control",
+          "Medida correcta",
+          "Error habitual a corregir"
+        ],
+        "rows": [
+          [
+            "Borde delantero sobre cejas",
+            "1 a 2 dedos de distancia (~2 cm)",
+            "Casco echado hacia atrás dejando la frente al aire"
+          ],
+          [
+            "Ruleta trasera (dial)",
+            "Firme sin presión dolorosa; no cae al agacharse",
+            "Demasiado floja o colocada demasiado alta en la nuca"
+          ],
+          [
+            "Divisor lateral en Y",
+            "Justo debajo del lóbulo de la oreja",
+            "Divisor caído cerca de la barbilla o rozando la oreja"
+          ],
+          [
+            "Correa bajo la barbilla",
+            "Máximo 1 dedo de holgura al abrir la boca",
+            "Correa colgando 3–4 dedos o apretada contra la nuez"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-4-barboquejo-y-patillas-gafas",
+      "heading": "Paso 4: Tensión del barboquejo y orden correcto con las gafas",
+      "level": 2,
+      "paragraphs": [
+        "Abrocha la hebilla bajo la barbilla y ajusta la cinta sobrante hasta que puedas deslizar un dedo (máximo dos si son finos) entre la correa y la piel. Si al abrir la boca con amplitud sientes que el casco tira ligeramente hacia abajo sobre la parte superior de la cabeza, la tensión es perfecta.",
+        "Por último, recuerda un detalle clave de seguridad en carretera y MTB: coloca siempre las patillas de las gafas de ciclismo por encima (por fuera) de las correas del casco. Si llevas las patillas por dentro de las cintas, ante una caída las correas impedirán que las gafas salgan despedidas y podrían clavarse en las sienes o el rostro."
+      ],
+      "bullets": [
+        "Patillas de gafas siempre por fuera de las correas del casco.",
+        "Revisa el ajuste cada 2–3 meses: el sudor y el uso van deslizando los divisores plásticos.",
+        "Sustituye cualquier casco tras un impacto fuerte aunque no veas grietas externas en la carcasa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me duele la cabeza o las sienes al llevar el casco?",
+      "answer": "Suele deberse a dos causas: apretar en exceso la ruleta trasera para compensar un casco de talla demasiado grande, o usar una horma que no coincide con la forma de tu cabeza (algunos cascos son más ovalados y otros más redondeados). Prueba a aflojar dos clics el dial y revisar las almohadillas internas."
+    },
+    {
+      "question": "¿Es normal que el casco se mueva un poco hacia atrás si tiro de la visera?",
+      "answer": "No debería desplazarse más de 2 o 3 centímetros. Si al empujar el borde delantero hacia arriba el casco descubre la frente, necesitas tensar la cinta trasera que baja desde el casco hasta el divisor en Y bajo la oreja y ajustar la hebilla de la barbilla."
+    },
+    {
+      "question": "¿Qué hago con el trozo de correa que sobra después de abrochar la hebilla?",
+      "answer": "Pásalo por la goma o anilla elástica retentora que incorpora la correa para que no golpee la cara con el viento. Si sobra demasiada cinta y molesta, puedes recortarla dejando al menos 4 cm de margen y sellar la punta brevemente con calor para que no se deshilache."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "compatibilidad-ejes-pasantes-cassette-rodillo"
+  ],
+  "wordCount": 1312,
+  "readTime": "7 min de lectura"
+}

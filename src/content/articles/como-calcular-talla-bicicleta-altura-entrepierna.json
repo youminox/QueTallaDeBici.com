@@ -1,0 +1,217 @@
+{
+  "id": 33,
+  "slug": "como-calcular-talla-bicicleta-altura-entrepierna",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Cómo Calcular tu Talla de Bicicleta Exacta por Altura y Entrepierna",
+  "metaDescription": "Fórmulas paso a paso para calcular la talla de tu bici de montaña, carretera, gravel o urbana con tu medida de entrepierna y sin errores.",
+  "primaryKeyword": "como calcular talla bicicleta altura entrepierna",
+  "secondaryKeywords": [
+    "como calcular talla bicicleta altura entrepierna espana",
+    "como calcular talla bicicleta altura entrepierna latinoamerica",
+    "guia practica como calcular talla bicicleta altura entrepierna"
+  ],
+  "amazonBrandsModels": [
+    "Pro Bike Tool 2-20 Nm",
+    "Satori UP2+ Regulable"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Carretera / Gravel / Urbana",
+    "sizingStandard": "Entrepierna × 0,21\" (MTB) | × 0,65 cm (Ruta)",
+    "compatibility": "Universal por longitud de tubo vertical, Stack y Reach",
+    "keyAlert": "La estatura total solo orienta; tu medida de entrepierna descalzo determina la talla real del cuadro."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular tu talla exacta de bicicleta mide tu entrepierna en centímetros (descalzo, apoyado contra una pared) y multiplícala por el coeficiente de tu disciplina: × 0,21 para obtener las pulgadas en MTB, × 0,65 para centímetros en carretera o × 0,66 en urbana y trekking. Si dudas entre dos tallas, elige la más pequeña en bici deportiva y la mayor si buscas postura erguida.",
+  "products": [
+    {
+      "name": "Pro Bike Tool Llave Dinamométrica 2-20 Nm",
+      "badge": "Herramienta clave de ajuste",
+      "bestFor": "Ajustar altura de tija, potencia y manillar sin dañar cuadros de carbono o aluminio.",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm en pasos de 0,1 Nm",
+        "Incluye puntas Allen 3, 4, 5, 6, 8, 10 mm y Torx T20/T25/T30",
+        "Cabezal reversible de 72 dientes con aviso sonoro de clic",
+        "Estuche rígido con certificado de calibración individual"
+      ],
+      "pros": [
+        "Evita fisurar tijas o manillares de carbono por exceso de apriete",
+        "Cubre el 95 % de tornillos de ajuste postural en cualquier bici"
+      ],
+      "cons": [
+        "No sirve para bielas o cassettes que requieren 40 Nm"
+      ],
+      "analysis": "Una vez calculada la talla del cuadro, el ajuste fino de la bicicleta depende de mover correctamente la tija del sillín, los espaciadores de dirección y la potencia. Apretar estos tornillos a ojo es la causa principal de tijas que se bajan en marcha o abrazaderas de carbono fisuradas. Esta llave dinamométrica de Pro Bike Tool ofrece un rango exacto de 2 a 20 Nm con aviso mecánico claro al alcanzar el par marcado por el fabricante.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench set 2-20 Nm"
+    },
+    {
+      "name": "Satori UP2+ Potencia Regulable",
+      "badge": "Solución si el cuadro queda largo",
+      "bestFor": "Ciclistas urbanos o de trekking que necesitan elevar el manillar y acortar el alcance.",
+      "priceRange": "30 – 45 € / $",
+      "keySpecs": [
+        "Ángulo regulable de 0° a +90° con escala graduada",
+        "Compatible con tubos de dirección ahead de 1-1/8\" (28,6 mm)",
+        "Abrazadera de manillar de 31,8 mm en aluminio forjado 3D",
+        "Disponible en longitudes de 90 mm y 110 mm"
+      ],
+      "pros": [
+        "Corrige posturas demasiado tumbadas en cuadros ligeramente largos",
+        "Construcción sólida sin holguras bajo frenadas fuertes"
+      ],
+      "cons": [
+        "Más pesada que una potencia fija estándar (~265 g)"
+      ],
+      "analysis": "Si ya compraste una bicicleta que te resulta ligeramente larga o baja de delante, cambiar la potencia por un modelo regulable como la Satori UP2+ permite recuperar hasta varios centímetros de altura y reducir la tensión lumbar y cervical sin cambiar de cuadro. Su mecanismo dentado bloquea el ángulo elegido de forma segura para uso urbano, pistas de tierra y cicloturismo.",
+      "queryES": "Satori UP2 potencia regulable bicicleta",
+      "queryUS": "Satori UP2 adjustable bike stem"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-altura-no-basta",
+      "heading": "Por qué guiarse solo por la estatura lleva a elegir mal la talla",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de tablas genéricas que ves en tiendas online agrupan a los ciclistas únicamente por su estatura total, por ejemplo recomendando una talla M para cualquier persona entre 1,70 m y 1,80 m. El problema es evidente: dos ciclistas de 1,76 m pueden tener proporciones corporales opuestas. Uno puede tener piernas largas y torso corto (86 cm de entrepierna), mientras que el otro tiene piernas cortas y tronco largo (78 cm).",
+        "Si ambos compran la misma talla guiándose solo por la estatura, el primero llevará la tija del sillín al límite de extracción y sufrirá una caída excesiva hacia el manillar, mientras que el segundo apenas tendrá margen de seguridad entre el tubo horizontal y su entrepierna al bajarse de la bici en un semáforo. Por eso la medida de entrepierna es la base real del tallaje ciclista."
+      ]
+    },
+    {
+      "id": "como-medir-entrepierna-correctamente",
+      "heading": "Cómo medir tu entrepierna en casa con precisión milimétrica",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener un dato fiable no necesitas herramientas de biomecánica profesional, basta una cinta métrica, un libro de tapa dura o escuadra y una pared lisa. Realiza la medición descalzo o con calcetines finos y ropa ajustada (un culotte o malla fina), ya que unos vaqueros holgados restan entre 1,5 y 2 centímetros reales a la lectura.",
+        "Apoya los talones y la espalda contra la pared manteniendo los pies separados unos 15 centímetros (el ancho aproximado de tus caderas sobre los pedales). Coloca el lomo del libro entre tus piernas presionando firmemente hacia arriba hasta notar el apoyo de los huesos isquiones, simulando la presión real del sillín. Pide a otra persona que mida desde el borde superior del libro hasta el suelo y anota el valor en centímetros."
+      ],
+      "bullets": [
+        "Repite la medición dos veces para confirmar que la variación no supere los 2 mm.",
+        "No uses calzado deportivo al medirte; las zapatillas alteran el cálculo base del cuadro.",
+        "Mide también tu envergadura (de dedo corazón a dedo corazón con brazos en cruz) si dudas entre dos tallas."
+      ]
+    },
+    {
+      "id": "formulas-por-disciplina",
+      "heading": "Fórmulas exactas para MTB, carretera, gravel y bicicleta urbana",
+      "level": 2,
+      "paragraphs": [
+        "Una vez tienes tu entrepierna en centímetros, aplica la fórmula correspondiente al tipo de bicicleta que vas a comprar. Cada disciplina emplea un coeficiente distinto porque el diseño del cuadro (especialmente la inclinación o slooping del tubo superior) varía de forma notable entre una bici de montaña y una de ruta clásica.",
+        "En bicicleta de montaña (MTB), donde las tallas suelen expresarse en pulgadas o letras (S, M, L, XL), multiplica tu entrepierna en centímetros por 0,21. Por ejemplo, una entrepierna de 81 cm × 0,21 da 17,01 pulgadas (talla M / 17\"). En bicicletas de carretera el tallaje tradicional se expresa en centímetros: multiplica tu entrepierna por 0,65 (81 × 0,65 = 52,6 cm, es decir, talla 52 o 53). Para gravel moderno usa 0,645 debido al mayor slooping, y en bicicletas urbanas o de paseo aplica 0,66 para priorizar comodidad."
+      ],
+      "callout": {
+        "label": "Regla de desempate entre dos tallas",
+        "text": "Si el cálculo te sitúa justo en medio de dos tallas, elige la más pequeña si buscas agilidad, ligereza y postura deportiva (es fácil alargar potencia 10 mm). Elige la mayor si priorizas comodidad cervical y un manillar más alto."
+      }
+    },
+    {
+      "id": "tabla-orientativa-tallas",
+      "heading": "Tabla maestra de tallas por entrepierna y altura",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla cruza las medidas más habituales de entrepierna y estatura para mostrarte la equivalencia directa en tallas comerciales de MTB (pulgadas y letras), carretera (centímetros) y gravel. Úsala como referencia rápida antes de revisar la geometría particular de cada fabricante."
+      ],
+      "table": {
+        "caption": "Equivalencia aproximada de tallas según entrepierna y estatura",
+        "headers": [
+          "Entrepierna (cm)",
+          "Estatura aprox.",
+          "MTB (pulgadas)",
+          "Carretera (cm)",
+          "Gravel / Urbana (Letra)"
+        ],
+        "rows": [
+          [
+            "70 – 74 cm",
+            "1,55 – 1,64 m",
+            "14\" – 15\" (XS)",
+            "46 – 48 cm",
+            "XS"
+          ],
+          [
+            "75 – 79 cm",
+            "1,65 – 1,72 m",
+            "15,5\" – 16,5\" (S)",
+            "49 – 51 cm",
+            "S"
+          ],
+          [
+            "80 – 84 cm",
+            "1,73 – 1,79 m",
+            "17\" – 18\" (M)",
+            "52 – 54 cm",
+            "M"
+          ],
+          [
+            "85 – 89 cm",
+            "1,80 – 1,87 m",
+            "18,5\" – 19,5\" (L)",
+            "55 – 57 cm",
+            "L"
+          ],
+          [
+            "90 – 94 cm",
+            "1,88 – 1,95 m",
+            "20\" – 21\" (XL)",
+            "58 – 60 cm",
+            "XL"
+          ],
+          [
+            "95 cm o más",
+            "> 1,95 m",
+            "21,5\" – 22\" (XXL)",
+            "61 – 62 cm",
+            "XXL"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stack-y-reach-geometria-moderna",
+      "heading": "Más allá del tubo vertical: por qué mirar el Stack y el Reach",
+      "level": 2,
+      "paragraphs": [
+        "En bicicletas modernas con tubos superiores muy inclinados, la longitud del tubo del sillín ha perdido parte de su significado porque dos marcas pueden llamar «talla M» a cuadros con longitudes muy diferentes. Para evitar sorpresas al comprar por internet, compara siempre dos cotas en la ficha geométrica del fabricante: el Stack y el Reach.",
+        "El Stack mide la altura vertical desde el centro del eje de pedalier hasta la parte superior de la pipa de dirección; cuanto mayor sea el Stack, más erguida será tu espalda. El Reach mide la distancia horizontal desde ese mismo eje de pedalier hasta la dirección; determina cuánto tendrás que estirar los brazos hacia delante. Un cuadro de carretera gran fondo tendrá mucho más Stack y menos Reach que una bici aero de competición de la misma talla nominal."
+      ],
+      "bullets": [
+        "Compara siempre el Stack y Reach de tu bici actual cómoda con el modelo nuevo que quieres comprar.",
+        "Una diferencia de 10 mm en Reach se corrige fácilmente cambiando la longitud de la potencia (stem).",
+        "Verifica el Standover (altura libre al suelo) para dejar al menos 3-5 cm de margen en MTB."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo adaptar una bicicleta que me queda una talla grande?",
+      "answer": "Hasta cierto punto sí, aunque tiene límites mecánicos. Puedes montar una potencia 10 o 20 mm más corta y adelantar ligeramente el sillín dentro de los límites de sus raíles, pero si el tubo horizontal toca tu entrepierna al bajarte o el manillar queda demasiado alto, el cuadro es objetivamente grande y conviene cambiar de talla."
+    },
+    {
+      "question": "¿Las tallas de bicicleta para mujer son diferentes a las de hombre?",
+      "answer": "Las fórmulas matemáticas de entrepierna son exactamente las mismas. Históricamente las marcas diseñaban modelos específicos para mujer con Reach algo más corto, manillares más estrechos y sillines más anchos, aunque hoy la mayoría de fabricantes optan por cuadros unisex en tallas desde XXS hasta XXL ajustando los componentes de contacto."
+    },
+    {
+      "question": "¿Qué tamaño de rueda debo elegir según mi talla de cuadro en MTB?",
+      "answer": "Actualmente el estándar de 29 pulgadas domina desde la talla S hasta la XXL gracias a su capacidad de rodadura. Solo en tallas XS o para ciclistas por debajo de 1,60 m algunos fabricantes montan rueda de 27,5 pulgadas para mantener una geometría equilibrada y evitar que la rueda delantera roce con la puntera de la zapatilla al girar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-medir-entrepierna-bicicleta-paso-a-paso",
+    "como-calcular-altura-sillin-bicicleta-formula-0885"
+  ],
+  "wordCount": 1513,
+  "readTime": "8 min de lectura"
+}

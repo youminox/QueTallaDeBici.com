@@ -1,0 +1,182 @@
+{
+  "id": 310,
+  "slug": "como-saber-talla-bicicleta-segunda-mano-midiendo-cuadro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Cómo Saber la Talla de una Bicicleta Usada si No Tiene Pegatina",
+  "metaDescription": "Aprende a medir en 2 minutos el tubo vertical (centro-tope y centro-centro) y el tubo horizontal efectivo para saber la talla real de cualquier bici usada.",
+  "primaryKeyword": "como saber talla bicicleta segunda mano midiendo cuadro",
+  "secondaryKeywords": [
+    "como saber talla bicicleta segunda mano midiendo cuadro espana",
+    "como saber talla bicicleta segunda mano midiendo cuadro latinoamerica",
+    "guia practica como saber talla bicicleta segunda mano midiendo cuadro"
+  ],
+  "amazonBrandsModels": [
+    "Pro Bike Tool 2-20 Nm",
+    "Crankbrothers M19"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana (segunda mano)",
+    "sizingStandard": "Tubo vertical (Seat Tube C-T) en cm o pulgadas | Tubo horizontal efectivo (Top Tube)",
+    "compatibility": "Válido para cuadros con barra horizontal recta y cuadros modernos con sloping",
+    "keyAlert": "En bicicletas modernas con tubo superior inclinado (sloping), medir solo el tubo vertical puede engañar: mide también el tubo horizontal efectivo paralelo al suelo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para averiguar la talla real de una bicicleta de segunda mano sin pegatina, coge un flexómetro y mide dos tubos en centímetros: 1) el tubo vertical desde el centro exacto del eje de pedalier hasta el borde superior donde entra la tija (medida Centro-Tope); y 2) el tubo horizontal efectivo en línea recta paralela al suelo desde el centro de la dirección hasta la tija. En MTB divide los cm del tubo vertical entre 2,54 para obtener la talla en pulgadas.",
+  "products": [
+    {
+      "name": "Pro Bike Tool Llave Dinamométrica 2-20 Nm",
+      "badge": "Para ajustar tu bici recién comprada",
+      "bestFor": "Poner a tu medida la altura de sillín, potencia y manillar tras comprar una bici usada",
+      "priceRange": "48 – 62 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm para cuadros de carbono y aluminio",
+        "Incluye puntas Allen 3 a 10 mm, Torx T20/T25/T30 y alargador",
+        "Estuche rígido compacto"
+      ],
+      "pros": [
+        "Evita fisurar una tija o potencia usada al adaptarla a tu estatura",
+        "Sirve para revisar todos los aprietes de seguridad tras comprar de segunda mano"
+      ],
+      "cons": [
+        "No sustituye a una cinta métrica para medir el cuadro antes de pagar"
+      ],
+      "analysis": "Cuando compras una bicicleta de segunda mano, lo primero al llegar a casa es revisar que ningún tornillo venga pasado de rosca o flojo y ajustar el sillín y la potencia a tu biomecánica. La Pro Bike Tool 2-20 Nm te permite hacerlo con total seguridad.",
+      "queryES": "Pro Bike Tool llave dinamometrica bicicleta",
+      "queryUS": "Pro Bike Tool torque wrench bike"
+    },
+    {
+      "name": "Crankbrothers M19 Multiherramienta",
+      "badge": "Para llevar cuando vas a ver la bici",
+      "bestFor": "Probar la altura del sillín en persona antes de cerrar la compra de segunda mano",
+      "priceRange": "28 – 38 € / $",
+      "keySpecs": [
+        "Llaves Allen de 2 a 8 mm, Torx T25 y tronchacadenas",
+        "Solo 175 g para llevar en el bolsillo al quedar con el vendedor"
+      ],
+      "pros": [
+        "Te permite subir o bajar el sillín in situ (si lleva tornillo Allen) para comprobar que la tija no está gripada",
+        "Incluye Allen de 5 y 6 mm para revisar juego de dirección y bielas"
+      ],
+      "cons": [
+        "No tiene medidor de par (para carbono usa dinamométrica en casa)"
+      ],
+      "analysis": "Un consejo de oro al ir a ver una bicicleta de segunda mano es llevar una multiherramienta como la Crankbrothers M19 en el bolsillo: así puedes pedir permiso al vendedor para mover la tija del sillín y comprobar que no está soldada por óxido al cuadro antes de comprar.",
+      "queryES": "Crankbrothers M19 multiherramienta",
+      "queryUS": "Crankbrothers M19 multi tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medida-1-tubo-vertical-centro-tope-y-centro-centro",
+      "heading": "Medida 1: El tubo vertical (Centro-Tope vs Centro-Centro)",
+      "level": 2,
+      "paragraphs": [
+        "Coge una cinta métrica metálica y apoya el cero exactamente en el centro del eje de pedalier (justo en el centro del tornillo de la biela). Desde ahí, mide siguiendo el tubo vertical del cuadro hasta el borde superior de la abrazadera donde entra la tija del sillín. Esa es la medida 'Centro-Tope' (C-T), que hoy utilizan prácticamente todas las marcas modernas.",
+        "En bicicletas clásicas de acero de los años 80 y 90 se medía a menudo 'Centro-Centro' (desde el centro del pedalier hasta el centro del cruce con el tubo horizontal). Si el vendedor te da una cifra en centímetros o pulgadas, pregúntale siempre si la ha medido Centro-Tope o Centro-Centro; suele haber entre 2 y 4 cm de diferencia."
+      ]
+    },
+    {
+      "id": "medida-2-tubo-horizontal-efectivo-para-sloping",
+      "heading": "Medida 2: El tubo horizontal efectivo (la clave en bicicletas modernas con sloping)",
+      "level": 2,
+      "paragraphs": [
+        "En los cuadros modernos de MTB, gravel y carretera endurance, el tubo superior cae inclinado hacia atrás (sloping) para dejar más tija fuera y ganar maniobrabilidad. Por eso, el tubo vertical puede medir solo 44 cm en una bici que en realidad es una talla L larga.",
+        "Para no caer en la trampa de un vendedor despistado que te diga 'es una 44', mide el Tubo Horizontal Efectivo: apoya la cinta métrica en el centro de la tapa de la potencia (pipa de dirección) y llévala completamente horizontal y paralela al suelo hasta chocar con el centro de la tija del sillín. Esa medida en centímetros te dirá con precisión real si la bicicleta es corta (S/52), media (M/54) o larga (L/56)."
+      ],
+      "table": {
+        "caption": "Equivalencia orientativa entre medidas del cuadro y talla comercial",
+        "headers": [
+          "Talla comercial",
+          "Carretera (Horizontal efectivo)",
+          "MTB (Tubo vertical C-T)",
+          "Estatura orientativa"
+        ],
+        "rows": [
+          [
+            "XS / 48–49",
+            "50 – 52 cm",
+            "35 – 38 cm (14–15\")",
+            "1,55 – 1,65 m"
+          ],
+          [
+            "S / 51–52",
+            "52,5 – 53,5 cm",
+            "39 – 42 cm (15,5–16,5\")",
+            "1,64 – 1,73 m"
+          ],
+          [
+            "M / 54",
+            "54 – 55,5 cm",
+            "43 – 46 cm (17–18\")",
+            "1,72 – 1,80 m"
+          ],
+          [
+            "L / 56",
+            "56 – 57,5 cm",
+            "47 – 50 cm (18,5–19,5\")",
+            "1,79 – 1,88 m"
+          ],
+          [
+            "XL / 58–60",
+            "58 – 60 cm",
+            "51 – 54 cm (20–21\")",
+            "1,87 – 1,98 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-convertir-cm-a-pulgadas-en-mtb",
+      "heading": "Cómo convertir centímetros a pulgadas en bicicletas de montaña",
+      "level": 2,
+      "paragraphs": [
+        "Muchas marcas de MTB expresan sus tallas en pulgadas (15\", 17\", 19\", 21\"). Una vez hayas medido el tubo vertical Centro-Tope en centímetros, simplemente divide esa cifra entre 2,54. Por ejemplo, si el tubo vertical mide 43,5 cm: 43,5 ÷ 2,54 = 17,1 pulgadas (talla M estándar).",
+        "Recuerda que, además de las pegatinas borradas, muchos fabricantes graban o troquelan la talla en una pequeña chapa bajo la caja de pedalier (dando la vuelta a la bici) o en la base del tubo vertical justo encima del desviador."
+      ],
+      "callout": {
+        "label": "Comprueba siempre debajo del pedalier",
+        "text": "Antes de dar por perdida la talla original, gira la bicicleta y mira debajo de la caja de pedalier con la linterna del móvil: muchas marcas graban ahí el número de serie junto a la talla (ej. '54' o 'M')."
+      }
+    },
+    {
+      "id": "que-revisar-en-persona-antes-de-pagar",
+      "heading": "3 comprobaciones rápidas en persona antes de comprar una bici usada",
+      "level": 2,
+      "paragraphs": [
+        "Una vez confirmada la talla con tu metro, dedica dos minutos a verificar que la bicicleta no tiene vicios ocultos caros: 1) mueve la tija del sillín para asegurarte de que no está soldada por corrosión galvánica al cuadro; 2) frena la rueda delantera y empuja la bici adelante y atrás para comprobar que no hay holgura en la dirección; y 3) revisa las soldaduras o el carbono bajo el tubo diagonal y las vainas traseras en busca de fisuras o golpes profundos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el tubo vertical de mi bici de MTB mide solo 44 cm si mido 1,82 m?",
+      "answer": "Es totalmente normal en geometrías modernas con mucho sloping (tubo superior caído) para dejar espacio libre a tijas telescópicas largas. En esas bicis modernas, una talla L puede tener 44-46 cm de tubo vertical pero un tubo horizontal efectivo largo de 61-63 cm."
+    },
+    {
+      "question": "¿Cómo pido al vendedor por chat que mida la bicicleta antes de desplazarme?",
+      "answer": "Pídele una foto con el metro puesto desde el centro del eje de pedalier hasta el cierre del sillín, y otra foto midiendo en horizontal desde el centro de la tapa de la potencia hasta la tija. Así evitas desplazamientos en balde si la talla está mal anunciada."
+    },
+    {
+      "question": "¿Puedo adaptar una bicicleta usada si me queda una talla grande?",
+      "answer": "Si es solo media talla grande (1-2 cm) puedes compensar acortando la potencia a 70-80 mm y adelantando ligeramente el sillín; pero si es una talla entera más grande, nunca quedarás cómodo y es mejor dejarla pasar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "shimano-pd-eh500-pedales-mixtos-spd-analisis"
+  ],
+  "wordCount": 1150,
+  "readTime": "6 min de lectura"
+}

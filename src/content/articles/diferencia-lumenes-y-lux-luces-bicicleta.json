@@ -1,0 +1,189 @@
+{
+  "id": 157,
+  "slug": "diferencia-lumenes-y-lux-luces-bicicleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-visibilidad-seguridad",
+  "title": "Lúmenes vs Lux en Focos de Bicicleta: Cómo Saber si una Luz Alumbra de Verdad",
+  "metaDescription": "Aprende a distinguir potencia bruta total (lúmenes) de intensidad real sobre el asfalto (lux) y a detectar anuncios falsos de '10.000 lúmenes'.",
+  "primaryKeyword": "diferencia lumenes y lux luces bicicleta",
+  "secondaryKeywords": [
+    "diferencia lumenes y lux luces bicicleta espana",
+    "diferencia lumenes y lux luces bicicleta latinoamerica",
+    "guia practica diferencia lumenes y lux luces bicicleta"
+  ],
+  "amazonBrandsModels": [
+    "Fenix BC26R",
+    "Magicshine EVO 1700"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera nocturna / MTB / Urbana StVZO",
+    "sizingStandard": "Lumen (flujo total emitido) vs Lux (1 lumen/m² sobre el suelo a 10 m)",
+    "compatibility": "Óptica de inundación (MTB) vs Corte horizontal StVZO (Carretera)",
+    "keyAlert": "Desconfía de focos económicos en Amazon que prometen 8.000 o 12.000 lúmenes con baterías pequeñas: físicamente no pueden mantener ni el 15 % de esa cifra."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los lúmenes miden la cantidad total de luz que emite un foco en todas direcciones, mientras que los lux miden cuánta luz llega realmente concentrada a una superficie concreta (1 lux = 1 lumen por metro cuadrado a 10 metros). Un foco con óptica bien diseñada de 400 lúmenes y 80 lux ilumina la carretera mucho mejor y más lejos que un foco barato de 1.500 lúmenes que dispersa la luz hacia las copas de los árboles.",
+  "products": [
+    {
+      "name": "Fenix BC26R",
+      "badge": "Lúmenes reales ANSI",
+      "bestFor": "MTB y gravel nocturno donde necesitas gran amplitud lateral (100°) y potencia verificada",
+      "priceRange": "75 – 95 € / 80 – 99 $",
+      "keySpecs": [
+        "1.600 lúmenes reales certificados bajo estándar ANSI/PLATO FL1",
+        "Alcance efectivo de 169 metros (aproximadamente 7.150 candelas)",
+        "Óptica de inundación de 100 grados y batería 21700 de 5.000 mAh extraíble",
+        "Autonomía real de 9,5 horas en modo de 600 lúmenes"
+      ],
+      "pros": [
+        "Cifras de lúmenes y autonomía 100 % reales y estables gracias al cuerpo disipador de aluminio",
+        "Cubre todo el ancho de senderos y curvas cerradas sin efecto túnel",
+        "Batería reemplazable con carga USB-C"
+      ],
+      "cons": [
+        "Al no tener corte superior StVZO, debe inclinarse hacia abajo en vías con coches de frente",
+        "Haz menos concentrado en el centro que un foco puro de largo alcance"
+      ],
+      "analysis": "La Fenix BC26R demuestra el valor de comprar lúmenes certificados bajo norma ANSI/FL1. Sus 600 lúmenes constantes durante más de 9 horas iluminan una pista oscura con mucha más claridad y consistencia que decenas de focos genéricos que anuncian '6.000 lúmenes' pero caen por sobrecalentamiento a los cinco minutos.",
+      "queryES": "fenix bc26r luz bicicleta",
+      "queryUS": "fenix bc26r bike light"
+    },
+    {
+      "name": "Magicshine EVO 1700",
+      "badge": "Máximos lux en asfalto",
+      "bestFor": "Carretera abierta y ciudad donde quieres aprovechar cada lumen sobre el suelo sin deslumbrar",
+      "priceRange": "85 – 105 € / 90 – 110 $",
+      "keySpecs": [
+        "Hasta 1.700 lúmenes combinando luz de cruce antideslumbrante y luz larga",
+        "Lente óptica con corte horizontal superior que dirige los lux al asfalto",
+        "Anclaje inferior bajo el ciclocomputador tipo GoPro y mando inalámbrico",
+        "Batería de 4.000 mAh con carga USB-C"
+      ],
+      "pros": [
+        "Aprovecha el 100 % de la luz en la calzada sin desperdiciar energía hacia el cielo",
+        "No deslumbra a conductores ni otros ciclistas en modo de cruce",
+        "Luz larga instantánea desde el mando para bajadas rápidas sin tráfico"
+      ],
+      "cons": [
+        "Batería integrada no extraíble",
+        "Menor iluminación de ramas altas en senderos cerrados cuando vas en modo cortas"
+      ],
+      "analysis": "La Magicshine EVO 1700 es el ejemplo perfecto de cómo una óptica inteligente multiplica los lux útiles sobre el suelo. Al cortar la parte superior del haz y redirigir esa luz hacia la carretera frente a ti, ofrece una visibilidad limpia del asfalto a alta velocidad sin molestar a quienes circulan en sentido contrario.",
+      "queryES": "magicshine evo 1700",
+      "queryUS": "magicshine evo 1700 bike light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-lumen-y-que-es-lux",
+      "heading": "Qué mide el lumen y qué mide el lux: la analogía de la manguera",
+      "level": 2,
+      "paragraphs": [
+        "Imagina una manguera de agua. Los lúmenes equivalen al caudal total de litros por minuto que salen por la boquilla; los lux equivalen a la presión con la que el agua golpea un punto concreto de la pared. Si abres el difusor en abanico amplio, mojas mucha superficie con poca fuerza (muchos lúmenes repartidos = pocos lux). Si cierras el chorro en un haz concentrado, golpeas lejos con mucha intensidad (los mismos lúmenes = muchos más lux).",
+        "En una luz de bicicleta pasa exactamente lo mismo: dos focos con idénticos 600 lúmenes pueden alumbrar de forma radicalmente distinta según la calidad de su lente reflectora. Un foco urbano con óptica bien diseñada concentra la luz en el rectángulo de asfalto que tienes entre 5 y 40 metros delante de la rueda, logrando 60–80 lux efectivos; una linterna genérica redonda desperdicia la mitad de sus lúmenes iluminando las copas de los árboles y los ojos de los conductores."
+      ]
+    },
+    {
+      "id": "comparativa-practica-lumenes-vs-lux-disciplinas",
+      "heading": "Qué necesitas según tu disciplina: cuándo importan los lux y cuándo los lúmenes",
+      "level": 2,
+      "paragraphs": [
+        "En Alemania, la estricta normativa StVZO obliga a los fabricantes a medir sus luces en lux a 10 metros de distancia y exige una línea de corte horizontal clara (como los faros de un coche). Para uso urbano y carretera con tráfico, fijarte en los lux te garantiza ver baches lejanos sin cegar a nadie.",
+        "Sin embargo, en MTB nocturno por senderos revirados entre árboles, un corte horizontal estricto resulta peligroso porque deja a oscuras las ramas bajas a la altura de la cabeza y el interior de las curvas cerradas. En montaña necesitas un haz amplio de inundación con muchos lúmenes reales (1.000–1.600 lm) que abran la visión periférica a 100 grados."
+      ],
+      "table": {
+        "caption": "Guía de equivalencia práctica entre Lúmenes, Lux y uso ciclista real",
+        "headers": [
+          "Escenario ciclista",
+          "Lúmenes reales mínimos",
+          "Lux (a 10 m) recomendados",
+          "Tipo de óptica ideal"
+        ],
+        "rows": [
+          [
+            "Ciudad con farolas (para ser visto)",
+            "100 – 250 lm",
+            "15 – 25 lux",
+            "Amplia o luz diurna"
+          ],
+          [
+            "Carril bici oscuro / parque",
+            "350 – 500 lm",
+            "40 – 60 lux",
+            "Corte horizontal StVZO"
+          ],
+          [
+            "Carretera secundaria a >30 km/h",
+            "600 – 1.000 lm",
+            "70 – 100+ lux",
+            "Antideslumbrante + largas"
+          ],
+          [
+            "MTB técnico nocturno en senderos",
+            "1.200 – 1.800 lm",
+            "40–60 lux anchos (100°)",
+            "Inundación gran angular"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-detectar-lumenes-falsos-amazon",
+      "heading": "Cómo detectar los anuncios falsos de '10.000 lúmenes' en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar focos en Amazon es habitual encontrar modelos económicos de plástico por 20 € que anuncian '8.000' o '12.000 lúmenes'. Físicamente, esa cifra es imposible en una linterna pequeña de manillar: un LED eficiente genera alrededor de 100–130 lúmenes por vatio, lo que significa que 10.000 lúmenes reales consumirían casi 80 vatios, agotarían una batería normal en 8 minutos y alcanzarían temperaturas capaces de derretir el plástico.",
+        "Para no caer en marketing engañoso, aplica tres filtros rápidos antes de comprar: primero, busca la certificación ANSI/PLATO FL1 (garantiza medición real en esfera integradora); segundo, calcula la relación coherente con la batería (un buen foco de 1.000–1.500 lm reales suele llevar una celda de 4.000–5.000 mAh y pesa más de 140 g en aluminio); y tercero, comprueba la autonomía declarada al máximo modo (si promete 1.500 lm durante 10 horas con una pila pequeña, está mintiendo)."
+      ],
+      "callout": {
+        "label": "Fórmula mental rápida",
+        "text": "Un foco de aluminio serio con batería de 5.000 mAh (~18 Wh) solo puede mantener unos 600 lúmenes reales durante 8–9 horas, o unos 1.500 lúmenes reales durante 2,5–3 horas. Cualquier cifra muy superior en el mismo tamaño es marketing inflado."
+      }
+    },
+    {
+      "id": "temperatura-color-y-candelas",
+      "heading": "Otros dos datos clave: las candelas (alcance) y la temperatura de color",
+      "level": 2,
+      "paragraphs": [
+        "Además de lúmenes y lux, algunas fichas técnicas serias muestran las candelas (cd), que indican la intensidad máxima en el centro del haz y determinan la distancia de alcance real: a más candelas, más metros por delante ves una señal o un obstáculo en bajadas rápidas de carretera.",
+        "Por último, presta atención al tono del LED: una luz blanco neutro (4.500–5.000 K) reproduce mejor los contrastes entre tierra, raíces y barro húmedo que una luz blanco-azulada extrema de 6.500 K, que cansa más la vista y rebota más en días de niebla."
+      ],
+      "bullets": [
+        "Blanco neutro (~5.000 K): mejor relieve en pistas de tierra y menos fatiga visual.",
+        "Cuerpo metálico con aletas: indispensable para disipar calor y no perder brillo a los 5 minutos.",
+        "Indicador de batería visible: evita quedarte a oscuras en mitad de una bajada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos lux necesita una luz para ver bien en carretera sin farolas?",
+      "answer": "Para circular con seguridad entre 25 y 35 km/h por una carretera completamente oscura, busca una luz certificada de al menos 60 a 80 lux a 10 metros (o unos 600–800 lúmenes reales con buena óptica focalizada hacia el asfalto)."
+    },
+    {
+      "question": "¿Por qué mi foco alumbra menos después de 10 minutos encendido al máximo?",
+      "answer": "Se llama regulación térmica (step-down). Los LEDs potentes generan mucho calor y, si no reciben aire suficiente o el cuerpo es pequeño, el circuito interno baja automáticamente la potencia (por ejemplo, de 1.600 lm a 800 lm) para evitar quemar el LED o dañar la batería de litio."
+    },
+    {
+      "question": "¿Es mejor llevar un foco muy potente en el manillar o dos luces medianas?",
+      "answer": "Para MTB nocturno técnico, la combinación ganadora es un foco ancho de 1.000–1.500 lúmenes en el manillar y una luz secundaria ligera de 400–600 lúmenes en el casco: la del casco ilumina exactamente hacia donde giras la mirada antes de entrar en la curva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-bicicleta-potentes-recargables-usb",
+    "magicshine-evo-1700-luz-delantera-antideslumbrante-analisis",
+    "cuantos-lumenes-necesito-luz-bicicleta-ciudad-mtb",
+    "ant-plus-vs-bluetooth-sensores-ciclismo"
+  ],
+  "wordCount": 1339,
+  "readTime": "7 min de lectura"
+}

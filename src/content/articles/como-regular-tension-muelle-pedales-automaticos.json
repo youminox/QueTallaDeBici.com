@@ -1,0 +1,189 @@
+{
+  "id": 146,
+  "slug": "como-regular-tension-muelle-pedales-automaticos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Cómo Aflojar y Regular la Tensión de tus Pedales Automáticos SPD/SPD-SL",
+  "metaDescription": "Aprende a girar el tornillo Allen de 3 mm hacia el signo menos para descalar al instante durante tus primeras salidas.",
+  "primaryKeyword": "como regular tension muelle pedales automaticos",
+  "secondaryKeywords": [
+    "como regular tension muelle pedales automaticos espana",
+    "como regular tension muelle pedales automaticos latinoamerica",
+    "guia practica como regular tension muelle pedales automaticos"
+  ],
+  "amazonBrandsModels": [
+    "Shimano PD-M520",
+    "Crankbrothers M19"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB (SPD) / Carretera (SPD-SL / Look Keo)",
+    "sizingStandard": "Llave Allen de 3 mm (2,5 mm en algunos modelos) · 4 caras en MTB",
+    "compatibility": "Shimano SPD, SPD-SL, Look Keo y Time",
+    "keyAlert": "Nunca desenrosques el tornillo de tensión hasta sacarlo del muelle; detente en cuanto notes el tope suave o el primer clic."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para regular la tensión de unos pedales automáticos SPD o SPD-SL, introduce una llave Allen de 3 mm en el tornillo trasero del mecanismo de enganche y gíralo en sentido antihorario hacia el signo menos (-) para aflojar, o horario hacia el signo más (+) para endurecer. En pedales de montaña de doble cara debes ajustar los dos tornillos de cada pedal por igual.",
+  "products": [
+    {
+      "name": "Shimano PD-M520",
+      "badge": "Estándar más fácil de regular",
+      "bestFor": "Principiantes en pedales automáticos que buscan rango amplio de ajuste",
+      "priceRange": "30 – 42 € / $",
+      "keySpecs": [
+        "Sistema SPD de doble cara con 4 tornillos de tensión independientes",
+        "Indicador visual de tensión con marcas claras + y -",
+        "Rango muy suave al mínimo para descalar con mínimo giro de tobillo",
+        "Incluye calas Shimano SM-SH51 de liberación lateral"
+      ],
+      "pros": [
+        "Clics definidos en cada cuarto de vuelta para contar giros exactos",
+        "Aflojados al mínimo permiten salir casi sin esfuerzo en semáforos",
+        "Construcción sellada prácticamente indestructible"
+      ],
+      "cons": [
+        "Requiere ajustar 4 tornillos en total (dos por cada pedal)",
+        "Si el tornillo acumula barro seco conviene limpiarlo antes de girar"
+      ],
+      "analysis": "Los Shimano PD-M520 son el pedal escolar por excelencia para perder el miedo a las calas. Su muelle ofrece una diferencia enorme entre la posición mínima y la máxima: en el ajuste más blando, basta un giro suave del talón hacia fuera para liberar la zapatilla al instante, evitando la típica caída tonta en parado. Al contar con un tornillo en cada cara del pedal, conviene contar los clics desde el tope mínimo en las cuatro caras para que ambos pies respondan igual.",
+      "queryES": "Shimano PD-M520 pedales automaticos",
+      "queryUS": "Shimano PD-M520 SPD pedals"
+    },
+    {
+      "name": "Crankbrothers M19",
+      "badge": "Multiherramienta con Allen de 3 mm",
+      "bestFor": "Reajustar la tensión de los pedales y las calas en mitad de la ruta",
+      "priceRange": "28 – 38 € / $",
+      "keySpecs": [
+        "19 herramientas en acero de alta resistencia incluyendo Allen de 2, 2.5, 3, 4, 5, 6 y 8 mm",
+        "Tronchacadenas compatible con 8 a 12 velocidades",
+        "Peso compacto de 175 g con estuche protector de aluminio",
+        "Llaves Torx T10/T25 y destornilladores planos y Phillips"
+      ],
+      "pros": [
+        "Permite corregir la dureza de los pedales o apretar calas flojas sobre la marcha",
+        "Acero duro que no redondea la cabeza pequeña del tornillo de 3 mm",
+        "Cubre casi cualquier avería mecánica de carretera y montaña"
+      ],
+      "cons": [
+        "Cuerpo corto que exige algo más de cuidado en tornillos muy duros",
+        "No incluye desmontables de cubierta integrados"
+      ],
+      "analysis": "Muchos ciclistas ajustan los pedales en casa y descubren a los diez kilómetros que una cara está más dura que la otra o que una cala se ha desplazado. Llevar una multiherramienta precisa como la Crankbrothers M19 en el maillot o bolsa de sillín te garantiza tener una punta Allen de 3 mm bien mecanizada que no mella el tornillo de regulación de los pedales, además de la Allen de 4 mm necesaria para revisar los tornillos de las calas.",
+      "queryES": "Crankbrothers M19 multiherramienta bicicleta",
+      "queryUS": "Crankbrothers M19 multi tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-a-paso-ajustar-tension-pedal",
+      "heading": "Paso a paso para aflojar o apretar el tornillo de tensión sin dañarlo",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, la mayoría de pedales automáticos vienen ajustados en un punto intermedio que suele resultar demasiado duro para quien se estrena con zapatillas de calas. Antes de salir a rodar, apoya la bicicleta contra una pared y localiza el pequeño tornillo hexagonal situado en la parte trasera del cuerpo del muelle (normalmente requiere una llave Allen de 3 mm).",
+        "Gira la llave en sentido contrario a las agujas del reloj, siguiendo la flecha marcada con el signo menos (-), hasta notar una resistencia suave o que la placa indicadora llega al tope inferior. A partir de ese punto mínimo, da dos o tres clics (o media vuelta) hacia el signo más (+) para tener un enganche limpio pero muy fácil de liberar."
+      ],
+      "bullets": [
+        "Limpia primero la cabeza del tornillo con un cepillo seco si tiene arena o barro.",
+        "Cuenta siempre los clics o cuartos de vuelta para dejar las 4 caras (en MTB) idénticas.",
+        "Prueba a enganchar y desenganchar varias veces sujetándote al marco de una puerta antes de salir."
+      ],
+      "callout": {
+        "label": "Advertencia mecánica",
+        "text": "Si sigues girando hacia el signo menos (-) después de llegar al tope, puedes sacar el tornillo de la tuerca interna del muelle y desmontar el pedal por accidente."
+      }
+    },
+    {
+      "id": "diferencias-ajuste-spd-spd-sl-look-crankbrothers",
+      "heading": "Diferencias según el sistema: Shimano SPD, SPD-SL, Look Keo y Crankbrothers",
+      "level": 2,
+      "paragraphs": [
+        "No todos los pedales del mercado se regulan de la misma forma ni ofrecen el mismo rango de dureza. Mientras que Shimano SPD (montaña/gravel) y SPD-SL (carretera) utilizan un tornillo metálico con clics muy perceptibles al tacto, algunos modelos básicos de Look Keo emplean un tornillo sin clics donde debes observar la posición de una pequeña ventana indicadora.",
+        "Por su parte, los pedales tipo batidora de Crankbrothers (Eggbeater, Candy, Mallet) no tienen tornillo de regulación de tensión. En ese sistema la facilidad de descalado depende exclusivamente del ángulo de liberación de la cala que montes (15° estándar o 10° Easy Release) y de invertir o no la cala entre pie izquierdo y derecho."
+      ],
+      "table": {
+        "caption": "Guía rápida de regulación por sistema de pedal automático",
+        "headers": [
+          "Sistema de pedal",
+          "Herramienta",
+          "Tornillos por pedal",
+          "Ajuste recomendado principiante"
+        ],
+        "rows": [
+          [
+            "Shimano SPD (MTB/Gravel)",
+            "Allen 3 mm",
+            "2 (uno por cada cara)",
+            "Mínimo + 1 o 2 clics hacia (+)"
+          ],
+          [
+            "Shimano SPD-SL (Carretera)",
+            "Allen 3 mm",
+            "1 (parte trasera)",
+            "Mínimo + 2 clics hacia (+)"
+          ],
+          [
+            "Look Keo (Carretera)",
+            "Allen 3 mm",
+            "1 (sin clics, continuo)",
+            "Tope mínimo + media vuelta"
+          ],
+          [
+            "Crankbrothers (MTB/Gravel)",
+            "Sin tornillo",
+            "0 (fijo por muelle)",
+            "Usar calas Easy Release 10°"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-endurecer-tension-calas-sh56",
+      "heading": "Cuándo conviene subir la tensión y el papel de las calas SH51 vs SH56",
+      "level": 2,
+      "paragraphs": [
+        "Llevar los pedales lo más blandos posible es ideal durante las primeras diez salidas, pero a medida que ganas confianza y empiezas a tirar hacia arriba del pedal en sprints o a saltar pequeños obstáculos en montaña, una tensión al mínimo puede provocar que el pie se desenganche de golpe en el momento menos oportuno.",
+        "Si notas que el pie baila o se suelta al pedalear fuerte de pie, aprieta el tornillo 2 o 3 clics hacia el signo más (+). Además, ten en cuenta qué cala llevas en la zapatilla: en Shimano SPD, la cala negra SM-SH51 solo libera girando el talón hacia fuera, mientras que la cala plateada SM-SH56 (multidireccional) libera también tirando en diagonal hacia arriba, lo que da mucha seguridad a principiantes pero se suelta fácilmente si tiras fuerte en subida."
+      ]
+    },
+    {
+      "id": "mantenimiento-lubricacion-muelles-pedales",
+      "heading": "Por qué un pedal sigue duro aunque esté al mínimo: suciedad y calas gastadas",
+      "level": 2,
+      "paragraphs": [
+        "Si has girado el tornillo completamente hacia el signo menos (-) y sigues teniendo que hacer mucha fuerza para sacar el pie, el problema rara vez está en la tensión del muelle. La causa habitual es la acumulación de polvo, barro seco o suciedad en las garras móviles del pedal, o bien una cala de latón o plástico desgastada que ha creado rebabas metálicas que se enganchan.",
+        "Aplica un poco de cepillo y unas gotas de lubricante seco (de PTFE o cera) sobre los puntos de pivote del muelle y limpia los bordes de la cala. Si las calas de carretera (plástico) tienen los indicadores de desgaste borrados o las de montaña muestran surcos profundos, sustituirlas por un juego nuevo devolverá al instante la suavidad original del descalado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hacia qué lado se gira para aflojar la tensión de los pedales Shimano?",
+      "answer": "Gira la llave Allen de 3 mm en sentido antihorario (hacia la izquierda), siguiendo la dirección marcada con el signo menos (-) grabado junto al tornillo trasero del pedal."
+    },
+    {
+      "question": "¿Debo ajustar igual el pie izquierdo y el derecho?",
+      "answer": "Sí, lo recomendable es dejar la misma tensión en ambos pedales contando los clics desde el tope mínimo. Algunos ciclistas dejan un clic más suave el pie con el que suelen echar pie a tierra en los semáforos para mayor rapidez."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar las calas para que descalen bien?",
+      "answer": "Las calas de carretera de plástico (SPD-SL o Look Keo) suelen durar entre 3.000 y 5.000 km según cuánto camines con ellas. Las calas metálicas SPD de MTB duran fácilmente entre 6.000 y 10.000 km antes de acumular holguras o rebabas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "como-calcular-talla-bicicleta-altura-entrepierna"
+  ],
+  "wordCount": 1317,
+  "readTime": "7 min de lectura"
+}

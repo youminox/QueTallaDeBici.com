@@ -1,0 +1,183 @@
+{
+  "id": 246,
+  "slug": "diferencia-sillin-plano-semicurvo-ondulado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Sillín Plano, Semicurvo u Ondulado: Cuál Conviene Según tu Flexibilidad",
+  "metaDescription": "Relación entre rotación pélvica, flexibilidad de isquiotibiales y perfil longitudinal del sillín para no resbalar hacia delante.",
+  "primaryKeyword": "diferencia sillin plano semicurvo ondulado",
+  "secondaryKeywords": [
+    "diferencia sillin plano semicurvo ondulado espana",
+    "diferencia sillin plano semicurvo ondulado latinoamerica",
+    "guia practica diferencia sillin plano semicurvo ondulado"
+  ],
+  "amazonBrandsModels": [
+    "Selle Italia SLR Boost Superflow",
+    "Fizik Tempo Argo R5"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB XC",
+    "sizingStandard": "Perfil longitudinal: Plano (0°) · Semicurvo · Ondulado (Waved)",
+    "compatibility": "Relación directa con rotación pélvica y test de isquiotibiales",
+    "keyAlert": "Si te resbalas constantemente hacia la punta del sillín plano y te duele el cuello, probablemente necesitas un perfil ondulado que sujete tus isquiones."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El perfil longitudinal del sillín determina cómo se apoya tu pelvis al pedalear: un sillín plano (Flat) conviene a ciclistas con alta flexibilidad que cambian mucho de postura adelante y atrás; un sillín semicurvo equilibra movilidad y sujeción para la mayoría de usuarios; y un sillín ondulado (Waved) eleva la parte trasera para estabilizar a ciclistas con poca flexibilidad pélvica o que tienden a resbalar hacia la punta.",
+  "products": [
+    {
+      "name": "Selle Italia SLR Boost Superflow",
+      "badge": "Referencia de perfil plano (Neutral)",
+      "bestFor": "Ciclistas flexibles que alternan postura acoplada en llano y retrasada en puertos",
+      "priceRange": "110 – 155 € / $",
+      "keySpecs": [
+        "Perfil longitudinal plano/neutro de 248 mm de longitud",
+        "Disponible en dos anchos reales: S3 (130 mm) y L3 (145 mm)",
+        "Abertura central Superflow para liberar presión al rotar la pelvis",
+        "Raíles de manganeso, titanio TI316 o carbono"
+      ],
+      "pros": [
+        "Permite moverse libremente hacia delante y atrás sin encontrar un tope trasero",
+        "Talla estrecha S3 de 130 mm ideal para pelvis angostas",
+        "Peso muy contenido para carretera y gravel rápido"
+      ],
+      "cons": [
+        "No ofrece 'pared' trasera de apoyo si tienes poca flexibilidad lumbar",
+        "Acolchado firme orientado a uso deportivo con buen culote"
+      ],
+      "analysis": "El Selle Italia SLR Boost Superflow es el ejemplo perfecto de sillín plano moderno. Al carecer de una elevación pronunciada en la cola, te permite deslizarte hacia la punta cuando ruedas acoplado en llano contra el viento y retroceder unos centímetros al subir sentado un puerto largo, sin sentir que un escalón trasero te empuja hacia delante.",
+      "queryES": "Selle Italia SLR Boost Superflow sillin",
+      "queryUS": "Selle Italia SLR Boost Superflow saddle"
+    },
+    {
+      "name": "Fizik Tempo Argo R5",
+      "badge": "Referencia semicurvo / gran sujeción",
+      "bestFor": "Ciclistas de resistencia y gravel que buscan estabilidad pélvica y acolchado progresivo",
+      "priceRange": "95 – 120 € / $",
+      "keySpecs": [
+        "Perfil semicurvo con ligera elevación trasera de soporte",
+        "Longitud corta de 260 mm en anchos de 150 mm y 160 mm",
+        "Espuma Type 2 más densa en la zona de apoyo isquiático",
+        "Carcasa Wingflex flexible en los laterales de los muslos"
+      ],
+      "pros": [
+        "Evita que la pelvis se deslice hacia delante en tiradas largas",
+        "Anchos generosos de 150 y 160 mm muy cómodos en postura Gran Fondo",
+        "Absorbe vibraciones del asfalto roto y grava sin rebotar"
+      ],
+      "cons": [
+        "Menos ágil si eres de los que cambia de posición cada dos minutos",
+        "Estética algo más ancha que un sillín de competición pura"
+      ],
+      "analysis": "El Fizik Tempo Argo R5 representa la versatilidad del perfil semicurvo. Su parte trasera sube suavemente lo justo para ofrecer un apoyo claro a los isquiones cuando pasas de las tres horas sobre la bicicleta y el cansancio lumbar aparece, pero sin encerrarte en una única posición rígida. Combinado con su acolchado Type 2, resulta ideal para rutas endurance y gravel.",
+      "queryES": "Fizik Tempo Argo R5 sillin",
+      "queryUS": "Fizik Tempo Argo R5 saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-plano-semicurvo-ondulado",
+      "heading": "Diferencias visuales y biomecánicas entre plano, semicurvo y ondulado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miramos un sillín desde arriba nos fijamos en su anchura (130, 143 o 155 mm), pero si lo observamos completamente de perfil (de lado) descubrimos una curva longitudinal que cambia por completo cómo trabaja nuestra espalda baja.",
+        "La siguiente tabla resume qué ocurre en tu pelvis con cada uno de los tres perfiles:"
+      ],
+      "table": {
+        "caption": "Guía de perfiles longitudinales de sillín según flexibilidad y estilo",
+        "headers": [
+          "Perfil lateral",
+          "Forma vista de lado",
+          "Flexibilidad recomendada",
+          "Comportamiento sobre la bici"
+        ],
+        "rows": [
+          [
+            "Plano (Flat)",
+            "Línea recta de punta a cola",
+            "Alta (toca el suelo con las manos)",
+            "Máxima libertad para moverse adelante/atrás"
+          ],
+          [
+            "Semicurvo (Neutral)",
+            "Ligera depresión central y cola suave",
+            "Media (llega a tobillos/empeines)",
+            "Equilibrio entre estabilidad y movilidad"
+          ],
+          [
+            "Ondulado (Waved)",
+            "Cola claramente elevada (forma de 'S')",
+            "Baja (isquiotibiales rígidos)",
+            "Fija los isquiones en un punto y evita resbalar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "test-flexibilidad-isquiotibiales-en-casa",
+      "heading": "El test de flexibilidad de 10 segundos para saber qué perfil te toca",
+      "level": 2,
+      "paragraphs": [
+        "Para saber qué perfil longitudinal encaja con tu cuerpo, realiza la prueba clásica de flexión hacia delante: colócate de pie descalzo con las piernas juntas y completamente rectas (sin doblar las rodillas) e intenta tocar la punta de los pies o el suelo con los dedos.",
+        "Si llegas fácilmente con las palmas o los nudillos al suelo, tienes una buena flexibilidad de isquiotibiales y cadena posterior; tu pelvis rota hacia delante sin tirar de las lumbares, por lo que un sillín plano te dará total libertad. Si tus dedos se quedan a la altura de las espinillas o mitad de los gemelos, tus isquiotibiales tiran de la pelvis hacia atrás al agacharte al manillar: un sillín ondulado compensará esa rigidez sujetándote por detrás."
+      ],
+      "bullets": [
+        "Flexibilidad alta (tocas suelo): Sillín plano (ej. Selle Italia SLR Boost).",
+        "Flexibilidad media (llegas a tobillos): Sillín semicurvo (ej. Fizik Tempo Argo, Prologo Dimension).",
+        "Flexibilidad baja (te quedas en rodillas/espinillas): Sillín ondulado (ej. Selle Italia Novus Boost Evo)."
+      ]
+    },
+    {
+      "id": "por-que-te-resbalas-hacia-la-punta-del-sillin",
+      "heading": "Por qué te resbalas hacia la punta y cómo influye en manos y cuello",
+      "level": 2,
+      "paragraphs": [
+        "Un síntoma inequívoco de haber elegido mal el perfil (o la inclinación) es notar que cada pocos minutos tienes que empujarte hacia atrás con los brazos porque te has ido deslizando hacia la nariz del sillín. Al resbalar hacia delante, tu peso deja de descansar sobre los huesos isquiáticos y cae sobre las muñecas, los tríceps y la zona perineal.",
+        "Antes de cambiar de sillín, comprueba con un nivel de burbuja que no lo llevas inclinado hacia abajo más de 2°. Si está nivelado a 0° y sigues escurriéndote hacia delante en un sillín plano, cambiar a un perfil semicurvo u ondulado crea una pequeña rampa trasera que actúa como tope natural para tus isquiones."
+      ],
+      "callout": {
+        "label": "Cómo nivelar un sillín ondulado",
+        "text": "En sillines ondulados no apoyes el nivel desde la cola elevada hasta la punta porque te quedará demasiado picado hacia abajo; nivela únicamente los dos tercios delanteros (zona plana de apoyo)."
+      }
+    },
+    {
+      "id": "ancho-transversal-plano-vs-curvo",
+      "heading": "No confundir perfil longitudinal con curvatura transversal",
+      "level": 2,
+      "paragraphs": [
+        "Además del perfil visto de lado (plano, semicurvo u ondulado), los sillines también varían vistos desde atrás (sección transversal): algunos tienen una parte trasera completamente plana y otros caen ligeramente redondeados hacia los lados.",
+        "Si tienes una distancia entre isquiones ancha pero muslos musculosos que rozan en los bordes, un sillín ligeramente redondeado visto desde atrás (como los de carcasa flexible en los flancos) facilita el paso de la pierna en cada pedalada sin perder apoyo óseo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un sillín ondulado sirve si quiero cambiar de posición en rutas largas?",
+      "answer": "Un sillín muy ondulado te encaja en una zona óptima fija (sweet spot), lo cual es fantástico si buscas estabilidad y no te mueves mucho. Si te gusta deslizarte hacia la punta al apretar fuerte en llano, te sentirás más cómodo en un sillín semicurvo o plano."
+    },
+    {
+      "question": "¿Qué perfil de sillín es mejor para bicicletas de MTB?",
+      "answer": "En MTB muchos ciclistas prefieren perfiles planos o semicurvos porque permiten retrasar el cuerpo por detrás del sillín en bajadas empinadas sin engancharse con una cola trasera muy elevada, y adelantarse en subidas técnicas."
+    },
+    {
+      "question": "¿Puedo corregir un sillín plano inclinando la punta ligeramente hacia arriba?",
+      "answer": "No es recomendable inclinar la punta hacia arriba más de 0,5°, ya que aumentará la presión sobre los tejidos blandos del perineo al agacharte hacia el manillar. Si te resbalas con el sillín plano a 0°, es mejor pasar a un perfil semicurvo u ondulado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad"
+  ],
+  "wordCount": 1144,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,215 @@
+{
+  "id": 289,
+  "slug": "guia-tallas-bicicletas-pinarello-y-coluer",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas Pinarello y Coluer: Cómo Leer las 11 Tallas de Pinarello",
+  "metaDescription": "Entiende el tallaje milimétrico de Pinarello (43 a 62 en saltos de 1,5 cm) y las tallas de Coluer MTB y carretera.",
+  "primaryKeyword": "guia tallas bicicletas pinarello y coluer",
+  "secondaryKeywords": [
+    "guia tallas bicicletas pinarello y coluer espana",
+    "guia tallas bicicletas pinarello y coluer latinoamerica",
+    "guia practica guia tallas bicicletas pinarello y coluer"
+  ],
+  "amazonBrandsModels": [
+    "Continental Grand Prix 5000",
+    "Selle Italia SLR Boost Superflow"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera competición / Gran Fondo (Pinarello) y MTB/Carretera (Coluer)",
+    "sizingStandard": "Pinarello: 11 tallas (43, 46.5, 50, 51.5, 53, 54.5, 56, 57.5, 59.5, 62)",
+    "compatibility": "Coluer: tallas tradicionales XS/S/M/L/XL (15\" a 21\" en MTB)",
+    "keyAlert": "Una Pinarello talla 51.5 o 53 suele tener tubo horizontal efectivo de 535–545 mm, equivalente a una talla 54 (M) en muchas otras marcas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pinarello ofrece hasta 11 tallas en modelos como la Dogma F, Prince o F5/F7 (desde 43 hasta 62 en incrementos finos de 1,5 cm), lo que permite un ajuste casi a medida sin saltos bruscos, teniendo en cuenta que su talla 51,5 o 53 equivale en longitud real a una 54 estándar. Coluer, por su parte, utiliza un tallaje clásico europeo por letras (XS a XL) y pulgadas en MTB (15,5\" a 21\").",
+  "products": [
+    {
+      "name": "Continental Grand Prix 5000",
+      "badge": "Cubierta carretera referencia",
+      "bestFor": "Bicicletas Pinarello Dogma/F/X y Coluer Invicta/Radar de carretera en medidas 700×28c o 30c",
+      "priceRange": "45 – 58 € / 52 – 65 $",
+      "keySpecs": [
+        "Compuesto BlackChili de máximo agarre en seco y mojado con baja resistencia a la rodadura",
+        "Banda antipinchazos Vectran Breaker y tecnología Active Comfort",
+        "Disponible en 700×25c, 28c, 30c y 32c (versión cámara y versión S TR Tubeless)",
+        "Peso aproximado de 235 gramos en 700×28c"
+      ],
+      "pros": [
+        "El estándar más equilibrado del pelotón en agarre en curva, velocidad y durabilidad",
+        "La medida 700×28c o 30c mejora la comodidad en cuadros rígidos de competición como Pinarello",
+        "Excelente resistencia frente a cortes en asfalto rugoso"
+      ],
+      "cons": [
+        "Montar la versión Tubeless S TR en llantas estrechas requiere algo de técnica con desmontables",
+        "Precio superior a cubiertas de entrenamiento básicas"
+      ],
+      "analysis": "Tanto los cuadros italianos de Pinarello como las bicicletas de carretera de Coluer admiten actualmente pasos de rueda generosos de 28 a 32 mm. Montar unas Continental Grand Prix 5000 en 700×28c es la mejora más rentable en sensaciones, agarre en bajadas de puerto y filtración de vibraciones.",
+      "queryES": "continental grand prix 5000 700x28",
+      "queryUS": "continental grand prix 5000 700x28"
+    },
+    {
+      "name": "Selle Italia SLR Boost Superflow",
+      "badge": "Sillín italiano ideal",
+      "bestFor": "Cuadros de carretera Pinarello y Coluer donde buscas aliviar presión perineal en postura aero",
+      "priceRange": "105 – 135 € / 115 – 145 $",
+      "keySpecs": [
+        "Sillín corto de 248 mm en tallas idmatch S3 (130 mm) y L3 (145 mm)",
+        "Amplio recorte central Superflow y raíles de manganeso de 7 mm (TM)",
+        "Peso real de 208 g (S3) y 218 g (L3)",
+        "Perfil plano-neutro para postura deportiva"
+      ],
+      "pros": [
+        "Reduce el entumecimiento al acoplarse en la parte baja de manillares Pinarello MOST",
+        "Dos anchos reales para adaptarse a tus isquiones",
+        "Ligero y cómodo en rutas gran fondo de más de 4 horas"
+      ],
+      "cons": [
+        "Pensado para usar siempre con culotte con badana",
+        "Al ser corto, hay que medir el retroceso desde los 70 mm de ancho, no desde la punta"
+      ],
+      "analysis": "Pinarello monta históricamente geometrías con tubo de dirección contenido que invitan a rodar con rotación pélvica hacia delante. El Selle Italia SLR Boost TM Superflow encaja con esa filosofía italiana permitiendo acoplarse sin comprimir tejido blando.",
+      "queryES": "selle italia slr boost tm superflow",
+      "queryUS": "selle italia slr boost tm superflow saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-las-11-tallas-de-pinarello",
+      "heading": "Por qué Pinarello tiene 11 tallas (43 a 62) y cómo leer su número real",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la mayoría de fabricantes de carretera reducen sus moldes a 5 o 6 tallas (XS, S, M, L, XL) con saltos de 2,5 a 3 centímetros entre una y otra, Pinarello mantiene en sus gamas principales (Dogma F, F5/F7/F9, Prince y Serie X) una escala de hasta 11 tallas distintas: 43, 46.5, 50, 51.5, 53, 54.5, 56, 57.5, 59.5 y 62. Esos saltos de apenas 1,5 cm permiten clavar la altura de manillar y el Reach sin tener que compensar con potencias extremas de 70 mm o 140 mm.",
+        "El detalle que confunde a muchos compradores es que el número de talla de Pinarello mide aproximadamente el tubo vertical centro-centro en un cuadro con ligero sloping, NO el tubo horizontal efectivo. Por eso, una Pinarello talla 51.5 tiene un tubo horizontal efectivo de unos 535 mm (lo que en otras marcas llaman 53 o 54), y una Pinarello 53 mide 545 mm de largo horizontal."
+      ],
+      "table": {
+        "caption": "Guía orientativa de tallas Pinarello (Serie F / Dogma) según estatura y entrepierna",
+        "headers": [
+          "Talla Pinarello",
+          "Tubo horizontal efectivo",
+          "Estatura orientativa",
+          "Entrepierna aprox.",
+          "Equivalencia clásica"
+        ],
+        "rows": [
+          [
+            "46.5",
+            "515 mm",
+            "158 – 166 cm",
+            "72 – 76 cm",
+            "XS (48–50)"
+          ],
+          [
+            "50",
+            "525 mm",
+            "165 – 172 cm",
+            "75 – 80 cm",
+            "S (51–52)"
+          ],
+          [
+            "51.5",
+            "535 mm",
+            "170 – 176 cm",
+            "78 – 83 cm",
+            "S/M (53–54)"
+          ],
+          [
+            "53",
+            "545 mm",
+            "174 – 180 cm",
+            "81 – 86 cm",
+            "M (54–55)"
+          ],
+          [
+            "54.5",
+            "555 mm",
+            "178 – 184 cm",
+            "84 – 89 cm",
+            "M/L (56)"
+          ],
+          [
+            "56",
+            "565 mm",
+            "182 – 188 cm",
+            "87 – 92 cm",
+            "L (57–58)"
+          ],
+          [
+            "57.5",
+            "575 mm",
+            "186 – 193 cm",
+            "90 – 95 cm",
+            "XL (59)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-pinarello-serie-f-dogma-vs-serie-x",
+      "heading": "Pinarello Serie F / Dogma frente a Serie X (Endurance): cuidado con el Stack",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir número, ten muy presente la familia del cuadro. Las Pinarello Dogma F y Serie F (F5, F7, F9) son bicicletas de competición pura con tubo de dirección bajo (Stack bajo) y distancia larga al manillar. Si vienes de una bicicleta gran fondo cómoda y compras una Serie F en tu talla, puedes encontrarte con una caída sillín-manillar demasiado agresiva para tus lumbares.",
+        "Para cicloturismo deportivo y rutas largas sin dolor cervical, Pinarello creó la Serie X (X1, X3, X5, X7), que manteniendo las mismas 9–11 tallas eleva el Stack entre 20 y 30 mm y acorta ligeramente el Reach, permitiendo llevar el manillar más alto sin apilar cuatro centímetros de espaciadores."
+      ],
+      "callout": {
+        "label": "No compres Pinarello por el número de tu bici anterior",
+        "text": "Si antes usabas una talla 54 en Specialized, Trek o Orbea, NO compres automáticamente una Pinarello 54.5 sin revisar el Stack y el Reach: en la mayoría de casos tu equivalente real en Pinarello será la 51.5 o la 53."
+      }
+    },
+    {
+      "id": "tallaje-coluer-carretera-y-mtb",
+      "heading": "Cómo talla Coluer en carretera (Invicta, Radar) y MTB (Poison, Pragma)",
+      "level": 2,
+      "paragraphs": [
+        "Coluer, marca española muy popular en tiendas nacionales y venta online, utiliza un sistema mucho más tradicional y directo. En sus bicicletas de carretera (como la Coluer Invicta de carbono o la Radar de aluminio), talla en 4 o 5 medidas estándar (XS/48, S/51, M/54, L/57, XL/60) que corresponden de forma bastante fiel a la escala europea clásica.",
+        "En montaña (modelos XC como la Coluer Poison o iniciación Pragma de 29 pulgadas), Coluer indica las tallas en pulgadas y letras habituales: S (15,5\"–16\" para 1,60–1,70 m), M (17\"–17,5\" para 1,70–1,80 m), L (19\" para 1,80–1,88 m) y XL (21\" para más de 1,88 m). Sus cuadros MTB tienen una geometría XC equilibrada y neutra, menos extrema en Reach que Mondraker."
+      ],
+      "bullets": [
+        "Coluer Carretera S (51): 1,64 – 1,72 m | M (54): 1,72 – 1,81 m | L (57): 1,81 – 1,90 m.",
+        "Coluer MTB 29\" S (15,5\"): 1,60 – 1,70 m | M (17,5\"): 1,70 – 1,80 m | L (19\"): 1,80 – 1,89 m.",
+        "En caso de duda entre dos tallas en Coluer carretera, la talla menor facilita ajustar con potencia de 100–110 mm."
+      ]
+    },
+    {
+      "id": "consejos-ajuste-biomecanico-antes-de-encargar",
+      "heading": "Cómo confirmar tu talla exacta con Stack, Reach y potencia",
+      "level": 2,
+      "paragraphs": [
+        "Aprovechar las 11 tallas de Pinarello o elegir bien entre M y L en Coluer es muy sencillo si ya tienes una bicicleta con la que vas cómodo: mide en tu bici actual la distancia vertical desde el centro del eje de pedalier hasta el borde superior de la pipa de dirección (Stack) y la distancia horizontal hasta ese mismo punto (Reach).",
+        "Al comparar esos dos números con la tabla oficial de geometría de Pinarello o Coluer, sabrás al milímetro qué talla te deja en la misma postura natural con apenas 10–15 mm de espaciadores bajo la potencia y una longitud de potencia equilibrada de 90 a 110 mm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si mido 1,75 m qué talla soy normalmente en Pinarello?",
+      "answer": "Con 1,75 m y una entrepierna estándar de 81–83 cm, tu talla habitual en Pinarello suele ser la 51.5 (si buscas postura deportiva ágil) o la 53 (si prefieres algo más de altura frontal en el manillar)."
+    },
+    {
+      "question": "¿Por qué Pinarello usa números decimales como 51.5, 54.5 o 57.5?",
+      "answer": "Porque divide el rango completo de estaturas de 1,50 m a 2,00 m en incrementos progresivos de 1,5 centímetros (15 mm) entre cada talla, ofreciendo prácticamente el doble de opciones intermedias que las marcas que solo fabrican S, M y L."
+    },
+    {
+      "question": "¿Las tallas de Coluer MTB 29\" tallan grandes o normales?",
+      "answer": "Coluer talla de forma estándar europea tradicional. Una talla M (17,5\") cubre con comodidad a ciclistas de 1,70 a 1,80 m sin quedar ni excesivamente larga ni corta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "suntour-sp12-ncx-tija-suspension-analisis"
+  ],
+  "wordCount": 1334,
+  "readTime": "7 min de lectura"
+}

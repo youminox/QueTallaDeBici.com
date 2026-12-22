@@ -1,0 +1,189 @@
+{
+  "id": 159,
+  "slug": "cuanto-liquido-tubeless-poner-cada-cuanto-recargar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Cuánto Líquido Tubeless Poner por Rueda (ml) y Cada Cuánto Recargarlo",
+  "metaDescription": "Cantidades exactas en mililitros según diámetro (carretera 28c, gravel 40 mm y MTB 29x2,35\") y frecuencia de reposición en verano e invierno.",
+  "primaryKeyword": "cuanto liquido tubeless poner cada cuanto recargar",
+  "secondaryKeywords": [
+    "cuanto liquido tubeless poner cada cuanto recargar espana",
+    "cuanto liquido tubeless poner cada cuanto recargar latinoamerica",
+    "guia practica cuanto liquido tubeless poner cada cuanto recargar"
+  ],
+  "amazonBrandsModels": [
+    "Topeak JoeBlow Sport III",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Gravel / Carretera Tubeless Ready",
+    "sizingStandard": "Carretera: 30–40 ml | Gravel: 50–70 ml | MTB 29\": 90–120 ml",
+    "compatibility": "Válvulas Presta con obús desmontable + jeringa dosificadora",
+    "keyAlert": "Nunca mezcles sellantes de látex natural con amoniaco junto a sellantes sintéticos sin amoniaco dentro de la misma cubierta: pueden coagular en una bola sólida."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cantidad exacta de líquido sellante tubeless depende del volumen interno del neumático: pon entre 30 y 40 ml en carretera (28–32c), de 50 a 70 ml en gravel (38–45 mm) y entre 90 y 120 ml en MTB de 29 pulgadas. En climas templados o húmedos conviene recargar 30–40 ml cada 4 a 6 meses; en verano seco o zonas muy calurosas, revisa el nivel cada 2 o 3 meses porque el látex se evapora mucho más rápido.",
+  "products": [
+    {
+      "name": "Topeak JoeBlow Sport III",
+      "badge": "Bomba de pie taller",
+      "bestFor": "Mantener presiones exactas en casa y talonar cubiertas tubeless fáciles con buen caudal",
+      "priceRange": "42 – 55 € / 49 – 60 $",
+      "keySpecs": [
+        "Cuerpo de acero de gran volumen hasta 160 PSI (11 bar) con manómetro analógico superior",
+        "Cabezal TwinHead DX5 compatible con Presta, Schrader y Dunlop sin cambiar piezas",
+        "Base ancha de acero muy estable para bombear rápido al talonar",
+        "Incluye adaptadores para balones y colchonetas"
+      ],
+      "pros": [
+        "Caudal amplio y rápido muy útil para asentar flancos tubeless Ready",
+        "Manómetro grande de 3 pulgadas fácil de leer sin agacharse",
+        "Construcción robusta que dura más de diez años en casa"
+      ],
+      "cons": [
+        "No lleva calderín acumulador específico para cubiertas MTB muy rebeldes",
+        "Demasiado grande para viajar en mochila"
+      ],
+      "analysis": "La Topeak JoeBlow Sport III es la bomba de pie de referencia en Amazon para el mantenimiento tubeless semanal. Su cabezal TwinHead DX5 sella con firmeza sobre válvulas Presta sin doblar el obús y su cilindro de acero mueve suficiente aire por golpe como para talonar la mayoría de cubiertas modernas de gravel y carretera.",
+      "queryES": "topeak joeblow sport iii bomba",
+      "queryUS": "topeak joeblow sport iii floor pump"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Control digital exacto",
+      "bestFor": "Revisar y reponer cada semana la presión exacta de cubiertas tubeless sin esfuerzo",
+      "priceRange": "38 – 52 € / 45 – 59 $",
+      "keySpecs": [
+        "Inflador eléctrico USB-C hasta 150 PSI con parada automática en la presión elegida",
+        "Lectura digital precisa en PSI y BAR (±1 PSI)",
+        "Incluye adaptador Presta de latón y luz LED superior",
+        "Batería de 2.000 mAh válida para 8–10 inflados por carga"
+      ],
+      "pros": [
+        "Ajusta presiones bajas de MTB o gravel (22–38 PSI) con exactitud digital",
+        "Portátil para llevar en el maletero del coche en rutas fuera de casa",
+        "25 % más rápido que la generación anterior"
+      ],
+      "cons": [
+        "No tiene caudal instantáneo para talonar desde cero una cubierta destalonada",
+        "Conviene vigilar que el obús Presta esté bien apretado al desenroscar el adaptador"
+      ],
+      "analysis": "Los neumáticos tubeless pierden algo más de aire semanalmente que una cámara gruesa tradicional. Tener un compresor digital como el Xiaomi Air Compressor 2 en el garaje o el coche te permite igualar ambos neumáticos exactamente a 26 PSI en MTB o 68 PSI en carretera en 15 segundos antes de salir.",
+      "queryES": "xiaomi portable electric air compressor 2",
+      "queryUS": "xiaomi portable electric air compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-mililitros-exactos-por-disciplina",
+      "heading": "Tabla exacta de mililitros (ml) según ancho y diámetro de cubierta",
+      "level": 2,
+      "paragraphs": [
+        "Poner demasiado poco líquido tubeless deja la banda de rodadura desprotegida en cuanto sellas un primer pinchazo pequeño; poner el doble de lo necesario añade peso rotacional inútil en la periferia de la rueda y empeora la agilidad al acelerar. Las cantidades de la tabla inferior corresponden a un montaje inicial limpio en cubierta nueva (que siempre absorbe unos 10–15 ml iniciales para sellar microporos de los flancos).",
+        "Cuando realices una recarga periódica sobre una cubierta que ya lleva meses rodando y tiene los flancos sellados, basta con añadir aproximadamente dos tercios de la dosis inicial."
+      ],
+      "table": {
+        "caption": "Dosis recomendada de sellante tubeless por rueda (montaje inicial vs recarga)",
+        "headers": [
+          "Disciplina y medida habitual",
+          "Montaje inicial (cubierta nueva)",
+          "Recarga periódica",
+          "Observaciones"
+        ],
+        "rows": [
+          [
+            "Carretera 700 × 25c–32c",
+            "30 – 40 ml",
+            "20 – 30 ml",
+            "Usar sellante específico para alta presión"
+          ],
+          [
+            "Gravel / Ciclocross 700 × 35c–45c",
+            "50 – 70 ml",
+            "35 – 45 ml",
+            "Subir a 70 ml en cubiertas con flanco fino"
+          ],
+          [
+            "MTB XC 29 × 2.10\"–2.35\"",
+            "90 – 110 ml",
+            "50 – 60 ml",
+            "Estándar más equilibrado peso/protección"
+          ],
+          [
+            "MTB Trail / Enduro / E-MTB 29 × 2.40\"–2.60\"",
+            "120 – 140 ml",
+            "60 – 80 ml",
+            "Necesario para sellar cortes con presión baja"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cada-cuanto-recargar-verano-invierno",
+      "heading": "Cada cuánto tiempo recargar según el clima y el uso de la bicicleta",
+      "level": 2,
+      "paragraphs": [
+        "El líquido sellante está compuesto mayoritariamente por agua o glicol con partículas de látex en suspensión. Con el paso de las semanas, la parte líquida se evapora lentamente a través de la goma porosa de la cubierta, dejando una película seca adherida al interior que ya no puede taponar nuevos pinchazos.",
+        "En climas templados o inviernos húmedos, una recarga cada 4 a 6 meses suele ser suficiente. Sin embargo, si vives en zonas muy secas y calurosas de verano (por encima de 30–35 °C) o guardas la bicicleta en un trastero bajo techo metálico al sol, el sellante puede secarse en apenas 6 a 10 semanas. También debes reponer 20–30 ml si has sufrido un pinchazo grande que expulsó bastante líquido antes de sellar."
+      ],
+      "callout": {
+        "label": "Prueba rápida de la varilla (sin destalonar)",
+        "text": "Para saber si aún queda líquido sin desmontar la cubierta, gira la rueda dejando la válvula abajo (a las 6 en punto), saca el aire, desenrosca el obús e introduce una brida de plástico fina o un palillo hasta tocar el fondo: al sacarlo verás al instante cuántos milímetros de líquido quedan."
+      }
+    },
+    {
+      "id": "como-recargar-por-valvula-sin-destalonar",
+      "heading": "Cómo recargar por la válvula paso a paso sin manchar el suelo",
+      "level": 2,
+      "paragraphs": [
+        "La forma más limpia de reponer sellante es inyectarlo directamente por el vástago de la válvula con una jeringa de tubeless, sin necesidad de despegar el talón de la cubierta de la llanta. Antes de empezar, agita enérgicamente el bote de líquido durante 30 segundos para que las partículas sólidas sellantes del fondo queden bien repartidas.",
+        "Coloca la válvula en posición lateral (a las 4 o las 8 en punto, nunca abajo del todo para que no salga el líquido viejo al abrir), desinfla por completo la rueda, desenrosca el obús con la pequeña llave de plástico o unos alicates finos, introduce la cánula de la jeringa e inyecta los mililitros correspondientes. Vuelve a enroscar el obús, infla a tu presión habitual y haz girar la rueda un par de minutos inclinándola hacia ambos lados."
+      ],
+      "bullets": [
+        "No guardes la bicicleta parada 6 meses en la misma postura: se forma un 'grumo' sólido en el fondo.",
+        "Limpia el interior del vástago de la válvula si notas que cuesta inflar por látex seco.",
+        "Cada 12–18 meses conviene destalonar una cara para retirar restos secos acumulados."
+      ]
+    },
+    {
+      "id": "amoniaco-vs-sin-amoniaco-carretera",
+      "heading": "Sellantes con amoniaco vs sin amoniaco y presión alta en carretera",
+      "level": 2,
+      "paragraphs": [
+        "Existe mucha confusión sobre los líquidos con o sin amoniaco. Los sellantes clásicos de látex natural con trazas mínimas de amoniaco sellan muy rápido en MTB, pero no deben mezclarse nunca con líquidos sintéticos libres de amoniaco porque reaccionan químicamente formando grumos inutilizables. Si cambias de marca de sellante, limpia primero el interior de la cubierta.",
+        "En bicicletas de carretera tubeless que ruedan a 60–80 PSI, utiliza únicamente sellantes formulados para alta presión (o que contengan microfibras sintéticas más densas), ya que los líquidos muy aguados de MTB salen despedidos en forma de espray a 75 PSI sin llegar a taponar el agujero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner líquido tubeless dentro de una cámara normal?",
+      "answer": "Algunas cámaras con obús desmontable admiten líquidos antipinchazos específicos para cámara (tipo Slime o Joe's), que son más densos y no se secan tan rápido. Sin embargo, el líquido tubeless convencional pensado para cubiertas suele secarse antes dentro de una cámara fina y no funciona igual de bien."
+    },
+    {
+      "question": "¿Por qué mi rueda sigue perdiendo aire de un día para otro tras poner líquido nuevo?",
+      "answer": "Las causas más habituales son tres: cinta de fondo de llanta mal pegada por donde escapa el aire hacia las cabecillas de los radios, junta de goma de la válvula poco apretada, o flancos porosos que necesitan girar la rueda tumbada en horizontal 5 minutos por cada lado para que el líquido los selle."
+    },
+    {
+      "question": "¿Cuántos gramos de peso añade el líquido tubeless respecto a una cámara?",
+      "answer": "En MTB, 100 ml de líquido pesan unos 105 gramos (frente a 180–220 g de una cámara de butilo estándar), por lo que ahorras peso y eliminas los pinchazos por pellizco. En carretera, 35 ml pesan unos 38 g, similar a una cámara ultraligera de TPU pero con capacidad autosellante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta"
+  ],
+  "wordCount": 1338,
+  "readTime": "7 min de lectura"
+}

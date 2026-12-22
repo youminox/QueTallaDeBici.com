@@ -1,0 +1,201 @@
+{
+  "id": 221,
+  "slug": "hitway-bk5-vs-engwe-ep-2-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Hitway BK5 vs Engwe EP-2 Pro: ¿Plegable Compacta o Fat Bike?",
+  "metaDescription": "Comparamos dos líderes de ventas en e-bikes plegables: peso para subir a casa, autonomía, comodidad en baches y cumplimiento legal 250W.",
+  "primaryKeyword": "hitway bk5 vs engwe ep 2 pro",
+  "secondaryKeywords": [
+    "hitway bk5 vs engwe ep 2 pro espana",
+    "hitway bk5 vs engwe ep 2 pro latinoamerica",
+    "comparativa hitway bk5 vs engwe ep 2 pro amazon"
+  ],
+  "amazonBrandsModels": [
+    "Hitway BK5",
+    "Engwe EP-2 Pro"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "E-Bike Plegable Urbana vs Fat Bike Mixta",
+    "sizingStandard": "Ruedas 16\"/20\" estrechas (BK5) vs 20x4.0\" fat (EP-2 Pro)",
+    "compatibility": "Plegado compacto maletero / Verifica limitación legal 250W-25 km/h",
+    "keyAlert": "La Hitway BK5 pesa unos 22 kg frente a los 30 kg de la Engwe EP-2 Pro: si tienes escaleras o subes al tren, esos 8 kg marcan la decisión."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Hitway BK5 es la ganadora clara si vives en un piso con escaleras, combinas bicicleta con metro o tren y buscas una e-bike eléctrica plegable económica por debajo de 600 € y 22 kg. La Engwe EP-2 Pro gana en autonomía (batería de 624 Wh), absorción de baches y estabilidad gracias a sus neumáticos anchos de 20x4.0\", siendo ideal si la guardas en garaje o maletero amplio y ruedas por calles rotas o caminos de tierra.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Hitway BK5 vs Engwe EP-2 Pro",
+    "headers": [
+      "Característica",
+      "Hitway BK5",
+      "Engwe EP-2 Pro (Versión 250W UE)"
+    ],
+    "rows": [
+      [
+        "Tipo de rueda",
+        "16\" o 20\" urbana estrecha",
+        "20 x 4.0\" Fat Tire"
+      ],
+      [
+        "Peso total",
+        "21,5 – 22,8 kg",
+        "30 kg"
+      ],
+      [
+        "Batería",
+        "36V 8,4Ah / 10Ah (~302–360 Wh)",
+        "48V 13Ah (624 Wh)"
+      ],
+      [
+        "Autonomía real",
+        "30 – 45 km",
+        "55 – 85 km"
+      ],
+      [
+        "Suspensión",
+        "Rígida (solo sillín acolchado)",
+        "Horquilla delantera bloqueable"
+      ],
+      [
+        "Cambios",
+        "Monovelocidad o 7v según lote",
+        "Shimano 7 velocidades"
+      ],
+      [
+        "Rango de precio",
+        "490 – 590 € / $",
+        "890 – 1.090 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hitway BK5",
+      "badge": "Más Compacta y Barata",
+      "bestFor": "Desplazamientos intermodales (metro/bus/coche), pisos pequeños y presupuesto ajustado",
+      "priceRange": "490 – 590 € / $",
+      "keySpecs": [
+        "Cuadro compacto plegable de acero/aluminio con ruedas de 16\" (versiones 20\" en BK5S)",
+        "Motor trasero de 250W limitado legalmente a 25 km/h",
+        "Batería extraíble de 36V con autonomía real de 30 a 45 km",
+        "Frenos de disco mecánicos delantero y trasero y caballete"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que la Engwe EP-2 Pro",
+        "Pesa unos 8 kg menos y plegada ocupa mucho menos espacio en casa",
+        "Cumple de fábrica la normativa urbana EPAC de 250W"
+      ],
+      "cons": [
+        "Sin suspensión delantera: se notan bastante los baches y adoquines",
+        "Las ruedas pequeñas de 16\" exigen cuidado en alcantarillas y bordillos"
+      ],
+      "analysis": "La Hitway BK5 triunfa en Amazon porque resuelve el problema real de la última milla sin arruinar el bolsillo ni ocupar medio salón. Con un tamaño plegado muy contenido y un peso en torno a 22 kg, cabe en casi cualquier maletero de coche utilitario (como un Seat Ibiza o Renault Clio) y puede meterse en ascensores pequeños sin desmontar nada. Su motor de 250W y batería de 36V ofrecen empuje suficiente para trayectos diarios de 5 a 12 kilómetros en ciudad llana o con cuestas moderadas. No pretende ser cómoda en caminos de tierra ni hacer rutas de 70 km, pero como transporte urbano ligero y legal cumple con nota.",
+      "queryES": "Hitway BK5 bicicleta electrica plegable",
+      "queryUS": "HITWAY BK5 folding electric bike"
+    },
+    {
+      "name": "Engwe EP-2 Pro",
+      "badge": "Mayor Autonomía y Confort",
+      "bestFor": "Rutas largas, asfalto en mal estado, caminos de grava y ciclistas corpulentos",
+      "priceRange": "890 – 1.090 € / $",
+      "keySpecs": [
+        "Neumáticos fat 20x4.0\" de gran balón y llantas de aleación de una pieza",
+        "Batería de 48V 13Ah (624 Wh) extraíble con casi el doble de capacidad",
+        "Horquilla delantera con suspensión bloqueable y cambio Shimano de 7v",
+        "Portabultos trasero robusto y guardabarros metálicos incluidos"
+      ],
+      "pros": [
+        "Absorbe baches, adoquines y pistas de tierra sin transmitir golpes a las muñecas",
+        "Autonomía real casi el doble de larga gracias a sus 624 Wh",
+        "Más estable y cómoda para personas altas (>1,80 m) o pesadas (>90 kg)"
+      ],
+      "cons": [
+        "Sus 30 kg hacen prácticamente inviable subirla por escaleras a diario",
+        "Plegada sigue siendo voluminosa; requiere maletero grande o furgoneta"
+      ],
+      "analysis": "La Engwe EP-2 Pro juega en una liga física completamente distinta. Aunque también se dobla por la mitad del cuadro, está diseñada como una bicicleta robusta todoterreno con neumáticos de cuatro pulgadas de ancho y una batería de 48V 13Ah que casi duplica la energía almacenada de la Hitway. Sobre adoquines, vías de tranvía o caminos rurales de grava, la diferencia de aplomo y comodidad frente a las ruedas finas de 16\" es abismal. Su motor y cambio Shimano de 7 marchas permiten afrontar pendientes sostenidas con solvencia, siempre eligiendo la versión homologada de 250W/25 km/h para circular legalmente por ciudad.",
+      "queryES": "Engwe EP-2 Pro bicicleta electrica plegable",
+      "queryUS": "ENGWE EP-2 Pro folding fat tire electric bike"
+    }
+  ],
+  "sections": [
+    {
+      "id": "portabilidad-real-22kg-vs-30kg",
+      "heading": "La prueba de la escalera y el maletero: 22 kg vs 30 kg",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comparar la Hitway BK5 y la Engwe EP-2 Pro es mirar solo las fotos plegadas sin pensar en el peso y volumen reales. Levantar 22 kg durante cinco segundos para meter la Hitway en el maletero del coche es asumible para la mayoría de adultos; levantar 30 kg de hierro voluminoso de la Engwe EP-2 Pro obliga a hacerlo con cuidado de espalda y en dos tiempos.",
+        "Si vives en un piso sin ascensor o vas a subir la bicicleta al tren de cercanías cada mañana, la Hitway BK5 es la única opción realista de las dos. Si tienes garaje a pie de calle, ascensor amplio o autocaravana, la Engwe se vuelve mucho más manejable."
+      ]
+    },
+    {
+      "id": "autonomia-y-comportamiento-en-cuestas",
+      "heading": "Diferencia entre sistema de 36V (Hitway) y 48V (Engwe) en subidas",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los vatios-hora totales de la batería, el voltaje influye directamente en cómo responde la bicicleta cuando llega una cuesta empinada. La Hitway BK5 trabaja a 36V, suficiente para aceleraciones ágiles en llano, pero en rampas prolongadas del 10 % notarás que te exige pedalear con fuerza para mantener el ritmo.",
+        "La Engwe EP-2 Pro trabaja con arquitectura de 48V y una batería de 624 Wh. Entrega el par con mayor soltura en pendientes y permite recorrer entre 55 y 85 km reales con asistencia media antes de tener que enchufarla."
+      ]
+    },
+    {
+      "id": "frenos-suspension-y-mantenimiento-diario",
+      "heading": "Frenos, comodidad en ruta y mantenimiento tras la compra",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la Hitway BK5 como la Engwe EP-2 Pro recurren a frenos de disco mecánicos accionados por cable. En la Hitway, al tener menor peso y ruedas más pequeñas, la potencia de frenado resulta más que suficiente en ciudad; en la Engwe, debido a sus 30 kilos de masa lanzados a 25 km/h, conviene revisar cada dos o tres semanas el tensor de las pastillas para mantener la maneta firme y con buen tacto.",
+        "Además, en ambas bicicletas plegables es muy recomendable comprobar mensualmente el apriete de la bisagra central del cuadro y de la potencia abatible del manillar. Un cuarto de vuelta de ajuste en el cierre rápido evita holguras molestas y ruidos metálicos al pasar sobre baches."
+      ]
+    },
+    {
+      "id": "seguridad-en-baches-y-cumplimiento-legal",
+      "heading": "Estabilidad en ciudad y verificación legal 250W",
+      "level": 2,
+      "paragraphs": [
+        "En calles perfectas de carril bici liso, la Hitway BK5 se mueve con agilidad entre el tráfico. En cuanto el asfalto está levantado por raíces, tapas de alcantarilla hundidas o adoquines antiguos, las ruedas estrechas de 16 pulgadas exigen ir muy atento; las ruedas de 20x4.0\" de la Engwe pasan por encima sin perder la trayectoria.",
+        "Respecto a la normativa en España y Europa, la Hitway BK5 viene configurada de serie como EPAC legal (250W y corte a 25 km/h). En la Engwe EP-2 Pro debes asegurarte de seleccionar explícitamente la versión europea de 250W sin acelerador activo."
+      ],
+      "callout": {
+        "label": "Consejo rápido de compra",
+        "text": "Si te gusta el tamaño manejable de la Hitway pero mides más de 1,75 m o haces rutas con algún bache, revisa también la variante Hitway BK5S / BK8 con rueda de 20 pulgadas estrecha: mejora mucho la estabilidad sin llegar al peso extremo de una fat bike."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: Hitway BK5 o Engwe EP-2 Pro",
+    "paragraphs": [
+      "Elige la Hitway BK5 si buscas gastar menos de 600 €, recorrer trayectos urbanos de menos de 20 km al día y guardar la bici en pisos pequeños o combinarla con transporte público. Su ligereza relativa y su precio la hacen imbatible para movilidad diaria sencilla.",
+      "Elige la Engwe EP-2 Pro si tu prioridad es la comodidad en calles rotas o caminos de tierra, si pesas más de 90 kg, si quieres olvidarte de cargar la batería durante varios días y si dispones de un lugar cómodo a pie de calle o ascensor amplio donde aparcar sus 30 kilos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe la Hitway BK5 plegada en un maletero pequeño?",
+      "answer": "Sí. Plegada mide alrededor de 80 x 45 x 65 cm, por lo que entra perfectamente en el maletero de coches compactos sin tener que abatir los asientos traseros."
+    },
+    {
+      "question": "¿Cuántos kilómetros reales hace la Hitway BK5 con una carga?",
+      "answer": "En llano usando nivel de asistencia medio (nivel 2 de 3), suele rondar los 35–42 km reales. Con cuestas pronunciadas o peso elevado del ciclista, calcula unos 25–30 km."
+    },
+    {
+      "question": "¿Es difícil cambiar un pinchazo en la rueda trasera de estas dos bicicletas?",
+      "answer": "En ambas el motor va en el buje trasero, lo que obliga a desconectar el cable del motor y usar llave fija para soltar las tuercas del eje. Por eso es muy recomendable usar líquido antipinchazos preventivo dentro de ambas cámaras desde el primer día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "compatibilidad-ejes-pasantes-cassette-rodillo"
+  ],
+  "wordCount": 1388,
+  "readTime": "7 min de lectura"
+}

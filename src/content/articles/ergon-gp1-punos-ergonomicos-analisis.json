@@ -1,0 +1,235 @@
+{
+  "id": 171,
+  "slug": "ergon-gp1-punos-ergonomicos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Ergon GP1: Análisis de Tallas S y L, Montaje y Alivio de Muñecas",
+  "metaDescription": "Análisis de los puños ergonómicos Ergon GP1 en Amazon: cómo elegir talla S o L según tu mano, diferencia con GP3 y colocación del ángulo exacto.",
+  "primaryKeyword": "ergon gp1 punos ergonomicos analisis",
+  "secondaryKeywords": [
+    "ergon gp1 punos ergonomicos analisis espana",
+    "ergon gp1 punos ergonomicos analisis latinoamerica",
+    "comparativa ergon gp1 punos ergonomicos analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Ergon GP1",
+    "Ergon GP3",
+    "Ergon GA3"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Cicloturismo / Urbana / E-Bike / MTB Pista",
+    "sizingStandard": "Talla S (guante XS–M / 6,5–8,5) y Talla L (guante L–XXL / 8,5–10,5)",
+    "compatibility": "Manillares estándar 22,2 mm / Versiones Standard, Gripshift y BioKork",
+    "keyAlert": "Un ángulo incorrecto de la aleta anula el beneficio del Ergon GP1: alinea la plataforma con el antebrazo para que la muñeca quede recta."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los puños Ergon GP1 son la referencia mundial para eliminar el hormigueo en los dedos (compresión del nervio cubital) y el dolor de muñecas en rutas largas de cicloturismo, ciudad o MTB rodador. Su plataforma alada reparte la presión de la palma en una superficie amplia, y elegir entre talla S (manos pequeñas/medianas) o talla L (manos grandes) garantiza el agarre exacto sin forzar los tendones.",
+  "comparisonTable": {
+    "caption": "Ergon GP1 frente a otros puños ergonómicos de la gama Ergon en Amazon",
+    "headers": [
+      "Modelo",
+      "Aleta ergonómica",
+      "Acople / Cuernos",
+      "Uso principal",
+      "Tallas"
+    ],
+    "rows": [
+      [
+        "Ergon GP1 (Estándar / BioKork)",
+        "Plataforma ancha completa",
+        "No",
+        "Cicloturismo, urbana, e-bike, XC suave",
+        "S y L"
+      ],
+      [
+        "Ergon GP3",
+        "Plataforma ancha completa",
+        "Sí (acople medio de 3 dedos)",
+        "Grandes viajes / bikepacking / subidas largas",
+        "S y L"
+      ],
+      [
+        "Ergon GA3",
+        "Mini-aleta compacta",
+        "No",
+        "Trail, All-Mountain y MTB técnico",
+        "Única (diámetro medio)"
+      ],
+      [
+        "Ergon GS1 Evo",
+        "Aleta media deportiva",
+        "No",
+        "MTB Maratón y Fitness dinámico",
+        "S y L"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ergon GP1",
+      "badge": "Estándar nº 1 antihormigueo",
+      "bestFor": "Ciclistas que sufren adormecimiento de dedos meñique/anular o dolor de muñeca en manillar plano",
+      "priceRange": "32 – 42 € / $",
+      "keySpecs": [
+        "Ala ergonómica de goma alemana libre de tóxicos que soporta el talón de la palma",
+        "Abrazadera exterior de aluminio forjado (Lock-On) con un solo tornillo",
+        "Disponible en Talla S (diámetro 92 mm perímetro) y Talla L (102 mm)",
+        "Versiones: Estándar, Nexus/Rohloff (corto derecho) y BioKork (corcho)"
+      ],
+      "pros": [
+        "Alivia de forma inmediata la presión sobre el nervio cubital y el túnel carpiano",
+        "No gira ni resbala jamás gracias a su abrazadera metálica antitorsión",
+        "Goma muy duradera que no se vuelve pegajosa con el sudor tras meses de uso"
+      ],
+      "cons": [
+        "La aleta ancha limita el movimiento rápido de la muñeca en senderos técnicos agresivos",
+        "Algo más pesados (~165–195 g el par) que puños de espuma silicona"
+      ],
+      "analysis": "Los Ergon GP1 resuelven un problema biomecánico real que afecta a miles de ciclistas de manillar plano: en un puño cilíndrico convencional, todo el peso del torso recae sobre una franja estrecha de la palma justo encima del canal de Guyon, comprimiendo el nervio cubital y provocando que se duerman los dedos meñique y anular tras 45 minutos. La plataforma anatómica del GP1 multiplica la superficie de apoyo bajo la base de la palma y obliga a la muñeca a mantenerse alineada en línea recta con el antebrazo, evitando la hiperextensión. Su versión más reciente (GP1 Evo) mejora aún más la textura de la goma y está disponible tanto en compuesto negro clásico como en acabado BioKork (con un 40 % de corcho sostenible, muy agradable si sudas mucho sin guantes). Además, su sistema Lock-On con un único tornillo de aluminio permite regular el ángulo de inclinación en segundos hasta dar con tu postura exacta.",
+      "queryES": "ergon gp1 punos ergonomicos",
+      "queryUS": "ergon gp1 ergonomic grips"
+    },
+    {
+      "name": "Ergon GP3",
+      "badge": "Con acoples para cambiar postura",
+      "bestFor": "Viajes largos de varios días, vías verdes y e-bikes de trekking",
+      "priceRange": "50 – 65 € / $",
+      "keySpecs": [
+        "Misma plataforma anatómica del GP1 con cuernos integrados de 3 dedos",
+        "Ángulo de los cuernos ajustable independientemente del puño",
+        "Tallas S y L según tamaño de mano",
+        "Compatible con manillares de aluminio (y carbono con tapones)"
+      ],
+      "pros": [
+        "Permite cambiar la posición de las muñecas de horizontal a vertical en subidas",
+        "Acoples de composite con inserción de goma antideslizante",
+        "Evita fatiga cervical en jornadas de más de 4 horas"
+      ],
+      "cons": [
+        "Más anchos y pesados (~230 g el par) que el GP1",
+        "Los acoples pueden engancharse con ramas en senderos estrechos"
+      ],
+      "analysis": "El Ergon GP3 añade a la base del GP1 unos acoples ergonómicos de tamaño medio que permiten variar el agarre durante rutas largas de cicloturismo. Poder girar las manos a posición vertical (como en los escaladores de carretera) durante diez minutos alivia muchísimo la tensión acumulada en antebrazos y hombros.",
+      "queryES": "ergon gp3 punos bicicleta",
+      "queryUS": "ergon gp3 bike grips"
+    },
+    {
+      "name": "Ergon GA3",
+      "badge": "Para MTB técnico y Trail",
+      "bestFor": "Bicicletas de montaña con senderos, bajadas y rock gardens donde necesitas agarre cerrado",
+      "priceRange": "30 – 38 € / $",
+      "keySpecs": [
+        "Ala ergonómica mucho más pequeña y flexible que la del GP1",
+        "Compuesto de goma supersuave fabricado en Alemania",
+        "Abrazadera Lock-On interna para apoyar también en el borde exterior",
+        "Peso ligero de unos 115 gramos el par"
+      ],
+      "pros": [
+        "Permite rodear el puño con firmeza en bajadas rotas sin que moleste la aleta",
+        "Amortigua vibraciones de alta frecuencia en senderos",
+        "Mucho más ligero y discreto que la serie GP"
+      ],
+      "cons": [
+        "Menor superficie de apoyo para paseos erguidos o manos muy cargadas",
+        "Solo disponible en un diámetro único estándar"
+      ],
+      "analysis": "Si haces MTB técnico con bajadas empinadas, la aleta ancha del GP1 puede resultar excesiva al echar el peso atrás. En ese escenario, el Ergon GA3 ofrece una mini-aleta sutil que descarga parte de la presión en pistas llanas sin estorbar cuando necesitas sujetar el manillar con fuerza en una trialera.",
+      "queryES": "ergon ga3 punos mtb",
+      "queryUS": "ergon ga3 mtb grips"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-talla-s-o-l-ergon-gp1",
+      "heading": "Cómo elegir entre Talla S y Talla L en los Ergon GP1",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de casi todos los puños del mercado, Ergon fabrica la serie GP1 en dos grosores distintos (S y L). La diferencia no está en la longitud del puño (ambos miden unos 130 mm en versión estándar), sino en el perímetro de la zona cilíndrica donde abrazan los dedos: 92 mm en talla S y 102 mm en talla L.",
+        "La regla práctica es sencilla: si usas talla de guante XS, S o M (talla 6,5 a 8,5), elige la talla S. Si usas guantes L, XL o XXL (8,5 a 10,5), te corresponde la talla L. Si estás justo en el límite (talla M/L de guante), opta por la S si prefieres mayor control táctil y tacto directo en MTB, o por la L si buscas máxima amortiguación en bicicleta urbana o e-bike."
+      ],
+      "table": {
+        "caption": "Guía de tallas Ergon GP1 según tu talla de guante y longitud de mano",
+        "headers": [
+          "Talla Ergon GP1",
+          "Talla de guante",
+          "Perímetro agarre",
+          "Longitud mano (muñeca a dedo corazón)"
+        ],
+        "rows": [
+          [
+            "Talla S (Small)",
+            "6,5 – 8,5 (XS, S, M)",
+            "92 mm",
+            "Hasta 18,5 cm aprox."
+          ],
+          [
+            "Talla L (Large)",
+            "8,5 – 10,5 (L, XL, XXL)",
+            "102 mm",
+            "Más de 18,5 cm aprox."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "angulo-exacto-de-montaje-en-el-manillar",
+      "heading": "El error nº 1 al instalar los Ergon GP1: cómo ajustar el ángulo exacto",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios montan los Ergon GP1 con la aleta apuntando totalmente horizontal hacia atrás o demasiado caída hacia abajo, y luego se sorprenden de que les siga doliendo la muñeca. Si la aleta queda muy baja, no soporta la palma; si queda muy alta, dobla la muñeca hacia arriba y pinza el túnel carpiano.",
+        "Para ajustarlos bien, aprieta suavemente el tornillo de la abrazadera (sin fijarlo del todo), súbete a la bicicleta en tu postura normal de pedaleo y coloca las manos sobre los puños. Gira cada puño hasta que el dorso de tu mano forme una línea recta continua con tu antebrazo, con la aleta apoyando suavemente bajo el talón de la palma. En ese punto exacto, aprieta el tornillo Allen a 5 Nm (no pases de ahí si tu manillar es de carbono)."
+      ],
+      "callout": {
+        "label": "Ojo con los cambios giratorios",
+        "text": "Si tu bicicleta lleva cambios giratorios en el puño (SRAM GripShift o Shimano Nexus/Rohloff de ciudad), NO compres el GP1 estándar largo: elige en Amazon la versión 'Gripshift' (ambos puños cortos) o 'Nexus/Rohloff' (puño derecho corto y puño izquierdo largo)."
+      }
+    },
+    {
+      "id": "version-estandar-vs-biokork",
+      "heading": "Diferencia entre Ergon GP1 estándar y GP1 BioKork",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon encontrarás dos acabados principales dentro del mismo diseño: el GP1 clásico (negro/gris) fabricado en compuesto de goma Kraton hipoalergénica, y el GP1 BioKork, cuya zona de apoyo mezcla un 40 % de corcho natural procedente de Portugal con elastómero.",
+        "El modelo estándar resiste mejor el roce continuo con guantes de MTB y lluvia intensa; el BioKork ofrece un tacto ligeramente más cálido, transpirable y orgánico ideal para quienes pedalean en ciudad o cicloturismo sin guantes durante el verano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar tus Ergon GP1 en Amazon",
+    "paragraphs": [
+      "Primero confirma el tipo de palancas de cambio de tu manillar: pulsadores de gatillo normales requieren versión 'Standard' (130/130 mm); cambios de puño giratorio requieren 'Nexus/Rohloff' (1 solo lado corto) o 'Gripshift' (ambos cortos).",
+      "Segundo, mide tu mano o revisa la etiqueta de tus guantes para elegir S o L, y recuerda dedicar diez minutos en tu primera salida con una llave Allen de 4 mm en el bolsillo para afinar los últimos dos grados de inclinación de la aleta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los Ergon GP1 sirven para manillares de carbono?",
+      "answer": "Sí, las abrazaderas exteriores de aluminio son compatibles con manillares de carbono siempre que respetes el par máximo de apriete indicado (normalmente 5 Nm) utilizando una llave dinamométrica para no marcar la fibra."
+    },
+    {
+      "question": "¿Debo desplazar las manetas de freno hacia adentro para montarlos?",
+      "answer": "Solo si tus puños anteriores eran muy cortos. Los Ergon GP1 miden 130 mm de largo (medida estándar en MTB/urbana); además, conviene dejar las manetas de freno a una distancia cómoda para frenar con uno o dos dedos."
+    },
+    {
+      "question": "¿Se desgastan rápido los puños Ergon GP1 BioKork con la lluvia?",
+      "answer": "El corcho viene mezclado con elastómero sellado, por lo que no se deshace con la lluvia. No obstante, si guardas la bici al sol y bajo lluvia en la calle todo el año, el compuesto de goma estándar negro envejece algo mejor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "como-atar-bicicleta-calle-evitar-robo-candados"
+  ],
+  "wordCount": 1468,
+  "readTime": "7 min de lectura"
+}

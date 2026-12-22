@@ -1,0 +1,188 @@
+{
+  "id": 233,
+  "slug": "como-cuidar-bateria-litio-bicicleta-electrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Cómo Cuidar la Batería de Litio de tu E-Bike para Duplicar sus Ciclos",
+  "metaDescription": "Regla 20-80 %, almacenamiento en invierno, temperatura de carga segura y errores que degradan prematuramente las celdas 18650/21700.",
+  "primaryKeyword": "como cuidar bateria litio bicicleta electrica",
+  "secondaryKeywords": [
+    "como cuidar bateria litio bicicleta electrica espana",
+    "como cuidar bateria litio bicicleta electrica latinoamerica",
+    "guia practica como cuidar bateria litio bicicleta electrica"
+  ],
+  "amazonBrandsModels": [
+    "Hitway BK5",
+    "Kryptonite Evolution Mini-7"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "E-Bike Urbana / E-MTB / Plegable Eléctrica",
+    "sizingStandard": "Celdas Li-Ion 18650 / 21700 (36V o 48V) | 500–1.000 ciclos",
+    "compatibility": "Carga ideal entre 10 °C y 25 °C | Almacenamiento al 40–60%",
+    "keyAlert": "Nunca cargues una batería helada recién llegada de la calle por debajo de 0 °C ni la dejes descargada al 0% durante semanas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para duplicar la vida útil de la batería de litio de tu bicicleta eléctrica, mantén su carga diaria entre el 20% y el 80% siempre que no necesites la autonomía máxima, cárgala únicamente a temperatura ambiente (10–25 °C) con el cargador original y almacénala en invierno entre el 40% y el 60% de carga en un lugar seco. Evita agotarla al 0% y no la dejes enchufada al 100% durante días.",
+  "products": [
+    {
+      "name": "Hitway BK5",
+      "badge": "E-Bike con batería extraíble",
+      "bestFor": "Desplazamientos urbanos pudiendo subir la batería a casa para cargarla a temperatura ambiente",
+      "priceRange": "540 – 650 € / $",
+      "keySpecs": [
+        "Batería de litio extraíble de 36V 8,4Ah con cerradura",
+        "Motor de 250W limitado a 25 km/h (normativa EPAC)",
+        "Ruedas de 16 pulgadas y cuadro plegable",
+        "Carga completa en unas 4–5 horas"
+      ],
+      "pros": [
+        "Batería extraíble para evitar cargarla en garajes fríos o húmedos",
+        "Precio muy accesible para movilidad urbana diaria",
+        "Cumple normativa urbana europea de 250W"
+      ],
+      "cons": [
+        "Autonomía real moderada de 25–35 km según asistencia",
+        "Ruedas pequeñas sensibles a baches profundos"
+      ],
+      "analysis": "Contar con una batería extraíble como la de la Hitway BK5 es una de las mejores garantías de longevidad: te permite dejar la bicicleta en el trastero o garaje comunitario y subir únicamente la batería a casa para cargarla a 20 °C estables, evitando la degradación térmica del invierno.",
+      "queryES": "Hitway BK5 bicicleta electrica",
+      "queryUS": "Hitway BK5 electric folding bike"
+    },
+    {
+      "name": "Kryptonite Evolution Mini-7",
+      "badge": "Protección antirrobo e-bike",
+      "bestFor": "Asegurar cuadros de bicicletas eléctricas cuando dejas la bici aparcada sin batería",
+      "priceRange": "65 – 85 € / $",
+      "keySpecs": [
+        "Arco de acero endurecido de 13 mm con doble bloqueo",
+        "Incluye cable trenzado de 120 cm para rueda",
+        "Certificación Sold Secure Gold",
+        "Soporte de cuadro incluido"
+      ],
+      "pros": [
+        "Disuade robos oportunistas en paradas urbanas",
+        "Llevarse la batería extraíble + candado U-Lock reduce enormemente el atractivo del robo",
+        "Tamaño compacto fácil de fijar en el cuadro"
+      ],
+      "cons": [
+        "Peso de 1,4 kg",
+        "No sustituye a garaje cerrado por la noche"
+      ],
+      "analysis": "Cuando aparcas una e-bike en la calle, la mejor práctica doble consiste en retirar la batería para protegerla del sol o del frío extremo y asegurar el cuadro a un punto fijo con un candado en U certificado como el Kryptonite Evolution Mini-7.",
+      "queryES": "Kryptonite Evolution Mini-7",
+      "queryUS": "Kryptonite Evolution Mini-7 U-lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-20-80-quimica-litio",
+      "heading": "La regla del 20-80%: por qué evitar los extremos duplica los ciclos de carga",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías modernas de bicicletas eléctricas están formadas por decenas de celdas cilíndricas de iones de litio (habitualmente formato 18650 o 21700 de mayor capacidad). Desde el punto de vista electroquímico, estas celdas sufren mayor estrés estructural en los dos extremos de voltaje: por encima del 90–100% (alrededor de 4,2 V por celda) y por debajo del 15–20% (por debajo de 3,2 V).",
+        "Estudios de laboratorio en celdas Li-Ion demuestran que cargar sistemáticamente hasta el 80–85% en lugar del 100% puede multiplicar por dos o tres el número total de ciclos útiles antes de que la batería baje al 80% de su capacidad original. Si tu trayecto diario al trabajo consume solo un 35% de batería, no la cargues al 100% cada noche; déjala entre el 40% y el 80%, y reserva la carga completa al 100% únicamente para la víspera de rutas largas de fin de semana (además de hacer una carga al 100% cada 15–20 ciclos para que el BMS equilibre las celdas)."
+      ],
+      "table": {
+        "caption": "Impacto de los hábitos de carga y almacenamiento en la vida útil de celdas Li-Ion",
+        "headers": [
+          "Hábito de uso",
+          "Voltaje / Estrés químico",
+          "Vida útil estimada",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Cargar siempre 20% → 80%",
+            "Bajo estrés térmico y químico",
+            "1.200 – 1.800 ciclos",
+            "Ideal para uso diario en ciudad"
+          ],
+          [
+            "Cargar siempre 10% → 100%",
+            "Estrés estándar",
+            "500 – 800 ciclos",
+            "Solo si necesitas máxima autonomía diaria"
+          ],
+          [
+            "Dejarla semanas al 100% con calor",
+            "Oxidación acelerada del electrolito",
+            "Pérdida 15–25% anual",
+            "Evitar; descargar al 60% si no se usa"
+          ],
+          [
+            "Dejarla meses al 0%",
+            "Descarga profunda irreversible",
+            "Batería muerta / bloqueada",
+            "Recargar inmediatamente tras llegar a casa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "temperatura-carga-invierno-verano",
+      "heading": "Temperatura segura de carga: el peligro del frío bajo cero y el sol directo",
+      "level": 2,
+      "paragraphs": [
+        "La temperatura es el segundo factor que más baterías de e-bike destruye prematuramente. Cargar una batería de litio cuando sus celdas internas están por debajo de 0 °C provoca un fenómeno llamado 'litio metálico' (lithium plating) en el ánodo, dañando permanentemente la capacidad y aumentando el riesgo de cortocircuito interno.",
+        "Si en invierno guardas la bici en un trastero helado o acabas de llegar de rodar bajo frío intenso, espera entre 30 y 45 minutos dentro de casa para que la batería alcance temperatura ambiente (10–25 °C) antes de enchufar el cargador. Igualmente, en verano evita dejar la e-bike aparcada a pleno sol durante horas con la batería puesta y nunca la cargues justo al terminar una ruta exigente si la carcasa está caliente al tacto."
+      ],
+      "bullets": [
+        "Rango seguro de carga: entre 10 °C y 25 °C (máximo 35 °C).",
+        "Rango seguro de uso rodando: de -10 °C a 45 °C (en invierno la autonomía cae temporalmente un 15–25% por mayor resistencia interna).",
+        "Cargador original: usa siempre el cargador oficial o certificado con el mismo voltaje exacto (42V para baterías 36V; 54,6V para baterías 48V)."
+      ]
+    },
+    {
+      "id": "almacenamiento-largo-invierno",
+      "heading": "Cómo guardar la batería si no vas a usar la bici durante semanas o meses",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a dejar la bicicleta eléctrica parada durante el invierno o unas vacaciones largas, nunca la guardes ni completamente llena al 100% ni vacía al 0%. El estado óptimo de hibernación química es entre el 40% y el 60% de carga (aproximadamente 38–39 V en sistemas de 36V).",
+        "Desmonta la batería del cuadro si es extraíble, guárdala en un armario seco dentro de casa (entre 10 °C y 20 °C) y revisa el indicador cada 6–8 semanas por si hubiera bajado del 30% por autodescarga del circuito BMS, dándole en ese caso una carga breve de 20–30 minutos."
+      ],
+      "callout": {
+        "label": "Seguridad con el lavado",
+        "text": "Nunca laves una bicicleta eléctrica con manguera a presión o pistola de gasolinera cerca del compartimento de la batería, la pantalla o los conectores. Retira la batería antes de limpiar el cuadro con un paño húmedo y seca bien los pines de contacto."
+      }
+    },
+    {
+      "id": "temporizador-y-senales-degradacion",
+      "heading": "El truco del enchufe temporizador y cuándo toca renovar batería",
+      "level": 2,
+      "paragraphs": [
+        "Como la mayoría de cargadores de bicicletas eléctricas no permiten limitar la carga al 80% desde el software, un enchufe temporizador sencillo de 10 euros (o un enchufe inteligente Wi-Fi) es una herramienta fantástica: si sabes que tu batería tarda 4 horas en llenarse de 0 a 100%, programa el enchufe para que corte la corriente a las 2,5 o 3 horas tras llegar a casa. Además de cuidar las celdas, evitas dejar el cargador conectado toda la noche sin supervisión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dejar el cargador enchufado toda la noche mientras duermo?",
+      "answer": "Aunque los cargadores modernos cortan la corriente al llegar al 100%, por seguridad contra incendios domésticos y para no mantener las celdas al máximo voltaje durante horas, es mucho más recomendable cargarla cuando estés despierto en casa y desconectar el cargador en cuanto el LED cambie a verde."
+    },
+    {
+      "question": "¿Es malo cargar la batería después de cada paseo corto de 10 km?",
+      "answer": "Al contrario: las baterías de litio no tienen 'efecto memoria' como las antiguas de níquel. Hacer cargas parciales frecuentes (por ejemplo del 50% al 80%) es mucho más sano para la batería que esperar a agotarla hasta el 5%."
+    },
+    {
+      "question": "¿Cuánto cuesta reemplazar la batería de una e-bike cuando se agota tras años de uso?",
+      "answer": "Una batería nueva original suele costar entre 200 € en plegables económicas y 500–800 € en sistemas integrados Bosch, Shimano o Yamaha. Cuidarla bien con la regla 20-80% puede alargar su vida útil de 3 años a más de 6–7 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon"
+  ],
+  "wordCount": 1238,
+  "readTime": "6 min de lectura"
+}

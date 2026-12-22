@@ -1,0 +1,189 @@
+{
+  "id": 225,
+  "slug": "como-reducir-ruido-vibraciones-rodillo-piso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Cómo Reducir el Ruido y las Vibraciones del Rodillo en un Piso Sin Molestar",
+  "metaDescription": "Combinación de alfombrilla de alta densidad, transmisión encerada limpia, cubiertas lisas de rodillo y calibración de velocidad del volante.",
+  "primaryKeyword": "como reducir ruido vibraciones rodillo piso",
+  "secondaryKeywords": [
+    "como reducir ruido vibraciones rodillo piso espana",
+    "como reducir ruido vibraciones rodillo piso latinoamerica",
+    "guia practica como reducir ruido vibraciones rodillo piso"
+  ],
+  "amazonBrandsModels": [
+    "Elite Training Mat",
+    "Squirt Long Lasting Lube"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Entrenamiento Indoor / Zwift / Pisos y Apartamentos",
+    "sizingStandard": "Aislamiento >6–10 mm PVC/EVA + Transmisión silenciosa",
+    "compatibility": "Rodillos Direct Drive y de fricción (Wheel-On)",
+    "keyAlert": "El 70 % de las quejas de vecinos no viene del ruido aéreo en decibelios, sino de las vibraciones graves transmitidas por la estructura del suelo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para entrenar en rodillo dentro de un piso sin molestar a los vecinos de abajo, debes atacar dos frentes: las vibraciones estructurales del suelo (colocando una alfombrilla densa de goma/EVA de 6–10 mm o doble capa bajo el rodillo) y el ruido mecánico (manteniendo la cadena limpia con cera seca, usando plato pequeño en modo ERG para bajar la velocidad del volante y, si tienes rodillo tradicional, montando cubierta lisa específica).",
+  "products": [
+    {
+      "name": "Elite Training Mat",
+      "badge": "Aislamiento Antivibración",
+      "bestFor": "Proteger el suelo del sudor y amortiguar las resonancias de baja frecuencia",
+      "priceRange": "45 – 65 € / $",
+      "keySpecs": [
+        "Dimensiones amplias de 180 x 90 cm para cubrir rodillo y rueda delantera",
+        "Material polímero de alta densidad que absorbe microvibraciones",
+        "Superficie antideslizante impermeable y lavable frente al sudor",
+        "Se enrolla fácilmente para guardarla detrás de un mueble"
+      ],
+      "pros": [
+        "Reduce notablemente la transmisión de zumbido hacia el techo del vecino inferior",
+        "Evita que el sudor salino estropee suelos de tarima o parqué",
+        "Mantiene el rodillo fijo sin desplazamientos al esprintar"
+      ],
+      "cons": [
+        "En suelos de madera muy huecos conviene añadir una plancha de goma extra debajo",
+        "Desprende ligero olor a goma nueva los primeros dos días"
+      ],
+      "analysis": "Colocar un rodillo directamente sobre tarima flotante o baldosas convierte el forjado del edificio en una caja de resonancia. La Elite Training Mat ofrece el grosor y densidad exactos para desacoplar las patas metálicas del suelo sin que la bicicleta flanee lateralmente, protegiendo además el suelo frente a gotas de sudor y cera.",
+      "queryES": "Elite Training Mat alfombrilla rodillo",
+      "queryUS": "Elite Training Mat indoor bike trainer"
+    },
+    {
+      "name": "Squirt Long Lasting Lube",
+      "badge": "Cadena Silenciosa Indoor",
+      "bestFor": "Eliminar el traqueteo metálico de la transmisión en rodillos de transmisión directa",
+      "priceRange": "12 – 18 € / $ (120 ml)",
+      "keySpecs": [
+        "Emulsión de cera seca que amortigua el contacto metal-metal de los eslabones",
+        "No salpica aceite negro sobre la alfombrilla ni la pared del salón",
+        "Bote de 120 ml suficiente para todo el invierno",
+        "Fácil mantenimiento en interior sin olor a disolventes"
+      ],
+      "pros": [
+        "Reduce el ruido mecánico de la cadena hasta en 3–4 dB percibidos",
+        "Cero manchas negras en el salón o la moqueta",
+        "Prolonga la vida del cassette del rodillo"
+      ],
+      "cons": [
+        "Hay que desengrasar la cadena antes de la primera aplicación",
+        "Puede soltar pequeñas escamas blancas secas bajo el cambio (se aspiran fácil)"
+      ],
+      "analysis": "En un rodillo inteligente silencioso como el Wahoo KICKR Core o el Tacx Flux, el 80 % del sonido que oyes en la habitación sale de la propia cadena girando sobre el cassette. Lubricar con Squirt Long Lasting Lube rellena el interior de los rodillos con cera sólida, suavizando el roce metálico y evitando manchas de grasa en casa.",
+      "queryES": "Squirt Long Lasting Lube cera cadena",
+      "queryUS": "Squirt Long Lasting Dry Lube"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ruido-aereo-vs-vibracion-estructural",
+      "heading": "Ruido aéreo frente a vibración estructural: por qué te oye el vecino",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un vecino llama a tu puerta a las siete de la mañana, rara vez es porque escuche el sonido agudo de tu cadena a través de la ventana. Lo que atraviesa las paredes y techos de hormigón es la vibración de baja frecuencia generada por el giro del volante de inercia y los pequeños desequilibrios al pedalear sobre tarima flotante o suelo hueco.",
+        "Por eso, poner una toalla fina debajo del rodillo no sirve de nada: necesitas masa y elasticidad que absorban esa energía mecánica antes de que toque el forjado."
+      ]
+    },
+    {
+      "id": "el-truco-del-plato-pequeno-en-modo-erg",
+      "heading": "El truco gratuito más efectivo: usa el plato pequeño en modo ERG",
+      "level": 2,
+      "paragraphs": [
+        "Si entrenas sesiones estructuradas en Zwift, TrainerRoad o Rouvy utilizando el modo ERG (donde el rodillo ajusta automáticamente los vatios sin importar la marcha que lleves), el desarrollo que elijas cambia radicalmente el ruido.",
+        "Si pones el plato grande (50 o 52 dientes) y piñón pequeño, el volante de inercia del rodillo gira a muchísimas revoluciones por minuto, multiplicando el zumbido del motor y las vibraciones. Si bajas al plato pequeño (34 o 36 dientes) y un piñón intermedio recto (para mantener la cadena alineada), el rodillo entrega exactamente los mismos 200 o 250 vatios pero con el volante girando un 35 % más lento y muchísimo más silencioso."
+      ]
+    },
+    {
+      "id": "tabla-soluciones-reduccion-ruido-rodillo",
+      "heading": "Plan de aislamiento por niveles según tu tipo de rodillo",
+      "level": 2,
+      "paragraphs": [
+        "Aplica estas medidas progresivas según la sensibilidad de tu edificio y el rodillo que utilices:"
+      ],
+      "table": {
+        "caption": "Efectividad real de cada medida para reducir ruido y vibraciones en piso",
+        "headers": [
+          "Medida aplicada",
+          "Coste aprox.",
+          "Qué reduce",
+          "Impacto real"
+        ],
+        "rows": [
+          [
+            "Plato pequeño + piñón centrado (en modo ERG)",
+            "0 €",
+            "Zumbido de volante + ruido de cadena",
+            "Alto (-4 a -6 dB)"
+          ],
+          [
+            "Alfombrilla densa de entrenamiento (6–10 mm)",
+            "45 – 65 €",
+            "Vibraciones estructurales al suelo",
+            "Muy Alto"
+          ],
+          [
+            "Losetas de caucho reciclado (15–20 mm) debajo de la mat",
+            "20 – 30 €",
+            "Resonancia en tarima flotante",
+            "Máximo (búnker)"
+          ],
+          [
+            "Cubierta lisa azul/roja (solo rodillos a la rueda)",
+            "25 – 35 €",
+            "Chirrido de tacos sobre el rulo",
+            "Imprescindible en Wheel-On"
+          ],
+          [
+            "Ajuste fino del cambio + cera en cadena",
+            "12 – 15 €",
+            "Traqueteo metálico de transmisión",
+            "Medio-Alto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cubiertas-especificas-y-ventilador-silencioso",
+      "heading": "Cubiertas de rodillo y el factor oculto del ventilador",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un rodillo tradicional de fricción contra la rueda trasera, nunca ruedes con una cubierta de montaña con tacos: producirá un bramido insoportable en toda la escalera. Monta una cubierta lisa específica de rodillo (como las azules de Tacx o rojas de Vittoria) e ínflala a unos 7–8 bar.",
+        "Por último, revisa tu ventilador: muchos ventiladores industriales baratos hacen más ruido ambiental (65 dB) que un rodillo Direct Drive moderno (56 dB). Coloca el ventilador también sobre una alfombrilla de goma y apunta el flujo al pecho para maximizar la refrigeración a velocidad media."
+      ],
+      "callout": {
+        "label": "Solución definitiva para suelos antiguos",
+        "text": "Si tu piso tiene suelo de madera antiguo muy sonoro, coloca dos losetas cuadradas de caucho de gimnasio (de 15–20 mm de grosor, muy baratas en tiendas de bricolaje) debajo de la alfombrilla del rodillo: cortan prácticamente el 100 % de las vibraciones hacia el piso inferior."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve poner pelotas de tenis cortadas o una placa rocker plate casera?",
+      "answer": "Las plataformas tipo Rocker Plate con pelotas hinchables o de tenis amortiguan muy bien las vibraciones verticales y aportan balanceo lateral cómodo, aunque aumentan la altura de la bici unos centímetros y ocupan más espacio. Para la mayoría de pisos, doble capa de goma densa (loseta de caucho + alfombrilla) es más práctica y económica."
+    },
+    {
+      "question": "¿Cuánto más silencioso es un rodillo de transmisión directa frente a uno de rueda?",
+      "answer": "La diferencia es enorme: un rodillo clásico de fricción a la rueda suele rondar los 70–78 dB (como una aspiradora), mientras que un Direct Drive moderno como el Wahoo KICKR Core se queda en torno a 56–60 dB (similar a una conversación tranquila)."
+    },
+    {
+      "question": "¿A qué hora es más prudente entrenar en rodillo en un bloque de viviendas?",
+      "answer": "Aun con buen aislamiento, evita esprintar de pie con cambios bruscos de cadencia antes de las 8:00 h o después de las 22:00 h. Las sesiones constantes en modo ERG sentado generan un sonido uniforme mucho menos intrusivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "normativa-luces-bicicleta-espana-dgt-parpadeante"
+  ],
+  "wordCount": 1117,
+  "readTime": "6 min de lectura"
+}

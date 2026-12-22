@@ -1,0 +1,187 @@
+{
+  "id": 145,
+  "slug": "potenciometro-unilateral-vs-bilateral-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Potenciómetro Unilateral (1 Pierna) vs Bilateral (2 Piernas): ¿Cuál Necesitas?",
+  "metaDescription": "Analizamos precisión real para cicloturistas, disimetría derecha/izquierda y cuándo tiene sentido pagar el doble por medición dual.",
+  "primaryKeyword": "potenciometro unilateral vs bilateral diferencias",
+  "secondaryKeywords": [
+    "potenciometro unilateral vs bilateral diferencias espana",
+    "potenciometro unilateral vs bilateral diferencias latinoamerica",
+    "guia practica potenciometro unilateral vs bilateral diferencias"
+  ],
+  "amazonBrandsModels": [
+    "Favero Assioma Uno",
+    "Favero Assioma Duo"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Rodillo",
+    "sizingStandard": "Precisión ±1 % · Lectura unilateral ×2 vs medición dual L/R",
+    "compatibility": "ANT+ & Bluetooth BLE · Bielas / Pedales / Araña",
+    "keyAlert": "Un potenciómetro unilateral es totalmente válido para entrenar por zonas FTP si tu asimetría izquierda/derecha es estable."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un potenciómetro unilateral mide la fuerza en una sola pierna (normalmente la izquierda) y la multiplica por dos, lo que basta para el 90 % de ciclistas aficionados que entrenan por zonas FTP y cuesta casi la mitad. El sistema bilateral mide ambas piernas por separado y solo es imprescindible si sufres una lesión asimétrica, tienes disimetría superior al 4–5 % o compites analizando dinámica de pedaleo.",
+  "products": [
+    {
+      "name": "Favero Assioma Uno",
+      "badge": "Mejor potenciómetro unilateral",
+      "bestFor": "Ciclistas que buscan precisión de laboratorio en una pierna a precio contenido",
+      "priceRange": "410 – 460 € / $",
+      "keySpecs": [
+        "Medición en pedal izquierdo (eje IAV Power System con giroscopio)",
+        "Precisión certificada de ±1 % incluso con platos ovalados",
+        "Autonomía de 50 horas con batería recargable USB",
+        "Compatible con calas Look Keo (y opción de actualización posterior a Duo)"
+      ],
+      "pros": [
+        "Fácil de intercambiar entre distintas bicicletas en dos minutos",
+        "No requiere calibración compleja ni imanes externos",
+        "Posibilidad de comprar el pedal derecho suelto más adelante"
+      ],
+      "cons": [
+        "Multiplica por dos la potencia izquierda (sensible si tienes lesión unilateral)",
+        "Solo compatible con zapatillas de carretera de 3 tornillos"
+      ],
+      "analysis": "El Favero Assioma Uno es la puerta de entrada más fiable al entrenamiento por vatios en carretera. Al alojar la electrónica y las galgas extensiométricas dentro del eje del pedal izquierdo, ofrece una precisión de ±1 % gracias a su giroscopio integrado que mide la velocidad angular real de cada pedalada. Si el presupuesto es ajustado, te permite entrenar con zonas de FTP exactas hoy y convertirlo en un sistema bilateral completo en el futuro adquiriendo únicamente el kit de actualización del pedal derecho.",
+      "queryES": "Favero Assioma Uno potenciometro",
+      "queryUS": "Favero Assioma Uno power meter pedals"
+    },
+    {
+      "name": "Favero Assioma Duo",
+      "badge": "Referencia en medición bilateral",
+      "bestFor": "Ciclistas que quieren equilibrio izquierdo/derecho real sin dudas de estimación",
+      "priceRange": "650 – 720 € / $",
+      "keySpecs": [
+        "Sensores independientes en ambos pedales (izquierdo y derecho)",
+        "Métricas avanzadas IAV Cycling Dynamics: equilibrio L/R, fase de potencia y PCO",
+        "Precisión de ±1 % en todo el rango de cadencias y temperaturas",
+        "Peso contenido de 151,5 g por pedal con batería interna"
+      ],
+      "pros": [
+        "Lectura real de los vatios totales sin multiplicar ni asumir simetría",
+        "Detecta desequilibrios musculares tras lesiones o cambios de altura de sillín",
+        "Compensación automática de temperatura entre -10 °C y +60 °C"
+      ],
+      "cons": [
+        "Inversión notablemente superior frente al modelo Uno",
+        "Para la mayoría de cicloturistas los datos extra de dinámica apenas cambian el entrenamiento"
+      ],
+      "analysis": "El Favero Assioma Duo elimina cualquier suposición matemática: mide exactamente qué fuerza aplicas con la pierna izquierda y cuál con la derecha. Esto resulta muy útil después de una operación de rodilla, cuando ajustas calas o altura de sillín y quieres comprobar si una pierna compensa a la otra al final de rutas exigentes. En comparación con potenciómetros de araña, su ventaja sigue siendo la portabilidad inmediata entre tu bici de verano, la de invierno o el rodillo.",
+      "queryES": "Favero Assioma Duo potenciometro",
+      "queryUS": "Favero Assioma Duo dual sided power meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-medicion-unilateral-vs-bilateral",
+      "heading": "Cómo mide cada sistema: multiplicar por dos frente a lectura real",
+      "level": 2,
+      "paragraphs": [
+        "Un potenciómetro unilateral (como una biela izquierda Stages/4iiii o un pedal Favero Assioma Uno) mide exclusivamente el par de fuerza ejercido por tu pierna izquierda y lo multiplica por dos para mostrar los vatios totales en tu ciclocomputador. En condiciones normales, si tu equilibrio natural es cercano al 50 % / 50 %, el resultado coincide con un medidor dual.",
+        "El potenciómetro bilateral instala galgas extensiométricas en ambos lados (dos pedales o dos bielas) y suma la potencia real generada por cada pierna. Existe además una tercera categoría, los potenciómetros de araña o eje de pedalier (como Quarq o Power2Max), que miden la potencia total combinada de ambas piernas en el punto donde se unen al plato, pero estiman el equilibrio izquierdo/derecho según la fase del giro."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre potenciómetro unilateral, araña y bilateral real",
+        "headers": [
+          "Tipo de potenciómetro",
+          "Qué mide realmente",
+          "Equilibrio L/R",
+          "Diferencia de precio aprox.",
+          "Perfil recomendado"
+        ],
+        "rows": [
+          [
+            "Unilateral (1 biela o 1 pedal)",
+            "Solo pierna izquierda × 2",
+            "No disponible",
+            "Base (300 – 460 €/$)",
+            "Cicloturistas y entrenamiento FTP"
+          ],
+          [
+            "Araña / Eje (Spider)",
+            "Potencia total real (I + D sumadas)",
+            "Estimado por fase de giro",
+            "Medio (450 – 750 €/$)",
+            "Carretera/MTB fijo en una bici"
+          ],
+          [
+            "Bilateral real (2 pedales / 2 bielas)",
+            "Pierna izquierda y derecha independientes",
+            "Real y exacto",
+            "Alto (650 – 1.100 €/$)",
+            "Competición, biomecánica y rehabilitación"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "disimetria-piernas-cuando-afecta-vatios",
+      "heading": "El problema de la disimetría: cuánto error introduce una pierna dominante",
+      "level": 2,
+      "paragraphs": [
+        "Casi ningún ser humano pedalea exactamente al 50,0 % / 50,0 %. Lo habitual en ciclistas sanos es moverse entre un 48/52 % y un 52/48 %, y además ese porcentaje varía según la intensidad: muchas personas pedalean más asimétricas a baja cadencia o en rodajes suaves (Zona 2) y tienden a equilibrarse cuando aprietan en umbral (Zona 4) o en un puerto.",
+        "¿Qué ocurre en la práctica si tienes un desequilibrio de 48 % izquierda / 52 % derecha y usas un potenciómetro unilateral izquierdo? Si estás moviendo 250 vatios reales totales (120 W izquierda + 130 W derecha), el medidor unilateral multiplicará 120 × 2 y marcará 240 W. Eso supone un desvío del 4 % respecto a la realidad."
+      ],
+      "bullets": [
+        "Si tu asimetría es constante (siempre 48/52 %), tu test FTP y tus zonas seguirán siendo coherentes entre sí.",
+        "El error se vuelve molesto si comparas tus vatios con un rodillo inteligente calibrado o con otro potenciómetro distinto.",
+        "En sprints máximos o salidas de semáforo, un solo pedal puede registrar picos ligeramente distintos según qué pie inicie la fuerza."
+      ],
+      "callout": {
+        "label": "Dato clave para entrenar",
+        "text": "Para planificar series y dosificar un puerto, la consistencia (que el aparato siempre mida igual de día en día) importa mucho más que la exactitud absoluta frente a terceros."
+      }
+    },
+    {
+      "id": "cuando-merece-la-pena-pagar-bilateral",
+      "heading": "Cuándo merece la pena pagar el sobrecoste de un potenciómetro bilateral",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de un sistema unilateral a uno bilateral suele costar entre 220 y 350 euros/dólares adicionales. Ese gasto extra tiene pleno sentido si has sufrido una lesión previa de rodilla, cadera o tobillo y necesitas monitorizar que no estás sobrecargando la pierna sana durante los bloques de carga.",
+        "También es muy recomendable para ciclistas que realizan estudios biomecánicos periódicos con ajuste de plantillas o alzas por dismetría anatómica real, o para quienes alternan entrenamientos en la calle con competiciones virtuales en plataformas indoor donde la potencia total exacta evita descalificaciones o desfases."
+      ]
+    },
+    {
+      "id": "biela-vs-pedal-vs-arana-donde-instalar",
+      "heading": "Biela, pedal o araña: qué formato elegir según tus bicicletas",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una sola bicicleta de carretera con grupo Shimano 105, Ultegra o SRAM Rival y no piensas cambiarla a corto plazo, una biela izquierda unilateral es discreta, ligera (apenas añade 15 gramos) y resistente a golpes. No obstante, si en el futuro cambias de bici y pasas de Shimano a SRAM o cambias la longitud de biela de 172,5 mm a 165 mm, esa biela no te servirá.",
+        "Los pedales con potenciómetro resuelven ese problema de raíz: se desenroscan con una llave Allen de 8 mm y se montan en cualquier bicicleta compatible en dos minutos. Por último, si practicas MTB o gravel técnico donde las piedras golpean los pedales con frecuencia, un potenciómetro de araña o biela queda mucho más protegido frente a impactos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un potenciómetro unilateral sirve para entrenar por zonas FTP y hacer series?",
+      "answer": "Sí, perfectamente. Siempre que hagas tu test FTP y tus entrenamientos con el mismo potenciómetro unilateral, tus zonas de potencia serán coherentes y reproducibles, que es lo único necesario para progresar en ciclismo."
+    },
+    {
+      "question": "¿Puedo convertir un Favero Assioma Uno en Duo más adelante?",
+      "answer": "Sí. Favero vende el pedal derecho con sensor por separado (Upgrade Kit). Solo tienes que enroscarlo, vincularlo desde la aplicación móvil Assioma y tu sistema pasará a ser bilateral real al instante."
+    },
+    {
+      "question": "¿Es normal ver diferencias de vatios entre mi potenciómetro unilateral y el rodillo?",
+      "answer": "Sí, es habitual observar entre un 2 % y un 5 % de diferencia. Además de una posible disimetría entre piernas, el potenciómetro de pedal o biela mide antes de la transmisión, mientras que el rodillo mide en el buje tras perder unos vatios por fricción de cadena y roldanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "que-es-stack-y-reach-geometria-bicicleta"
+  ],
+  "wordCount": 1301,
+  "readTime": "7 min de lectura"
+}

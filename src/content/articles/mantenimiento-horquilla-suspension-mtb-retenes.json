@@ -1,0 +1,183 @@
+{
+  "id": 287,
+  "slug": "mantenimiento-horquilla-suspension-mtb-retenes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Mantenimiento Básico de Horquilla de Suspensión MTB (SAG, Presión y Retenes)",
+  "metaDescription": "Cómo ajustar el SAG correcto (20–25 %) según tu peso, limpiar las barras tras cada salida y cada cuántas horas hacer el servicio de retenes.",
+  "primaryKeyword": "mantenimiento horquilla suspension mtb retenes",
+  "secondaryKeywords": [
+    "mantenimiento horquilla suspension mtb retenes espana",
+    "mantenimiento horquilla suspension mtb retenes latinoamerica",
+    "guia practica mantenimiento horquilla suspension mtb retenes"
+  ],
+  "amazonBrandsModels": [
+    "Topeak JoeBlow Sport III",
+    "Muc-Off Nano Tech"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB XC / Trail / Enduro / E-MTB",
+    "sizingStandard": "SAG: 15–20 % (XC) / 20–25 % (Trail) / 25–30 % (Enduro)",
+    "compatibility": "Bomba alta presión 300 PSI para horquilla de aire (NO usar bomba de ruedas)",
+    "keyAlert": "Nunca uses WD-40 multiusos ni grasas espesas sobre los retenes exteriores de la horquilla: atraen polvo fino que raya el anodizado de las barras."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mantenimiento básico que alarga la vida de cualquier horquilla MTB consta de tres hábitos: ajustar la presión de aire para lograr un SAG del 20–25 % según tu peso equipado, limpiar el polvo de las barras y guardapolvos con un paño de microfibra suave tras cada ruta (sin hidrolavadora a presión), y realizar el cambio de aceite de botellas y retenes cada 50–100 horas de uso.",
+  "products": [
+    {
+      "name": "Muc-Off Nano Tech",
+      "badge": "Limpieza segura retenes",
+      "bestFor": "Lavar la bicicleta y las barras de la horquilla sin resecar gomas ni contaminar frenos",
+      "priceRange": "12 – 18 € / 14 – 20 $",
+      "keySpecs": [
+        "Limpiador biodegradable alcalino seguro para anodizado, carbono, aluminio y juntas de goma",
+        "Elimina barro seco y polvo adherido sin disolventes agresivos",
+        "Formato pulverizador de 1 litro listo para usar",
+        "No daña el recubrimiento antifricción de las barras ni las pastillas de freno"
+      ],
+      "pros": [
+        "Limpia el barro pegado alrededor de los retenes sin necesidad de agua a alta presión",
+        "Totalmente seguro para horquillas RockShox, Fox y Suntour con barras anodizadas",
+        "Rinde muchos lavados si lo aplicas con brocha suave"
+      ],
+      "cons": [
+        "Necesita aclarado con agua suave tras aplicarlo",
+        "No sustituye al desengrasante específico para la cadena"
+      ],
+      "analysis": "Uno de los mayores enemigos de los retenes de horquilla son los detergentes agresivos de coche o las pistolas de lavado de gasolinera que resecan la goma y meten agua sucia dentro de las botellas. El Muc-Off Nano Tech disuelve el barro alrededor de los guardapolvos respetando la elasticidad de los retenes.",
+      "queryES": "muc-off nano tech limpiador bicicleta",
+      "queryUS": "muc-off nano tech bike cleaner"
+    },
+    {
+      "name": "Topeak JoeBlow Sport III",
+      "badge": "Bomba taller ruedas",
+      "bestFor": "Mantener la presión de los neumáticos MTB acorde al ajuste de la suspensión",
+      "priceRange": "42 – 55 € / 49 – 60 $",
+      "keySpecs": [
+        "Bomba de pie de acero hasta 160 PSI para neumáticos (NO para cámara de aire de horquilla)",
+        "Cabezal TwinHead DX5 para válvulas Presta y Schrader",
+        "Manómetro analógico grande de fácil lectura",
+        "Base estable para talonado rápido"
+      ],
+      "pros": [
+        "Permite ajustar la presión exacta de las cubiertas (22–28 PSI) que trabaja en conjunto con la horquilla",
+        "Muy duradera y rápida en casa",
+        "Válida para toda la familia"
+      ],
+      "cons": [
+        "Recuerda que para la cámara de aire de la horquilla necesitas una bomba específica de alta presión (300 PSI) con racor sin pérdida de aire",
+        "No es portátil"
+      ],
+      "analysis": "Ajustar el SAG de la horquilla al milímetro sirve de poco si luego sales con las ruedas infladas a 45 PSI rebotando como piedras. La Topeak JoeBlow Sport III te asegura una base precisa en las cubiertas para que la suspensión trabaje en sintonía con el terreno (combinada siempre con una bomba específica de horquilla para el cartucho de aire).",
+      "queryES": "topeak joeblow sport iii bomba",
+      "queryUS": "topeak joeblow sport iii floor pump"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-ajustar-sag-presion-horquilla-aire",
+      "heading": "Cómo ajustar el SAG (20–25 %) y la presión de aire según tu peso real",
+      "level": 2,
+      "paragraphs": [
+        "El SAG es el hundimiento estático de la horquilla bajo tu propio peso cuando te subes a la bicicleta en posición de ataque. Sin un SAG correcto, la rueda delantera no copia los agujeros del terreno (SAG muy bajo / demasiada presión) o hace tope metálico en el primer escalón (SAG excesivo / poca presión). Para medirlo, ponte toda la equipación habitual (casco, zapatillas y mochila con agua), desliza la junta tórica de goma de la barra hasta tocar el retén, súbete suavemente apoyado en una pared en posición de pie centrada y bájate sin comprimir de golpe la horquilla.",
+        "Mide con una regla cuántos milímetros se ha desplazado la goma y divídelo por el recorrido total de tu horquilla (por ejemplo, 24 mm en una horquilla de 120 mm equivale exactamente al 20 %). Utiliza siempre una bomba específica de alta presión para suspensiones (hasta 300 PSI): las bombas de ruedas normales pierden todo el aire de la diminuta cámara positiva al desenroscar."
+      ],
+      "table": {
+        "caption": "Porcentaje de SAG recomendado según modalidad MTB y recorrido",
+        "headers": [
+          "Modalidad MTB",
+          "Recorrido típico",
+          "SAG recomendado",
+          "Comportamiento buscado"
+        ],
+        "rows": [
+          [
+            "XC / Rally Maratón",
+            "100 – 120 mm",
+            "15 % – 20 %",
+            "Firme en subidas, máxima eficiencia de pedaleo"
+          ],
+          [
+            "Trail / All-Mountain",
+            "130 – 150 mm",
+            "20 % – 25 %",
+            "Equilibrio entre tracción en subida y absorción en bajada"
+          ],
+          [
+            "Enduro / E-MTB agresiva",
+            "160 – 180 mm",
+            "25 % – 30 %",
+            "Máxima sensibilidad inicial y soporte en impactos fuertes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-rebote-dial-rojo-sin-salir-despedido",
+      "heading": "Ajuste del rebote (dial rojo): ni muy lento ni un muelle saltarín",
+      "level": 2,
+      "paragraphs": [
+        "Una vez fijada la presión de aire, toca regular la velocidad a la que la horquilla recupera su extensión tras absorber un bache (rebote, habitualmente un dial rojo en la parte inferior derecha de la botella). Si llevas el rebote demasiado rápido (abierto hacia la liebre), la rueda delantera rebota como un balón tras cada raíz y pierdes control; si lo llevas demasiado lento (cerrado hacia la tortuga), la horquilla no tiene tiempo de recuperarse entre baches seguidos y se va hundiendo hasta quedarse dura como una piedra.",
+        "Un ajuste inicial muy fiable es empezar en la posición intermedia de clics que recomienda el fabricante para tu PSI, bajar un bordillo sentado o de pie y observar cómo vuelve: debe recuperar en un solo movimiento firme y suave, sin hacer un segundo rebote hacia arriba."
+      ]
+    },
+    {
+      "id": "limpieza-barras-despues-de-cada-salida",
+      "heading": "Limpieza de barras y retenes tras cada ruta: qué hacer y qué evitar",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que regresas de una salida, sobre el borde de los guardapolvos negros de goma queda un anillo fino de polvo seco o barro. Si no lo limpias y vuelves a comprimir la horquilla, esa arenilla actúa como papel de lija rayando el recubrimiento anodizado de las barras (un daño irreversible que obliga a cambiar puente y barras).",
+        "Pasa un trapo limpio de microfibra suavemente por las barras y alrededor del labio de los retenes después de cada salida. Si has rodado por barro intenso, moja primero con agua sin presión (manguera suave o regadera, nunca lanza a presión directa hacia los retenes) y jabón neutro para bici. Si quieres comprobar la suavidad, hunde la horquilla un par de veces y seca el exceso."
+      ],
+      "callout": {
+        "label": "Mito del aceite en las barras",
+        "text": "Evita rociar spray de teflón, silicona o WD-40 directamente sobre los retenes antes de salir: aunque da sensación de suavidad los primeros 5 minutos, crea una película pegajosa que atrae el polvo del camino hacia dentro de las esponjillas."
+      }
+    },
+    {
+      "id": "intervalos-servicio-50-y-100-horas-taller",
+      "heading": "Cuándo hacer el mantenimiento de 50 horas (botellas) y 100–200 horas",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes como RockShox, Fox o Suntour establecen dos niveles de mantenimiento preventivo que evitan averías caras. El servicio básico de 50 horas (o una vez cada 6 meses si sales mucho en barro/lluvia) consiste en desmontar las botellas inferiores, limpiar y empapar las esponjillas de espuma situadas bajo los retenes, cambiar los guardapolvos si están cuarteados y reponer el aceite limpio de lubricación (unos 5–15 ml por botella según modelo).",
+        "El servicio completo de 100–200 horas (una vez al año para un usuario medio) incluye además la revisión de juntas tóricas de la cámara de aire y el purgado del cartucho hidráulico. Hacer el servicio básico de 50 horas a tiempo mantiene la horquilla ultrasensible y evita desgastar los casquillos internos de teflón."
+      ],
+      "bullets": [
+        "Guarda la bicicleta en horizontal o colgada: si se queda meses boca abajo o vertical, el aceite baja a las esponjillas (aunque en paradas cortas ayuda a lubricarlas).",
+        "Revisa la presión de aire cada 4–6 semanas: una cámara positiva sana no debería perder más de 5–10 PSI al mes.",
+        "Si escuchas un sonido de succión húmeda constante o ves una línea de aceite oscuro saliendo por un retén, adelanta la visita al taller."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar mi bomba de pie de ruedas para dar aire a la horquilla MTB?",
+      "answer": "No. La cámara de aire de una horquilla tiene un volumen diminuto y trabaja a presiones altas (70 a 150+ PSI). Al desconectar una bomba de ruedas normal se escapa la mitad del aire al instante, además de no tener el racor específico ni manómetro preciso para esos volúmenes. Necesitas una bomba de horquilla de 300 PSI."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar los retenes de una horquilla de suspensión?",
+      "answer": "Con uso semanal en clima seco, lo ideal es cambiar aceite de botellas y retenes/esponjillas una vez al año (o cada 50–80 horas de pedaleo). Si montas habitualmente con barro, agua y polvo muy fino, conviene hacerlo cada 6 meses."
+    },
+    {
+      "question": "¿Qué hago si mi horquilla de muelle económica (como una Suntour XCT/XCM) va muy dura?",
+      "answer": "Las horquillas básicas de muelle helicoidal no tienen válvula de aire para ajustar el SAG. Puedes girar ligeramente hacia el '-' el dial de precarga superior, limpiar y engrasar internamente las botellas si han entrado agua y barro, o valorar dar el salto a una horquilla de aire."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "mejores-bicicletas-infantiles-por-edad-talla"
+  ],
+  "wordCount": 1409,
+  "readTime": "7 min de lectura"
+}

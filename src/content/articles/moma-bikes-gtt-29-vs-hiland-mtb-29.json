@@ -1,0 +1,206 @@
+{
+  "id": 104,
+  "slug": "moma-bikes-gtt-29-vs-hiland-mtb-29",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Moma Bikes GTT 29\" vs Hiland MTB 29\": Comparativa y Cuál Comprar",
+  "metaDescription": "Enfrentamos las dos MTB de 29 pulgadas más vendidas en Amazon: frenos hidráulicos vs mecánicos, cuadro, tallas disponibles y precio real.",
+  "primaryKeyword": "moma bikes gtt 29 vs hiland mtb 29",
+  "secondaryKeywords": [
+    "moma bikes gtt 29 vs hiland mtb 29 espana",
+    "moma bikes gtt 29 vs hiland mtb 29 latinoamerica",
+    "comparativa moma bikes gtt 29 vs hiland mtb 29 amazon"
+  ],
+  "amazonBrandsModels": [
+    "Moma Bikes GTT 29",
+    "Hiland MTB 29"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB Iniciación / Pistas forestales / Urbana",
+    "sizingStandard": "GTT 29: M-L (165–180 cm) / L-XL (180–195 cm) | Hiland: 17\"–19\"",
+    "compatibility": "Rueda 29\" aluminio doble pared / Ejes QR 9 mm estándar",
+    "keyAlert": "La Moma Bikes GTT 29 monta frenos de disco hidráulicos de serie; en las Hiland MTB 29 de gama básica suelen venir discos mecánicos por cable."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Moma Bikes GTT 29 es superior en frenada y rango de marchas para rutas reales de montaña gracias a sus frenos de disco hidráulicos Shimano, sus 24 velocidades y su horquilla con bloqueo, además de ofrecer dos tallas reales (M-L y L-XL). La Hiland MTB 29 gana en precio de acceso cuando hay ofertas por debajo de los 300 €/$ y en disponibilidad en Amazon USA/Latinoamérica, siendo suficiente para pistas llanas y paseos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: Moma Bikes GTT 29 vs Hiland MTB 29",
+    "headers": [
+      "Característica",
+      "Moma Bikes GTT 29\"",
+      "Hiland MTB 29\" (Gamut / Slycan)"
+    ],
+    "rows": [
+      [
+        "Material del cuadro",
+        "Aluminio 6061 (cableado externo)",
+        "Aluminio ligero (cableado interno según versión)"
+      ],
+      [
+        "Tallas disponibles",
+        "M-L (165–180 cm) y L-XL (180–195 cm)",
+        "17\" (M) y 19\" (L) según stock"
+      ],
+      [
+        "Frenos",
+        "Disco hidráulicos (Shimano MT200/equivalente)",
+        "Disco mecánicos por cable (160 mm)"
+      ],
+      [
+        "Transmisión",
+        "Shimano Altus / Tourney 24v (3×8)",
+        "Shimano Tourney 21v (3×7) o 24v"
+      ],
+      [
+        "Horquilla delantera",
+        "Suspensión Suntour/OEM 100 mm con bloqueo",
+        "Suspensión básica 80–100 mm (con/sin bloqueo)"
+      ],
+      [
+        "Peso aproximado",
+        "14,8 kg",
+        "15,2 – 15,8 kg"
+      ],
+      [
+        "Precio habitual Amazon",
+        "340 – 420 €",
+        "260 – 350 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Moma Bikes GTT 29",
+      "badge": "Mejor equipamiento",
+      "bestFor": "Ciclistas que salen por pistas con desnivel y valoran frenos hidráulicos y tallaje claro",
+      "priceRange": "340 – 420 € / 370 – 450 $",
+      "keySpecs": [
+        "Cuadro de aluminio 6061 disponible en talla M-L (1,65–1,80 m) y L-XL (1,80–1,95 m)",
+        "Frenos de disco hidráulicos de 160 mm con manetas suaves de dos dedos",
+        "Cambio Shimano de 24 velocidades (3×8) con pulsadores independientes",
+        "Horquilla delantera con bloqueo mecánico en la botella derecha y llantas de doble pared"
+      ],
+      "pros": [
+        "Frenada hidráulica infinitamente más dosificable y potente en bajadas que los discos por cable",
+        "Bloqueo real de horquilla muy útil al subir por asfalto o pistas lisas",
+        "Talla L-XL real que sí acomoda a ciclistas altos de hasta 1,95 m"
+      ],
+      "cons": [
+        "Precio entre 60 y 90 € superior al de las Hiland de entrada",
+        "Requiere revisar el ajuste del cambio trasero tras sacarla de la caja"
+      ],
+      "analysis": "La Moma Bikes GTT 29 es un clásico de Amazon España porque da el salto clave que separa una bicicleta de paseo disfrazada de montaña de una MTB de iniciación funcional: los frenos de disco hidráulicos. En bajadas largas de pista forestal o bajo lluvia, poder frenar con un solo dedo sin que se cansen las manos ni roce el cable marca una diferencia abismal en seguridad. Además, su transmisión de 24 velocidades con cassette trasero de 8 piñones (en lugar de rueda libre roscada de 7 piñones en modelos muy baratos) aporta mayor rigidez al eje trasero y mejor escalonamiento en cuestas. Otro punto a favor es su política de tallas: ofrece una M-L para estaturas de 1,65 a 1,80 m y una verdadera talla L-XL para quienes miden entre 1,80 y 1,95 m, evitando que los ciclistas altos tengan que sacar la tija hasta el límite.",
+      "queryES": "moma bikes gtt 29 bicicleta montana",
+      "queryUS": "moma bikes gtt 29 mountain bike"
+    },
+    {
+      "name": "Hiland MTB 29",
+      "badge": "Más económica",
+      "bestFor": "Presupuestos ajustados, vías verdes suaves y disponibilidad en América y Europa",
+      "priceRange": "260 – 350 € / 250 – 340 $",
+      "keySpecs": [
+        "Cuadro de aluminio con estética moderna y cableado interno en versiones recientes",
+        "Ruedas de 29 × 2,10\" con llantas de aluminio de doble pared",
+        "Transmisión Shimano Tourney de 21 velocidades (3×7) en la mayoría de variantes",
+        "Frenos de disco mecánicos accionados por cable"
+      ],
+      "pros": [
+        "Precio muy accesible, frecuentemente por debajo de 300 €/$ en ofertas",
+        "Estética atractiva con cableado interno limpio en modelos como Gamut o Slycan",
+        "Amplia disponibilidad tanto en Amazon España como en Amazon USA/Latinoamérica"
+      ],
+      "cons": [
+        "Discos mecánicos que requieren más fuerza en la mano y tensado periódico del cable",
+        "Muchas versiones montan piñón roscado de 7 velocidades menos robusto que un cassette"
+      ],
+      "analysis": "Hiland se ha hecho un hueco enorme en Amazon gracias a cuadros de aluminio con líneas estilizadas, pintura mate llamativa y precios muy agresivos. En sus versiones de 29 pulgadas orientadas al primer precio (como la serie Gamut o similares de 21 velocidades), ofrece una plataforma válida para rodar por parques, caminos rurales llanos y desplazamientos urbanos. Sin embargo, para mantener ese precio recorta en dos componentes críticos: monta frenos de disco mecánicos por cable —menos potentes y más propensos a rozar si no se ajustan a menudo— y transmisiones de 21 velocidades básicas. Para paseos tranquilos cumple sin problemas, pero si planeas rutas semanales de montaña con bajadas pronunciadas, la diferencia de inversión hacia la Moma Bikes GTT 29 compensa desde el primer mes.",
+      "queryES": "hiland bicicleta montana 29",
+      "queryUS": "hiland 29 inch mountain bike"
+    }
+  ],
+  "sections": [
+    {
+      "id": "frenos-hidraulicos-vs-mecanicos-diferencia-clave",
+      "heading": "Frenos hidráulicos (Moma) vs mecánicos (Hiland): la diferencia que más se nota",
+      "level": 2,
+      "paragraphs": [
+        "Si nunca has probado unos frenos de disco hidráulicos frente a unos mecánicos por cable, este es el argumento decisivo de la comparativa. En la Hiland MTB 29 básica, al apretar la maneta tiras de un cable de acero que mueve una sola pastilla contra el disco empujándolo hacia la otra. Esto exige apretar con tres o cuatro dedos en bajadas largas, pierde tacto cuando entra polvo o barro en la funda y obliga a reajustar la tensión cada pocos cientos de kilómetros conforme se gasta la pastilla.",
+        "La Moma Bikes GTT 29 utiliza circuito hidráulico cerrado con aceite mineral. Ambos pistones empujan el disco de forma simultánea y se autoajustan automáticamente a medida que la pastilla se desgasta. En la práctica, frenas con un solo dedo con la mitad de esfuerzo y mucha mayor precisión sobre grava suelta sin bloquear la rueda trasera por accidente."
+      ]
+    },
+    {
+      "id": "cuadro-transmision-24v-vs-21v",
+      "heading": "Cuadro de aluminio, transmisión de 24v vs 21v y horquilla con bloqueo",
+      "level": 2,
+      "paragraphs": [
+        "En estética pura, Hiland suele gustar mucho por introducir cableado interno en varios de sus cuadros de 29 pulgadas, dejando los tubos más limpios a la vista. Moma Bikes mantiene en la GTT 29 un cableado externo clásico por debajo del tubo superior, que aunque resulta menos minimalista facilita muchísimo cambiar un cable o funda en casa sin herramientas especiales.",
+        "Donde la Moma GTT 29 vuelve a sacar ventaja técnica es en la transmisión y la horquilla. Sus 24 velocidades (3×8) suelen combinar un cassette moderno más resistente a doblar el eje trasero en baches que las ruedas libres roscadas de 7 velocidades habituales en bicis de menos de 300 €. Además, el bloqueo de horquilla incluido permite dejar la suspensión rígida cuando subes por asfalto, evitando perder energía en cada pedalada."
+      ],
+      "callout": {
+        "label": "Diferencia entre 21v y 24v en cuestas",
+        "text": "Aunque la diferencia parezca de solo un piñón más atrás, las transmisiones de 24v suelen utilizar bujes traseros de cassette más resistentes que los ejes de rosca de 21v, evitando holguras si pesas más de 85 kg."
+      }
+    },
+    {
+      "id": "tallaje-real-moma-vs-hiland",
+      "heading": "Tallaje real y rango de estatura: cuidado si mides menos de 1,68 m o más de 1,85 m",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas de 29 pulgadas elevan la altura delantera del cuadro, por lo que acertar con la talla es fundamental para no golpearte con el tubo horizontal al echar pie a tierra. Moma Bikes facilita la elección dividiendo la GTT 29 en dos tallas claras: M-L (recomendada de 1,65 m a 1,80 m) y L-XL (para ciclistas altos de 1,80 m a 1,95 m).",
+        "En Hiland, muchas fichas de Amazon agrupan los modelos por pulgadas de cuadro (17 pulgadas para 1,65–1,80 m y 19 pulgadas para 1,78–1,92 m), aunque en ocasiones solo hay stock de una medida. Si mides menos de 1,65 m, ninguna MTB de 29\" de acceso te resultará ágil: en ese caso conviene bajar a ruedas de 27,5 pulgadas."
+      ],
+      "bullets": [
+        "Estatura 1,65 – 1,79 m: elige Moma GTT 29 en talla M-L o Hiland en cuadro de 17\".",
+        "Estatura 1,80 – 1,94 m: elige Moma GTT 29 en talla L-XL o Hiland en cuadro de 19\".",
+        "Estatura inferior a 1,64 m: busca la Moma GTT 27,5\" o cuadros XS/S de 27,5\" para mantener buen control."
+      ]
+    },
+    {
+      "id": "veredicto-moma-gtt-29-vs-hiland",
+      "heading": "Veredicto final: ¿Moma Bikes GTT 29 o Hiland MTB 29?",
+      "level": 2,
+      "paragraphs": [
+        "Si compras desde España o Europa y tu presupuesto llega a los 360–400 €, elige la Moma Bikes GTT 29 sin dudarlo. Los frenos hidráulicos, el bloqueo de horquilla y las 24 velocidades la sitúan un peldaño técnico por encima, ahorrándote tener que mejorar los frenos a los tres meses si te enganchas a salir por montaña.",
+        "La Hiland MTB 29 es la compra lógica si encuentras una oferta por debajo de 290 €/$, si compras desde Estados Unidos o Latinoamérica donde Moma no tiene distribución directa, o si buscas una bicicleta de aspecto moderno exclusivamente para caminos llanos de parque y paseos urbanos sin desniveles exigentes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al recibir cualquiera de las dos MTB de Amazon",
+    "paragraphs": [
+      "Tanto Moma Bikes como Hiland se entregan parcialmente montadas en caja para abaratar el envío. Dedica 40 minutos tranquilos al montaje: instala la horquilla mirando hacia delante (con el puente/arco o la pinza de freno en su posición correcta, un error frecuente en principiantes), aprieta firmemente los tornillos de la potencia y engrasa ligeramente las roscas de los pedales antes de enroscar el derecho en sentido horario y el izquierdo en sentido antihorario.",
+      "Antes de tu primera ruta larga, da una vuelta corta cerca de casa probando todos los piñones y frenando progresivamente para asentar las pastillas contra los discos. Si notas que la cadena roza con el desviador delantero en ciertos cruces o que un disco roza ligeramente en la pinza, un ajuste fino de los tornillos de tope (H/L) o centrar la pinza aflojando sus dos tornillos Allen dejará la bici fina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Moma Bikes GTT 29 es apta para hacer senderos técnicos o saltos?",
+      "answer": "Es una bicicleta de iniciación muy capaz para pistas forestales, caminos de tierra con baches y senderos XC sencillos. Sin embargo, ni su horquilla de muelle ni sus llantas de acceso están diseñadas para saltos de enduro o descensos agresivos con piedra grande."
+    },
+    {
+      "question": "¿Se le pueden poner frenos hidráulicos a la Hiland MTB 29 más adelante?",
+      "answer": "Sí, el cuadro y la horquilla llevan anclaje estándar IS/Post Mount para discos, por lo que podrías instalar un kit Shimano MT200 hidráulico en el futuro. No obstante, entre el kit (unos 50–65 €) y la mano de obra acabas gastando lo mismo o más que comprando directamente la Moma GTT 29."
+    },
+    {
+      "question": "¿Qué peso máximo de ciclista soportan la Moma GTT 29 y la Hiland MTB 29?",
+      "answer": "Ambas cuentan con cuadros de aluminio robustos y ruedas de doble pared de 32 o 36 radios pensadas para soportar ciclistas de hasta unos 110–120 kg en uso normal de pista y ciudad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "como-empezar-zwift-mywhoosh-rouvy-rodillo"
+  ],
+  "wordCount": 1711,
+  "readTime": "9 min de lectura"
+}

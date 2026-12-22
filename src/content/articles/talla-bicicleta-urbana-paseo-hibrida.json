@@ -1,0 +1,202 @@
+{
+  "id": 87,
+  "slug": "talla-bicicleta-urbana-paseo-hibrida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Cómo Elegir Talla en Bicicleta Urbana, Holandesa y de Paseo",
+  "metaDescription": "Guía práctica de tallaje en cuadros de barra baja (step-through) y bicicletas híbridas de ciudad priorizando comodidad y seguridad en semáforos.",
+  "primaryKeyword": "talla bicicleta urbana paseo hibrida",
+  "secondaryKeywords": [
+    "talla bicicleta urbana paseo hibrida espana",
+    "talla bicicleta urbana paseo hibrida latinoamerica",
+    "guia practica talla bicicleta urbana paseo hibrida"
+  ],
+  "amazonBrandsModels": [
+    "Schwinn Discover",
+    "Selle Royal Respiro"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Urbana / Paseo / Híbrida / Holandesa",
+    "sizingStandard": "Entrepierna × 0,66 (cm) | Rango amplio por tija",
+    "compatibility": "Cuadro barra baja (Step-Through) vs Barra alta",
+    "keyAlert": "En ciudad prima poder apoyar la punta o planta del pie rápidamente en semáforos sin perder extensión cómoda de rodilla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir talla en una bicicleta urbana, holandesa o de paseo, multiplica tu entrepierna en centímetros por 0,66 para obtener la altura orientativa del tubo vertical. Si el cuadro es de barra baja (step-through), tienes mucho más margen de ajuste mediante la tija del sillín y la potencia regulable; si estás entre dos tallas, elige la menor para ganar agilidad entre coches y facilidad al parar en semáforos.",
+  "products": [
+    {
+      "name": "Schwinn Discover",
+      "badge": "Híbrida urbana versátil",
+      "bestFor": "Desplazamientos diarios por asfalto y carril bici con postura cómoda y portabultos",
+      "priceRange": "360 – 450 € / $",
+      "keySpecs": [
+        "Cuadro de aluminio disponible en versión barra alta y barra baja (Step-Through)",
+        "Ruedas de 700c (28 pulgadas) con neumáticos mixtos rápidos",
+        "Potencia ajustable en ángulo para adaptar la altura del manillar",
+        "Incluye guardabarros completos y portabultos trasero de serie"
+      ],
+      "pros": [
+        "La potencia regulable permite personalizar la postura en dos minutos",
+        "Versión step-through muy fácil de subir con ropa de calle o mochila",
+        "Equipada de fábrica para uso urbano real sin extras obligatorios"
+      ],
+      "cons": [
+        "Peso superior a una híbrida rígida deportiva (en torno a 15–16 kg)",
+        "La horquilla delantera básica solo absorbe baches medianos"
+      ],
+      "analysis": "La Schwinn Discover ejemplifica cómo un buen diseño urbano facilita acertar con la talla. Disponible tanto en geometría clásica de diamante como en cuadro de barra baja, incorpora una potencia regulable que permite subir o acercar el manillar según la longitud de tus brazos y tu preferencia entre una espalda erguida a 75 grados o ligeramente más deportiva. Su versión step-through resulta especialmente práctica si llevas silla infantil trasera o circulas por una ciudad con semáforos cada 200 metros.",
+      "queryES": "Schwinn Discover bicicleta hibrida urbana",
+      "queryUS": "Schwinn Discover hybrid bike"
+    },
+    {
+      "name": "Selle Royal Respiro",
+      "badge": "Confort erguido sin rozaduras",
+      "bestFor": "Bicicletas de paseo, holandesas e híbridas con postura de 60° a 90°",
+      "priceRange": "45 – 65 € / $",
+      "keySpecs": [
+        "Disponible en anchos Athletic (163 mm), Moderate (182 mm) y Relaxed (227 mm)",
+        "Canal de ventilación central que alivia presión perineal y reduce sudor",
+        "Relleno Royalgel que distribuye el peso sin deformarse",
+        "Elastómeros traseros integrados en versión Relaxed"
+      ],
+      "pros": [
+        "Se adapta exactamente al ángulo de tu espalda gracias a sus 3 versiones",
+        "Muy fresco en verano con pantalones vaqueros o ropa de trabajo",
+        "Absorbe adoquines y bordillos sin necesidad de tija con suspensión"
+      ],
+      "cons": [
+        "La versión Relaxed es demasiado ancha si pedaleas inclinado hacia delante",
+        "Peso elevado frente a sillines deportivos"
+      ],
+      "analysis": "En una bicicleta urbana o holandesa, la talla del cuadro va ligada directamente al tipo de sillín que montes. Al llevar el torso casi vertical, el 80% de tu peso recae directamente sobre los isquiones en lugar de repartirse hacia el manillar. El Selle Royal Respiro en su versión Moderate o Relaxed ofrece la anchura necesaria para sostener la pelvis con estabilidad y evitar molestias en desplazamientos diarios de 20 a 45 minutos con ropa normal.",
+      "queryES": "Selle Royal Respiro sillin bicicleta",
+      "queryUS": "Selle Royal Respiro bike saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-talla-urbana-vs-deportiva",
+      "heading": "Por qué el tallaje urbano es distinto al de carretera o MTB",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una bicicleta de competición, donde buscas una extensión precisa para aerodinámica y vatios, en una bicicleta urbana, holandesa o híbrida de paseo la prioridad absoluta es la visibilidad en el tráfico, el confort cervical y la seguridad al detenerte constantemente en cruces y semáforos.",
+        "Por este motivo, muchos fabricantes ofrecen sus bicicletas urbanas únicamente en dos o tres tallas genéricas (S/M y L/XL, o 45, 50 y 55 cm) en lugar de seis tallas milimétricas. El margen de ajuste lo compensan con tijas de sillín largas y potencias regulables en altura e inclinación que permiten adaptar una misma bici a estaturas muy distintas."
+      ],
+      "bullets": [
+        "Postura holandesa (80°–90°): espalda casi recta, peso sobre el sillín y máxima visibilidad del entorno.",
+        "Postura híbrida / trekking (60°): ligera inclinación hacia delante para subir cuestas con más fuerza.",
+        "Seguridad en parado: debes poder subir y bajar del cuadro con comodidad incluso llevando mochila o alforjas."
+      ]
+    },
+    {
+      "id": "formula-y-tabla-tallas-urbanas",
+      "heading": "Fórmula y tabla orientativa de tallas por altura y entrepierna",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular la talla base de una bicicleta híbrida o urbana en centímetros, mide tu entrepierna descalzo desde el suelo hasta el perineo y multiplica ese valor por 0,66. Por ejemplo, si tu entrepierna mide 80 cm, tu talla teórica es de 52,8 cm (talla M o 52–53 cm). Si la marca utiliza tallas en pulgadas como en MTB, divide el resultado entre 2,54 o usa la guía de estatura de la siguiente tabla."
+      ],
+      "table": {
+        "caption": "Guía de tallas para bicicletas urbanas, híbridas y de paseo",
+        "headers": [
+          "Estatura del ciclista",
+          "Entrepierna aprox.",
+          "Talla en cm (Urbana)",
+          "Talla genérica",
+          "Pulgadas (Híbrida)"
+        ],
+        "rows": [
+          [
+            "1,52 – 1,64 m",
+            "68 – 74 cm",
+            "44 – 48 cm",
+            "XS / S",
+            "15\" – 16\""
+          ],
+          [
+            "1,65 – 1,75 m",
+            "75 – 81 cm",
+            "49 – 52 cm",
+            "M",
+            "17\" – 18\""
+          ],
+          [
+            "1,76 – 1,85 m",
+            "82 – 87 cm",
+            "53 – 56 cm",
+            "L",
+            "19\" – 20\""
+          ],
+          [
+            "1,86 – 1,96 m",
+            "88 – 94 cm",
+            "57 – 60 cm",
+            "XL",
+            "21\" – 22\""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuadros-barra-baja-step-through",
+      "heading": "Cuadros de barra baja (Step-Through) vs barra alta",
+      "level": 2,
+      "paragraphs": [
+        "El cuadro de barra baja o cuello de cisne (step-through) nació para facilitar el pedaleo con cualquier tipo de ropa y hoy es el estándar más práctico para ciudad, reparto y bicicletas eléctricas urbanas, independientemente del género del ciclista. Al eliminar el tubo horizontal superior, desaparece el riesgo de golpearte al frenar de emergencia y resulta facilísimo subir si llevas una silla infantil o carga en el portabultos trasero.",
+        "En un cuadro step-through, la medida crítica ya no es el Standover (altura de la barra respecto a la entrepierna), sino la distancia del sillín al manillar (Reach) y que la tija tenga recorrido suficiente para estirar la pierna. Si eres muy alto (más de 1,85 m), evita cuadros de talla única demasiado cortos, ya que podrías sentir las rodillas cerca del manillar al girar."
+      ],
+      "callout": {
+        "label": "Ajuste seguro de altura en ciudad",
+        "text": "Para circular entre tráfico, coloca el sillín de modo que tu pierna quede casi extendida al apoyar el talón en el pedal abajo, pero comprueba que al inclinarte ligeramente sentado puedas tocar el asfalto con la punta de los pies."
+      }
+    },
+    {
+      "id": "tamano-rueda-26-vs-28",
+      "heading": "Ruedas de 26 pulgadas vs 28 pulgadas (700c) en bicicletas de paseo",
+      "level": 2,
+      "paragraphs": [
+        "Las bicicletas de paseo y holandesas suelen montar ruedas de 28 pulgadas (700c), que ruedan con mucha inercia y superan mejor las irregularidades del asfalto. Sin embargo, para personas de estatura baja (por debajo de 1,60 m), una bicicleta con ruedas de 28 pulgadas puede resultar algo torpe en giros cerrados o al maniobrar en aceras.",
+        "En esos casos, optar por una bicicleta urbana con ruedas de 26 pulgadas o 27,5 pulgadas (650b) permite diseñar cuadros realmente pequeños y proporcionados, manteniendo una altura de manillar manejable y una aceleración mucho más ágil al arrancar en los semáforos."
+      ]
+    },
+    {
+      "id": "ajuste-manillar-y-postura",
+      "heading": "Cómo regular potencia y manillar para no sobrecargar muñecas",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las bicicletas de paseo e híbridas permiten regular la altura del manillar subiendo la caña de la potencia (en direcciones de rosca clásicas) o inclinando hacia arriba una potencia regulable Ahead. Si notas hormigueo en las palmas de las manos tras 15 minutos, probablemente el manillar está demasiado bajo o lejos, cargando demasiado peso delantero.",
+        "Elevar el manillar 2 o 3 centímetros y girar ligeramente hacia ti un manillar con curvatura trasera (backsweep) relaja los hombros al instante. Recuerda respetar siempre la marca de inserción mínima grabada en la tija del sillín y en la caña de la potencia por seguridad estructural."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una bicicleta urbana de talla única si mido 1,85 m?",
+      "answer": "Depende de la longitud de tu entrepierna y del rango declarado por el fabricante. Muchas bicicletas de talla única cubren bien de 1,60 m a 1,82 m, pero a partir de 1,85 m es frecuente quedar corto de tija de sillín y notar el manillar demasiado cerca de las rodillas. Conviene buscar una talla L o cuadro específico de 55–57 cm."
+    },
+    {
+      "question": "¿Es malo llevar el sillín bajo para llegar con ambos pies planos al suelo?",
+      "answer": "Llevar el sillín tan bajo que apoyes ambos pies planos en el suelo estando sentado obliga a pedalear con las rodillas muy flexionadas, lo que sobrecarga los cuádriceps y el tendón rotuliano en pocos minutos. Para apoyar el pie con seguridad en semáforos, deslízate hacia delante bajando del sillín al detenerte, manteniendo la altura correcta al pedalear."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una bicicleta híbrida y una holandesa?",
+      "answer": "La bicicleta holandesa prioriza una postura vertical de 85–90 grados, suele llevar cambios integrados en el buje, frenos sencillos y guardabarros completos para terreno llano. La híbrida tiene una postura ligeramente inclinada (60°), transmisión externa con múltiples marchas y neumáticos más ligeros para afrontar cuestas y distancias mayores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "normativa-bicicleta-electrica-espana-epac-vs-america"
+  ],
+  "wordCount": 1403,
+  "readTime": "7 min de lectura"
+}

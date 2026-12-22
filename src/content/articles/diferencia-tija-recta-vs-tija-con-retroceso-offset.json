@@ -1,0 +1,178 @@
+{
+  "id": 118,
+  "slug": "diferencia-tija-recta-vs-tija-con-retroceso-offset",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Tija Recta (0 mm) vs Tija con Retroceso (20–25 mm): Cuándo Cambiarla",
+  "metaDescription": "Cómo el offset de la tija modifica el ángulo efectivo del tubo de sillín y te permite centrar los raíles del sillín sin forzarlos.",
+  "primaryKeyword": "diferencia tija recta vs tija con retroceso offset",
+  "secondaryKeywords": [
+    "diferencia tija recta vs tija con retroceso offset espana",
+    "diferencia tija recta vs tija con retroceso offset latinoamerica",
+    "guia practica diferencia tija recta vs tija con retroceso offset"
+  ],
+  "amazonBrandsModels": [
+    "SR Suntour SP12 NCX",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Urbana",
+    "sizingStandard": "Offset 0 mm (recta) vs 20–25 mm (retroceso) | Ø 27,2 / 30,9 / 31,6 mm",
+    "compatibility": "Raíles redondos 7x7 mm o carbono ovalados 7x9 mm",
+    "keyAlert": "Nunca excedas las marcas de límite máximo/mínimo grabadas en los raíles del sillín ni aprietes la abrazadera de tija por encima de 5–6 Nm."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre una tija recta (0 mm de offset) y una tija con retroceso (habitualmente 20 o 25 mm) está en la posición de la nuez que sujeta los raíles respecto al eje del tubo. Elige una tija recta si necesitas adelantar la pelvis sobre el pedalier o llevas los raíles empujados al tope delantero; elige una tija con retroceso de 20–25 mm si tienes fémures largos o necesitas retrasar el sillín manteniendo los raíles centrados en su zona segura.",
+  "products": [
+    {
+      "name": "SR Suntour SP12 NCX",
+      "badge": "Confort + 25 mm Offset",
+      "bestFor": "Gravel, urbanas y e-bikes que buscan absorción lumbar con retroceso de serie",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Sistema de paralelogramo con 50 mm de recorrido de suspensión",
+        "Retroceso (offset) integrado de 25 mm ideal para postura relajada",
+        "Disponible en diámetros de 27,2 mm y 31,6 mm (350 o 400 mm de largo)",
+        "Precarga regulable por tornillo inferior según el peso del ciclista"
+      ],
+      "pros": [
+        "Su trayectoria en paralelogramo no acorta la distancia al pedal al comprimirse",
+        "Combina retroceso cómodo con una gran reducción de impactos en la espalda",
+        "Compatible con fundas protectoras de neopreno"
+      ],
+      "cons": [
+        "Aporta unos 450 g extra frente a una tija rígida de aluminio o carbono",
+        "Requiere al menos 110 mm de tubo de tija libre fuera del cuadro"
+      ],
+      "analysis": "Muchas bicicletas urbanas y de trekking montan tijas rectas que dejan al ciclista demasiado encima del manillar y transmiten cada bache directo a las vértebras. La SR Suntour SP12 NCX resuelve ambos aspectos de una vez: su paralelogramo aporta un retroceso efectivo de 25 mm y absorbe impactos secos mediante un muelle interno calibrable según tu peso.",
+      "queryES": "SR Suntour SP12 NCX tija suspension 27.2 31.6",
+      "queryUS": "SR Suntour SP12 NCX suspension seatpost"
+    },
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Esencial para Cambio de Tija",
+      "bestFor": "Apretar la abrazadera del sillín y la nuez de los raíles sin fisurar carbono",
+      "priceRange": "45 – 65 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm con precisión ±4 %",
+        "Incluye puntas Hex 4, 5 y 6 mm largas para tornillos profundos de sillín",
+        "Carraca reversible de 72 dientes ideal para huecos estrechos",
+        "Certificado individual de calibración ISO 6789"
+      ],
+      "pros": [
+        "Evita aplastar tijas de carbono con un apriete excesivo en la abrazadera",
+        "Alcanza los tornillos de inclinación bajo el sillín gracias al alargador",
+        "Cubre también el apriete de potencia, manillar y pinzas de freno"
+      ],
+      "cons": [
+        "No sirve para apretar cassettes o ejes de pedalier de más de 20 Nm",
+        "Debe descargarse al mínimo tras cada uso"
+      ],
+      "analysis": "Cambiar de tija implica trabajar en dos puntos críticos: el cierre del cuadro (4–6 Nm) y los tornillos de la nuez que muerden los raíles del sillín (6–10 Nm). Usar la Pro Bike Tool 2-20 Nm garantiza que la tija nueva no se deslice hacia abajo en un bache ni fisure las paredes del tubo por exceso de fuerza.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2 20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench 2-20 Nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-offset-retroceso-tija",
+      "heading": "Qué es exactamente el offset o retroceso de la tija",
+      "level": 2,
+      "paragraphs": [
+        "El offset (también llamado setback o retroceso) es la distancia horizontal en milímetros entre el centro de la línea del tubo de la tija y el centro de la nuez donde apoyan los raíles del sillín. Una tija recta tiene 0 mm de retroceso: la abrazadera queda alineada justo encima del tubo.",
+        "Una tija con retroceso desplaza esa abrazadera hacia atrás, normalmente 15, 20 o 25 mm (y hasta 32 mm en modelos especiales). En la práctica, cambiar de una tija de 20 mm a una recta de 0 mm equivale a modificar el ángulo efectivo del tubo de sillín en aproximadamente 1,5° hacia delante, acercando tu pelvis al eje pedalier y reduciendo también la distancia total hasta el manillar."
+      ]
+    },
+    {
+      "id": "como-saber-si-necesitas-tija-recta-o-retroceso",
+      "heading": "Señales visuales en tus raíles para saber qué tija necesitas",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un laboratorio de biomecánica para detectar que llevas la tija equivocada. Basta con mirar debajo de tu sillín actual después de haber ajustado el retroceso biomecánico correcto respecto a las rodillas (método KOPS o plomada desde la rótula):",
+        "Si ves que la nuez está mordiendo los raíles casi pegada a la marca de límite trasero (MAX) porque necesitaste empujar el sillín todo lo posible hacia delante, te falta una tija recta de 0 mm. Por el contrario, si llevas el sillín empujado al tope trasero sobre una tija recta, estás aplicando una palanca peligrosa sobre la parte delantera de los raíles y necesitas una tija con retroceso de 20 o 25 mm."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según la posición actual de los raíles del sillín",
+        "headers": [
+          "Situación actual en tu bici",
+          "Riesgo mecánico / biomecánico",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Tija de 20 mm + sillín al tope delantero",
+            "Raíles forzados en curva trasera; cadera retrasada",
+            "Cambiar a tija recta (0 mm offset)"
+          ],
+          [
+            "Tija recta (0 mm) + sillín al tope trasero",
+            "Riesgo de doblar o partir raíles en un bache",
+            "Cambiar a tija con retroceso (20–25 mm)"
+          ],
+          [
+            "Raíles centrados y rodilla alineada con eje pedal",
+            "Reparto equilibrado de cargas y palanca segura",
+            "Mantener tu tija actual"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligro-de-usar-tija-para-corregir-alcance",
+      "heading": "Error clásico: mover el sillín para llegar mejor al manillar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos ciclistas que sienten la bicicleta ligeramente larga cambian su tija de 20 mm por una tija recta de 0 mm con el único objetivo de acercarse al manillar. Aunque es verdad que acortas 2 centímetros la distancia a las manetas, también desplazas el centro de gravedad hacia delante, sobrecargando los cuádriceps y aumentando la presión en las manos porque la pelvis deja de equilibrar el peso del torso.",
+        "El orden correcto de ajuste biomecánico es innegociable: primero fija la altura y el retroceso del sillín respecto al eje del pedalier para que tus rodillas trabajen alineadas, y después corrige la distancia al manillar cambiando la longitud de la potencia o el alcance del manillar."
+      ],
+      "callout": {
+        "label": "Regla de compatibilidad de diámetros",
+        "text": "Antes de pedir una tija nueva en Amazon, saca la tuya y lee la medida grabada en la parte inferior (por ejemplo 27,2 mm, 30,9 mm o 31,6 mm). Una diferencia de apenas 0,7 mm impide que entre en el cuadro o hace que baile y fisure el tubo."
+      }
+    },
+    {
+      "id": "material-aluminio-vs-carbono-y-railes",
+      "heading": "Aluminio frente a carbono y compatibilidad con raíles ovalados",
+      "level": 2,
+      "paragraphs": [
+        "En bicicletas de carretera y gravel rígidas, una tija de carbono de 27,2 mm de diámetro aporta una ligera flexión vertical natural que filtra vibraciones del asfalto roto mejor que una tija gruesa de 31,6 mm en aluminio.",
+        "Ten en cuenta también la forma de los raíles de tu sillín. Los raíles metálicos estándar (acero, cromoly o titanio) son redondos de 7x7 mm, pero muchos sillines ligeros de carbono tienen raíles ovalados de 7x9 mm o 7x10 mm. Si tu tija aprieta lateralmente en lugar de hacerlo de arriba abajo, necesitarás una pinza específica para raíles ovalados."
+      ],
+      "bullets": [
+        "Aplica pasta de fricción granulada para carbono si montas tija de carbono en cuadro de carbono o aluminio.",
+        "Respeta siempre la inserción mínima (habitualmente 90–100 mm dentro del cuadro) para no partir el tubo vertical."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cambia la altura del sillín si paso de tija con retroceso a tija recta?",
+      "answer": "Al adelantar el sillín 20 mm, la distancia en línea recta desde el sillín hasta el pedalier cambia apenas 1 a 2 milímetros. Aun así, conviene volver a medir la altura desde el centro del eje pedalier hasta la parte superior del sillín tras realizar el cambio."
+    },
+    {
+      "question": "¿Por qué las bicicletas de MTB modernas llevan casi todas tija recta (0 mm)?",
+      "answer": "Las geometrías actuales de MTB tienen ángulos de sillín muy verticales (75°–77°) para centrar el peso del ciclista sobre el pedalier y evitar que la rueda delantera se levante en rampas muy empinadas. Además, casi todas las tijas telescópicas son rectas."
+    },
+    {
+      "question": "¿Puedo usar un adaptador (casquillo reductor) para poner una tija de 27,2 mm en cuadro de 31,6 mm?",
+      "answer": "Sí, existen casquillos reductores de aluminio largos (de al menos 10 cm) que funcionan bien en cuadros de aluminio o acero. En cuadros de carbono se recomienda evitar adaptadores cortos y usar directamente la tija del diámetro exacto del cuadro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "mejores-bicicletas-plegables-urbanas-ligeras"
+  ],
+  "wordCount": 1292,
+  "readTime": "7 min de lectura"
+}

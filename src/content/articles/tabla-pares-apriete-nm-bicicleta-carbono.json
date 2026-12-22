@@ -1,0 +1,230 @@
+{
+  "id": 58,
+  "slug": "tabla-pares-apriete-nm-bicicleta-carbono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Tabla de Pares de Apriete (Nm) para Bicicleta de Carbono y Aluminio",
+  "metaDescription": "Valores orientativos en Newton-metro para potencia, manillar, tija, sillín, pinzas de freno y bielas, y cómo usar tu llave dinamométrica.",
+  "primaryKeyword": "tabla pares apriete nm bicicleta carbono",
+  "secondaryKeywords": [
+    "tabla pares apriete nm bicicleta carbono espana",
+    "tabla pares apriete nm bicicleta carbono latinoamerica",
+    "guia practica tabla pares apriete nm bicicleta carbono"
+  ],
+  "amazonBrandsModels": [
+    "Pro Bike Tool 2-20 Nm",
+    "Topeak Torq Stick 2-10 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / E-Bike (Taller)",
+    "sizingStandard": "Rango habitual 2–20 Nm (potencia/tija 4–6 Nm; bielas 12–14 Nm)",
+    "compatibility": "Cuadradillo 1/4\" con puntas Allen H3, H4, H5, H6 y Torx T25",
+    "keyAlert": "Usa siempre la cifra impresa en la propia pieza si existe; en tijas de carbono aplica pasta de montaje granulada para no pasar de 4–5 Nm."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una bicicleta de carbono, la mayoría de tornillos críticos del puesto de conducción y la tija del sillín se aprietan entre 4 y 6 Nm (nunca a ojo con una llave larga). Los tornillos de potencia y manillar suelen trabajar a 4–5 Nm, las manetas de freno entre 4 y 6 Nm, los discos de 6 tornillos a 4–6 Nm y las bielas Shimano Hollowtech II entre 12 y 14 Nm. Utiliza siempre una llave dinamométrica calibrada y pasta de fricción en uniones de carbono.",
+  "products": [
+    {
+      "name": "Pro Bike Tool Llave Dinamométrica 2-20 Nm",
+      "badge": "Más completa en Amazon",
+      "bestFor": "Mantenimiento integral en casa de bicicletas de carbono, aluminio, gravel y MTB",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Rango de 2 a 20 Nm con incrementos de 0,1 Nm",
+        "Cuadradillo de 1/4\" con mecanismo de clic audible y táctil",
+        "Incluye puntas Allen (3, 4, 5, 6, 8, 10 mm), Torx (T20, T25, T30) y extensor",
+        "Certificado de calibración de fábrica (±4 %)"
+      ],
+      "pros": [
+        "Cubre desde manetas delicadas (4 Nm) hasta tornillos de biela (14 Nm)",
+        "Cabezal reversible para apretar también roscas izquierdas",
+        "Estuche rígido compacto muy bien organizado"
+      ],
+      "cons": [
+        "Recuerda siempre devolver la escala a 2 Nm tras usarla para no fatigar el muelle",
+        "El extensor incluido conviene sujetarlo recto para no alterar la lectura"
+      ],
+      "analysis": "La llave dinamométrica Pro Bike Tool de 2 a 20 Nm es la herramienta más versátil para cualquier ciclista que ajuste su propia bicicleta de carbono o monte componentes ligeros comprados en Amazon. Su escala micrométrica de 0,1 Nm permite clavar los 4,5 o 5 Nm de una potencia o tija de sillín sin riesgo de delaminar las fibras del cuadro, mientras que el límite superior de 20 Nm alcanza para apretar correctamente los tornillos de las bielas Shimano, pinzas de freno o ejes pasantes.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2 20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench 2-20 Nm"
+    },
+    {
+      "name": "Topeak Torq Stick 2-10 Nm",
+      "badge": "Compacta de precisión",
+      "bestFor": "Viajes, ajuste frecuente de manillar/tija y precisión máxima en pares bajos",
+      "priceRange": "65 – 85 € / $",
+      "keySpecs": [
+        "Rango fino de 2 a 10 Nm con cabezal de carraca reversible",
+        "Incluye puntas estándar de 30 mm (H3, H4, H5, T20, T25)",
+        "Organizador magnético compacto para caja de herramientas",
+        "Construcción robusta en acero endurecido y aluminio"
+      ],
+      "pros": [
+        "Extremadamente precisa y manejable en espacios estrechos junto al cuadro",
+        "Puntas largas de 30 mm que llegan mejor a tornillos embutidos de manetas",
+        "Cabezal pequeño ideal para la nuez del sillín"
+      ],
+      "cons": [
+        "Limitada a 10 Nm (no sirve para tornillos de biela de 12–14 Nm)",
+        "Precio por Nm más alto que opciones como Pro Bike Tool"
+      ],
+      "analysis": "La Topeak Torq Stick 2-10 Nm brilla cuando necesitas acceso cómodo en zonas estrechas como los tornillos inferiores de la tija del sillín o las abrazaderas de las manetas de freno bajo la goma de carretera. Al acotar el rango entre 2 y 10 Nm, el clic mecánico resulta muy nítido incluso en valores bajos de 3 o 4 Nm, reduciendo el riesgo de pasarse por falta de sensibilidad.",
+      "queryES": "Topeak Torq Stick 2 10 Nm",
+      "queryUS": "Topeak Torq Stick 2-10 Nm torque wrench"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-completa-pares-apriete",
+      "heading": "Tabla completa de pares de apriete (Nm) en bicicleta de carbono y aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar cualquier cifra genérica, busca siempre la indicación grabada con láser junto al propio tornillo de tu bicicleta: si la potencia indica 'MAX 5 Nm', esa cifra prevalece sobre cualquier tabla estándar. Cuando el componente no lleva marcado el valor, esta tabla reúne los rangos seguros de taller más utilizados en la industria ciclista."
+      ],
+      "table": {
+        "caption": "Pares de apriete recomendados en Newton-metro (Nm) por componente",
+        "headers": [
+          "Componente / Unión",
+          "Cuadro / Pieza de Carbono",
+          "Cuadro / Pieza de Aluminio",
+          "Lubricante / Pasta recomendada"
+        ],
+        "rows": [
+          [
+            "Tapa de potencia (4 tornillos manillar)",
+            "4 – 5 Nm (en cruz)",
+            "5 – 6 Nm (en cruz)",
+            "Grasa ligera en rosca (no en manillar)"
+          ],
+          [
+            "Potencia sobre tubo dirección",
+            "4 – 5 Nm",
+            "5 – 7 Nm",
+            "Pasta de carbono si tubo es carbono"
+          ],
+          [
+            "Tornillo superior tapa dirección (araña/expansor)",
+            "1,5 – 2,5 Nm (solo quitar holgura)",
+            "2 – 3 Nm",
+            "Grasa ligera en rosca"
+          ],
+          [
+            "Abrazadera tija de sillín",
+            "4 – 5 Nm",
+            "5 – 7 Nm",
+            "Pasta granulada de carbono"
+          ],
+          [
+            "Nuez del sillín (raíles)",
+            "6 – 8 Nm (raíl carbono: ver máx.)",
+            "7 – 10 Nm",
+            "Grasa en rosca del tornillo"
+          ],
+          [
+            "Abrazadera manetas freno / cambio",
+            "3,5 – 5 Nm",
+            "5 – 6 Nm",
+            "Seco sobre manillar carbono"
+          ],
+          [
+            "Pinzas de freno al cuadro (Flat/Post Mount)",
+            "5 – 6 Nm",
+            "6 – 8 Nm",
+            "Fijador de roscas medio (azul)"
+          ],
+          [
+            "Discos freno (6 tornillos / Centerlock)",
+            "4–6 Nm (6T) / 40 Nm (CL)",
+            "4–6 Nm (6T) / 40 Nm (CL)",
+            "Fijador azul en 6 tornillos"
+          ],
+          [
+            "Biela izquierda Shimano Hollowtech II",
+            "12 – 14 Nm (alternando)",
+            "12 – 14 Nm (alternando)",
+            "Grasa en roscas"
+          ],
+          [
+            "Ejes pasantes (Thru-Axle 12 mm)",
+            "8 – 12 Nm",
+            "10 – 12 Nm",
+            "Grasa fina en rosca y eje"
+          ],
+          [
+            "Tornillos de portabidón",
+            "2 – 3 Nm",
+            "3 – 4 Nm",
+            "Grasa ligera"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-se-rompe-el-carbono",
+      "heading": "Por qué se fisura el carbono al apretar 'a ojo' sin dinamométrica",
+      "level": 2,
+      "paragraphs": [
+        "El aluminio es un metal dúctil que tiende a deformarse o ceder ligeramente antes de fracturarse si te pasas apretando un tornillo. La fibra de carbono unida con resina epoxi tiene una resistencia altísima a la tracción y a los impactos en marcha, pero tolera muy mal las fuerzas de aplastamiento localizadas.",
+        "Cuando aprietas la abrazadera de la tija del sillín o la tapa de la potencia a 8 Nm en lugar de 4,5 Nm porque notas que 'aún gira un poco el tornillo', comprimes las capas externas de resina hasta crear microfisuras internas invisibles a simple vista que pueden acabar partiendo el tubo de dirección o la tija en un bache."
+      ],
+      "callout": {
+        "label": "Regla de la tapa de dirección",
+        "text": "El tornillo vertical superior de la potencia NO sujeta la horquilla; solo elimina la holgura antes de apretar los dos tornillos laterales de la potencia. Si lo aprietas a 6 Nm aplastarás los rodamientos de dirección."
+      }
+    },
+    {
+      "id": "pasta-montaje-carbono-vs-grasa",
+      "heading": "Pasta de montaje para carbono frente a grasa convencional: nunca las confundas",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más peligrosos en mecánica doméstica es aplicar grasa de litio o teflón dentro del tubo del sillín de un cuadro de carbono para evitar ruidos. La grasa reduce la fricción: al lubricar la tija, esta se irá bajando en cada bache, lo que te llevará a apretar cada vez más el cierre hasta fisurar el cuadro.",
+        "En las uniones carbono-carbono o carbono-aluminio (tija de sillín y unión de potencia con manillar o tubo de dirección) se utiliza pasta de montaje para carbono. Esta pasta contiene microgránulos sintéticos que aumentan el rozamiento estático, permitiendo que la tija quede completamente inmóvil con solo 4 Nm de apriete."
+      ],
+      "bullets": [
+        "Pasta granulada de carbono: en tija dentro del cuadro y manillar dentro de la potencia.",
+        "Grasa de montaje normal: en roscas de tornillos, pedales, ejes pasantes y cazoletas.",
+        "Fijador de roscas medio (azul): en tornillos de discos de freno y pinzas."
+      ]
+    },
+    {
+      "id": "como-usar-llave-dinamometrica",
+      "heading": "Cómo usar correctamente una llave dinamométrica paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Sujeta siempre la llave dinamométrica por el centro de la empuñadura, nunca por la punta ni con un tubo alargador, ya que cambiar el brazo de palanca altera la calibración. Empuja de forma suave y progresiva en un solo movimiento continuo hasta escuchar y sentir un único 'clic' en el cabezal; detenerte justo en ese primer clic es la clave.",
+        "Nunca des un segundo tirón 'para asegurar' después del clic, porque en pares bajos de 4 Nm ese segundo impulso puede añadir fácilmente 2 Nm extra. Al terminar la sesión de mecánica, gira el dial hasta el valor mínimo de la escala (por ejemplo 2 Nm) antes de guardarla en su estuche para no deformar el muelle interno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una llave dinamométrica para aflojar tornillos bloqueados?",
+      "answer": "No es recomendable. Las llaves dinamométricas son instrumentos de precisión calibrados para apretar; usarlas para hacer fuerza bruta aflojando tornillos oxidados o pedales duros puede descalibrar el mecanismo interno de clic. Para aflojar usa siempre una llave Allen fija o carraca normal."
+    },
+    {
+      "question": "¿Qué hago si la tija de carbono se baja apretada al par máximo de 5 Nm?",
+      "answer": "No superes el límite de 5 Nm. Desmonta la tija, limpia por completo tanto la tija como el interior del tubo vertical con alcohol isopropílico para eliminar restos de grasa o polvo, y aplica una capa fina de pasta de fricción granulada para carbono antes de volver a apretar a 4,5–5 Nm."
+    },
+    {
+      "question": "¿Qué diferencia hay entre apriete en cruz y apriete alterno?",
+      "answer": "En la tapa delantera de la potencia (4 tornillos) se aprieta en cruz (arriba izquierda, abajo derecha, arriba derecha, abajo izquierda) dejando la misma separación arriba y abajo. En los 2 tornillos de la biela izquierda Shimano se aprieta de forma alterna (1-2-1-2) hasta que ambos lleguen a 12–14 Nm por igual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "cuando-cambiar-cadena-bicicleta-desgaste-05-075",
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon"
+  ],
+  "wordCount": 1429,
+  "readTime": "7 min de lectura"
+}

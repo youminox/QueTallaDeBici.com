@@ -1,0 +1,185 @@
+{
+  "id": 41,
+  "slug": "como-medir-isquiones-casa-elegir-ancho-sillin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Cómo Medir tus Isquiones en Casa con Cartón para Elegir el Ancho de Sillín",
+  "metaDescription": "Tutorial paso a paso para medir la distancia entre tus huesos isquiones en milímetros y saber si necesitas un sillín de 130, 143 o 155 mm.",
+  "primaryKeyword": "como medir isquiones casa elegir ancho sillin",
+  "secondaryKeywords": [
+    "como medir isquiones casa elegir ancho sillin espana",
+    "como medir isquiones casa elegir ancho sillin latinoamerica",
+    "guia practica como medir isquiones casa elegir ancho sillin"
+  ],
+  "amazonBrandsModels": [
+    "Selle Italia SLR Boost Superflow",
+    "Selle Royal Respiro"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana",
+    "sizingStandard": "Ancho sillín = Distancia isquiones + 20 a 30 mm",
+    "compatibility": "Tallas comerciales habituales: 130–135 mm, 142–145 mm, 152–158 mm",
+    "keyAlert": "La talla de pantalón o altura no predicen tu ancho de isquiones; mídelos siempre en milímetros de centro a centro."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir tus isquiones en casa coloca un trozo de cartón corrugado sobre un taburete duro y plano, siéntate encima con pantalón fino elevando los pies para inclinar la pelvis como en la bici y presiona 15 segundos. Marca el centro exacto de las dos depresiones más profundas, mide la distancia entre centros en milímetros y suma entre 20 y 30 mm para obtener tu ancho ideal de sillín.",
+  "products": [
+    {
+      "name": "Selle Italia SLR Boost Superflow",
+      "badge": "Disponible en 130 mm (S3) y 145 mm (L3)",
+      "bestFor": "Ciclistas de carretera, gravel y MTB XC que buscan soporte firme y canal antiprostático real.",
+      "priceRange": "115 – 145 € / $",
+      "keySpecs": [
+        "Dos anchos reales: S3 (130 mm) para isquiones estrechos y L3 (145 mm) para medios/anchos",
+        "Longitud compacta de 248 mm que estabiliza la pelvis",
+        "Abertura central Superflow que reduce la compresión vascular",
+        "Raíles de manganeso de 7 mm resistentes y ligeros (~208 g)"
+      ],
+      "pros": [
+        "Permite elegir exactamente la talla según tu medición de isquiones",
+        "Excelente ventilación y alivio perineal en rutas de más de 3 horas"
+      ],
+      "cons": [
+        "Carcasa rígida de perfil deportivo; exige usar culotte con badana"
+      ],
+      "analysis": "Uno de los motivos por los que tantos ciclistas fracasan al cambiar de sillín es comprar talla única sin mirar su anatomía pélvica. El Selle Italia SLR Boost Superflow se fabrica en dos anchuras diferenciadas (130 mm y 145 mm), lo que permite encajar exactamente la zona posterior plana del sillín bajo tus dos huesos isquiones sin rozar los muslos al pedalear.",
+      "queryES": "Selle Italia SLR Boost Superflow",
+      "queryUS": "Selle Italia SLR Boost Superflow saddle"
+    },
+    {
+      "name": "Selle Royal Respiro",
+      "badge": "Ideal para postura erguida urbana",
+      "bestFor": "Bicicletas urbanas, de paseo y e-bikes con tronco a 60°-90° donde el peso recae atrás.",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Disponible en versión Athletic (163 mm), Moderate (182 mm) y Relaxed (227 mm)",
+        "Relleno Royalgel que reduce picos de presión hasta en un 40 %",
+        "Canal central ventilado que disipa calor y humedad",
+        "Cubierta Cool Xsenium resistente a rayos UV y lluvia"
+      ],
+      "pros": [
+        "Cómodo incluso montando con ropa de calle o vaqueros sin badana",
+        "Tres geometrías según el ángulo de inclinación de tu espalda"
+      ],
+      "cons": [
+        "Demasiado ancho y pesado para salidas deportivas intensas"
+      ],
+      "analysis": "Cuando pedaleas erguido en una bici urbana o de trekking, la pelvis rota hacia atrás y apoya sobre la parte más ancha de los isquiones, necesitando mucho más margen que en carretera. El Selle Royal Respiro adapta su anchura según tu postura (Moderate de 182 mm o Relaxed de 227 mm) y añade Royalgel con canal de ventilación central para trayectos diarios.",
+      "queryES": "Selle Royal Respiro sillin bicicleta",
+      "queryUS": "Selle Royal Respiro bike saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-los-isquiones",
+      "heading": "Por qué el ancho de tus isquiones importa más que el grosor del acolchado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un sillín resulta doloroso tras cuarenta minutos de ruta, el instinto lleva a buscar un modelo más blando y mullido. Sin embargo, el dolor casi nunca proviene de la falta de espuma, sino de una anchura inadecuada. Tu peso corporal debe descansar exclusivamente sobre dos protuberancias óseas en la base de la pelvis llamadas tuberosidades isquiáticas (isquiones), diseñadas para soportar presión sin tejidos nerviosos delicados encima.",
+        "Si compras un sillín demasiado estrecho para tu separación pélvica, los isquiones quedan colgando por los bordes laterales y todo el peso de tu tronco recae sobre el tejido blando del perineo, provocando adormecimiento y dolor agudo. Por el contrario, si el sillín es demasiado ancho para ti, sus alas laterales rozarán la cara interna de tus muslos en cada pedalada, causando llagas e irritación."
+      ]
+    },
+    {
+      "id": "tutorial-carton-corrugado-paso-a-paso",
+      "heading": "Método del cartón corrugado: cómo medirte en 3 minutos con precisión",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas acudir a una tienda con banco de gel térmico para conocer tu medida ósea; el método del cartón ofrece una precisión de ±2 milímetros si lo ejecutas correctamente. Busca una caja de cartón corrugado fino (el cartón de embalaje marrón clásico que se aplasta al presionarlo, no cartulina rígida) y corta un cuadrado de unos 35 × 35 cm.",
+        "Coloca el cartón sobre una superficie totalmente dura y plana, como un escalón de madera o un taburete rígido (nunca sobre un sofá o silla acolchada). Ponte ropa fina y ajustada, siéntate encima con la espalda inclinada unos 45° hacia delante —simulando la postura de tu bicicleta— y apoya los pies sobre una caja baja o libros para elevar ligeramente las rodillas por encima de la cadera. Tira suavemente de tus caderas hacia abajo sujetándote al borde del taburete durante 15 segundos y levántate con cuidado."
+      ],
+      "bullets": [
+        "Rodea con un bolígrafo o rotulador las dos hendiduras ovaladas que han quedado hundidas en el cartón.",
+        "Marca un punto justo en el centro geométrico de cada depresión (no en los bordes exteriores).",
+        "Mide con una regla la distancia exacta en milímetros entre ambos puntos centrales.",
+        "Repite el proceso en otra cara del cartón para confirmar que la medida coincide."
+      ]
+    },
+    {
+      "id": "tabla-ancho-isquiones-sillin",
+      "heading": "Tabla de conversión: de tu medida de isquiones al ancho real de sillín",
+      "level": 2,
+      "paragraphs": [
+        "La medida ósea por sí sola no es el ancho del sillín: necesitas añadir un margen lateral de entre 20 y 30 milímetros según cuán erguida sea tu postura sobre la bicicleta. En postura agresiva de carretera (espalda a 30°) apoyas sobre la parte delantera más estrecha de los isquiones; en postura urbana erguida (espalda a 75°-90°) apoyas sobre la base más ancha."
+      ],
+      "table": {
+        "caption": "Ancho de sillín recomendado según distancia entre isquiones y postura",
+        "headers": [
+          "Distancia isquiones (centro a centro)",
+          "Carretera / XC deportivo (+20 mm)",
+          "Gravel / Gran Fondo (+25 mm)",
+          "Urbana / Trekking erguido (+30–40 mm)"
+        ],
+        "rows": [
+          [
+            "95 – 105 mm (Estrecho)",
+            "130 – 135 mm",
+            "135 – 140 mm",
+            "150 – 160 mm"
+          ],
+          [
+            "106 – 120 mm (Medio)",
+            "138 – 143 mm",
+            "142 – 145 mm",
+            "160 – 175 mm"
+          ],
+          [
+            "121 – 135 mm (Ancho)",
+            "145 – 152 mm",
+            "150 – 155 mm",
+            "175 – 195 mm"
+          ],
+          [
+            "136 mm o más (Muy ancho)",
+            "155 – 160 mm",
+            "158 – 165 mm",
+            "195 – 220 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-forma-plano-curvo",
+      "heading": "Más allá de los milímetros: sillín plano, semiredondo o con canal central",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el ancho correcto es el 70 % del éxito, pero la curvatura transversal del sillín también influye según tu flexibilidad pélvica. Un sillín plano de lado a lado ofrece una plataforma estable para ciclistas flexibles que mantienen la pelvis quieta en una misma posición durante horas. Por el contrario, un sillín redondeado permite que la cadera bascule ligeramente hacia los lados acompañando cada pedalada, algo muy agradecido si tienes poca flexibilidad lumbar o isquiotibiales cortos.",
+        "Respecto al canal central o abertura antiprostática (válida tanto para anatomía masculina como femenina), resulta especialmente recomendable si al acoplarte hacia el manillar notas presión en la zona delantera o entumecimiento tras los primeros 30 minutos de pedaleo."
+      ],
+      "callout": {
+        "label": "No confundas ancho total con ancho útil",
+        "text": "Algunos sillines con bordes muy caídos miden 143 mm de extremo a extremo pero solo ofrecen 125 mm de superficie plana útil. Si tus isquiones miden 120 mm, prioriza perfiles planos en la parte trasera."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los hombres y las mujeres tienen distinta distancia de isquiones?",
+      "answer": "En promedio, la pelvis femenina presenta una mayor separación entre isquiones (habitualmente entre 115 y 140 mm frente a 100-125 mm en hombres), aunque existen hombres con pelvis ancha y mujeres con pelvis estrecha. Por eso medir con cartón es mucho más fiable que guiarse por etiquetas de género."
+    },
+    {
+      "question": "¿Un sillín más ancho es siempre más cómodo para salidas largas?",
+      "answer": "No. Un sillín excesivamente ancho para tus isquiones obliga a tus muslos a rozar continuamente contra los bordes en cada giro del pedal, generando fricción, adormecimiento en las ingles y una postura forzada hacia la punta estrecha del sillín."
+    },
+    {
+      "question": "¿Cambia la medida de mis isquiones si adelgazo o gano masa muscular?",
+      "answer": "No, la distancia entre los huesos isquiones es una medida estructural del esqueleto adulto y no varía con el peso corporal. Lo que sí puede cambiar al perder grasa o cambiar de bicicleta es la necesidad de acolchado o la inclinación de tu postura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "cuando-cambiar-casco-bicicleta-caducidad"
+  ],
+  "wordCount": 1282,
+  "readTime": "7 min de lectura"
+}

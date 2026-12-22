@@ -1,0 +1,231 @@
+{
+  "id": 154,
+  "slug": "como-calibrar-sensor-velocidad-perimetro-rueda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Tabla de Perímetros de Rueda en Milímetros para Configurar tu Ciclocomputador",
+  "metaDescription": "Medidas exactas en mm para ruedas 700x25c, 700x28c, 700x32c, 27,5\" y 29\" y método de la marca en el suelo para máxima precisión.",
+  "primaryKeyword": "como calibrar sensor velocidad perimetro rueda",
+  "secondaryKeywords": [
+    "como calibrar sensor velocidad perimetro rueda espana",
+    "como calibrar sensor velocidad perimetro rueda latinoamerica",
+    "guia practica como calibrar sensor velocidad perimetro rueda"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Speed & Cadence 2",
+    "iGPSPORT BSC100S"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Rodillo",
+    "sizingStandard": "Circunferencia en mm (ej. 2136 mm en 700×28c · 2288 mm en 29×2.2\")",
+    "compatibility": "Sensores ANT+/BLE sin imán (Garmin, Wahoo, Magene, iGPSPORT) y con imán",
+    "keyAlert": "La calibración automática por GPS falla en bosques cerrados o túneles; introducir el perímetro manual medido con tu peso encima da precisión total."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calibrar un sensor de velocidad con exactitud milimétrica, introduce manualmente la circunferencia de tu rueda en milímetros en el menú del ciclocomputador (por ejemplo, 2136 mm para carretera 700×28c o 2288 mm para MTB 29×2.2\"). Si buscas precisión absoluta, realiza el método de la marca en el suelo con la rueda inflada a tu presión habitual y tu peso sentado sobre la bicicleta.",
+  "products": [
+    {
+      "name": "Garmin Speed & Cadence 2",
+      "badge": "Kit de sensores sin imán de referencia",
+      "bestFor": "Medir velocidad exacta en túneles/bosques y cadencia real sin cables",
+      "priceRange": "58 – 70 € / $",
+      "keySpecs": [
+        "Sensor de velocidad para buje delantero/trasero con acelerómetro interno (sin imán)",
+        "Sensor de cadencia con gomas elásticas para cualquier grosor de biela",
+        "Doble conectividad ANT+ y Bluetooth Low Energy simultánea",
+        "Batería de botón CR2032 reemplazable con hasta 1 año de autonomía"
+      ],
+      "pros": [
+        "Se instala en 30 segundos sin alinear imanes en los radios",
+        "Almacena datos de distancia incluso cuando sales sin encender el GPS",
+        "Compatible con Garmin, Wahoo, iGPSPORT, Zwift y smartphones"
+      ],
+      "cons": [
+        "Precio superior frente a sensores genéricos chinos de un solo canal",
+        "Conviene montarlo en el buje delantero en rodillos de rueda trasera (aunque no en directa)"
+      ],
+      "analysis": "Los sensores de velocidad modernos como el Garmin Speed 2 han eliminado el engorroso imán del radio gracias a un acelerómetro interno que detecta cada giro completo de la rueda. Al vincularlo con tu ciclocomputador, el sensor toma prioridad sobre la señal GPS para calcular la velocidad instantánea y la distancia recorrida, evitando los típicos saltos erráticos al pasar bajo puentes o árboles densos. Si además introduces el perímetro exacto de tu cubierta en milímetros en lugar de dejarlo en modo automático, la lectura será más fiel que la de cualquier satélite.",
+      "queryES": "Garmin sensor velocidad y cadencia 2",
+      "queryUS": "Garmin Speed Sensor 2 and Cadence Sensor 2"
+    },
+    {
+      "name": "iGPSPORT BSC100S",
+      "badge": "Ciclocomputador compatible con ajuste manual",
+      "bestFor": "Configurar el perímetro exacto en mm y registrar cadencia/velocidad ANT+",
+      "priceRange": "38 – 50 € / $",
+      "keySpecs": [
+        "Pantalla de 2,6 pulgadas legible al sol con 40 horas de autonomía",
+        "Permite introducir manualmente la circunferencia de rueda desde la app o equipo",
+        "Compatible con sensores ANT+ y Bluetooth (velocidad, cadencia, pulso, potencia)",
+        "Carga USB-C y sincronización directa con Strava"
+      ],
+      "pros": [
+        "Permite calibrar fácilmente el perímetro de rueda desde el móvil",
+        "Precio muy económico por debajo de 50 €/$",
+        "Lectura instantánea estable al combinar GPS + sensor de buje"
+      ],
+      "cons": [
+        "No incluye navegación de rutas GPX en pantalla",
+        "Los sensores de velocidad y cadencia se venden por separado"
+      ],
+      "analysis": "El iGPSPORT BSC100S permite aprovechar al máximo un sensor de velocidad calibrado sin gastar de más. Desde la aplicación móvil iGPSPORT puedes seleccionar directamente tu medida de neumático o teclear los cuatro dígitos exactos en milímetros medidos en el suelo, de modo que cada kilómetro registrado en Strava refleje la realidad exacta de tus cubiertas.",
+      "queryES": "iGPSPORT BSC100S ciclocomputador gps",
+      "queryUS": "iGPSPORT BSC100S GPS bike computer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-perimetros-rueda-milimetros",
+      "heading": "Tabla completa de perímetros de rueda en milímetros (Carretera, Gravel y MTB)",
+      "level": 2,
+      "paragraphs": [
+        "Cada medida de cubierta o llanta tiene una circunferencia exterior distinta que determina cuántos milímetros avanza la bicicleta en cada vuelta completa de rueda. Aunque muchas marcas de ciclocomputadores incluyen una lista predefinida, tener la cifra exacta a mano agiliza la configuración en cualquier dispositivo Garmin, Wahoo, Sigma, Cateye o iGPSPORT.",
+        "La siguiente tabla recoge los valores estándar ETRTO más habituales. Ten en cuenta que la anchura interna de tu llanta y la presión de inflado pueden hacer variar el perímetro real entre 10 y 25 mm respecto a la cifra teórica."
+      ],
+      "table": {
+        "caption": "Tabla de circunferencias de rueda en milímetros para ciclocomputadores",
+        "headers": [
+          "Medida comercial",
+          "Código ETRTO",
+          "Perímetro orientativo (mm)",
+          "Disciplina habitual"
+        ],
+        "rows": [
+          [
+            "700 × 23c",
+            "23-622",
+            "2096 mm",
+            "Carretera clásica"
+          ],
+          [
+            "700 × 25c",
+            "25-622",
+            "2105 mm",
+            "Carretera estándar"
+          ],
+          [
+            "700 × 28c",
+            "28-622",
+            "2136 mm",
+            "Carretera moderna / Gran Fondo"
+          ],
+          [
+            "700 × 30c",
+            "30-622",
+            "2146 mm",
+            "Carretera All-Road"
+          ],
+          [
+            "700 × 32c",
+            "32-622",
+            "2155 mm",
+            "Endurance / Urbana"
+          ],
+          [
+            "700 × 40c",
+            "40-622",
+            "2200 mm",
+            "Gravel estándar"
+          ],
+          [
+            "27,5\" × 2.10\"",
+            "54-584",
+            "2148 mm",
+            "MTB 27,5 pulgadas"
+          ],
+          [
+            "27,5\" × 2.25\"",
+            "57-584",
+            "2182 mm",
+            "MTB 27,5\" Trail"
+          ],
+          [
+            "29\" × 2.10\"",
+            "54-622",
+            "2268 mm",
+            "MTB 29\" XC rodadora"
+          ],
+          [
+            "29\" × 2.25\"",
+            "57-622",
+            "2288 mm",
+            "MTB 29\" XC / Maratón"
+          ],
+          [
+            "29\" × 2.40\"",
+            "60-622",
+            "2326 mm",
+            "MTB 29\" Trail / Enduro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-marca-suelo-precision-real",
+      "heading": "El método de la marca en el suelo: cómo medir tu rueda con tu peso encima",
+      "level": 2,
+      "paragraphs": [
+        "Las tablas teóricas asumen una rueda perfecta sin deformación, pero en la realidad una cubierta de MTB a 1,6 bares o una de carretera de 28 mm a 5,5 bares se aplasta varios milímetros cuando te subes al sillín. Ese aplastamiento reduce el radio efectivo y puede introducir un error del 1 % al 2 % (uno o dos kilómetros de desfase en cada ruta de 100 km).",
+        "Para lograr una calibración perfecta en tres minutos, infla las ruedas a la presión exacta que usas siempre, coloca la válvula de la rueda donde llevas el sensor justo en el punto más bajo tocando el suelo y haz una marca con cinta adhesiva o tiza en el piso. Súbete a la bici apoyando una mano en la pared, avanza en línea recta una vuelta completa hasta que la válvula vuelva a quedar abajo del todo y haz una segunda marca. Mide la distancia entre ambas marcas en milímetros y ese será tu número exacto."
+      ],
+      "bullets": [
+        "Si mides en centímetros (ej. 213,4 cm), multiplica por 10 para pasarlo a milímetros (2134 mm).",
+        "Repite el proceso si cambias de cubierta a un ancho distinto o si pasas de verano a neumáticos de invierno con taco alto.",
+        "En sensores de buje sin imán, el propio giro mide exactamente lo mismo que un sensor con imán."
+      ],
+      "callout": {
+        "label": "Calibración automática vs Manual",
+        "text": "Si usas calibración automática por GPS, recuerda que en rutas con curvas muy cerradas de montaña el GPS recorta ligeramente la trazada y tiende a subestimar el perímetro real."
+      }
+    },
+    {
+      "id": "como-introducir-dato-garmin-wahoo-igpsport",
+      "heading": "Dónde introducir el perímetro en Garmin, Wahoo y ciclocomputadores económicos",
+      "level": 2,
+      "paragraphs": [
+        "En dispositivos Garmin Edge, entra en el menú Sensores, selecciona tu sensor de velocidad emparejado, pulsa en 'Detalles del sensor' y entra en 'Tamaño de rueda'. Cambia de Automático a Manual e introduce la cifra de cuatro dígitos en milímetros.",
+        "En Wahoo ELEMNT y en iGPSPORT o CooSpo, el ajuste es aún más cómodo porque se realiza desde la aplicación del smartphone dentro del apartado de sensores emparejados o perfil de bicicleta. Una vez guardado, el cambio queda almacenado en la memoria del ciclocomputador."
+      ]
+    },
+    {
+      "id": "por-que-usar-sensor-velocidad-si-tengo-gps",
+      "heading": "Por qué sigue valiendo la pena calibrar un sensor si ya tienes GPS",
+      "level": 2,
+      "paragraphs": [
+        "El GPS calcula tu velocidad comparando tu posición cada segundo, lo que funciona bien en rectas despejadas pero introduce retrasos de 2 o 3 segundos al acelerar o frenar y sufre pérdidas de señal bajo túneles, puentes metálicos o bosques cerrados de MTB donde el 'auto-pause' se activa por error.",
+        "Un sensor de velocidad bien calibrado responde al instante en cada pedalada, mantiene el registro exacto en zonas sin cobertura satelital y es imprescindible si entrenas en rodillos básicos no inteligentes o en sesiones de interior donde la señal GPS no existe."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor dejar el tamaño de rueda en automático o ponerlo manual?",
+      "answer": "Es más preciso introducirlo en manual usando el método de la marca en el suelo con tu peso encima. El modo automático depende de la calidad de recepción GPS en los primeros kilómetros y puede recalcular un valor ligeramente impreciso en zonas boscosas o urbanas con edificios altos."
+    },
+    {
+      "question": "¿Da igual poner el sensor de velocidad en la rueda delantera o trasera?",
+      "answer": "Para rodar en exterior da exactamente igual siempre que introduzcas el perímetro de esa rueda. Si utilizas un rodillo tradicional de apoyo sobre la cubierta trasera, debes montarlo obligatoriamente en el buje trasero para que registre movimiento."
+    },
+    {
+      "question": "¿Qué número pongo si mi cubierta marca 700×28c pero mide 30 mm reales en mi llanta?",
+      "answer": "Las llantas modernas anchas (21–25 mm internos) ensanchan y elevan las cubiertas por encima de su medida nominal. En ese caso, olvida la tabla teórica de 28c y mide la circunferencia real en el suelo con tu peso encima."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "que-es-mips-casco-bicicleta-merece-la-pena"
+  ],
+  "wordCount": 1304,
+  "readTime": "7 min de lectura"
+}

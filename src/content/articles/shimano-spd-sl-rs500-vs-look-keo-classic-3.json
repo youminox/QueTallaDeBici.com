@@ -1,0 +1,201 @@
+{
+  "id": 305,
+  "slug": "shimano-spd-sl-rs500-vs-look-keo-classic-3",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Shimano PD-RS500 vs Look Keo Classic 3: ¿Qué Sistema de Ruta Elegir?",
+  "metaDescription": "Enfrentamos los dos pedales de entrada de carretera más vendidos en Amazon: durabilidad de calas al caminar, anchura de apoyo y tensión.",
+  "primaryKeyword": "shimano spd sl rs500 vs look keo classic 3",
+  "secondaryKeywords": [
+    "shimano spd sl rs500 vs look keo classic 3 espana",
+    "shimano spd sl rs500 vs look keo classic 3 latinoamerica",
+    "comparativa shimano spd sl rs500 vs look keo classic 3 amazon"
+  ],
+  "amazonBrandsModels": [
+    "Shimano PD-RS500",
+    "Look Keo Classic 3"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gran Fondo / Iniciación en ruta",
+    "sizingStandard": "Ambos usan zapatillas de 3 tornillos en triángulo (calas NO intercambiables)",
+    "compatibility": "Rosca universal de biela 9/16\" | Instalación con llave Allen de 8 mm (Look) o Allen 8 mm / fija 15 mm (Shimano)",
+    "keyAlert": "Tanto Shimano SPD-SL como Look Keo se atornillan en zapatillas de 3 agujeros, pero sus calas tienen distinta forma y NO son compatibles entre sí."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shimano PD-RS500 y el Look Keo Classic 3 son los dos mejores pedales de iniciación en carretera por unos 45-55 €. El Shimano PD-RS500 destaca por su plataforma más ancha, un muelle extrablando ideal para novatos y calas SM-SH11 más duraderas al caminar. El Look Keo Classic 3 gana en ligereza (280 g vs 320 g) y en ofrecer calas rojas de hasta 9° de libertad si tienes rodillas delicadas.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Shimano PD-RS500 vs Look Keo Classic 3",
+    "headers": [
+      "Característica",
+      "Shimano PD-RS500",
+      "Look Keo Classic 3"
+    ],
+    "rows": [
+      [
+        "Sistema de calas",
+        "Shimano SPD-SL (3 tornillos)",
+        "Look Keo (3 tornillos)"
+      ],
+      [
+        "Peso real (par)",
+        "320 g",
+        "280 g"
+      ],
+      [
+        "Calas incluidas",
+        "SM-SH11 amarillas (6° float)",
+        "Keo Grip grises (4,5° float)"
+      ],
+      [
+        "Tensión del muelle",
+        "Extrablanda regulable (Light Action)",
+        "Regulable de 8 a 12 Nm"
+      ],
+      [
+        "Superficie de apoyo",
+        "Muy ancha (cuerpo aluminio)",
+        "Ancha (400 mm² composite)"
+      ],
+      [
+        "Durabilidad calas al caminar",
+        "Alta (tacos grandes de goma)",
+        "Media (goma Grip más fina)"
+      ],
+      [
+        "Precio aprox. Amazon",
+        "42 – 55 € / $",
+        "45 – 58 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shimano PD-RS500 (SPD-SL)",
+      "badge": "Más fácil y duradero",
+      "bestFor": "Principiantes en pedales de carretera y ciclistas que buscan máxima anchura de apoyo y calas resistentes",
+      "priceRange": "42 – 55 € / $",
+      "keySpecs": [
+        "Cuerpo de aluminio pintado con plataforma extra ancha SPD-SL",
+        "Muelle de tensión suave 'Light Action' para entrar y salir sin esfuerzo",
+        "Incluye calas amarillas SM-SH11 de 6 grados de flotación angular",
+        "Peso de 320 g el par con eje de acero cromoly sellado"
+      ],
+      "pros": [
+        "El enganche y desenganche más suave y predecible para perder el miedo inicial",
+        "Las calas SM-SH11 tienen tacos anchos que resisten mucho mejor al caminar",
+        "Rodamientos de conos y bolas Shimano prácticamente eternos sin holguras"
+      ],
+      "cons": [
+        "40 gramos más pesado que el Look Keo Classic 3",
+        "Al no llevar placa superior de acero inoxidable (presente en 105), el aluminio se marca con los años"
+      ],
+      "analysis": "El Shimano PD-RS500 sustituyó al mítico R540 con una mejora pensada expresamente para quienes dan el salto a pedales automáticos de ruta: un muelle de tensión más blando que exige menos fuerza en el tobillo para descalar en un semáforo imprevisto. Mantiene la generosa anchura de plataforma característica del estándar SPD-SL, repartiendo la presión de pedalada de forma uniforme bajo el metatarso. Además, sus calas amarillas de 6 grados incorporan cuatro apoyos de goma amplios que protegen el cuerpo plástico al bajar escaleras o entrar a tomar un café.",
+      "queryES": "Shimano PD-RS500 pedales carretera",
+      "queryUS": "Shimano PD-RS500 road pedals"
+    },
+    {
+      "name": "Look Keo Classic 3",
+      "badge": "Más ligero y versátil en float",
+      "bestFor": "Ciclistas que buscan menor peso por 50 €, rodillas sensibles (calas 9°) o compatibilidad con potenciómetros Look",
+      "priceRange": "45 – 58 € / $",
+      "keySpecs": [
+        "Cuerpo de composite ligero (280 g el par)",
+        "Superficie de apoyo de 400 mm² con eje de acero cromoly",
+        "Regulación de tensión clara entre 8 y 12 Nm",
+        "Incluye calas Look Keo Grip grises de 4,5 grados con goma antideslizante"
+      ],
+      "pros": [
+        "40 gramos más ligero que el Shimano RS500 al mismo precio",
+        "Permite montar calas rojas Look de 9° de flotación si necesitas máxima libertad de rodilla",
+        "Entrada limpia y estética muy estilizada"
+      ],
+      "cons": [
+        "Las calas Look Keo tienden a desgastarse más rápido si caminas mucho sobre asfalto",
+        "Menor anchura lateral de apoyo que la plataforma Shimano SPD-SL"
+      ],
+      "analysis": "El Look Keo Classic 3 es el heredero directo de la marca que inventó el pedal automático moderno. Por unos 50 € entrega un peso de 280 gramos —muy competitivo incluso frente a pedales de gama media más caros— gracias a su cuerpo de composite. Su rango de tensión de 8 a 12 Nm arranca en un nivel suave muy accesible y permite endurecerlo si ganas fuerza al esprintar. Su gran baza técnica frente a Shimano es la disponibilidad de calas rojas con 9 grados de libertad lateral, ideales para ciclistas con historial de molestias rotulianas.",
+      "queryES": "Look Keo Classic 3 pedales",
+      "queryUS": "Look Keo Classic 3 pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "facilidad-de-enganche-y-tension-inicial",
+      "heading": "Facilidad de enganche y miedo al primer semáforo",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Shimano PD-RS500 como el Look Keo Classic 3 son pedales de una sola cara: cuando están sueltos, caen por gravedad con la parte trasera hacia abajo para que metas la punta de la cala hacia delante y bajes el talón. Al principio requiere un par de salidas acostumbrarse a calar sin mirar hacia abajo.",
+        "En ese aprendizaje inicial, el Shimano PD-RS500 resulta ligeramente más indulgente. Su muelle Light Action al mínimo pide menos fuerza de giro del talón para soltarse, y la mayor anchura de la base hace que sea un poco más fácil 'encontrar' el pedal con la planta del pie al arrancar en una cuesta."
+      ]
+    },
+    {
+      "id": "durabilidad-de-calas-y-superficie-de-apoyo",
+      "heading": "Durabilidad de las calas al caminar y superficie de apoyo en ruta",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde el ecosistema Shimano SPD-SL suele ganar adeptos. Las calas amarillas SM-SH11 de Shimano son más anchas y planas, y sus tacos amarillos de goma protegen el enganche delantero y trasero incluso si caminas por gravilla o escaleras de portal. Las calas Look Keo Grip también incluyen goma antideslizante, pero al ser un bloque más estrecho y prominente suelen desgastarse antes.",
+        "En cuanto a estabilidad sobre el pedal tras tres o cuatro horas de ruta, el cuerpo ancho de Shimano aporta una sensación de apoyo ligeramente más sólida bajo el pie, mientras que Look compensa con 40 gramos menos en las básculas."
+      ],
+      "callout": {
+        "label": "Compatibilidad con potenciómetros",
+        "text": "Si planeas comprar en el futuro unos pedales con potenciómetro Favero Assioma (el estándar más popular calidad-precio), ten en cuenta que usan calas Look Keo. Empezar ya con Look Keo evita cambiar de sistema después."
+      }
+    },
+    {
+      "id": "ajuste-de-cala-y-mantenimiento-estacional",
+      "heading": "Ajuste inicial de la cala y mantenimiento básico de los rodamientos",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar tus primeras calas en zapatillas de 3 tornillos, coloca el centro de la cala alineado ligeramente por detrás de la línea que une el primer y el quinto metatarso (la zona más ancha del antepié). En el Look Keo Classic 3 tienes la ventaja de poder usar la plantilla de memoria central si tus zapatillas tienen el cuarto tornillo central de Look, lo que agiliza enormemente futuros cambios de calas.",
+        "En cuanto al mantenimiento, ambos pedales piden muy poco: limpia la zona del muelle trasero con un cepillo seco tras rodar sobre asfalto mojado y aplica una gota mínima de lubricante seco en los pasadores del mecanismo. Evita echar grasa espesa por fuera, ya que solo atrapará polvo y arena del arcén."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-rs500-o-keo-classic-3",
+      "heading": "Veredicto final: ¿Shimano PD-RS500 o Look Keo Classic 3?",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Shimano PD-RS500 si es tu primera vez con pedales automáticos de carretera, si priorizas que las calas te duren más tiempo intactas al caminar en las paradas y si prefieres una base de apoyo más ancha y un desenganche ultrasuave.",
+        "Elige el Look Keo Classic 3 si quieres ahorrar 40 gramos al mismo precio, si tienes rodillas delicadas que agradecen las calas rojas de 9 grados o si en tu grupeta o futuros potenciómetros ya usan el estándar Look Keo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de pedir tus pedales de carretera en Amazon",
+    "paragraphs": [
+      "Asegúrate primero de que tus zapatillas de ciclismo tienen el triángulo de 3 agujeros en la suela (algunas zapatillas económicas de spinning solo tienen 2 ranuras SPD y no sirven para ninguno de estos dos pedales).",
+      "Comprueba también que cuentas con una llave Allen de 8 mm larga para instalar los pedales Look Keo (Shimano RS500 admite tanto llave fija de 15 mm como Allen de 8 mm) y aplica un poco de grasa en las roscas de las bielas antes de apretar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Vienen incluidas las calas en la caja de ambos pedales?",
+      "answer": "Sí. Las versiones oficiales de ambos modelos en Amazon incluyen el juego completo de calas y tornillos en la caja: Shimano PD-RS500 trae las calas amarillas SM-SH11 (6°) y Look Keo Classic 3 trae las calas grises Keo Grip (4,5°)."
+    },
+    {
+      "question": "¿Cuál de los dos es mejor si hago spinning en el gimnasio además de carretera?",
+      "answer": "Ninguno de los dos. Las bicicletas de spinning de gimnasio usan el sistema SPD de 2 tornillos (como el Shimano PD-M520). Si quieres usar las mismas zapatillas en calle y gimnasio, necesitas pedales SPD de 2 tornillos."
+    },
+    {
+      "question": "¿Cuánto duran los rodamientos de estos pedales de entrada?",
+      "answer": "Tanto Shimano como Look montan ejes sellados de acero cromoly muy fiables. Con un uso normal en carretera superan fácilmente los 15.000-20.000 km sin holguras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "mejores-llaves-dinamometricas-bicicleta-carbono"
+  ],
+  "wordCount": 1348,
+  "readTime": "7 min de lectura"
+}

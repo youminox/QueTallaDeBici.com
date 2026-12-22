@@ -1,0 +1,268 @@
+{
+  "id": 273,
+  "slug": "mejores-ciclocomputadores-igpsport-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Mejores Ciclocomputadores iGPSPORT en Amazon: BSC100S, BSC200, BSC300 y iGS630S",
+  "metaDescription": "Comparamos todos los GPS de iGPSPORT en Amazon: diferencias de pantalla, mapas, autonomía y qué modelo conviene a principiantes y avanzados.",
+  "primaryKeyword": "mejores ciclocomputadores igpsport modelos",
+  "secondaryKeywords": [
+    "mejores ciclocomputadores igpsport modelos espana",
+    "mejores ciclocomputadores igpsport modelos latinoamerica",
+    "comparativa mejores ciclocomputadores igpsport modelos amazon"
+  ],
+  "amazonBrandsModels": [
+    "iGPSPORT BSC100S",
+    "iGPSPORT BSC200",
+    "iGPSPORT BSC300",
+    "iGPSPORT iGS630S",
+    "iGPSPORT iGS800"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbano",
+    "sizingStandard": "Anclaje cuarto de vuelta estándar Garmin",
+    "compatibility": "ANT+ & Bluetooth | Strava & Komoot Sync",
+    "keyAlert": "El BSC100S no navega rutas GPX; para seguir tracks con línea necesitas mínimo el BSC200, y para ver mapas reales el BSC300 o iGS630S."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de iGPSPORT en Amazon, el BSC100S es el rey económico para registrar rutas y sensores sin mapas; el BSC300 ofrece la mejor relación calidad-precio con pantalla a color y mapas integrados por menos de 130 €; y el iGS630S destaca para ultradistancia y MTB cerrado gracias a su GPS multibanda (Dual-Band) y sus 40 horas de autonomía real.",
+  "comparisonTable": {
+    "caption": "Comparativa de toda la gama de ciclocomputadores iGPSPORT en Amazon",
+    "headers": [
+      "Modelo",
+      "Pantalla",
+      "Navegación GPX",
+      "GPS Multibanda",
+      "Autonomía"
+    ],
+    "rows": [
+      [
+        "iGPSPORT BSC100S",
+        "2,6\" monocromo",
+        "No",
+        "No",
+        "~40 horas"
+      ],
+      [
+        "iGPSPORT BSC200",
+        "2,5\" monocromo",
+        "Sí (línea sin mapa)",
+        "No",
+        "~30 horas"
+      ],
+      [
+        "iGPSPORT BSC300",
+        "2,4\" color",
+        "Sí (mapas a color)",
+        "No",
+        "~20 horas"
+      ],
+      [
+        "iGPSPORT iGS630S",
+        "2,8\" color",
+        "Sí (mapas + recálculo)",
+        "Sí (Dual-Band)",
+        "~40–45 horas"
+      ],
+      [
+        "iGPSPORT iGS800",
+        "3,5\" táctil color",
+        "Sí (mapas avanzados)",
+        "Sí (Dual-Band)",
+        "~50 horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "iGPSPORT BSC100S",
+      "badge": "Superventas básico de 35 €",
+      "bestFor": "Principiantes que quieren sustituir el cuentakilómetros de cable y subir salidas a Strava",
+      "priceRange": "32 – 45 € / $",
+      "keySpecs": [
+        "Pantalla LCD monocromo de 2,6\" de altísimo contraste bajo sol",
+        "Compatible con sensores ANT+ y Bluetooth (pulso, cadencia, velocidad, potenciómetro)",
+        "Puerto USB-C con hasta 40 horas de batería",
+        "Sincronización automática con Strava y TrainingPeaks vía app"
+      ],
+      "pros": [
+        "Precio imbatible con soporte para potenciómetros y carga USB-C",
+        "Visibilidad cristalina bajo luz solar directa",
+        "Muy ligero (67 g) y sin configuraciones complejas"
+      ],
+      "cons": [
+        "No permite cargar ni seguir rutas GPX",
+        "Sin altímetro barométrico avanzado en algunas mediciones de pendiente instantánea"
+      ],
+      "analysis": "El iGPSPORT BSC100S es el ciclocomputador de entrada más recomendable de Amazon para quien no necesita mapas. Por lo que cuesta un cuentakilómetros de cable clásico, ofrece pantalla grande personalizable, puerto USB-C moderno, 40 horas de batería, compatibilidad completa con bandas de pulso y potenciómetros ANT+/BLE y subida directa de tus rutas a Strava desde el teléfono móvil.",
+      "queryES": "iGPSPORT BSC100S ciclocomputador",
+      "queryUS": "iGPSPORT BSC100S bike computer"
+    },
+    {
+      "name": "iGPSPORT BSC200",
+      "badge": "Seguimiento de track económico",
+      "bestFor": "Ciclistas que siguen rutas conocidas de carretera o entrenan por zonas sin necesitar mapa de fondo",
+      "priceRange": "55 – 75 € / $",
+      "keySpecs": [
+        "Pantalla monocromo de 2,5\" ultrafina",
+        "Seguimiento de rutas GPX en formato línea (migas de pan) con avisos de giro",
+        "Compatible con radar trasero ANT+ y rodillos inteligentes",
+        "Hasta 30 horas de autonomía"
+      ],
+      "pros": [
+        "Permite cargar tracks GPX desde la app por un precio mínimo",
+        "Compatible con radares traseros tipo Garmin Varia",
+        "Cuerpo delgado y botones suaves"
+      ],
+      "cons": [
+        "No muestra calles ni mapas topográficos debajo de la línea",
+        "En cruces complejos de montaña cuesta saber qué desvío tomar"
+      ],
+      "analysis": "El iGPSPORT BSC200 añade sobre el BSC100S la posibilidad de cargar rutas GPX y ver avisos de desvío, además de compatibilidad con radares traseros y rodillos indoor. Sin embargo, al mostrar únicamente una línea negra sobre fondo vacío sin calles ni caminos, resulta práctico en carreteras comarcales claras pero limitado en pistas de MTB con múltiples bifurcaciones.",
+      "queryES": "iGPSPORT BSC200 GPS ciclismo",
+      "queryUS": "iGPSPORT BSC200 cycling GPS"
+    },
+    {
+      "name": "iGPSPORT BSC300",
+      "badge": "Mejor relación calidad-precio con mapas",
+      "bestFor": "Ciclistas de carretera y gravel que quieren mapas a color sin gastar más de 150 €",
+      "priceRange": "105 – 130 € / $",
+      "keySpecs": [
+        "Pantalla a color de 2,4\" muy nítida con botones físicos",
+        "Mapas globales a color precargados y descargables gratis",
+        "Compatible con cambios electrónicos Di2/eTap y radar Varia",
+        "Batería de unas 20 horas reales con carga USB-C"
+      ],
+      "pros": [
+        "El ciclocomputador con mapas a color reales más barato del mercado",
+        "Interfaz colorida muy legible y rápida",
+        "Cuerpo compacto de solo 67 g"
+      ],
+      "cons": [
+        "Pantalla de 2,4\" algo justa si tienes presbicia al leer calles",
+        "Sin GPS de doble banda (Dual-Band)"
+      ],
+      "analysis": "El iGPSPORT BSC300 rompe la barrera de los 130 euros ofreciendo navegación real sobre mapas a color. A diferencia del BSC200, aquí sí ves carreteras secundarias, curvas y pueblos bajo tu track GPX, lo que facilita muchísimo orientarse en rutas nuevas de carretera o gravel. Sus 20 horas de batería y compatibilidad con cambios electrónicos y radares lo convierten en la compra estrella para la mayoría de aficionados.",
+      "queryES": "iGPSPORT BSC300 GPS mapas",
+      "queryUS": "iGPSPORT BSC300 GPS bike computer"
+    },
+    {
+      "name": "iGPSPORT iGS630S",
+      "badge": "Mejor para MTB, bosques y ultradistancia",
+      "bestFor": "Ciclistas de MTB, bikepacking y gran fondo que exigen Dual-Band y 40 horas de batería",
+      "priceRange": "175 – 215 € / $",
+      "keySpecs": [
+        "Pantalla a color de 2,8\" con botones físicos",
+        "GPS Multibanda (Dual-Band L1+L5) de alta precisión",
+        "Autonomía real de 35–45 horas",
+        "16 GB de almacenamiento y recálculo fuera de ruta"
+      ],
+      "pros": [
+        "Doble de batería y pantalla más grande que el BSC300",
+        "Precisión multibanda excelente bajo árboles densos",
+        "Función iClimb para visualizar puertos por delante"
+      ],
+      "cons": [
+        "El recálculo automático es algo más lento que en Garmin",
+        "Sin control táctil"
+      ],
+      "analysis": "El iGPSPORT iGS630S es la versión mejorada del popular iGS630 incorporando chip GPS multibanda y estirando la batería hasta las 45 horas declaradas. Es el modelo indicado si practicas MTB en bosques cerrados, viajas varios días en bikepacking o prefieres una pantalla más generosa de 2,8 pulgadas para ver cómodamente el mapa y seis campos de datos simultáneos.",
+      "queryES": "iGPSPORT iGS630S ciclocomputador",
+      "queryUS": "iGPSPORT iGS630S bike computer"
+    },
+    {
+      "name": "iGPSPORT iGS800",
+      "badge": "Tope de gama táctil de 3,5\"",
+      "bestFor": "Quienes buscan pantalla gigante estilo Garmin 1040 a mitad de precio",
+      "priceRange": "280 – 330 € / $",
+      "keySpecs": [
+        "Pantalla táctil a color de 3,5\" + 6 botones físicos",
+        "GPS Multibanda, Wi-Fi, 32 GB de memoria y 50 horas de batería",
+        "Recálculo inteligente offline sin depender del móvil",
+        "Análisis avanzado de estado de entrenamiento y recuperación"
+      ],
+      "pros": [
+        "Pantalla enorme de gran visibilidad para mapas detallados",
+        "Control híbrido táctil y por botones",
+        "Autonomía líder de hasta 50 horas"
+      ],
+      "cons": [
+        "Tamaño grande sobre potencias cortas",
+        "Precio ya cercano a ofertas del Garmin Edge Explore 2 o 540"
+      ],
+      "analysis": "El iGPSPORT iGS800 compite directamente contra los tope de gama de Garmin y Hammerhead. Aporta una pantalla táctil de 3,5 pulgadas muy rápida, navegación offline completa con recálculo sin teléfono y una batería monstruosa de 50 horas, manteniendo una ventaja de precio notable frente a los buques insignia occidentales.",
+      "queryES": "iGPSPORT iGS800 GPS ciclismo",
+      "queryUS": "iGPSPORT iGS800 cycling computer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-gama-bsc-vs-igs",
+      "heading": "Gama BSC vs gama iGS: cómo ordena iGPSPORT sus modelos",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de iGPSPORT en Amazon puede parecer confuso por la cantidad de siglas similares, pero se divide claramente en dos familias. La serie BSC (BSC100S, BSC200, BSC300) está orientada a ofrecer dispositivos ultrafinos, ligeros y al precio más competitivo posible, prescindiendo de memoria masiva o GPS multibanda.",
+        "La serie iGS (iGS630S, iGS800) representa la gama avanzada de la marca: añade pantallas más grandes de 2,8\" a 3,5\", receptores satelitales de doble frecuencia L1+L5, baterías de altísima capacidad para pruebas de ultradistancia y funciones de navegación con recálculo inteligente."
+      ]
+    },
+    {
+      "id": "app-igpsport-strava-komoot",
+      "heading": "Sincronización con Strava, Komoot y sensores externos",
+      "level": 2,
+      "paragraphs": [
+        "Todos los modelos actuales de iGPSPORT se gestionan desde la aplicación gratuita iGPSPORT en iOS y Android. Desde ella puedes configurar las páginas de datos en segundos (sin pelear con los botones del dispositivo) y vincular tu cuenta de Strava o Komoot para que cada ruta grabada se suba automáticamente nada más terminar.",
+        "Además, toda la gama es compatible con protocolos estándar ANT+ y Bluetooth, por lo que funcionan sin problemas con bandas de pecho Garmin/Polar/Magene, sensores de cadencia y velocidad económicos o radares traseros Garmin Varia RTL515."
+      ],
+      "callout": {
+        "label": "Compatibilidad de soportes",
+        "text": "Todos los ciclocomputadores iGPSPORT usan exactamente el mismo anclaje trasero de cuarto de vuelta que Garmin; cualquier soporte adelantado Garmin del mercado te servirá."
+      }
+    },
+    {
+      "id": "cuando-compensan-frente-a-garmin",
+      "heading": "Cuándo conviene iGPSPORT frente a Garmin o Wahoo",
+      "level": 2,
+      "paragraphs": [
+        "iGPSPORT brilla especialmente por debajo de los 200 euros: ni Garmin ni Wahoo tienen nada que iguale al BSC100S por 35 € o al BSC300 con mapas a color por 115 €. En cambio, cuando subes al rango de los 300 euros (iGS800), la diferencia de precio frente a un Garmin Edge 540 o Edge Explore 2 se estrecha y la madurez del ecosistema Garmin Connect suele pesar más para usuarios avanzados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo de iGPSPORT elegir según tu presupuesto y uso",
+    "paragraphs": [
+      "Si solo quieres ver velocidad, distancia, pulso y subir tus rutas a Strava gastando lo mínimo, el iGPSPORT BSC100S es imbatible. Si quieres empezar a seguir rutas descargadas de Wikiloc o Komoot sin gastar demasiado, salta directamente al BSC300 antes que al BSC200: tener mapas a color reales debajo de la línea evita muchas pérdidas en cruces.",
+      "Por último, si haces MTB en bosques densos, bikepacking o salidas de más de 10 horas, el iGS630S justifica cada euro extra gracias a su GPS multibanda, pantalla de 2,8 pulgadas y 40 horas de autonomía."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los mapas de iGPSPORT BSC300 e iGS630S son gratuitos?",
+      "answer": "Sí. Puedes descargar los mapas de España, Latinoamérica o cualquier país directamente desde la app móvil de iGPSPORT o por cable USB desde su web oficial de forma totalmente gratuita."
+    },
+    {
+      "question": "¿Incluyen soporte adelantado en la caja los iGPSPORT?",
+      "answer": "Normalmente incluyen el soporte básico de goma para manillar o potencia (excepto packs específicos). Si quieres un soporte adelantado rígido, puedes añadir el soporte iGPSPORT M80 o cualquier soporte compatible Garmin."
+    },
+    {
+      "question": "¿Funcionan los iGPSPORT con sensores Magene o Coospo?",
+      "answer": "Sí, al utilizar los estándares abiertos ANT+ y Bluetooth Low Energy, emparejan perfectamente con sensores de velocidad, cadencia y pulso de marcas económicas como Magene, Coospo, XOSS o Decathlon."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos"
+  ],
+  "wordCount": 1408,
+  "readTime": "7 min de lectura"
+}

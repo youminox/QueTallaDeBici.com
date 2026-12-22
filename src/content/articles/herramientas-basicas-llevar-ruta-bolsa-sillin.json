@@ -1,0 +1,196 @@
+{
+  "id": 248,
+  "slug": "herramientas-basicas-llevar-ruta-bolsa-sillin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Qué Herramientas Llevar Siempre en Ruta (Lista Esencial para No Quedarte Tirado)",
+  "metaDescription": "Checklist ligero para salidas de carretera y MTB: cámara o mechas, desmontables, multiherramienta con tronchacadenas, eslabón rápido y bomba/CO2.",
+  "primaryKeyword": "herramientas basicas llevar ruta bolsa sillin",
+  "secondaryKeywords": [
+    "herramientas basicas llevar ruta bolsa sillin espana",
+    "herramientas basicas llevar ruta bolsa sillin latinoamerica",
+    "guia practica herramientas basicas llevar ruta bolsa sillin"
+  ],
+  "amazonBrandsModels": [
+    "Crankbrothers M19",
+    "Topeak Aero Wedge Pack"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Cicloturismo",
+    "sizingStandard": "Peso total kit básico: 320–480 g en bolsa de 0,6–1,0 L",
+    "compatibility": "Válvula Presta/Schrader | Eslabón rápido 9/10/11/12v",
+    "keyAlert": "De nada sirve llevar una multiherramienta sin tronchacadenas ni un eslabón rápido compatible con las velocidades exactas de tu cassette."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El kit esencial para no quedarte tirado en ninguna salida cabe en una bolsa de sillín de 0,8 litros y consta de: 1 cámara de repuesto compatible (o kit de mechas si vas tubeless más 1 cámara de emergencia), 2 desmontables de plástico, una multiherramienta con llaves Allen 4/5/6 mm, Torx T25 y tronchacadenas, 1 eslabón rápido de tus velocidades y una minibomba o inflador de CO2.",
+  "products": [
+    {
+      "name": "Crankbrothers M19 Multiherramienta 19 Funciones",
+      "badge": "Multiherramienta todoterreno",
+      "bestFor": "Salidas de carretera, gravel y MTB donde necesitas tronchacadenas integrado fiable.",
+      "priceRange": "28 – 36 € / $",
+      "keySpecs": [
+        "19 herramientas incluyendo Allen 2, 2.5, 3, 4, 5, 6, 8 mm y Torx T10/T25",
+        "Tronchacadenas compatible con cadenas de 8, 9, 10, 11 y 12 velocidades",
+        "Llaves de radios integradas (#0, 1, 2, 3) y destornilladores plano/estrella",
+        "Peso contenido de 175 g con estuche metálico protector"
+      ],
+      "pros": [
+        "El tronchacadenas tiene buen brazo de palanca y no se dobla con cadenas de 12v",
+        "Incluye llave Allen de 8 mm para apretar bielas o pedales flojos en ruta"
+      ],
+      "cons": [
+        "No incorpora alicates para abrir eslabones rápidos duros"
+      ],
+      "analysis": "Muchas multiherramientas baratas omiten el tronchacadenas o lo fabrican con acero blando que se parte al primer pin duro. La Crankbrothers M19 ofrece 19 funciones reales en acero de alta resistencia y un tronchacadenas sólido válido hasta 12 velocidades, resolviendo el 99 % de averías mecánicas en ruta dentro de un bloque compacto de 175 gramos.",
+      "queryES": "Crankbrothers M19 multiherramienta",
+      "queryUS": "Crankbrothers M19 multi tool"
+    },
+    {
+      "name": "Topeak Aero Wedge Pack Bolsa de Sillín",
+      "badge": "Almacenaje aerodinámico y estanco",
+      "bestFor": "Llevar cámara, desmontables y multiherramienta bajo el sillín sin ocupar bolsillos del maillot.",
+      "priceRange": "18 – 26 € / $",
+      "keySpecs": [
+        "Disponible en tallas Small (0,66 L), Medium (0,98 L) y Large (1,48 L)",
+        "Fijación mediante correas de velcro o sistema QuickClick a los raíles",
+        "Tejido de nylon 1200 Denier resistente a salpicaduras y barro",
+        "Banda reflectante trasera y trabilla para colgar luz trasera"
+      ],
+      "pros": [
+        "La talla Medium (0,98 L) aloja cámara, desmontables, M19 y CO2 sin abultar",
+        "No golpea contra los muslos al pedalear ni hace ruido en baches"
+      ],
+      "cons": [
+        "Si llevas luz radar trasera en la tija, verifica que quede espacio debajo de la bolsa"
+      ],
+      "analysis": "Llevar herramientas metálicas sueltas en los bolsillos del maillot resulta incómodo y peligroso si sufres una caída de espaldas. La Topeak Aero Wedge Pack en talla Medium (0,98 L) encaja limpia bajo los raíles del sillín, protege el kit frente a lluvia y mantiene libres tus bolsillos para comida, móvil y chubasquero.",
+      "queryES": "Topeak Aero Wedge Pack bolsa sillin",
+      "queryUS": "Topeak Aero Wedge Pack saddle bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "kit-reparacion-pinchazos-camara-tubeless",
+      "heading": "Bloque 1: Kit antipinchazos (cámara tradicional vs sistema Tubeless)",
+      "level": 2,
+      "paragraphs": [
+        "Nueve de cada diez paradas forzadas en carretera o montaña se deben a un pinchazo. Si ruedas con cámara interior tradicional, necesitas llevar al menos una cámara de repuesto de tu medida y tipo de válvula exacta (Presta fina o Schrader gruesa), dos desmontables de nylon rígido (nunca metálicos para no mellar la llanta) y una cajita mínima de parches autoadhesivos por si pinchas una segunda vez en la misma salida.",
+        "Si utilizas ruedas Tubeless Ready con líquido sellante, lleva un kit compacto de mechas (tiras de caucho vulcanizado con punzón) para taponar cortes de 3 a 6 mm que el líquido no consiga cerrar solo, además de una cámara de repuesto ligera (butilo fino o TPU) por si sufres un destalonamiento o una raja lateral imposible de sellar."
+      ],
+      "bullets": [
+        "Comprueba la longitud de la válvula de tu cámara de repuesto si llevas llantas de perfil alto (40–60 mm).",
+        "Lleva un pequeño trozo de cubierta vieja o un billete/envoltorio rígido para taponar rajas por dentro.",
+        "Las cámaras de TPU modernas pesan apenas 35-45 g y ocupan un tercio que las de butilo."
+      ]
+    },
+    {
+      "id": "inflado-bomba-manual-vs-co2",
+      "heading": "Bloque 2: Cómo volver a inflar (minibomba, CO2 o inflador eléctrico)",
+      "level": 2,
+      "paragraphs": [
+        "Reparar el pinchazo no sirve de nada si luego no puedes alcanzar la presión mínima para rodar sin volver a pellizcar la cámara. En carretera, donde necesitas entre 5,5 y 7 bares, una minibomba de mano barata requiere cientos de emboladas agotadoras; combinar un cabezal regulador de CO2 con dos bombonas roscadas de 16 g (o 25 g en ruedas anchas de MTB 29\") te deja la rueda hinchada en cinco segundos.",
+        "No obstante, las bombonas de CO2 se agotan si cometes un error al enroscar o si pinchas tres veces. Por eso en salidas largas o remotas de montaña y gravel conviene llevar siempre una minibomba telescópica compacta sujeta junto al portabidón como respaldo infinito, o un inflador eléctrico de bolsillo cargado antes de salir."
+      ]
+    },
+    {
+      "id": "mecanica-urgencia-multiherramienta-eslabon",
+      "heading": "Bloque 3: Mecánica básica de urgencia (tornillería y rotura de cadena)",
+      "level": 2,
+      "paragraphs": [
+        "El segundo motivo más temido para llamar a casa en ruta es partir la cadena o que se afloje un tornillo crítico de la potencia, la cala de la zapatilla o el eje pasante de la rueda. Tu multiherramienta debe incluir obligatoriamente llaves Allen de 4, 5 y 6 mm, llave Torx T25 (para discos de freno y muchos tornillos actuales) y un tronchacadenas integrado.",
+        "Junto al tronchacadenas, guarda siempre un eslabón rápido (Quick-Link / Missing Link) nuevo en un sobrecito dentro de la bolsa del sillín. Recuerda que los eslabones rápidos son específicos según el número de velocidades de tu transmisión (9v, 10v, 11v o 12v): uno de 10v no cierra bien en una cadena de 12v."
+      ],
+      "callout": {
+        "label": "No olvides la patilla de cambio",
+        "text": "Si haces MTB o gravel por zonas con ramas y piedras, lleva una patilla de cambio de repuesto específica para tu cuadro (pesa 15 g y cuesta 15 €): si doblas o partes la tuya, ningún taller de ruta tendrá exactamente la de tu modelo."
+      }
+    },
+    {
+      "id": "tabla-checklist-bolsa-sillin",
+      "heading": "Tabla checklist: qué meter en la bolsa según tu disciplina",
+      "level": 2,
+      "paragraphs": [
+        "Revisa esta lista comparativa para montar tu bolsa de sillín o bote portaherramientas sin peso muerto innecesario."
+      ],
+      "table": {
+        "caption": "Lista esencial de herramientas y repuestos para carretera, gravel y MTB",
+        "headers": [
+          "Elemento",
+          "Carretera (peso mín.)",
+          "Gravel / MTB",
+          "Función crítica en ruta"
+        ],
+        "rows": [
+          [
+            "Cámara repuesto (o TPU)",
+            "1 unidad (700×25/32c)",
+            "1 unidad (aunque vayas tubeless)",
+            "Salvar pinchazos graves o destalonamientos"
+          ],
+          [
+            "Kit de mechas tubeless",
+            "Opcional (si usas tubeless)",
+            "Imprescindible (tiras 1,5 y 3,5 mm)",
+            "Sellar cortes en banda sin quitar la rueda"
+          ],
+          [
+            "Desmontables nylon",
+            "2 unidades rígidas",
+            "2 unidades rígidas",
+            "Sacar cubiertas duras sin dañar la llanta"
+          ],
+          [
+            "Multiherramienta + tronchacadenas",
+            "Allen 3/4/5/6, T25, troncha",
+            "Igual + Allen 8 mm (pedales/bielas)",
+            "Apretar ejes, sillín, calas y abrir cadena rota"
+          ],
+          [
+            "Eslabón rápido",
+            "1 par (exacto 10/11/12v)",
+            "1 par (exacto 11/12v)",
+            "Unir la cadena en 2 minutos tras retirar el eslabón roto"
+          ],
+          [
+            "Inflado (CO2 o minibomba)",
+            "1-2 bombonas CO2 16 g + cabezal",
+            "Minibomba alto volumen o CO2 25 g",
+            "Recuperar presión de rodaje tras reparar"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor llevar las herramientas en una bolsa bajo el sillín o en un bote portaherramientas?",
+      "answer": "En carretera o rutas de invierno donde solo usas un bidón de agua, el bote portaherramientas en el segundo portabidón mantiene la bici limpia, baja el centro de gravedad y deja espacio libre en la tija para el radar Varia. En verano o rutas largas donde necesitas dos bidones de agua, la bolsa de sillín es imprescindible."
+    },
+    {
+      "question": "¿Caducan las cámaras de repuesto o las mechas tubeless si pasan un año en la bolsa?",
+      "answer": "Las cámaras de butilo pueden rozarse con las llaves metálicas de la multiherramienta dentro de la bolsa por las vibraciones. Envuelve siempre la cámara en un guante de nitrilo o una bolsita zip aparte. Las mechas tubeless secan su adhesivo si quedan abiertas al aire; guárdalas siempre en su tubo hermético."
+    },
+    {
+      "question": "¿Qué tamaño de bombona de CO2 necesito para MTB de 29 pulgadas?",
+      "answer": "Una bombona estándar de 16 g apenas llena una cubierta ancha de MTB 29×2,25\" a 1,1 bares. Para MTB o Gravel ancho (45 mm+), utiliza bombonas de 25 gramos o una minibomba de alto volumen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "hitway-bk5-bicicleta-electrica-plegable-analisis"
+  ],
+  "wordCount": 1262,
+  "readTime": "7 min de lectura"
+}

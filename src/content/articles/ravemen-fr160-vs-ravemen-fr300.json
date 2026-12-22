@@ -1,0 +1,201 @@
+{
+  "id": 317,
+  "slug": "ravemen-fr160-vs-ravemen-fr300",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "luces-visibilidad-seguridad",
+  "title": "Ravemen FR160 vs Ravemen FR300: ¿Merece la Pena la Versión de 300 Lm?",
+  "metaDescription": "Enfrentamos ambas luces integradas bajo soporte de GPS: brillo diurno, función powerbank del FR300, peso en el soporte y autonomía real.",
+  "primaryKeyword": "ravemen fr160 vs ravemen fr300",
+  "secondaryKeywords": [
+    "ravemen fr160 vs ravemen fr300 espana",
+    "ravemen fr160 vs ravemen fr300 latinoamerica",
+    "comparativa ravemen fr160 vs ravemen fr300 amazon"
+  ],
+  "amazonBrandsModels": [
+    "Ravemen FR160",
+    "Ravemen FR300"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / Ciclocomputador Integrado",
+    "sizingStandard": "Acople sándwich Garmin/Wahoo (75×57×21 mm FR160 vs 82×60×25,5 mm FR300)",
+    "compatibility": "Soportes Garmin de serie; adaptadores Wahoo y Bryton incluidos/disponibles",
+    "keyAlert": "La Ravemen FR160 y la FR300 son luces de POSICIÓN (para ser visto de día/crepúsculo), NO focos para iluminar carreteras oscuras de noche."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí merece la pena dar el salto a la Ravemen FR300 frente a la FR160 si buscas máxima visibilidad a plena luz del sol (300 lúmenes diurnos frente a 160 lm), encendido/apagado automático y el doble de autonomía real (1.200 mAh vs 380 mAh), además de servir como powerbank de emergencia para tu GPS. La Ravemen FR160 sigue siendo mejor opción solo si priorizas el peso pluma (55 g vs 75 g) y el perfil más delgado posible bajo tu Garmin.",
+  "comparisonTable": {
+    "caption": "Ravemen FR160 vs. Ravemen FR300: comparativa técnica punto por punto",
+    "headers": [
+      "Característica",
+      "Ravemen FR160",
+      "Ravemen FR300"
+    ],
+    "rows": [
+      [
+        "Potencia máxima (parpadeo diurno)",
+        "160 lúmenes",
+        "300 lúmenes"
+      ],
+      [
+        "Capacidad de batería",
+        "380 mAh (USB-C)",
+        "1.200 mAh (USB-C)"
+      ],
+      [
+        "Autonomía máxima",
+        "Hasta 13,5 horas",
+        "Hasta 24 horas"
+      ],
+      [
+        "Encendido/apagado automático",
+        "No",
+        "Sí (sensor de movimiento)"
+      ],
+      [
+        "Función Powerbank de emergencia",
+        "No",
+        "Sí (carga GPS Garmin/Wahoo)"
+      ],
+      [
+        "Peso",
+        "55 g",
+        "75 g"
+      ],
+      [
+        "Precio orientativo",
+        "32 – 42 € / $",
+        "48 – 60 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ravemen FR160",
+      "badge": "Ultraligera y discreta",
+      "bestFor": "Ciclistas de carretera minimalistas que quieren gastar poco y añadir solo 55 g bajo el GPS",
+      "priceRange": "32 – 42 € / $",
+      "keySpecs": [
+        "Diseño en sándwich que se intercala entre el soporte adelantado y el ciclocomputador",
+        "160 lúmenes en modo Warning Flashing diurno y lente gran angular",
+        "Batería de 380 mAh con carga USB-C (4–13,5 h según modo)",
+        "Solo 55 gramos de peso y resistencia al agua IPX6"
+      ],
+      "pros": [
+        "Apenas eleva 21 mm el ciclocomputador y pesa solo 55 g (segura para soportes ligeros)",
+        "Precio muy accesible (~35 €) manteniendo el cockpit totalmente limpio",
+        "Compatible de serie con Garmin y mediante pestañas intercambiables con Wahoo"
+      ],
+      "cons": [
+        "Batería pequeña de 380 mAh (en modo fijo medio dura solo unas 4 horas)",
+        "Sin encendido automático ni carga de emergencia"
+      ],
+      "analysis": "La Ravemen FR160 inventó una solución brillante para quienes odian colgar luces voluminosas del manillar de carretera: se acopla directamente al cuarto de giro de tu soporte adelantado y el Garmin o Wahoo se encaja justo encima. Con 55 gramos y 21 mm de grosor pasa casi desapercibida. Sus 160 lúmenes en modo parpadeo diurno cumplen bien en días nublados, túneles cortos y tráfico urbano, aunque en carreteras abiertas con sol frontal intenso su batería de 380 mAh obliga a recargarla cada 2 o 3 salidas.",
+      "queryES": "Ravemen FR160 luz bicicleta",
+      "queryUS": "Ravemen FR160 bike light"
+    },
+    {
+      "name": "Ravemen FR300",
+      "badge": "Más potente, autónoma y powerbank",
+      "bestFor": "Rutas largas de todo el día, días muy soleados y uso despreocupado con auto-on/off",
+      "priceRange": "48 – 60 € / $",
+      "keySpecs": [
+        "Doble potencia: hasta 300 lúmenes en parpadeo diurno visible a gran distancia",
+        "Batería triple de 1.200 mAh con hasta 24 horas de autonomía real",
+        "Encendido y apagado automático inteligente al detectar movimiento",
+        "Cable USB-C a USB-C/Micro-USB para recargar tu GPS en ruta (powerbank)"
+      ],
+      "pros": [
+        "Visibilidad diurna muy superior bajo sol fuerte de verano gracias a sus 300 lm",
+        "Más del triple de batería: olvídate de cargarla durante semanas de salidas cortas",
+        "El modo automático se apaga a los 2 minutos en parado para no gastar batería en la cafetería"
+      ],
+      "cons": [
+        "20 gramos más pesada (75 g) y 4,5 mm más gruesa: vigila soportes plásticos endebles",
+        "Cuesta unos 15–20 € más que la FR160"
+      ],
+      "analysis": "La Ravemen FR300 escucha todas las peticiones de los usuarios de la FR160 y las mejora de golpe. Al multiplicar por tres la capacidad de batería (1.200 mAh) y duplicar la potencia hasta los 300 lúmenes, se convierte en una auténtica luz diurna de carretera visible desde cientos de metros incluso con sol de cara. Además, añade dos funciones comodísimas: el modo de encendido/apagado automático (arrancas a pedalear y se enciende sola; paras a tomar un café y se apaga a los 2 minutos) y la salida de carga para salvar tu Garmin Edge si te quedas sin batería en una ruta épica. Solo asegúrate de llevar un soporte frontal rígido (preferiblemente de aluminio o anclado a la potencia) capaz de aguantar sin vibrar el peso combinado de la luz (75 g) más un GPS grande.",
+      "queryES": "Ravemen FR300 luz bicicleta",
+      "queryUS": "Ravemen FR300 bike light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-real-160-vs-300-lumenes-de-dia",
+      "heading": "160 lm vs. 300 lm a plena luz del sol: ¿se nota realmente?",
+      "level": 2,
+      "paragraphs": [
+        "De noche o dentro de un túnel, tanto 160 como 300 lúmenes llaman muchísimo la atención. Sin embargo, al mediodía bajo el sol brillante de España o Latinoamérica, la luz ambiental es tan intensa que una luz de 160 lúmenes empieza a perder contraste más allá de los 150–200 metros.",
+        "La Ravemen FR300 dobla el flujo luminoso con un patrón de doble destello rápido que capta el ojo de los conductores que vienen de frente en cruces y rotondas mucho antes, acercándose al rendimiento de luces diurnas dedicadas como la Bontrager Ion 200 RT o Flare delantera."
+      ]
+    },
+    {
+      "id": "soporte-y-peso-combinado-con-ciclocomputador",
+      "heading": "Cuidado con el peso combinado sobre el soporte adelantado del manillar",
+      "level": 2,
+      "paragraphs": [
+        "Al montar cualquiera de estas dos luces en formato sándwich, el brazo de tu soporte adelantado pasa a soportar el peso del ciclocomputador más la luz. Si llevas un Garmin Edge 540 (~80 g) + FR160 (55 g) sumas 135 g; pero si llevas un Edge 1040/1050 (~130 g) + FR300 (75 g) superas los 205 gramos haciendo palanca en cada bache.",
+        "En soportes originales de aluminio (como K-Edge o los soportes integrados atornillados a la potencia) no hay ningún problema. En cambio, en soportes baratos de plástico fino fijados con una sola brida al manillar, el peso de la FR300 con un GPS grande puede hacer vibrar el conjunto o incluso fatigarlo con el tiempo."
+      ],
+      "callout": {
+        "label": "Usa siempre el cordón de seguridad",
+        "text": "Tanto la FR160 como la FR300 añaden un segundo punto de giro plástico en tu montaje. Pasa siempre el cordón elástico de seguridad de tu GPS alrededor del manillar por si algún bache fuerte suelta el soporte."
+      }
+    },
+    {
+      "id": "no-las-confundas-con-un-foco-nocturno",
+      "heading": "Importante: luz diurna de posición vs. foco delantero para ver de noche",
+      "level": 2,
+      "paragraphs": [
+        "Es fundamental no equivocarse de categoría: ni la Ravemen FR160 ni la FR300 tienen óptica enfocada para iluminar la carretera de noche. Al ir planas delante del GPS, dispersan la luz en un ángulo muy amplio (como un faro de posición) para que te vean a ti, pero a partir de 20 km/h en una carretera sin farolas no verás los baches a tiempo.",
+        "Si sales antes del amanecer o regresas de noche cerrada, úsalas como luz de respaldo o acompáñalas de un foco delantero verdadero con corte antideslumbrante (como la Magicshine EVO 1700 colgada debajo del mismo soporte)."
+      ]
+    },
+    {
+      "id": "veredicto-fr160-vs-fr300",
+      "heading": "Veredicto: cuál elegir según tu presupuesto y salidas",
+      "level": 2,
+      "paragraphs": [
+        "Por apenas 15–18 euros de diferencia en Amazon, la Ravemen FR300 es la compra más inteligente para la gran mayoría: duplica la visibilidad diurna, triplica la batería, se enciende y apaga sola y puede rescatar tu ciclocomputador si te quedas sin carga.",
+        "Quédate con la Ravemen FR160 únicamente si buscas ahorrar peso al máximo (55 g), usas un soporte de plástico ligero o solo necesitas luz de visibilidad puntual para túneles y tramos cortos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Compatibilidad con Garmin, Wahoo y Hammerhead al comprar",
+    "paragraphs": [
+      "De fábrica, tanto la FR160 como la FR300 vienen configuradas con el inserto superior e inferior para ciclocomputadores Garmin. Si utilizas Wahoo Elemnt (Bolt/Roam), revisa la descripción de la oferta en Amazon para confirmar que incluye las pestañas adaptadoras QTM01 de Wahoo (en la FR300 suelen venir incluidas o se adquieren por unos 6–8 €).",
+      "Si usas Hammerhead Karoo, necesitarás montar el adaptador de cuarto de giro Garmin que viene en la caja del propio Karoo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Ravemen FR300 puede cargar un teléfono móvil o solo el GPS?",
+      "answer": "Su batería interna es de 1.200 mAh, pensada específicamente como rescate para recargar un ciclocomputador GPS (Garmin/Wahoo) o una luz trasera durante la ruta. A un smartphone moderno apenas le daría un 15–20 % de carga."
+    },
+    {
+      "question": "¿Resisten la lluvia intensa montadas delante del GPS?",
+      "answer": "Sí, ambas cuentan con certificación IPX6 frente a lluvia fuerte y chorros de agua directa frontal. Mantén bien cerrado el tapón de goma del puerto USB-C inferior."
+    },
+    {
+      "question": "¿Sirven para manillares aero integrados?",
+      "answer": "Sí, siempre que tu manillar aero tenga un soporte adelantado estándar de tipo Garmin o Wahoo. No necesitas abrazaderas alrededor del manillar, porque la luz se intercala directamente en el soporte del ciclocomputador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-bicicleta-potentes-recargables-usb",
+    "magicshine-evo-1700-luz-delantera-antideslumbrante-analisis",
+    "cuantos-lumenes-necesito-luz-bicicleta-ciudad-mtb",
+    "elite-suito-t-rodillo-inteligente-analisis"
+  ],
+  "wordCount": 1327,
+  "readTime": "7 min de lectura"
+}

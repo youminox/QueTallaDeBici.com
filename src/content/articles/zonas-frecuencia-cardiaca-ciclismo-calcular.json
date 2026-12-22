@@ -1,0 +1,189 @@
+{
+  "id": 113,
+  "slug": "zonas-frecuencia-cardiaca-ciclismo-calcular",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Cómo Calcular tus 5 Zonas de Frecuencia Cardíaca en Ciclismo (Fórmula Karvonen)",
+  "metaDescription": "Configura correctamente tus zonas Z1 a Z5 en tu ciclocomputador y aprende por qué la Zona 2 construye tu base aeróbica.",
+  "primaryKeyword": "zonas frecuencia cardiaca ciclismo calcular",
+  "secondaryKeywords": [
+    "zonas frecuencia cardiaca ciclismo calcular espana",
+    "zonas frecuencia cardiaca ciclismo calcular latinoamerica",
+    "guia practica zonas frecuencia cardiaca ciclismo calcular"
+  ],
+  "amazonBrandsModels": [
+    "Polar H10",
+    "CooSpo H808S"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Rodillo indoor",
+    "sizingStandard": "5 Zonas (Z1–Z5) basadas en Frecuencia Cardíaca de Reserva (Karvonen) o % FC Máx",
+    "compatibility": "Sensores de pecho ANT+ y Bluetooth compatibles con Garmin, Wahoo, Strava y Zwift",
+    "keyAlert": "Evita la fórmula genérica '220 menos tu edad': tiene márgenes de error de hasta ±15 pulsaciones. Mide tu FC máxima real en un test progresivo o usa la fórmula de Karvonen."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular tus 5 zonas de frecuencia cardíaca con precisión en ciclismo utiliza el método de Karvonen: resta tu frecuencia cardíaca en reposo (FCR) a tu frecuencia cardíaca máxima real (FCM) para obtener tu reserva cardíaca, multiplícala por el porcentaje de cada zona (50 % al 100 %) y vuelve a sumar tu reposo. Así configuras Z1 a Z5 adaptadas a tu estado de forma actual y aprovechas la Zona 2 (60-70 %) para construir resistencia.",
+  "products": [
+    {
+      "name": "Polar H10 Banda Pectoral de Frecuencia Cardíaca",
+      "badge": "Precisión clínica ECG",
+      "bestFor": "Ciclistas que buscan lectura instantánea sin fallos en series intensas o rodillo indoor",
+      "priceRange": "75 – 90 € / $",
+      "keySpecs": [
+        "Medición electrocardiográfica (ECG) de alta precisión sin retardos en intervalos cortos",
+        "Doble Bluetooth + ANT+ simultáneos (conecta GPS, móvil y rodillo a la vez)",
+        "Memoria interna para grabar una sesión sin llevar reloj ni ciclocomputador",
+        "Banda elástica Pro cómoda con electrodos adicionales antideslizantes"
+      ],
+      "pros": [
+        "Referencia absoluta de fiabilidad usada incluso en estudios científicos",
+        "Reacciona al segundo en cambios de ritmo bruscos donde los relojes ópticos fallan",
+        "Pila CR2025 reemplazable con 400 horas de autonomía"
+      ],
+      "cons": [
+        "Precio superior a las bandas genéricas de Amazon",
+        "Conviene lavar la banda elástica tras cada uso para alargar la vida de los electrodos"
+      ],
+      "analysis": "Si quieres entrenar por zonas de pulso reales en bicicleta, un reloj deportivo con sensor óptico en la muñeca suele fallar justo cuando más importa: con las vibraciones del manillar, el sudor o al apretar fuerte el agarre en subidas, la lectura se congela o cae. La banda de pecho Polar H10 mide la señal eléctrica directa del corazón al milisegundo y transmite simultáneamente por ANT+ y doble canal Bluetooth.",
+      "queryES": "Polar H10 banda frecuencia cardiaca",
+      "queryUS": "Polar H10 heart rate monitor"
+    },
+    {
+      "name": "CooSpo H808S Monitor Cardíaco",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Ciclistas que quieren una banda pectoral fiable para Garmin, Wahoo o Zwift gastando menos de 35 €",
+      "priceRange": "26 – 35 € / $",
+      "keySpecs": [
+        "Conectividad dual ANT+ y Bluetooth 4.0 compatible con todos los ciclocomputadores",
+        "LED indicador y pitido acústico al detectar pulso y conectar",
+        "Resistencia al agua IP67 frente a sudor y lluvia",
+        "Batería CR2032 de hasta 300 horas de uso"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Polar H10 con lecturas muy estables en ruta",
+        "Emparejamiento instantáneo con Garmin Edge, Bryton, iGPSPORT y Strava"
+      ],
+      "cons": [
+        "La cinta textil elástica suele durar algo menos que la Polar Pro antes de requerir recambio",
+        "Sin memoria interna para grabar sin dispositivos"
+      ],
+      "analysis": "La CooSpo H808S es la opción superventas de Amazon para quienes empiezan a entrenar por zonas de pulso sin querer invertir 85 euros. Se empareja en segundos con cualquier ciclocomputador por ANT+ o con el móvil por Bluetooth, ofrece lecturas limpias tanto en carretera como en rodillo y permite sustituir la cinta textil estándar cuando se desgasta tras un par de temporadas.",
+      "queryES": "CooSpo H808S banda cardiaca",
+      "queryUS": "CooSpo H808S heart rate monitor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-formula-220-menos-edad",
+      "heading": "Por qué debes olvidar la fórmula '220 menos tu edad'",
+      "level": 2,
+      "paragraphs": [
+        "Calcular tu frecuencia cardíaca máxima restando tu edad a 220 es un error muy extendido que arruina el entrenamiento de miles de ciclistas. Esa fórmula estadística fue creada hace décadas como promedio poblacional y presenta una desviación estándar de ±12 a 15 pulsaciones por minuto: dos ciclistas de 40 años pueden tener perfectamente una máxima real de 168 ppm y el otro de 196 ppm.",
+        "Si configuras tus zonas basándote en un dato teórico equivocado, acabarás rodando tus salidas suaves de base a un ritmo demasiado intenso que acumula fatiga crónica, o creyendo que vas en umbral anaeróbico cuando en realidad te queda margen. Para acertar necesitas dos datos reales: tu Frecuencia Cardíaca en Reposo (FCR, medida al despertar tumbado en la cama durante tres mañanas) y tu Frecuencia Cardíaca Máxima real (FCM, registrada al final de una subida exigente de 4-5 minutos terminada a tope tras calentar bien)."
+      ]
+    },
+    {
+      "id": "formula-karvonen-paso-a-paso",
+      "heading": "La fórmula de Karvonen paso a paso (con ejemplo real)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del porcentaje simple sobre la máxima, la fórmula de Karvonen tiene en cuenta tu estado de forma físico mediante tu Frecuencia Cardíaca de Reserva (la diferencia entre tu pulso máximo y tu pulso en reposo). Cuanto más entrenado estás, menor es tu pulso en reposo y más amplia es tu reserva cardíaca útil.",
+        "La ecuación es muy sencilla: FC Objetivo = ((FCM − FCR) × % Intensidad) + FCR. Veámoslo con un ejemplo práctico para un ciclista con una máxima real de 185 ppm y un reposo de 55 ppm: su reserva cardíaca es 185 − 55 = 130 ppm. Si quiere calcular el límite inferior de su Zona 2 (60 %), multiplicará 130 × 0,60 = 78 y sumará su reposo (78 + 55 = 133 ppm). El límite superior (70 %) será (130 × 0,70) + 55 = 146 ppm."
+      ],
+      "callout": {
+        "label": "Configuración en Garmin y Wahoo",
+        "text": "Tanto Garmin Connect como la app de Wahoo permiten elegir 'Frecuencia cardíaca de reserva (%FCR)' en lugar de '%FC máx' en el perfil de usuario. Solo introduce tu máxima y tu reposo reales y el GPS calculará las cinco zonas automáticamente."
+      }
+    },
+    {
+      "id": "tabla-5-zonas-entrenamiento-ciclismo",
+      "heading": "Tabla de las 5 zonas de entrenamiento ciclista y qué mejoras en cada una",
+      "level": 2,
+      "paragraphs": [
+        "Una vez calculados tus rangos con Karvonen, cada zona provoca una adaptación fisiológica distinta en tu organismo. El error más frecuente del ciclista amateur es rodar casi siempre en Zona 3 (ni lo bastante suave para recuperar ni lo bastante fuerte para mejorar el umbral), terminando cansado sin progresar.",
+        "La mayor parte del volumen semanal de cualquier ciclista de resistencia (alrededor del 75-80 % del tiempo total) debe transcurrir en Zona 2 para multiplicar la densidad mitocondrial y enseñar al cuerpo a quemar grasas de forma eficiente, reservando el 20 % restante para series controladas en Zona 4 y Zona 5."
+      ],
+      "table": {
+        "caption": "Las 5 zonas de frecuencia cardíaca en ciclismo (método Karvonen)",
+        "headers": [
+          "Zona",
+          "% FC Reserva",
+          "Sensación subjetiva (habla)",
+          "Objetivo fisiológico y uso recomendado"
+        ],
+        "rows": [
+          [
+            "Z1 – Recuperación activa",
+            "50 % – 60 %",
+            "Muy suave, conversas sin esfuerzo",
+            "Soltar piernas tras días duros; salidas de 45-60 min en llano"
+          ],
+          [
+            "Z2 – Base aeróbica",
+            "60 % – 70 %",
+            "Cómoda, puedes hablar frases completas",
+            "Construye resistencia, capilares y quema de grasas (75 % de tu tiempo)"
+          ],
+          [
+            "Z3 – Tempo / Ritmo",
+            "70 % – 80 %",
+            "Exigente pero sostenible, frases cortas",
+            "Ritmo de marcha cicloturista; usar con moderación para no fatigar"
+          ],
+          [
+            "Z4 – Umbral anaeróbico",
+            "80 % – 90 %",
+            "Duro, solo palabras sueltas",
+            "Aumenta tu velocidad crucero en puertos y contrarreloj (series de 8-20 min)"
+          ],
+          [
+            "Z5 – VO2 Máx / Anaeróbica",
+            "90 % – 100 %",
+            "Máximo esfuerzo, imposible hablar",
+            "Mejora potencia pico y tolerancia al lactato (series cortas de 1-4 min)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limites-del-pulso-frente-a-potenciometro",
+      "heading": "Deriva cardíaca y cuándo conviene combinar el pulso con vatios",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la banda de frecuencia cardíaca es la herramienta de mejor relación precio-utilidad para entrenar con criterio, debes conocer dos peculiaridades fisiológicas. La primera es la inercia o retardo: si haces un sprint de 20 segundos, tu pulso tardará entre 30 y 45 segundos en reflejar el pico real del esfuerzo, por lo que en series muy cortas manda la sensación o el potenciómetro.",
+        "La segunda es la deriva cardíaca: tras tres horas de ruta en verano con calor o ligera deshidratación, tu corazón latirá entre 8 y 12 pulsaciones más alto para entregar exactamente los mismos vatios que en la primera hora. Hidratarte bien con sales minerales y revisar las sensaciones respiratorias te ayudará a interpretar esos datos con inteligencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis pulsaciones máximas son más bajas en bici que corriendo?",
+      "answer": "Es completamente normal. Al ir sentado en la bicicleta, el cuadro soporta el peso de tu cuerpo y trabaja principalmente la musculatura de las piernas, mientras que al correr se involucran más grupos musculares del tronco y los brazos. La FC máxima en ciclismo suele ser entre 5 y 10 ppm menor que corriendo."
+    },
+    {
+      "question": "¿Qué banda de pulso es mejor: de pecho o brazalete óptico de brazo?",
+      "answer": "Las bandas de pecho por ECG (como Polar H10 o CooSpo H808S) siguen siendo las más rápidas y precisas en cambios de ritmo bruscos. Los brazaletes ópticos de antebrazo son una alternativa cómoda si la cinta pectoral te oprime o te irrita la piel en rutas muy largas."
+    },
+    {
+      "question": "¿Cómo sé si estoy realmente en Zona 2 sin mirar todo el rato el GPS?",
+      "answer": "Usa el test del habla: en Zona 2 debes poder mantener una conversación fluida con un compañero pronunciando frases completas sin jadear, aunque notes que estás haciendo ejercicio y no podrías cantar cómodamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "medidas-cubiertas-bicicleta-etrto-pulgadas-francesa"
+  ],
+  "wordCount": 1383,
+  "readTime": "7 min de lectura"
+}

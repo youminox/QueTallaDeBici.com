@@ -1,0 +1,209 @@
+{
+  "id": 98,
+  "slug": "normativa-casco-bicicleta-espana-dgt-latinoamerica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Cuándo es Obligatorio el Casco de Bicicleta en España (DGT) y Latinoamérica",
+  "metaDescription": "Resumen claro de obligatoriedad en vías interurbanas, menores de 16 años, excepciones y normativa urbana en principales países hispanos.",
+  "primaryKeyword": "normativa casco bicicleta espana dgt latinoamerica",
+  "secondaryKeywords": [
+    "normativa casco bicicleta espana dgt latinoamerica espana",
+    "normativa casco bicicleta espana dgt latinoamerica latinoamerica",
+    "guia practica normativa casco bicicleta espana dgt latinoamerica"
+  ],
+  "amazonBrandsModels": [
+    "Abus HUD-Y Ace",
+    "Abus Smiley 3.0"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Urbana / Carretera / Infantil / E-Bike",
+    "sizingStandard": "Homologación CE EN 1078 (Europa) / CPSC (América)",
+    "compatibility": "Obligatorio en menores de 16 años (España) y vías interurbanas",
+    "keyAlert": "Aunque la ley urbana no te obligue como adulto en ciertas ciudades, rodar sin casco en tráfico motorizado multiplica el riesgo de lesión grave."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, según la DGT, el casco de bicicleta es obligatorio siempre para menores de 16 años en cualquier vía (urbana o carretera) y para todos los ciclistas en vías interurbanas, con una multa de 200 euros por incumplimiento. En Latinoamérica la norma varía según el país: en Chile, Argentina y Perú es obligatorio por ley nacional en vías públicas, mientras que en Colombia y México depende de la edad, el tipo de vía u ordenanzas municipales.",
+  "products": [
+    {
+      "name": "Abus HUD-Y Ace",
+      "badge": "Cumple DGT + luz integrada",
+      "bestFor": "Desplazamientos urbanos diarios en ciudad o e-bike",
+      "priceRange": "115 – 145 € / $",
+      "keySpecs": [
+        "Homologación europea CE EN 1078",
+        "Luz LED trasera magnética USB de 9 lúmenes integrada",
+        "Hebilla magnética Fidlock de cierre rápido",
+        "Ajuste trasero Zoom Ace Urban compatible con pelo largo"
+      ],
+      "pros": [
+        "Aumenta la visibilidad trasera de noche además de cumplir la norma",
+        "Carcasa inferior protegida frente a golpes en transporte diario",
+        "Acabado sobrio válido para ir en traje o ropa casual"
+      ],
+      "cons": [
+        "Precio superior al de un casco urbano básico sin luz",
+        "No incorpora sistema MIPS"
+      ],
+      "analysis": "Para quienes cumplen con la normativa urbana o buscan máxima seguridad al ir al trabajo en bici, el Abus HUD-Y Ace combina la homologación oficial EN 1078 con una luz trasera LED recargable situada en el punto más alto de la silueta del ciclista, algo clave en glorietas e intersecciones con poca visibilidad.",
+      "queryES": "abus hud y ace casco bicicleta",
+      "queryUS": "abus hud-y ace bike helmet"
+    },
+    {
+      "name": "Abus Smiley 3.0",
+      "badge": "Ideal menores de 16 años",
+      "bestFor": "Niños y niñas de 1 a 8 años (tallas S 45–50 cm y M 50–55 cm)",
+      "priceRange": "35 – 48 € / $",
+      "keySpecs": [
+        "Certificación CE EN 1078 para ciclismo infantil",
+        "Protección profunda en nuca y sienes con borde frontal tipo visera",
+        "Red anti-insectos integrada en las tomas de aire frontales",
+        "Almohadilla protectora en la hebilla para evitar pellizcos en la barbilla"
+      ],
+      "pros": [
+        "Ajuste muy cómodo y ligero (~220–240 g) para cuellos pequeños",
+        "Cobertura trasera ampliada ideal incluso en sillita portabebés",
+        "Precio muy accesible con calidad de construcción alemana"
+      ],
+      "cons": [
+        "Sin luz LED integrada en la versión estándar (solo en versión LED)",
+        "Ventilación moderada en días de calor extremo"
+      ],
+      "analysis": "Dado que en España y gran parte de Latinoamérica el casco es obligatorio sin excepción para menores en cualquier tipo de vía, el Abus Smiley 3.0 ofrece una solución ligera y fácil de abrochar que no molesta a los niños ni en la bici propia ni cuando viajan en silla trasera.",
+      "queryES": "abus smiley 3.0 casco infantil",
+      "queryUS": "abus smiley 3.0 kids helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-dgt-espana-ciudad-y-carretera",
+      "heading": "Normativa de la DGT en España: ciudad, carretera y sanciones",
+      "level": 2,
+      "paragraphs": [
+        "La Ley de Tráfico y Seguridad Vial de la Dirección General de Tráfico (DGT) establece dos reglas muy claras en España. En vías urbanas (calles y carriles bici dentro de población), el casco es estrictamente obligatorio para todos los menores de 16 años, incluidos los niños que viajan como pasajeros en sillitas portabebés o remolques. Para los mayores de 16 años en ciudad es altamente recomendable, aunque no obligatorio por ley estatal (salvo si conduces una bicicleta eléctrica tipo Speed Pedelec de hasta 45 km/h).",
+        "En vías interurbanas (todas las carreteras fuera de poblado, arcenes y travesías), el casco homologado y correctamente abrochado es obligatorio para todos los ciclistas sin distinción de edad. Circular sin él en carretera o permitir que un menor ruede sin casco en ciudad conlleva una sanción económica de 200 euros (sin retirada de puntos del carné de conducir)."
+      ],
+      "bullets": [
+        "Menores de 16 años: obligatorio en todo momento (ciudad, parque público abierto al tráfico y carretera).",
+        "Mayores de 16 años en ciudad: voluntario en bicis convencionales y e-bikes pedelec de 25 km/h.",
+        "Mayores de 16 años en carretera: obligatorio siempre, con multas de 200 € si no se lleva puesto."
+      ]
+    },
+    {
+      "id": "excepciones-legales-en-carretera-espana",
+      "heading": "Las tres excepciones de la DGT en vías interurbanas",
+      "level": 2,
+      "paragraphs": [
+        "El Reglamento General de Circulación contempla tres supuestos muy concretos en los que un ciclista mayor de 16 años puede quitarse el casco momentáneamente en carretera sin ser sancionado: en rampas ascendentes prolongadas, por razones médicas acreditadas mediante certificado oficial, o en condiciones extremas de calor.",
+        "Aun existiendo estas excepciones legales, conviene aplicarlas con sentido común. En una subida larga de puerto a 12 km/h el calor puede agobiar, pero en cuanto coronas el puerto y comienzas el descenso es imprescindible volver a colocarse y abrocharse el casco antes de coger velocidad."
+      ]
+    },
+    {
+      "id": "tabla-normativa-espana-y-latinoamerica",
+      "heading": "Tabla comparativa: obligatoriedad del casco en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Las leyes de tránsito en los principales países hispanohablantes muestran diferencias importantes entre normas nacionales y reglamentos municipales de movilidad."
+      ],
+      "table": {
+        "caption": "Situación legal del casco ciclista en España y países de Latinoamérica",
+        "headers": [
+          "País",
+          "Vía urbana (adultos)",
+          "Carretera / Menores",
+          "Multa o sanción habitual"
+        ],
+        "rows": [
+          [
+            "España (DGT)",
+            "Recomendado (no obligatorio >16 años)",
+            "Obligatorio siempre (>16 interurbana / <16 toda vía)",
+            "200 € (sin puntos)"
+          ],
+          [
+            "Chile (Ley Convivencia Vial)",
+            "Obligatorio en toda vía pública",
+            "Obligatorio en toda vía pública",
+            "0,2 a 0,5 UTM aprox."
+          ],
+          [
+            "Argentina (Ley 24.449)",
+            "Obligatorio por ley nacional",
+            "Obligatorio en rutas y ciudad",
+            "Multa variable por jurisdicción"
+          ],
+          [
+            "Perú (Reglamento Tránsito)",
+            "Obligatorio según D.S. 012-2020-MTC",
+            "Obligatorio en toda vía",
+            "4 % de 1 UIT aprox."
+          ],
+          [
+            "Colombia (Código Nacional)",
+            "Recomendado adultos (obligatorio en ciertas vías/eventos)",
+            "Obligatorio para menores de 18 años y nocturno/carretera",
+            "Inmovilización o comparendo según caso"
+          ],
+          [
+            "México (Reglamentos locales)",
+            "Recomendado en CDMX (obligatorio en menores)",
+            "Obligatorio en vías rápidas / menores según estado",
+            "Amonestación o multa local"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "homologacion-casco-multas-seguro",
+      "heading": "Qué homologación exige la ley y cómo afecta a los seguros de accidente",
+      "level": 2,
+      "paragraphs": [
+        "Para que un casco sea legalmente válido frente a un control policial o un parte de accidente, debe contar con etiqueta de homologación vigente en su interior: CE EN 1078 en Europa o CPSC / ASTM F1447 en Estados Unidos y la mayor parte de Latinoamérica. Los cascos de estética ciclista sin certificación oficial o los cascos de obra/patinete no homologados no cumplen el reglamento.",
+        "Además del aspecto de la multa, llevar casco homologado tiene consecuencias directas en los seguros. En caso de atropello o caída en vía interurbana en España, algunas aseguradoras intentan alegar concurrencia de culpas para reducir indemnizaciones por lesiones craneales si se demuestra que el ciclista circulaba sin casco estando obligado a llevarlo."
+      ],
+      "callout": {
+        "label": "Revisa tu póliza y homologación",
+        "text": "Comprueba que la pegatina interior de tu casco incluye el sello 'EN 1078' (Europa) o 'CPSC' (América) legible, y recuerda abrochar siempre la correa de la barbilla: llevarlo colgado del manillar o desabrochado equivale a no llevarlo."
+      }
+    },
+    {
+      "id": "bicicletas-electricas-y-menores",
+      "heading": "Bicicletas eléctricas (e-bikes) y menores en sillitas",
+      "level": 2,
+      "paragraphs": [
+        "En España y la Unión Europea, las bicicletas de pedaleo asistido limitadas a 250 W y 25 km/h (Pedelec) tienen exactamente la misma consideración legal que una bicicleta convencional respecto al uso del casco. Sin embargo, las Speed Pedelec capaces de asistir hasta 45 km/h se clasifican como ciclomotores (L1e-B) y exigen matrícula, seguro y casco específico homologado para ciclomotor o norma NTA 8776.",
+        "Por último, recuerda que los niños que viajan en silla trasera acoplada al portaequipajes o al tubo vertical de la bicicleta de un adulto también están legalmente obligados a llevar casco ajustado a su cabeza en todo momento, independientemente de que circules por un carril bici urbano tranquilo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me pueden multar en España por llevar el casco puesto pero sin abrochar?",
+      "answer": "Sí. En vías interurbanas o en menores de 16 años, la normativa exige que el casco esté debidamente abrochado y ajustado. Llevar la hebilla suelta anula su eficacia en una caída y conlleva la misma multa de 200 euros que no llevarlo."
+    },
+    {
+      "question": "¿Es obligatorio el casco en bicicletas de alquiler urbano (BiciMAD, Ecobici)?",
+      "answer": "En España los mayores de 16 años no están obligados a llevarlo en ciudad tampoco en bicicletas públicas compartidas, aunque en países como Chile o Perú la ley nacional sí exige casco incluso en bicis de alquiler."
+    },
+    {
+      "question": "¿Un casco de bicicleta sirve para patinete eléctrico?",
+      "answer": "Sí. La mayoría de ordenanzas municipales y la normativa española aceptan cascos homologados bajo la norma CE EN 1078 para usuarios de vehículos de movilidad personal (VMP) como patinetes eléctricos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas"
+  ],
+  "wordCount": 1287,
+  "readTime": "7 min de lectura"
+}

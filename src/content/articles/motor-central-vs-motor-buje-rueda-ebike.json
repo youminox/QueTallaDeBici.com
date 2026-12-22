@@ -1,0 +1,197 @@
+{
+  "id": 102,
+  "slug": "motor-central-vs-motor-buje-rueda-ebike",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Motor Central vs Motor en Rueda (Buje) en Bicicletas Eléctricas",
+  "metaDescription": "Comparamos sensación natural del sensor de par, capacidad en cuestas empinadas, mantenimiento y precio entre motor central y motor trasero.",
+  "primaryKeyword": "motor central vs motor buje rueda ebike",
+  "secondaryKeywords": [
+    "motor central vs motor buje rueda ebike espana",
+    "motor central vs motor buje rueda ebike latinoamerica",
+    "guia practica motor central vs motor buje rueda ebike"
+  ],
+  "amazonBrandsModels": [
+    "Eleglide M2",
+    "Moma Bikes E-26.2"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "E-MTB / E-Bike Urbana / Plegable EPAC",
+    "sizingStandard": "Par motor: 35–55 Nm (Buje) vs 65–95 Nm (Central)",
+    "compatibility": "Sensor de cadencia vs Sensor de par (Torque) / Baterías 36V–48V",
+    "keyAlert": "El motor central multiplica el desgaste de cadena y cassette al pasar toda su fuerza por la transmisión; revisa el estiramiento de cadena cada 1.000 km."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El motor en rueda (buje trasero) es la opción más económica y silenciosa para ciudad y rutas con pendientes moderadas, además de desgastar menos la cadena. El motor central (en el pedalier) es claramente superior en cuestas empinadas de más del 12 %, senderos técnicos de MTB y eficiencia energética, porque aprovecha las marchas del cambio trasero y entrega una asistencia proporcional natural mediante sensor de par.",
+  "products": [
+    {
+      "name": "Eleglide M2",
+      "badge": "Buje potente calidad-precio",
+      "bestFor": "Pistas forestales, desplazamientos diarios y presupuestos por debajo de 900 €",
+      "priceRange": "750 – 890 € / 799 – 920 $",
+      "keySpecs": [
+        "Motor trasero brushless de 250 W nominales y hasta 55 Nm de par máximo",
+        "Batería extraíble de 36 V y 15 Ah (540 Wh) con autonomía real de 70–95 km",
+        "Frenos de disco hidráulicos, horquilla con bloqueo y 24 velocidades Shimano",
+        "Ruedas de 27,5\" o 29\" con conectividad Bluetooth a app móvil"
+      ],
+      "pros": [
+        "Gran batería de 540 Wh por menos de 900 €, muy por encima de la media",
+        "Frenos de disco hidráulicos que aportan seguridad real en bajadas",
+        "Bajo desgaste de cadena y piñones al ir el motor directo en la rueda"
+      ],
+      "cons": [
+        "Sensor de cadencia tradicional menos progresivo que un sensor de par central",
+        "Cambiar un pinchazo en la rueda trasera exige desconectar el cable del motor"
+      ],
+      "analysis": "La Eleglide M2 ejemplifica hasta dónde ha llegado el motor de buje trasero en Amazon. Con 55 Nm de par y una batería generosa de 540 Wh, sube con soltura pistas de tierra y cuestas urbanas manteniendo la fiabilidad mecánica de un sistema donde el motor no castiga la cadena ni el cassette. Es una bicicleta ideal para quien busca polivalencia por caminos rurales sin dar el salto presupuestario a los 2.000 € de una e-MTB con motor central.",
+      "queryES": "eleglide m2 bicicleta electrica",
+      "queryUS": "eleglide m2 electric mountain bike"
+    },
+    {
+      "name": "Moma Bikes E-26.2",
+      "badge": "Urbana/MTB buje ligera",
+      "bestFor": "Uso mixto diario en ciudad y caminos compactos con cuadro de aluminio",
+      "priceRange": "850 – 990 € / 900 – 1.050 $",
+      "keySpecs": [
+        "Motor trasero 250 W con batería integrada extraíble de 48 V 13 Ah (624 Wh)",
+        "Frenos de disco hidráulicos y cambio Shimano Altus de 24 velocidades",
+        "Cuadro de aluminio 6061 con suspensión delantera Suntour",
+        "Ruedas de 26\" o 29\" según versión y pantalla LCD en manillar"
+      ],
+      "pros": [
+        "Batería de 624 Wh que estira la autonomía real por encima de 80–100 km",
+        "Sistema eléctrico sencillo de mantener y repuestos económicos",
+        "Frenada hidráulica potente y cuadro robusto"
+      ],
+      "cons": [
+        "El peso concentrado atrás se nota al levantar la bici por escalones",
+        "En senderos muy rotos y empinados entrega menos tracción que un motor central"
+      ],
+      "analysis": "La Moma Bikes E-26.2 apuesta por una batería de 48 V y 624 Wh combinada con un motor de buje trasero de 250 W. Para ciclistas urbanos y rutas de fin de semana sin trialeras extremas, ofrece una autonomía enorme y un mantenimiento muy económico frente a bicicletas con motor central de gama alta.",
+      "queryES": "moma bikes e-26.2 bicicleta electrica",
+      "queryUS": "moma bikes electric mountain bike"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-mecanica-donde-actua-fuerza",
+      "heading": "Diferencia mecánica: dónde se aplica la fuerza y qué cambia al pedalear",
+      "level": 2,
+      "paragraphs": [
+        "En una bicicleta eléctrica con motor en el buje (habitualmente en la rueda trasera, aunque algunas urbanas económicas lo montan delante), el motor eléctrico gira directamente los radios de la rueda, de forma totalmente independiente a la cadena y los piñones. Aunque tú pedalees en un piñón muy pequeño o muy grande, el motor gira siempre a la misma velocidad que la rueda. Esto hace que en subidas muy lentas y empinadas (por debajo de 10 km/h) el motor trabaje fuera de su zona óptima de revoluciones, consumiendo más batería y calentándose más.",
+        "El motor central, integrado en la caja del pedalier entre las bielas, funciona exactamente al revés: suma su fuerza directamente sobre el plato delantero. Como esa energía viaja por la cadena hasta el cassette trasero, el motor se beneficia de tus marchas mecánicas. Si pones un piñón grande de 42 o 50 dientes en una rampa del 18 %, el motor central gira alegre a altas revoluciones entregando un par enorme con menos consumo eléctrico."
+      ]
+    },
+    {
+      "id": "sensor-cadencia-vs-sensor-par",
+      "heading": "Sensor de cadencia frente a sensor de par: la sensación natural de pedaleo",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de bicicletas económicas con motor en rueda utilizan un sensor de cadencia: un anillo con imanes junto al plato que detecta simplemente si estás girando las bielas o no. En cuanto das media pedalada, el motor entrega la potencia fija del nivel seleccionado (por ejemplo, 150 W en Nivel 2) sin importar si estás apretando fuerte o moviendo los pies en vacío. Esto produce una sensación de empuje constante tipo 'moto suave', cómoda en ciudad pero torpe en curvas cerradas de montaña.",
+        "Los motores centrales modernos (Bosch, Shimano, Brose, Bafang M-series) y algunos motores de buje de gama media-alta incorporan un sensor de par (torque sensor). Mide en milisegundos cuánta fuerza aplicas sobre los pedales y multiplica tu esfuerzo de forma proporcional: si aprietas suave para maniobrar entre peatones te da una ayuda sutil; si te pones de pie en una cuesta te entrega el máximo empuje al instante, sintiéndose exactamente como unas piernas superdotadas."
+      ]
+    },
+    {
+      "id": "comparativa-cuestas-autonomia-mantenimiento",
+      "heading": "Tabla comparativa: cuestas, autonomía, reparto de pesos y mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "Al analizar qué sistema te conviene, conviene mirar más allá de los vatios nominales (que por normativa europea EPAC están limitados a 250 W continuos en ambos casos) y fijarse en el comportamiento en báscula, el coste de las averías y la facilidad para reparar un pinchazo en ruta."
+      ],
+      "table": {
+        "caption": "Motor Central (Pedalier) vs Motor en Buje Trasero",
+        "headers": [
+          "Factor clave",
+          "Motor Central (Pedalier)",
+          "Motor en Rueda (Buje Trasero)"
+        ],
+        "rows": [
+          [
+            "Comportamiento en rampas >12 %",
+            "Excelente (aprovecha los piñones)",
+            "Limitado en subidas muy lentas y largas"
+          ],
+          [
+            "Reparto de pesos en la bici",
+            "Bajo y centrado (muy ágil en curvas)",
+            "Desplazado atrás (rueda trasera pesada)"
+          ],
+          [
+            "Desgaste de cadena y cassette",
+            "Alto (soporta fuerza humana + motor)",
+            "Bajo (el motor no tira de la cadena)"
+          ],
+          [
+            "Desmontar rueda tras pinchazo",
+            "Igual que una bici normal",
+            "Requiere soltar cable motor y tuercas"
+          ],
+          [
+            "Precio habitual en Amazon",
+            "1.600 – 4.000+ € / $",
+            "450 – 1.200 € / $"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-elegir-motor-buje-y-cuando-central",
+      "heading": "Cuándo compensa un motor en buje y cuándo es obligatorio el motor central",
+      "level": 2,
+      "paragraphs": [
+        "El motor en buje trasero sigue siendo la compra más inteligente si tu presupuesto está por debajo de 1.200 € y utilizas la e-bike para ir a trabajar por ciudad, pasear por vías verdes o hacer rutas suaves de fin de semana. Al no someter la cadena a los 75–85 Nm de un motor central, las transmisiones duran el triple de kilómetros y, si por algún motivo se rompe la cadena en marcha, muchos sistemas con acelerador (en regiones donde es legal) o sensor en buje siguen permitiendo avanzar.",
+        "Por el contrario, invierte en un motor central si practicas MTB técnico con desniveles acumulados de más de 800 metros por salida, si vives en una ciudad con cuestas muy pronunciadas y vas cargado con alforjas o silla infantil, o si buscas la sensación biomecánica más parecida a una bicicleta muscular ligera."
+      ],
+      "bullets": [
+        "Plegables urbanas y presupuesto < 1.000 €: el motor en buje trasero es más ligero, compacto y suficiente.",
+        "Cicloturismo cargado y e-MTB de montaña: el motor central evita recalentamientos en puertos largos.",
+        "Punto intermedio interesante: bicis urbanas de buje trasero equipadas con sensor de par."
+      ],
+      "callout": {
+        "label": "Cuidado con el cambio de marchas en motor central",
+        "text": "En bicicletas con motor central, nunca cambies de piñón mientras pedaleas a máxima fuerza en una cuesta: deja de apretar medio segundo al pulsar el mando para no partir la cadena ni doblar los dientes del cassette."
+      }
+    },
+    {
+      "id": "mantenimiento-preventivo-ambos-sistemas",
+      "heading": "Mantenimiento preventivo clave según el tipo de motor elegido",
+      "level": 2,
+      "paragraphs": [
+        "Independientemente de tu elección, ambos sistemas comparten cuidados básicos para alargar la vida útil de la batería y la electrónica. Nunca laves una bicicleta eléctrica con pistola de agua a presión dirigida hacia el eje del pedalier, la pantalla del manillar o el eje del buje trasero, ya que la presión supera las juntas tóricas de sellado y provoca óxido interno.",
+        "Si eliges motor central, compra un medidor de desgaste de cadena (cuesta menos de 10 €) y sustituye la cadena en cuanto alcance el 0,5 % o 0,75 % de estiramiento: te ahorrarás cambiar el cassette completo cada dos mil kilómetros. Si eliges motor en rueda, revisa periódicamente el apriete de las tuercas del eje trasero y la pestaña antigiro para evitar que el par del motor dañe las punteras del cuadro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un motor de buje delantero es recomendable o es mejor siempre trasero?",
+      "answer": "En bicicletas urbanas económicas o kits de conversión se ve a veces motor en la rueda delantera, pero en subidas mojadas o grava suelta la rueda delantera pierde tracción y patina fácilmente al tener menos peso encima. Siempre que puedas elegir, opta por motor en el buje trasero o motor central."
+    },
+    {
+      "question": "¿Cuánto dura la batería de un motor central frente a uno de buje?",
+      "answer": "A igual capacidad en vatios-hora (por ejemplo, 500 Wh), un motor central bien utilizado con las marchas adecuadas suele rendir entre un 10 % y un 20 % más de autonomía en recorridos con desnivel, porque trabaja siempre en su rango de revoluciones más eficiente."
+    },
+    {
+      "question": "¿Puedo arreglar un pinchazo en carretera si llevo motor en el buje trasero?",
+      "answer": "Sí, pero lleva algo más de trabajo que en una bicicleta convencional: necesitarás llevar una llave fija (normalmente de 18 mm o 19 mm) para soltar las tuercas del eje, cortar la brida si el cable va sujeto al tirante y desenchufar el conector rápido del motor antes de sacar la rueda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "como-colocar-calas-spd-spd-sl-sin-lesiones"
+  ],
+  "wordCount": 1549,
+  "readTime": "8 min de lectura"
+}

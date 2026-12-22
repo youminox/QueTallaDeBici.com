@@ -1,0 +1,198 @@
+{
+  "id": 48,
+  "slug": "cuando-cambiar-casco-bicicleta-caducidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-gafas-proteccion",
+  "title": "¿Cuándo Caduca un Casco de Bicicleta y Cuándo Debes Cambiarlo?",
+  "metaDescription": "Vida útil real de la espuma EPS (3 a 5 años), degradación por sudor y rayos UV y por qué debes sustituirlo tras cualquier golpe aunque no se vea roto.",
+  "primaryKeyword": "cuando cambiar casco bicicleta caducidad",
+  "secondaryKeywords": [
+    "cuando cambiar casco bicicleta caducidad espana",
+    "cuando cambiar casco bicicleta caducidad latinoamerica",
+    "guia practica cuando cambiar casco bicicleta caducidad"
+  ],
+  "amazonBrandsModels": [
+    "Giro Register MIPS II",
+    "Abus HUD-Y Ace"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana / E-Bike",
+    "sizingStandard": "Vida útil recomendada: 3 a 5 años de uso activo",
+    "compatibility": "Etiqueta interna con fecha de fabricación (Mes/Año)",
+    "keyAlert": "Sustituye el casco de inmediato tras cualquier impacto contra el suelo, incluso si la carcasa exterior parece intacta."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un casco de bicicleta tiene una vida útil recomendada de entre 3 y 5 años desde su primer uso, o un máximo de 7 a 8 años desde su fecha de fabricación si ha estado guardado. El sudor, los rayos ultravioleta y los cambios térmicos resecan la espuma EPS y vuelven frágiles las resinas. Además, debes cambiarlo de inmediato tras cualquier golpe o caída, aunque no veas grietas externas.",
+  "products": [
+    {
+      "name": "Giro Register MIPS II",
+      "badge": "Reemplazo económico con MIPS",
+      "bestFor": "Renovar un casco caducado para carretera, gravel o MTB recreativo sin gastar mucho",
+      "priceRange": "55 – 75 € / $",
+      "keySpecs": [
+        "Protección rotacional MIPS Evolve Core integrada",
+        "Construcción In-Mold con carcasa completa de policarbonato",
+        "Visera desmontable y talla Universal Fit (54–61 cm) o XL",
+        "Programa de reemplazo por accidente (Crash Replacement) de Giro"
+      ],
+      "pros": [
+        "Precio muy accesible para renovar cada 3–4 años sin dolor",
+        "Incluye sistema MIPS y buena ventilación",
+        "Disponible también en versión XL hasta 65 cm"
+      ],
+      "cons": [
+        "Talla única estándar menos precisa que modelos S/M/L",
+        "Correas ligeramente más rígidas que en gamas altas"
+      ],
+      "analysis": "El Giro Register MIPS II es una de las opciones más inteligentes cuando toca jubilar un casco antiguo que ya ha perdido propiedades. Por un precio contenido ofrece construcción In-Mold moderna, protección MIPS y el respaldo de un programa de sustitución con descuento en caso de caída durante los primeros años.",
+      "queryES": "giro register mips ii casco",
+      "queryUS": "giro register mips ii helmet"
+    },
+    {
+      "name": "Abus HUD-Y Ace",
+      "badge": "Máxima durabilidad urbana / e-bike",
+      "bestFor": "Desplazamientos diarios en ciudad y bicicletas eléctricas",
+      "priceRange": "115 – 145 € / $",
+      "keySpecs": [
+        "Luz LED trasera magnética recargable por USB (hasta 9 lúmenes)",
+        "Carcasa multi-capa In-Mold de alta resistencia a roces diarios",
+        "Sistema de ajuste Zoom Ace Urban compatible con coleta",
+        "Visera ajustable y hebilla magnética Fidlock"
+      ],
+      "pros": [
+        "Carcasa inferior protegida contra golpes cotidianos al guardarlo",
+        "Luz trasera integrada a la altura de los ojos del tráfico",
+        "Almohadillas lavables y repuestos fáciles de conseguir"
+      ],
+      "cons": [
+        "Sin versión MIPS en este modelo concreto",
+        "Peso algo superior al de un casco de carretera puro (~300 g)"
+      ],
+      "analysis": "Quienes usan la bicicleta a diario para ir al trabajo someten el casco a mucho desgaste mecánico: mochilas, candados y caídas al suelo desde el manillar. El Abus HUD-Y Ace cuenta con una cobertura de policarbonato muy envolvente que protege el EPS frente al maltrato cotidiano, alargando su buen estado durante todo su ciclo útil de 3 a 5 años.",
+      "queryES": "abus hud y ace casco bicicleta",
+      "queryUS": "abus hud-y ace bike helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-caduca-espuma-eps",
+      "heading": "Por qué caduca un casco aunque parezca nuevo por fuera",
+      "level": 2,
+      "paragraphs": [
+        "El verdadero elemento que salva tu vida en un casco no es la carcasa brillante exterior, sino el relleno de poliestireno expandido (EPS) o polipropileno (EPP). Esa espuma está formada por millones de microcélulas llenas de aire diseñadas para aplastarse de forma controlada y disipar la energía cinética en milésimas de segundo.",
+        "Con el paso de los años, la exposición constante a los rayos ultravioleta del sol, las sales del sudor humano, los aceites del cabello, las cremas solares y el calor extremo (como dejar el casco en el maletero del coche en verano) volatilizan los plastificantes del material. El EPS se vuelve rígido y quebradizo: ante un impacto, en lugar de comprimirse suavemente, se agrieta de golpe y transmite la fuerza directa al cráneo."
+      ],
+      "bullets": [
+        "Rayos UV: degradan el policarbonato exterior y endurecen la espuma interior.",
+        "Sudor y cosméticos: atacan los adhesivos, correas de nailon y almohadillas.",
+        "Calor en coche cerrado (>55 °C): puede deformar ligeramente la estructura celular del EPS."
+      ]
+    },
+    {
+      "id": "tabla-vida-util-segun-uso",
+      "heading": "Vida útil real del casco según tu frecuencia de uso",
+      "level": 2,
+      "paragraphs": [
+        "No envejece igual un casco que sale 15 horas a la semana bajo el sol del verano que uno utilizado dos domingos al mes. Esta guía orientativa resume los plazos recomendados por fabricantes como Giro, Specialized, Bell o Lazer."
+      ],
+      "table": {
+        "caption": "Plazo recomendado de sustitución según intensidad de uso y estado",
+        "headers": [
+          "Perfil de uso",
+          "Plazo de cambio",
+          "Factor principal de desgaste"
+        ],
+        "rows": [
+          [
+            "Uso intensivo / diario (4–6 días/sem)",
+            "Cada 3 años",
+            "Sudor continuo, radiación UV y roce en transporte"
+          ],
+          [
+            "Ciclista de fin de semana (1–2 días/sem)",
+            "Cada 4–5 años",
+            "Envejecimiento natural del EPS y correas"
+          ],
+          [
+            "Casco guardado sin estrenar en tienda",
+            "Máx. 7–8 años desde fabricación",
+            "Pérdida gradual de elasticidad de resinas"
+          ],
+          [
+            "Cualquier casco tras golpe o caída",
+            "Inmediato (0 días)",
+            "Microfisuras internas invisibles en el EPS"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-cambiar-casco-tras-un-golpe",
+      "heading": "Por qué debes cambiarlo tras un golpe aunque no veas grietas",
+      "level": 2,
+      "paragraphs": [
+        "La espuma EPS es un material de un solo impacto. Cuando sufres una caída y tu cabeza golpea el asfalto o una piedra, las microcélulas de la zona afectada se comprimen de forma irreversible para absorber la energía. Sin embargo, la carcasa exterior de policarbonato es flexible y muchas veces recupera su forma original, ocultando el daño real debajo.",
+        "Si vuelves a rodar con ese casco y sufres un segundo impacto en la misma zona, el EPS ya aplastado no tendrá capacidad de amortiguación. Para saber si un casco cayó fuerte desde poca altura (por ejemplo, al resbalar desde el manillar), inspecciona el interior con una linterna buscando líneas blancas de compresión o zonas donde el poliestireno se sienta blando al presionar suavemente con el pulgar."
+      ],
+      "callout": {
+        "label": "Aprovecha el Crash Replacement",
+        "text": "Antes de tirar tu casco roto, revisa la web del fabricante (Giro, Specialized, POC, Abus, Trek, Lazer). La mayoría ofrece un programa Crash Replacement que te da entre un 30 % y un 50 % de descuento en un casco nuevo presentando la factura o fotos del accidentado."
+      }
+    },
+    {
+      "id": "donde-mirar-fecha-fabricacion",
+      "heading": "Cómo comprobar la fecha de fabricación en tu casco actual",
+      "level": 2,
+      "paragraphs": [
+        "Todos los cascos homologados bajo las normativas CE EN 1078 o CPSC llevan una pegatina obligatoria en el interior de la espuma, normalmente junto a la talla y el peso. En esa etiqueta figura el mes y el año exacto de fabricación (por ejemplo, 04/2023 o un sello redondo con flecha señalando el mes).",
+        "Cuando compres un casco en oferta por Internet, comprueba esa pegatina nada más abrir la caja. Si recibes un modelo en liquidación fabricado hace más de tres años, todavía conserva su capacidad de protección si estuvo almacenado en caja oscura, pero recuerda que su margen total hasta cumplir los 7–8 años de vida máxima será más corto."
+      ]
+    },
+    {
+      "id": "consejos-alargar-vida-util-casco",
+      "heading": "Cinco hábitos para alargar la vida de tu casco hasta los 5 años",
+      "level": 2,
+      "paragraphs": [
+        "Cuidar correctamente el casco no solo mantiene la higiene de las correas, sino que evita deterioros prematuros del EPS y del sistema de retención trasero."
+      ],
+      "bullets": [
+        "Lávalo solo con agua tibia y jabón neutro; nunca uses alcohol, disolventes ni limpiadores agresivos.",
+        "No lo dejes nunca dentro del coche aparcado al sol ni encima de radiadores.",
+        "Evita colgar el casco de la maneta del freno o dejarlo en equilibrio inestable sobre el sillín.",
+        "Reemplaza las almohadillas interiores cada 1–2 temporadas cuando pierdan grosor o huelan a humedad.",
+        "Guárdalo en un lugar seco y alejado de la luz solar directa tras cada ruta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo tirar el casco si se me cae de las manos al suelo en casa?",
+      "answer": "Una caída vacía desde un metro de altura sin el peso de la cabeza dentro rara vez daña el EPS estructural, salvo que golpee un canto vivo y abolle la espuma. Revísalo por dentro con linterna; si la espuma no presenta hundimientos ni grietas, suele seguir siendo seguro."
+    },
+    {
+      "question": "¿Caducan las correas y la hebilla igual que la espuma?",
+      "answer": "Las cintas de nailon o poliéster pierden resistencia con la sal del sudor y el sol, llegando a endurecerse o deshilacharse. Si notas que las correas están acartonadas o la ruleta trasera patina al apretar, es señal clara de que toca cambiar el casco."
+    },
+    {
+      "question": "¿Puedo lavar el casco en el lavavajillas o en la lavadora?",
+      "answer": "No. El calor del lavavajillas deforma el poliestireno EPS y los golpes dentro del tambor de la lavadora dañan la carcasa y el sistema MIPS. Desmonta únicamente las almohadillas de tela para lavarlas a mano y enjuaga el resto bajo el grifo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "como-empezar-zwift-mywhoosh-rouvy-rodillo"
+  ],
+  "wordCount": 1286,
+  "readTime": "7 min de lectura"
+}

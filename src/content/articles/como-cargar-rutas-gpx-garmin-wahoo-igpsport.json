@@ -1,0 +1,203 @@
+{
+  "id": 45,
+  "slug": "como-cargar-rutas-gpx-garmin-wahoo-igpsport",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Cómo Descargar y Cargar Rutas GPX en Garmin, Wahoo, Bryton e iGPSPORT",
+  "metaDescription": "Guía práctica para pasar tracks desde Wikiloc, Komoot y Strava a tu ciclocomputador GPS en menos de un minuto desde el móvil.",
+  "primaryKeyword": "como cargar rutas gpx garmin wahoo igpsport",
+  "secondaryKeywords": [
+    "como cargar rutas gpx garmin wahoo igpsport espana",
+    "como cargar rutas gpx garmin wahoo igpsport latinoamerica",
+    "guia practica como cargar rutas gpx garmin wahoo igpsport"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Edge 540",
+    "iGPSPORT BSC200"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Bikepacking",
+    "sizingStandard": "Archivos .GPX / .TCX / .FIT (máx. 5.000–10.000 puntos)",
+    "compatibility": "Garmin Connect, Wahoo ELEMNT, Bryton Active, iGPSPORT App",
+    "keyAlert": "Si el track GPX supera los 10.000 puntos de ruta, simplifícalo o usa formato .FIT para evitar bloqueos en GPS económicos."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cargar una ruta GPX sin cables en menos de un minuto, descarga el archivo .GPX desde Wikiloc, Strava o Komoot en tu móvil y ábrelo directamente con la app oficial de tu ciclocomputador (Garmin Connect, Wahoo ELEMNT, Bryton Active o iGPSPORT). Una vez importado como trayecto, sincroniza por Bluetooth o Wi-Fi y la ruta aparecerá en la memoria del dispositivo lista para navegar.",
+  "products": [
+    {
+      "name": "Garmin Edge 540",
+      "badge": "Navegación topográfica pro",
+      "bestFor": "Ciclistas de carretera, gravel y MTB que siguen tracks complejos con ClimbPro",
+      "priceRange": "320 – 380 € / $",
+      "keySpecs": [
+        "GPS multibanda de doble frecuencia (L1 + L5)",
+        "Sincronización inalámbrica directa desde Komoot, Strava y Wikiloc Connect IQ",
+        "Mapas topográficos Trailforks y carreteras preinstalados",
+        "Autonomía de hasta 26 horas en uso exigente"
+      ],
+      "pros": [
+        "Importación automática de rutas marcadas como favoritas en Strava o Komoot",
+        "Función ClimbPro activa incluso sin cargar un track previo",
+        "Recálculo rápido de ruta si te desvías en un cruce"
+      ],
+      "cons": [
+        "Interfaz por botones que requiere unos días de adaptación",
+        "Precio elevado frente a modelos chinos con navegación básica"
+      ],
+      "analysis": "El Garmin Edge 540 destaca por la fluidez con la que gestiona tracks GPX pesados de más de 150 kilómetros o rutas de MTB con cientos de giros. Gracias a la integración nativa de Garmin Connect con Komoot y Strava, ni siquiera necesitas descargar archivos manuales: basta con marcar una estrella en la ruta desde tu ordenador o móvil para que aparezca en el Edge al encenderlo.",
+      "queryES": "garmin edge 540 ciclocomputador",
+      "queryUS": "garmin edge 540 cycling computer"
+    },
+    {
+      "name": "iGPSPORT BSC200",
+      "badge": "Mejor GPS barato con navegación",
+      "bestFor": "Ciclistas que buscan seguir tracks GPX sencillos sin gastar más de 80 € / $",
+      "priceRange": "65 – 85 € / $",
+      "keySpecs": [
+        "Pantalla monocroma de 2,5 pulgadas con guía de giro paso a paso",
+        "Carga de archivos GPX y TCX desde la app iGPSPORT por Bluetooth",
+        "Soporte completo ANT+ y BLE para sensores y potenciómetros",
+        "Autonomía real de hasta 30 horas por carga USB-C"
+      ],
+      "pros": [
+        "Transferencia de archivos GPX desde WhatsApp o Wikiloc en segundos",
+        "Pantalla muy legible a pleno sol sin reflejos",
+        "Precio imbatible con puerto USB-C y 30 horas de batería"
+      ],
+      "cons": [
+        "Navegación sobre línea de migas de pan sin mapa callejero completo",
+        "No recalcula la ruta automáticamente si te sales del track"
+      ],
+      "analysis": "El iGPSPORT BSC200 demuestra que ya no hace falta gastar cientos de euros para seguir un track de Wikiloc o Komoot en salidas de fin de semana. Aunque utiliza un mapa minimalista basado en línea de ruta y avisos de giro, su aplicación móvil lee archivos .GPX descargados desde el navegador o recibidos por mensajería y los envía al ciclocomputador en apenas veinte segundos.",
+      "queryES": "igpsport bsc200 ciclocomputador gps",
+      "queryUS": "igpsport bsc200 bike computer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-gpx-tcx-fit",
+      "heading": "Qué formato elegir: diferencias entre GPX, TCX y FIT",
+      "level": 2,
+      "paragraphs": [
+        "Antes de descargar una ruta de Internet conviene entender qué hay dentro del archivo. El formato .GPX (GPS Exchange Format) es el estándar universal en XML: contiene la sucesión de coordenadas de latitud, longitud y altitud. Prácticamente cualquier web, desde Wikiloc hasta RideWithGPS, permite bajar un GPX compatible con todas las marcas.",
+        "Sin embargo, los archivos .TCX y .FIT ofrecen ventajas en dispositivos modernos porque incluyen etiquetas específicas de giros anticipados (Turn-by-Turn) y puntos de control (waypoints) como fuentes de agua o puertos de montaña. Un archivo .FIT binario ocupa hasta diez veces menos espacio que un GPX equivalente, algo muy útil en rutas de bikepacking de varios días."
+      ],
+      "bullets": [
+        "GPX Track: contiene miles de puntos seguidos que dibujan la carretera o sendero exacto.",
+        "GPX Route: solo guarda puntos clave de paso y deja que el GPS calcule el camino entre ellos (riesgo de desvío en MTB).",
+        "FIT / TCX: ideales para avisos de giro precisos en pantallas pequeñas como iGPSPORT BSC200 o Bryton."
+      ]
+    },
+    {
+      "id": "tabla-carga-por-marca",
+      "heading": "Resumen rápido por marca: cómo importar un GPX paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante utiliza su propia aplicación puente en el teléfono para convertir el archivo GPX y enviarlo por Bluetooth o Wi-Fi al ciclocomputador."
+      ],
+      "table": {
+        "caption": "Método de carga de rutas GPX según la marca de tu ciclocomputador",
+        "headers": [
+          "Marca",
+          "App móvil puente",
+          "Carga automática (Sin archivo)",
+          "Carpeta USB en PC/Mac"
+        ],
+        "rows": [
+          [
+            "Garmin Edge",
+            "Garmin Connect",
+            "Strava, Komoot, Wikiloc (IQ)",
+            "Garmin/NewFiles"
+          ],
+          [
+            "Wahoo ELEMNT",
+            "Wahoo ELEMNT App",
+            "Strava, Komoot, RideWithGPS",
+            "Carpeta Routes (MTP)"
+          ],
+          [
+            "iGPSPORT",
+            "iGPSPORT App",
+            "Strava, Komoot (vinculando)",
+            "iGPSPORT/Navigation"
+          ],
+          [
+            "Bryton Rider",
+            "Bryton Active",
+            "Strava, Komoot, RideWithGPS",
+            "Bryton/Track"
+          ],
+          [
+            "Hammerhead Karoo",
+            "Hammerhead Dashboard",
+            "Strava, Komoot, RideWithGPS",
+            "Sincronización nube Wi-Fi"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cargar-gpx-en-garmin-edge",
+      "heading": "Cómo cargar rutas GPX en Garmin Edge desde el móvil o PC",
+      "level": 2,
+      "paragraphs": [
+        "En iPhone o Android, descarga el archivo .GPX desde Wikiloc o el navegador y pulsa en Compartir (o Abrir con). Selecciona Garmin Connect en la lista de aplicaciones. La app te preguntará el tipo de actividad —elige Ciclismo en carretera, Gravel o BTT según corresponda— y guardará el recorrido en la pestaña Entreno y planificación > Trayectos. Desde ahí, toca los tres puntos superiores y pulsa Enviar al dispositivo.",
+        "Si prefieres evitar descargas manuales, la vía más cómoda es vincular tu cuenta de Strava o Komoot dentro de Garmin Connect (Ajustes > Aplicaciones conectadas). Cada vez que marques una ruta como favorita en cualquiera de esas dos plataformas, aparecerá automáticamente en tu Garmin Edge la próxima vez que sincronice."
+      ],
+      "callout": {
+        "label": "Truco sin conexión a Internet",
+        "text": "Si estás en un refugio sin cobertura, puedes conectar el Garmin al ordenador por USB y copiar el archivo .GPX directamente dentro de la carpeta oculta Garmin/NewFiles. Al encenderlo, el Edge lo convertirá solo a formato .FIT."
+      }
+    },
+    {
+      "id": "cargar-gpx-en-wahoo-elemnt-y-roam",
+      "heading": "Cómo pasar un track GPX a Wahoo ELEMNT Bolt o Roam",
+      "level": 2,
+      "paragraphs": [
+        "Wahoo gestiona toda su navegación a través de la aplicación móvil ELEMNT, prescindiendo de cables casi por completo. Cuando descargas un GPX en el teléfono (incluso si te lo han enviado por WhatsApp o Telegram), tócalo y elige abrirlo con la app ELEMNT. El archivo se guardará de inmediato en tu biblioteca de rutas.",
+        "Para pasarlo al ciclocomputador, abre la pestaña Entrenamiento > Elige una ruta en la app mientras el Wahoo está encendido y enlazado por Bluetooth o Wi-Fi. Pulsa Seleccionar ruta y en menos de cinco segundos verás la línea del track en la pantalla del manillar. Si quieres avisos de giro giro a giro fiables en carretera, es recomendable planificar la ruta en Komoot o RideWithGPS y sincronizar la cuenta en Wahoo, ya que añaden automáticamente las instrucciones de cruce."
+      ]
+    },
+    {
+      "id": "cargar-gpx-en-igpsport-y-bryton",
+      "heading": "Cómo importar rutas en iGPSPORT y Bryton sin errores",
+      "level": 2,
+      "paragraphs": [
+        "En dispositivos como iGPSPORT BSC200, BSC300 o iGS630S, abre el archivo GPX desde tu gestor de descargas eligiendo la app iGPSPORT, o entra directamente en la app y ve a Ruta > Importar archivo. Una vez en la lista, selecciona Enviar al dispositivo con el GPS encendido y conectado por Bluetooth. Es importante no bloquear la pantalla del móvil durante los 15 o 30 segundos que dura la transferencia.",
+        "En Bryton (Rider 420, S500, S800), el flujo es idéntico usando la app Bryton Active: entra en Mi ruta > Más (+) > Importar archivo GPX, y luego pulsa el icono del dispositivo para transferirlo. Si notas que un track descargado de Internet bloquea la barra de progreso al 80 %, suele deberse a que tiene demasiados puntos (tracks grabados cada segundo durante 10 horas). Reducirlo a 3.000–5.000 puntos en la web gratuita GPX Studio soluciona el atasco al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito suscripción de pago en Wikiloc para pasar rutas a mi GPS?",
+      "answer": "En la web de escritorio de Wikiloc puedes descargar archivos GPX de forma gratuita si tienes cuenta registrada, aunque enviar rutas directamente con un clic desde la app móvil de Wikiloc hacia Garmin Connect sí requiere el Pack de Navegación de pago."
+    },
+    {
+      "question": "¿Por qué mi GPS me marca el track pero no me avisa de los giros?",
+      "answer": "Los archivos GPX genéricos solo contienen puntos de coordenadas sin instrucciones de giro escritas. Para recibir avisos giro a giro en dispositivos básicos como iGPSPORT BSC200 o Bryton 420, exporta la ruta desde Komoot o RideWithGPS en formato TCX o FIT."
+    },
+    {
+      "question": "¿Puedo cargar una ruta en el GPS estando ya en medio de la salida?",
+      "answer": "Sí, siempre que tengas cobertura móvil. Solo tienes que descargar el GPX en tu teléfono, abrirlo en la app de Garmin, Wahoo, Bryton o iGPSPORT y transferirlo por Bluetooth al ciclocomputador sin detener tu grabación actual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos"
+  ],
+  "wordCount": 1330,
+  "readTime": "7 min de lectura"
+}

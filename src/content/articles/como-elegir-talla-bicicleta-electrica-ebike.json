@@ -1,0 +1,195 @@
+{
+  "id": 38,
+  "slug": "como-elegir-talla-bicicleta-electrica-ebike",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Cómo Elegir Talla en una Bicicleta Eléctrica (E-Bike): Peso y Centro de Gravedad",
+  "metaDescription": "Por qué elegir bien la talla y la altura de paso en una e-bike de 20–26 kg es vital para maniobrar en parado y en cuestas.",
+  "primaryKeyword": "como elegir talla bicicleta electrica ebike",
+  "secondaryKeywords": [
+    "como elegir talla bicicleta electrica ebike espana",
+    "como elegir talla bicicleta electrica ebike latinoamerica",
+    "guia practica como elegir talla bicicleta electrica ebike"
+  ],
+  "amazonBrandsModels": [
+    "Moma Bikes E-26.2",
+    "SR Suntour SP12 NCX"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "E-Bike Urbana / Trekking / E-MTB",
+    "sizingStandard": "Altura de paso (Standover) + Entrepierna + Postura erguida",
+    "compatibility": "Cuadros barra baja (Step-Through), barra media y e-MTB",
+    "keyAlert": "En una bicicleta eléctrica de 22–26 kg, si dudas entre dos tallas, prioriza poder apoyar ambos pies con seguridad en parado."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elegir talla en una bicicleta eléctrica requiere prestar mucha más atención a la altura de paso (standover) y a la maniobrabilidad en parado que en una bici convencional, debido a sus 20–26 kg de peso. Si dudas entre dos tallas en una e-bike, conviene elegir la talla más compacta o un cuadro de barra baja (Step-Through) para apoyar los pies en el suelo sin desequilibrios, manteniendo un pedaleo cómodo y erguido.",
+  "products": [
+    {
+      "name": "Moma Bikes E-26.2",
+      "badge": "Cuadro accesible urbano",
+      "bestFor": "Desplazamientos diarios en ciudad y paseos cómodos con postura erguida",
+      "priceRange": "750 – 890 € / $",
+      "keySpecs": [
+        "Cuadro de aluminio 7005 con tubo superior inclinado de acceso fácil",
+        "Motor trasero de 250 W y batería integrada extraíble de 48 V / 13 Ah (624 Wh)",
+        "Ruedas de 26 pulgadas muy manejables en ciudad",
+        "Suspensión delantera, frenos de disco hidráulicos y portaequipajes"
+      ],
+      "pros": [
+        "Su geometría y rueda de 26\" facilitan subir, bajar y controlar el peso en semáforos",
+        "Gran capacidad de batería (624 Wh) para su rango de precio en Amazon"
+      ],
+      "cons": [
+        "Talla única adaptable mediante tija y potencia (ideal entre 1,60 m y 1,85 m)",
+        "Peso total cercano a 22 kg"
+      ],
+      "analysis": "La Moma Bikes E-26.2 ejemplifica por qué las ruedas de 26 pulgadas y los cuadros con tubo inclinado siguen triunfando en movilidad eléctrica urbana. Al mantener el centro de gravedad bajo y permitir pasar la pierna con holgura, cualquier persona entre 1,60 m y 1,85 m controla los 22 kilos de la bicicleta en paradas imprevistas o rampas de garaje sin sensación de vértigo.",
+      "queryES": "Moma Bikes E-26.2 bicicleta electrica",
+      "queryUS": "Moma Bikes E-26.2 electric bike"
+    },
+    {
+      "name": "SR Suntour SP12 NCX",
+      "badge": "Confort extra para la espalda",
+      "bestFor": "Absorber baches e impactos en e-bikes rígidas urbanas o de trekking",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Tija de sillín con paralelogramo articulado de 50 mm de recorrido",
+        "Disponible en diámetros de 27,2 mm, 30,9 mm y 31,6 mm (con casquillo)",
+        "Precarga de muelle interno regulable según el peso del ciclista",
+        "Longitud estándar de 350 mm o 400 mm"
+      ],
+      "pros": [
+        "Filtra los golpes secos de bordillos y adoquines que se magnifican con el peso de una e-bike",
+        "Movimiento en arco paralelo que no altera la distancia al pedal"
+      ],
+      "cons": [
+        "Añade unos 110 mm de altura mínima sobre el cierre del cuadro (verifica tu margen de tija)"
+      ],
+      "analysis": "En una bicicleta eléctrica pesada pasamos más tiempo sentados sobre el sillín a velocidades constantes de 25 km/h, por lo que los baches repercuten directamente en la zona lumbar. La tija con suspensión SR Suntour SP12 NCX absorbe eficazmente esas sacudidas sin cambiar tu altura de pedaleo, aunque debes asegurarte de tener al menos 11 cm de tija vista para poder instalarla.",
+      "queryES": "SR Suntour SP12 NCX tija suspension",
+      "queryUS": "SR Suntour SP12 NCX suspension seatpost"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-peso-cambia-el-tallaje-ebike",
+      "heading": "Por qué los 20–26 kg de una e-bike cambian la forma de elegir talla",
+      "level": 2,
+      "paragraphs": [
+        "En una bicicleta muscular de 10 o 12 kilos, si el cuadro te queda ligeramente grande puedes inclinarla con un brazo al detenerte en un semáforo y controlarla sin esfuerzo. En una bicicleta eléctrica que pesa entre 20 y 26 kilos —a menudo cargada además con alforjas o candado en U—, cualquier pérdida de equilibrio en parado exige mucha fuerza en los tobillos y la cadera para evitar irte al suelo.",
+        "Por eso el criterio de tallaje en e-bikes da máxima prioridad al control en parada y al centro de gravedad. Necesitas un margen de seguridad (standover) generoso sobre el tubo superior y una distancia al manillar que no te obligue a ir volcado hacia delante."
+      ]
+    },
+    {
+      "id": "altura-de-paso-barra-baja-vs-diamante",
+      "heading": "Altura de paso (Standover): cuadro de barra baja vs. cuadro diamante",
+      "level": 2,
+      "paragraphs": [
+        "En e-bikes urbanas, de paseo y trekking, la elección del tipo de cuadro influye tanto como la talla en centímetros. Los cuadros de barra baja o acceso abierto (Step-Through) eliminan el tubo horizontal alto, permitiéndote subir y bajar pasando el pie por delante sin levantar la pierna por encima del transportín o de una sillita infantil.",
+        "Los cuadros clásicos de barra alta (diamante) o barra media (trapeze) aportan mayor rigidez torsional cuando ruedas cargado a alta velocidad, pero exigen comprobar que tu entrepierna supera en al menos 5 centímetros la altura del tubo superior para evitar golpes al frenar de golpe."
+      ],
+      "bullets": [
+        "Barra baja (Step-Through): ideal para ciudad, paradas frecuentes, carga trasera o movilidad reducida.",
+        "Barra media (Trapeze): equilibrio excelente entre rigidez estructural y facilidad de acceso.",
+        "Barra alta (Diamante): estándar en e-MTB y gravel eléctrico para máxima rigidez en senderos."
+      ]
+    },
+    {
+      "id": "como-tallan-las-ebikes-plegables-talla-unica",
+      "heading": "El caso especial de las e-bikes plegables de «talla única»",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de bicicletas eléctricas plegables de ruedas de 16\" o 20\" se fabrican en una única talla de cuadro y cubren estaturas desde 1,50 m hasta 1,90 m gracias a tijas de sillín extralargas (500–580 mm) y potencias telescópicas regulables en altura.",
+        "Si mides más de 1,85 m y piensas comprar una plegable eléctrica, verifica dos datos clave en su ficha antes de pagar: la altura máxima recomendada de la tija (para no pedalear con las rodillas encogidas) y la distancia entre la punta del sillín y el manillar, ya que algunas plegables compactas quedan demasiado cortas para ciclistas altos."
+      ]
+    },
+    {
+      "id": "diferencias-tallaje-urbana-vs-emtb",
+      "heading": "Talla de e-bike urbana frente a talla de e-MTB de montaña",
+      "level": 2,
+      "paragraphs": [
+        "En una e-bike urbana o de trekking no buscas aerodinámica: buscas visibilidad en el tráfico y comodidad de cuello, por lo que una potencia algo más corta y elevada junto con una talla contenida es casi siempre la mejor receta.",
+        "En una e-MTB (bicicleta eléctrica de montaña) de trail o enduro, en cambio, el peso de la batería en el tubo diagonal y del motor en el pedalier baja muchísimo el centro de gravedad y hace la bici muy estable. Aquí debes guiarte por el Reach del fabricante igual que en una MTB muscular: si estás entre dos tallas, la más pequeña facilita mover la bici en curvas cerradas de sendero y la grande da más aplomo en descensos rápidos."
+      ],
+      "table": {
+        "caption": "Guía orientativa de tallas para E-Bike Urbana/Trekking vs. E-MTB",
+        "headers": [
+          "Estatura del ciclista",
+          "Entrepierna aprox.",
+          "E-Bike Urbana / Trekking",
+          "E-MTB (Montaña)"
+        ],
+        "rows": [
+          [
+            "1,55 – 1,65 m",
+            "71 – 76 cm",
+            "42–45 cm (S / 26\")",
+            "Talla S (Reach ~415–430 mm)"
+          ],
+          [
+            "1,66 – 1,75 m",
+            "77 – 81 cm",
+            "46–49 cm (M)",
+            "Talla M (Reach ~435–455 mm)"
+          ],
+          [
+            "1,76 – 1,84 m",
+            "82 – 86 cm",
+            "50–53 cm (L)",
+            "Talla L (Reach ~460–480 mm)"
+          ],
+          [
+            "1,85 – 1,95 m",
+            "87 – 92 cm",
+            "54–58 cm (XL)",
+            "Talla XL (Reach ~485–510 mm)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla para altura del sillín en e-bike urbana",
+        "text": "Aunque en carretera ajustamos el sillín para extender casi toda la pierna (× 0,885), en ciudad con tráfico denso y una e-bike pesada muchos ciclistas prefieren bajarlo 1 cm para llegar antes con la puntera al asfalto en semáforos."
+      }
+    },
+    {
+      "id": "bielas-y-baterias-detalles-practicos",
+      "heading": "Longitud de bielas y ubicación de la batería en la manejabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Dos detalles técnicos poco comentados afectan directamente a tu comodidad según la talla: la longitud de las bielas y dónde va montada la batería. Muchas e-MTB modernas montan bielas más cortas (160 o 165 mm en lugar de 175 mm) para evitar golpear raíces y piedras al pedalear en subidas técnicas, lo que además favorece a ciclistas de menor estatura.",
+        "Respecto a la batería, las bicicletas con batería integrada en el tubo diagonal o sobre el propio tubo mantienen el peso centrado y bajo. Si eliges una e-bike económica con batería pesada instalada en el portaequipajes trasero, la rueda delantera queda más ligera y conviene evitar tallas demasiado grandes que dificulten el giro a baja velocidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La altura del sillín en una bicicleta eléctrica se calcula igual que en una normal?",
+      "answer": "Sí, biomecánicamente la relación entre cadera, rodilla y pedal es idéntica (entrepierna × 0,885 desde el eje del pedalier hasta arriba del sillín). Si llevas un sillín muy blando y ancho en una e-bike urbana, recuerda que se hundirá unos 5–8 mm al sentarte."
+    },
+    {
+      "question": "¿Puedo montar una tija telescópica o con suspensión en cualquier talla de e-bike?",
+      "answer": "Depende de cuánta tija quede expuesta fuera del cuadro. Si el cuadro te queda muy justo de talla y solo sacas 8 cm de tija, no tendrás espacio físico para alojar el mecanismo de una tija con suspensión como la Suntour NCX (que pide ~11 cm) ni una tija telescópica larga."
+    },
+    {
+      "question": "¿Qué hago si estoy entre talla M y L en una e-bike urbana para mi pareja y para mí?",
+      "answer": "Si vais a compartir la e-bike dos personas de distinta estatura, elige siempre la talla más pequeña de las dos (o un cuadro Step-Through de barra baja) con cierre rápido de tija para subir y bajar el sillín en segundos sin herramientas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "ant-plus-vs-bluetooth-sensores-ciclismo"
+  ],
+  "wordCount": 1401,
+  "readTime": "7 min de lectura"
+}

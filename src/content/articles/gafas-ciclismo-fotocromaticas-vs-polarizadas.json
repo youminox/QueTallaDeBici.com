@@ -1,0 +1,188 @@
+{
+  "id": 120,
+  "slug": "gafas-ciclismo-fotocromaticas-vs-polarizadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Gafas de Ciclismo Fotocromáticas vs Polarizadas: Cuál Conviene en Ruta y MTB",
+  "metaDescription": "Por qué las fotocromáticas Cat 0-3 superan a las polarizadas al entrar y salir de túneles o bosques y cómo evitar el reflejo en pantallas LCD.",
+  "primaryKeyword": "gafas ciclismo fotocromaticas vs polarizadas",
+  "secondaryKeywords": [
+    "gafas ciclismo fotocromaticas vs polarizadas espana",
+    "gafas ciclismo fotocromaticas vs polarizadas latinoamerica",
+    "guia practica gafas ciclismo fotocromaticas vs polarizadas"
+  ],
+  "amazonBrandsModels": [
+    "Rockbros Gafas Fotocromaticas",
+    "Oakley Sutro"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Urbana",
+    "sizingStandard": "Categoría 0–3 (85% a 15% VLT) | Protección UV400",
+    "compatibility": "Pantallas LCD ciclocomputadores / Cascos con ranuras",
+    "keyAlert": "Evita gafas polarizadas en carretera si usas ciclocomputador LCD o móvil en el manillar: el filtro puede oscurecer la pantalla al inclinar la cabeza."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para el 90 % de ciclistas de carretera, gravel y MTB, las gafas fotocromáticas (rango Categoría 0–3 o 1–3) son muy superiores a las polarizadas porque adaptan su oscurecimiento automáticamente al entrar en bosques, túneles o salidas al amanecer. Las polarizadas eliminan reflejos de agua y asfalto brillante, pero dificultan leer pantallas de ciclocomputadores y pueden ocultar manchas de humedad o gravilla en el asfalto.",
+  "products": [
+    {
+      "name": "Rockbros Gafas Fotocromaticas",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Salidas al amanecer, MTB en bosque y presupuestos ajustados",
+      "priceRange": "20 – 32 € / $",
+      "keySpecs": [
+        "Lente de policarbonato fotocromática Categoría 0–3 con filtro UV400",
+        "Peso ultraligero de unos 26–30 g con puente nasal de goma regulable",
+        "Incluye marco óptico interno desmontable para cristales graduados",
+        "Orificios superiores antivaho para evitar condensación en subidas lentas"
+      ],
+      "pros": [
+        "Se vuelven prácticamente transparentes de noche o en túneles oscuros",
+        "Precio imbatible para probar lentes fotocromáticas reales sin gastar 150 €",
+        "Buena cobertura periférica contra viento, polvo e insectos"
+      ],
+      "cons": [
+        "La transición de oscuro a claro tarda unos 40–60 segundos (más lenta que marcas premium)",
+        "No oscurecen tanto en pleno verano mediterráneo como una lente fija Cat 3"
+      ],
+      "analysis": "Las gafas fotocromáticas Rockbros demuestran que no hace falta invertir 180 euros para disfrutar de lentes adaptativas en bicicleta. En rutas que empiezan antes de amanecer o atraviesan pinares cerrados, pasan de un tinte casi cristalino a un gris humo protector en cuestión de segundos al recibir radiación ultravioleta. Además, al incluir un clip interno para graduar si usas gafas de vista, resuelven el problema sin tener que comprar lentes deportivas graduadas a medida.",
+      "queryES": "Rockbros gafas ciclismo fotocromaticas",
+      "queryUS": "ROCKBROS photochromic cycling glasses"
+    },
+    {
+      "name": "Oakley Sutro",
+      "badge": "Contraste Prizm Premium",
+      "bestFor": "Carretera soleada buscando máxima nitidez óptica y lectura de asfalto",
+      "priceRange": "125 – 170 € / $",
+      "keySpecs": [
+        "Lente cilíndrica envolvente de gran formato con tecnología Prizm Road",
+        "Montura en O Matter ligera y resistente a impactos",
+        "Plaquetas nasales de Unobtainium que aumentan agarre con el sudor",
+        "Disponibles en versiones Prizm (no polarizadas) y fotocromáticas"
+      ],
+      "pros": [
+        "Claridad óptica sin distorsiones periféricas y contraste sobresaliente en baches",
+        "No oscurecen la pantalla del Garmin o Wahoo al no ser polarizadas (en Prizm Road)",
+        "Protección total frente al viento en descensos a más de 60 km/h"
+      ],
+      "cons": [
+        "Precio elevado frente a marcas asiáticas",
+        "La versión Prizm Road estándar (Cat 2) es demasiado oscura para salidas nocturnas"
+      ],
+      "analysis": "Las Oakley Sutro con lente Prizm Road son el ejemplo perfecto de por qué la industria del ciclismo profesional prefiere lentes de alto contraste no polarizadas para días luminosos. La tecnología Prizm filtra longitudes de onda específicas para hacer resaltar grietas, gravilla suelta y cambios de textura en el asfalto, manteniendo la pantalla del ciclocomputador completamente legible desde cualquier ángulo.",
+      "queryES": "Oakley Sutro gafas ciclismo Prizm Road",
+      "queryUS": "Oakley Sutro Prizm Road cycling sunglasses"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-lente-fotocromatica-vs-polarizada",
+      "heading": "Cómo funciona cada lente: química UV frente a filtro de luz horizontal",
+      "level": 2,
+      "paragraphs": [
+        "Las lentes fotocromáticas contienen moléculas sensibles a la radiación ultravioleta (UV) integradas en el policarbonato. Cuando hay poca luz (amanecer, día nublado, túnel o bosque cerrado), las moléculas permanecen abiertas dejando pasar entre un 75 % y un 85 % de la luz (Categoría 0 o 1). Al salir al sol directo, los rayos UV oscurecen la lente progresivamente hasta dejar pasar solo un 15–20 % (Categoría 3).",
+        "Las lentes polarizadas, en cambio, tienen un tinte fijo y una lámina microscópica vertical que bloquea las ondas de luz reflejadas horizontalmente (como los destellos del agua del mar o el capó de un coche). No cambian de oscuridad según el clima y mantienen siempre la misma transmisión de luz."
+      ]
+    },
+    {
+      "id": "por-que-polarizadas-dan-problemas-en-bici",
+      "heading": "Tres motivos por los que las gafas polarizadas pueden jugar una mala pasada en bici",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las gafas polarizadas son excelentes para pescar, navegar o conducir de día, en ciclismo deportivo presentan tres inconvenientes técnicos importantes que conviene conocer antes de comprarlas:",
+        "Primero, bloquean la luz polarizada que emiten las pantallas LCD de muchos ciclocomputadores GPS y smartphones: al girar la cabeza para mirar el Garmin en el manillar, la pantalla puede verse casi negra. Segundo, al eliminar todos los reflejos brillantes del suelo, a veces ocultan el brillo característico de una placa de hielo, un charco de aceite o una zona húmeda en una curva sombría. Tercero, en MTB por senderos boscosos donde pasas del sol cegador a la sombra cerrada cada diez segundos, una lente polarizada oscura te deja momentáneamente ciego al entrar entre árboles."
+      ],
+      "bullets": [
+        "Pantallas GPS/móvil: las polarizadas crean efecto arcoíris o apagado en ciertos ángulos.",
+        "Lectura del pavimento: ocultar el brillo de la humedad o el hielo resta información visual de seguridad.",
+        "Cambios de luz: no se aclaran al entrar en un túnel sin iluminación o al caer la tarde."
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-fotocromaticas-vs-polarizadas",
+      "heading": "Comparativa directa por modalidad y condiciones de luz",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre una tecnología u otra depende directamente del horario en el que sueles salir y del terreno por el que te mueves. Esta tabla resume qué tipo de lente rinde mejor en cada escenario ciclista:"
+      ],
+      "table": {
+        "caption": "Fotocromáticas vs Polarizadas según tipo de salida ciclista",
+        "headers": [
+          "Escenario de uso",
+          "Fotocromáticas (Cat 0–3 / 1–3)",
+          "Polarizadas (Cat 3 fija)",
+          "Ganadora"
+        ],
+        "rows": [
+          [
+            "MTB / Gravel en bosque",
+            "Se aclaran rápido bajo árboles",
+            "Demasiado oscuras en sombra",
+            "Fotocromáticas"
+          ],
+          [
+            "Salidas amanecer / atardecer",
+            "Transparentes sin luz, oscuras al salir el sol",
+            "Imposible usarlas al oscurecer",
+            "Fotocromáticas"
+          ],
+          [
+            "Lectura de GPS / móvil manillar",
+            "Legibilidad perfecta 100 %",
+            "Pueden oscurecer la pantalla",
+            "Fotocromáticas"
+          ],
+          [
+            "Paseo costero o nieve muy brillante",
+            "Buenas, pero algo menos de contraste",
+            "Eliminan reflejos de agua/nieve",
+            "Polarizadas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "categorias-filtro-uv-y-tiempo-transicion",
+      "heading": "Qué significan Categoría 0–3, VLT y velocidad de transición",
+      "level": 2,
+      "paragraphs": [
+        "Al revisar las especificaciones de unas gafas fotocromáticas en Amazon, fíjate en el rango de Categoría y el porcentaje VLT (Visible Light Transmission). Unas gafas Categoría 0–3 pasan de casi transparentes (85 % VLT) a oscuras de sol fuerte (15 % VLT), cubriendo desde conducción nocturna hasta mediodía de verano. Las Categoría 1–3 parten de un tinte amarillo o gris suave (60 % VLT), ideales si nunca sales de noche.",
+        "Ten en cuenta también dos físicas curiosas: las lentes fotocromáticas se activan con radiación UV, no con luz visible, por lo que detrás del parabrisas de un coche no oscurecen; además, en invierno con frío intenso reaccionan ligeramente más lento pero alcanzan un tono algo más oscuro."
+      ],
+      "callout": {
+        "label": "Seguridad ocular en bici",
+        "text": "Exige siempre lentes de policarbonato irrompible con certificación UV400. En bicicleta, las gafas no solo protegen del sol: evitan que una piedrecilla lanzada por un coche o una rama en MTB impacte directamente en el ojo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las gafas fotocromáticas sirven para salir a rodar de noche?",
+      "answer": "Solo si son de Categoría 0–3 (empiezan en tono transparente con más del 80 % de paso de luz). Si son Categoría 1–3 o 2–3, conservan un tinte gris o ámbar residual que resta visibilidad de noche; para uso nocturno puro es mejor lente transparente."
+    },
+    {
+      "question": "¿Cuánto duran las propiedades fotocromáticas de unas gafas?",
+      "answer": "Con un uso normal y guardándolas en su funda rígida cuando no las llevas puestas, las moléculas fotocromáticas mantienen su capacidad de transición entre 3 y 5 años antes de empezar a perder velocidad o rango de oscurecimiento."
+    },
+    {
+      "question": "¿Puedo poner las patillas de las gafas por encima o por debajo de las correas del casco?",
+      "answer": "Por seguridad, colócalas siempre por encima (por fuera) de las correas del casco. Si sufres una caída, las gafas saldrán despedidas hacia delante sin quedar atrapadas contra tu cara por las cintas del casco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "mejores-bicicletas-plegables-urbanas-ligeras"
+  ],
+  "wordCount": 1202,
+  "readTime": "6 min de lectura"
+}

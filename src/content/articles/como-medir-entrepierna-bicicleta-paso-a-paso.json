@@ -1,0 +1,204 @@
+{
+  "id": 34,
+  "slug": "como-medir-entrepierna-bicicleta-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Cómo Medir la Entrepierna para Bicicleta Correctamente en Casa",
+  "metaDescription": "Método exacto con libro rígido y pared para medir tu entrepierna al milímetro y calcular tanto tu cuadro como la altura del sillín.",
+  "primaryKeyword": "como medir entrepierna bicicleta paso a paso",
+  "secondaryKeywords": [
+    "como medir entrepierna bicicleta paso a paso espana",
+    "como medir entrepierna bicicleta paso a paso latinoamerica",
+    "guia practica como medir entrepierna bicicleta paso a paso"
+  ],
+  "amazonBrandsModels": [
+    "Pro Bike Tool 2-20 Nm",
+    "Selle Italia SLR Boost Superflow"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Biomecánica Básica / Carretera / MTB / Gravel / Urbana",
+    "sizingStandard": "Entrepierna (cm) × 0,885 (altura sillín) / × 0,21\" (MTB) / × 0,65 (Carretera)",
+    "compatibility": "Válido para cualquier cuadro y tija de sillín",
+    "keyAlert": "Mídete descalzo con culotte o pantalón ajustado y presiona el lomo del libro hacia arriba simulando la presión real sobre el sillín."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir tu entrepierna en casa con precisión milimétrica, ponte descalzo de espaldas a una pared con los pies separados 15 cm, coloca un libro de tapa dura entre las piernas presionando firmemente hacia arriba contra el perineo (como si estuvieras sentado en el sillín) y mide desde el borde superior del libro hasta el suelo. Multiplica ese valor por 0,885 para hallar la altura inicial del sillín.",
+  "products": [
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Herramienta esencial de ajuste",
+      "bestFor": "Ajustar la altura del sillín y la tija sin dañar cuadros o tijas de carbono",
+      "priceRange": "42 – 55 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm con precisión de ± 4 %",
+        "Incluye puntas hexagonales H3, H4, H5, H6, H8, H10 y Torx T20/T25/T30",
+        "Cabezal reversible de 72 dientes con clic audible al alcanzar el par",
+        "Estuche rígido compacto para taller doméstico"
+      ],
+      "pros": [
+        "Evita aplastar tijas de carbono o pasar de rosca abrazaderas de aluminio",
+        "Cubre todos los tornillos habituales de sillín, tija y potencia"
+      ],
+      "cons": [
+        "No sirve para pares altos de cassette o eje de pedalier (35–40 Nm)"
+      ],
+      "analysis": "Una vez calculada tu altura de sillín exacta mediante la medida de entrepierna, necesitarás aflojar y volver a apretar la abrazadera de la tija. Hacerlo a ojo es el origen número uno de crujidos, deslizamientos de tija o fisuras irreversibles en tijas y cuadros de carbono. La llave dinamométrica Pro Bike Tool de 2 a 20 Nm cubre con exactitud los 4 a 6 Nm que suelen exigir las abrazaderas de sillín y los 5 a 8 Nm de la nuez que sujeta los raíles, garantizando un montaje seguro.",
+      "queryES": "Pro Bike Tool llave dinamometrica bicicleta 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench set 2-20 Nm"
+    },
+    {
+      "name": "Selle Italia SLR Boost Superflow",
+      "badge": "Confort ergonómico tras el ajuste",
+      "bestFor": "Ciclistas que tras ajustar su altura buscan liberar presión perineal en ruta",
+      "priceRange": "110 – 145 € / $",
+      "keySpecs": [
+        "Diseño corto Boost (248 mm) con canal central abierto Superflow",
+        "Disponible en dos anchos: S3 (130 mm) y L3 (145 mm) según distancia de isquiones",
+        "Raíles de manganeso de 7 mm compatibles con casi cualquier tija",
+        "Peso ligero en torno a 208–218 g"
+      ],
+      "pros": [
+        "Reduce drásticamente el adormecimiento pélvico en posiciones deportivas",
+        "Talla S3 o L3 claramente diferenciada para acertar con tu anatomía"
+      ],
+      "cons": [
+        "Acolchado firme; requiere llevar un culotte con buena badana en rutas largas"
+      ],
+      "analysis": "Medir bien la entrepierna coloca el sillín a la altura correcta para proteger tus rodillas, pero si el sillín no respeta tu anatomía ósea seguirás sufriendo molestias. El Selle Italia SLR Boost Superflow combina una punta ligeramente más corta que facilita la rotación pélvica con un amplio recorte central Superflow que evita compresión en tejidos blandos. Al estar disponible en anchuras de 130 mm y 145 mm, te permite emparejar una altura de sillín exacta con el apoyo isquiático adecuado.",
+      "queryES": "Selle Italia SLR Boost Superflow sillin",
+      "queryUS": "Selle Italia SLR Boost Superflow saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-entrepierna-manda-sobre-la-estatura",
+      "heading": "Por qué la altura de entrepierna es más fiable que tu estatura total",
+      "level": 2,
+      "paragraphs": [
+        "Dos ciclistas que miden exactamente 1,75 m pueden necesitar bicicletas y alturas de sillín completamente distintas. Uno puede tener las piernas largas y el tronco corto (84 cm de entrepierna), mientras que el otro tiene el torso largo y las piernas más cortas (78 cm de entrepierna). Si ambos se guían solo por tablas genéricas de altura total, uno llevará la tija sacada al límite y el manillar demasiado bajo, y el otro irá encogido o rozará el tubo horizontal al bajarse.",
+        "La longitud de entrepierna refleja directamente la longitud real de tu fémur y tibia, que es lo que determina tanto la altura del sillín respecto al eje del pedalier como el margen de seguridad (standover) para apoyar los pies en el suelo sin golpearte con el cuadro."
+      ],
+      "bullets": [
+        "Evita errores al comprar por internet cuando estás justo en el límite entre dos tallas.",
+        "Sirve como punto de partida objetivo tanto para MTB, gravel, carretera y bicicletas urbanas."
+      ]
+    },
+    {
+      "id": "material-necesario-y-preparacion",
+      "heading": "Material necesario y preparación antes de medirte",
+      "level": 2,
+      "paragraphs": [
+        "No intentes medirte con una cinta métrica blanda de costura sujetándola en el aire, porque es casi imposible mantenerla vertical y aplicar la presión correcta al mismo tiempo. Tampoco te midas con pantalones vaqueros gruesos ni con zapatillas de suela alta, ya que sumarás fácilmente 2 o 3 centímetros falsos a la lectura.",
+        "Necesitarás únicamente una pared lisa sin rodapié grueso, un libro de tapa dura con lomo recto (o un nivel de carpintero si quieres máxima precisión horizontal), un flexómetro metálico rígido y un lápiz o trozo de cinta de pintor para marcar la pared. Es mucho más preciso si alguien te ayuda a sujetar el metro mientras mantienes el libro nivelado."
+      ],
+      "callout": {
+        "label": "Tip de biomecánica",
+        "text": "Viste el culotte de ciclismo que usas habitualmente (sin zapatillas) o ropa interior ajustada. Así la prenda no añade pliegues de tela y la presión del libro replica fielmente el apoyo sobre el sillín."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-en-casa",
+      "heading": "Protocolo paso a paso para medir tu entrepierna al milímetro",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden exacto y repite la medición tres veces para quedarte con la media si hay alguna variación de un par de milímetros:",
+        "1. Ponte de pie, completamente descalzo, apoyando los talones, los glúteos y los omóplatos suavemente contra la pared. Separa los pies unos 15 centímetros entre sí, simulando la anchura natural de los pedales (factor Q). 2. Coloca el libro de tapa dura entre tus piernas con el lomo apuntando hacia arriba y el canto apoyado completamente plano contra la pared para asegurar que quede horizontal (a 90 grados del suelo). 3. Sube el libro con firmeza hacia tu entrepierna hasta notar una presión similar a la que sientes cuando estás sentado sobre el sillín de la bici. 4. Sin bajar los talones del suelo, haz una pequeña marca en la pared justo en el borde superior del lomo del libro. 5. Apártate y mide con el flexómetro en línea recta desde el suelo hasta la marca."
+      ],
+      "bullets": [
+        "No levantes los talones ni inclines la pelvis al subir el libro.",
+        "Asegúrate de que el canto del libro apoya plano contra la pared para que no quede inclinado.",
+        "Anota el resultado en centímetros con un decimal (por ejemplo, 81,5 cm)."
+      ]
+    },
+    {
+      "id": "formulas-para-calcular-talla-y-sillin",
+      "heading": "Cómo convertir tu entrepierna en talla de cuadro y altura de sillín",
+      "level": 2,
+      "paragraphs": [
+        "Con el dato real de tu entrepierna en centímetros ya puedes aplicar las fórmulas clásicas de tallaje y biomecánica ciclista. Para calcular la altura inicial del sillín (método LeMond), multiplica tu entrepierna por 0,885. Esa medida se toma en línea recta desde el centro del eje del pedalier hasta la parte superior central del sillín siguiendo la línea del tubo vertical. Si usas bielas más cortas de lo habitual o zapatillas con suela muy fina, quizá debas ajustarla ± 3–5 mm tras las primeras salidas.",
+        "Para orientarte en la talla del cuadro tradicional, las fórmulas clásicas multiplican la entrepierna por un coeficiente según la geometría: 0,65 para bicicleta de carretera clásica, 0,66 para trekking o urbana, y 0,21 (dividiendo previamente entre 2,54 o multiplicando por 0,21 directamente para obtener pulgadas) en bicicleta de montaña."
+      ],
+      "table": {
+        "caption": "Fórmulas rápidas de entrepierna a talla de cuadro y altura de sillín",
+        "headers": [
+          "Entrepierna (cm)",
+          "Altura sillín (× 0,885)",
+          "Cuadro Carretera (× 0,65)",
+          "Cuadro MTB (pulgadas / letra)"
+        ],
+        "rows": [
+          [
+            "74 cm",
+            "65,5 cm",
+            "48 cm (XS)",
+            "15,5\" (S)"
+          ],
+          [
+            "78 cm",
+            "69,0 cm",
+            "51 cm (S)",
+            "16,5\" (S/M)"
+          ],
+          [
+            "82 cm",
+            "72,6 cm",
+            "53–54 cm (M)",
+            "17,5\" (M)"
+          ],
+          [
+            "86 cm",
+            "76,1 cm",
+            "56 cm (L)",
+            "18,5\" (L)"
+          ],
+          [
+            "90 cm",
+            "79,7 cm",
+            "58–59 cm (XL)",
+            "19,5\" (L/XL)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-que-falsean-la-medida",
+      "heading": "Errores frecuentes que falsean la medida (y cómo evitarlos)",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual es apoyar el libro demasiado suave por miedo o incomodidad, lo que resta entre 1,5 y 2,5 centímetros a la lectura real y provoca que luego ajustes el sillín demasiado bajo, cargando en exceso las rodillas en la zona delantera (rótula). El segundo error típico es medir desde el centro del sillín hasta la punta de la biela en lugar de hacerlo hasta el eje del pedalier, o inclinar el libro hacia abajo lejos de la pared.",
+        "Por último, recuerda que las fórmulas de cuadro en centímetros y pulgadas son una referencia de partida excelente para cuadros clásicos, pero en bicicletas modernas con mucho slooping (tubo superior inclinado) debes contrastar siempre tu talla resultante con el Stack y el Reach del fabricante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo medirme la entrepierna con zapatillas de ciclismo puestas o descalzo?",
+      "answer": "Siempre descalzo. Todas las fórmulas estándar de tallaje (× 0,885 para el sillín, × 0,65 para carretera) están calculadas partiendo de la entrepierna descalza. La altura de la suela y la cala ya está contemplada dentro del coeficiente matemático."
+    },
+    {
+      "question": "¿La fórmula de altura de sillín (entrepierna × 0,885) sirve también para MTB y gravel?",
+      "answer": "Sí, funciona como punto de partida muy preciso para carretera, gravel, MTB XC y bicicletas urbanas. En MTB técnico de enduro o trail, algunos ciclistas bajan el sillín unos 5 mm adicionales o usan tija telescópica para ganar maniobrabilidad."
+    },
+    {
+      "question": "¿Qué hago si tras aplicar el 0,885 noto que la cadera se balancea al pedalear?",
+      "answer": "Si tu cadera oscila de lado a lado sobre el sillín o sientes tirantez detrás de la rodilla, el sillín está ligeramente alto (puede deberse a calas muy finas o poca flexibilidad de isquiotibiales). Bájalo en tramos de 3 mm hasta que el pedaleo sea fluido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "como-medir-isquiones-casa-elegir-ancho-sillin"
+  ],
+  "wordCount": 1503,
+  "readTime": "8 min de lectura"
+}

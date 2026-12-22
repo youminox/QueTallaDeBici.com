@@ -1,0 +1,211 @@
+{
+  "id": 39,
+  "slug": "calcular-autonomia-real-bateria-wh-ebike",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Cómo Calcular la Autonomía Real de una E-Bike (Vatios-Hora Wh, Peso y Desnivel)",
+  "metaDescription": "Fórmula práctica para saber cuántos kilómetros reales harás con una batería de 360 Wh, 500 Wh o 720 Wh sin fiarte del dato optimista del fabricante.",
+  "primaryKeyword": "calcular autonomia real bateria wh ebike",
+  "secondaryKeywords": [
+    "calcular autonomia real bateria wh ebike espana",
+    "calcular autonomia real bateria wh ebike latinoamerica",
+    "guia practica calcular autonomia real bateria wh ebike"
+  ],
+  "amazonBrandsModels": [
+    "Hitway BK5",
+    "Eleglide M2"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "E-Bike Urbana / E-MTB / Plegable Eléctrica",
+    "sizingStandard": "Wh = Voltaje (V) × Amperios-hora (Ah)",
+    "compatibility": "Motores 250 W EPAC (Europa) / 350–750 W (América)",
+    "keyAlert": "Divide los Wh útiles de tu batería entre el consumo medio (8 a 15 Wh/km) para obtener la autonomía real."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular la autonomía real de una bicicleta eléctrica, multiplica los voltios (V) por los amperios-hora (Ah) para obtener los vatios-hora totales (Wh) y aplica un margen del 85 % útil (reserva de protección). Luego divide esos Wh útiles entre tu consumo medio: 7–9 Wh/km en modo Eco llano, 10–13 Wh/km en uso mixto y 15–20 Wh/km en subidas exigentes o modo Turbo.",
+  "products": [
+    {
+      "name": "Eleglide M2 Bicicleta Eléctrica MTB 27,5\" / 29\"",
+      "badge": "E-MTB equilibrada en Wh",
+      "bestFor": "Rutas mixtas por pistas de tierra y desplazamientos diarios con buena reserva energética.",
+      "priceRange": "750 – 880 € / $",
+      "keySpecs": [
+        "Batería extraíble de 36 V y 15 Ah (540 Wh nominales)",
+        "Motor trasero brushless de 250 W con 55 Nm de par",
+        "Frenos de disco hidráulicos y cambio Shimano de 24 velocidades",
+        "Horquilla hidráulica con bloqueo y autonomía real de 45–80 km"
+      ],
+      "pros": [
+        "540 Wh reales por debajo de 900 €: excelente relación Wh/precio",
+        "Control mediante app para ajustar niveles de asistencia"
+      ],
+      "cons": [
+        "Peso total de unos 22 kg sin asistencia en cuestas muy rotas"
+      ],
+      "analysis": "La Eleglide M2 monta una batería de 36 V y 15 Ah que equivale a 540 Wh reales, superando con holgura los packs de 360 Wh habituales en esta franja de precio. En terreno mixto con asistencia intermedia (10 Wh/km de consumo medio), permite completar rutas de unos 45 a 55 kilómetros con margen de seguridad, o estirar hasta 80 kilómetros en carril bici llano usando el modo Eco.",
+      "queryES": "Eleglide M2 bicicleta electrica",
+      "queryUS": "Eleglide M2 electric mountain bike"
+    },
+    {
+      "name": "Hitway BK5 Bicicleta Eléctrica Plegable",
+      "badge": "Compacta urbana económica",
+      "bestFor": "Trayectos cortos al trabajo, transporte intermodal en tren o metro y recados urbanos.",
+      "priceRange": "450 – 550 € / $",
+      "keySpecs": [
+        "Batería integrada extraíble de 36 V y 8,4 Ah (302 Wh)",
+        "Motor de 250 W limitado a 25 km/h según normativa EPAC",
+        "Ruedas compactas de 16 pulgadas y cuadro plegable de acero",
+        "Autonomía real urbana estimada entre 25 y 40 km"
+      ],
+      "pros": [
+        "Cabe sin problemas en el maletero de cualquier coche o bajo el escritorio",
+        "Batería ligera fácil de subir a casa para cargar en enchufe normal"
+      ],
+      "cons": [
+        "Su batería de 302 Wh exige cargar cada 2 o 3 días si haces más de 15 km diarios"
+      ],
+      "analysis": "La Hitway BK5 ejemplifica por qué conviene mirar los Wh reales antes de comprar una bici plegable: su batería de 36 V y 8,4 Ah suma 302 Wh. Aunque algunos anuncios hablen de hasta 70 km en condiciones ideales de laboratorio, en tráfico urbano real con semáforos y pequeñas pendientes su consumo ronda los 9-11 Wh/km, lo que se traduce en 25 a 35 kilómetros reales fiables por carga.",
+      "queryES": "Hitway BK5 bicicleta electrica plegable",
+      "queryUS": "Hitway BK5 folding electric bike"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-dato-fabricante",
+      "heading": "Por qué las cifras de autonomía de los catálogos casi nunca se cumplen",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves una bicicleta eléctrica anunciada con «hasta 120 km de autonomía», ese dato no es falso técnicamente, pero se obtiene bajo condiciones de laboratorio imposibles en el día a día: un ciclista ligero de 65 kg, rodando por asfalto liso y completamente llano, sin viento en contra, a una temperatura óptima de 22 °C y utilizando únicamente el nivel mínimo de asistencia (Eco) a 15 km/h.",
+        "En la práctica diaria te encuentras con viento frontal, paradas continuas en semáforos que obligan al motor a vencer la inercia desde cero, cubiertas con presión algo baja o repechos del 6 % al 10 %. Por esa razón, la autonomía real suele situarse entre un 45 % y un 70 % de la cifra máxima declarada en la ficha comercial."
+      ]
+    },
+    {
+      "id": "formula-wh-utiles",
+      "heading": "Paso 1: Cómo calcular los Vatios-Hora (Wh) reales de cualquier batería",
+      "level": 2,
+      "paragraphs": [
+        "Muchos fabricantes muestran únicamente el voltaje (36 V o 48 V) y los amperios-hora (10 Ah, 14 Ah o 20 Ah). Comparar amperios-hora entre bicis de distinto voltaje es un error muy común: una batería de 48 V y 10 Ah almacena mucha más energía que una de 36 V y 10 Ah. La única unidad universal comparable es el Vatio-Hora (Wh).",
+        "Multiplica siempre Voltios × Amperios-hora. Por ejemplo, una batería de 36 V × 14 Ah equivale a 504 Wh nominales. Sin embargo, el sistema de gestión electrónica (BMS) nunca permite descargar las celdas al 0 % absoluto para evitar dañar el litio, y existe una pequeña pérdida por calor. Aplica un factor de 0,85 para obtener los Wh útiles reales (504 × 0,85 = 428 Wh aprovechables)."
+      ],
+      "bullets": [
+        "36 V × 10 Ah = 360 Wh nominales (~306 Wh útiles).",
+        "36 V × 14 Ah = 504 Wh nominales (~428 Wh útiles).",
+        "48 V × 15 Ah = 720 Wh nominales (~612 Wh útiles)."
+      ]
+    },
+    {
+      "id": "factores-consumo-wh-km",
+      "heading": "Paso 2: Cuántos Wh consume tu e-bike por kilómetro según peso y desnivel",
+      "level": 2,
+      "paragraphs": [
+        "El consumo energético de una bicicleta eléctrica se mide en Wh/km, igual que los litros cada 100 km de un coche. El factor que más dispara el gasto eléctrico no es la distancia, sino el desnivel acumulado y el peso total del conjunto (ciclista + bicicleta + mochilas o alforjas). Subir un puerto de montaña de 1.000 metros de desnivel positivo consume aproximadamente entre 350 y 450 Wh adicionales respecto a rodar en llano.",
+        "También influyen la cadencia de pedaleo y el tipo de neumático. Pedalear atrancado a 50 rpm en modo Turbo exige un par altísimo al motor y dispara el consumo térmico, mientras que llevar una cadencia ágil de 75-85 rpm permite que el motor eléctrico trabaje en su zona de máxima eficiencia. Del mismo modo, unas cubiertas anchas de tacos de 2,4 pulgadas a baja presión pueden aumentar el consumo entre un 15 % y un 20 % frente a cubiertas lisas urbanas."
+      ],
+      "callout": {
+        "label": "Efecto del frío en invierno",
+        "text": "Por debajo de 5 °C, las reacciones químicas de las baterías de ion-litio se ralentizan y la autonomía cae entre un 15 % y un 25 %. Guarda la batería en casa a temperatura ambiente antes de salir."
+      }
+    },
+    {
+      "id": "tabla-autonomia-real-wh",
+      "heading": "Tabla de autonomía real según capacidad (Wh) y tipo de recorrido",
+      "level": 2,
+      "paragraphs": [
+        "Cruza en la siguiente tabla la capacidad nominal de tu batería con el perfil habitual de tus rutas para conocer el rango realista de kilómetros que completarás antes de entrar en reserva crítica."
+      ],
+      "table": {
+        "caption": "Autonomía real estimada (aplicando 85 % de Wh útiles) para un conjunto ciclista + bici de ~95 kg",
+        "headers": [
+          "Batería (Wh nominal)",
+          "Wh útiles (~85 %)",
+          "Modo Eco llano (8 Wh/km)",
+          "Uso mixto / Tour (12 Wh/km)",
+          "Subidas / Turbo (17 Wh/km)"
+        ],
+        "rows": [
+          [
+            "250 Wh (extender / urbana ligera)",
+            "212 Wh",
+            "25 – 28 km",
+            "17 – 19 km",
+            "12 – 13 km"
+          ],
+          [
+            "360 Wh (urbana / plegable)",
+            "306 Wh",
+            "36 – 40 km",
+            "24 – 27 km",
+            "17 – 19 km"
+          ],
+          [
+            "500 Wh (estándar trekking / MTB)",
+            "425 Wh",
+            "50 – 55 km",
+            "34 – 38 km",
+            "24 – 26 km"
+          ],
+          [
+            "625 Wh (E-MTB / gran fondo)",
+            "531 Wh",
+            "63 – 68 km",
+            "42 – 46 km",
+            "30 – 33 km"
+          ],
+          [
+            "720 – 750 Wh (larga distancia)",
+            "620 Wh",
+            "75 – 80 km",
+            "50 – 54 km",
+            "35 – 38 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trucos-estirar-bateria-ruta",
+      "heading": "5 hábitos técnicos para ganar hasta un 25 % más de autonomía en ruta",
+      "level": 2,
+      "paragraphs": [
+        "Si vas justo de batería al final de una ruta o quieres espaciar las cargas semanales, la forma en que usas los cambios mecánicos es tu mejor aliada. Muchas personas dejan la cadena en un piñón pequeño al detenerse en un semáforo y arrancan confiando en que el motor empuje todo el peso: ese pico de corriente inicial devora varios Wh en segundos. Baja dos o tres piñones antes de parar para arrancar suave.",
+        "Controla también la presión de los neumáticos una vez por semana y apaga la asistencia o bájala a Eco en tramos llanos a favor del viento por encima de 25 km/h (donde el motor europeo ya corta la ayuda y solo arrastras el peso de la bici)."
+      ],
+      "bullets": [
+        "Mantén una cadencia alegre de 75-85 rpm usando todo el cassette de cambios.",
+        "Evita acelerar a fondo en modo Turbo desde parado; sube de nivel de forma progresiva.",
+        "Lleva la presión adecuada en las cubiertas para reducir la resistencia a la rodadura.",
+        "Reduce peso innecesario en alforjas o mochilas en jornadas con mucho desnivel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos kilómetros pierdo si llevo un motor de 750 W en lugar de 250 W?",
+      "answer": "Un motor de 750 W no consume más por sí solo si ruedas a la misma velocidad y potencia que uno de 250 W, pero al permitirte acelerar más rápido, subir a mayor velocidad y superar los 25 km/h con asistencia continua, el consumo real por kilómetro suele aumentar entre un 30 % y un 60 % si aprovechas toda esa potencia extra."
+    },
+    {
+      "question": "¿Se degrada mucho la autonomía de una e-bike después de dos años?",
+      "answer": "Las baterías modernas de celdas de litio de marcas reconocidas conservan alrededor del 80 % de su capacidad original tras 500 a 800 ciclos completos de carga (equivalente a unos 20.000-35.000 km). Evitar dejar la batería al 0 % durante semanas o cargarla bajo calor extremo prolonga su vida útil."
+    },
+    {
+      "question": "¿Gasta mucha batería llevar conectadas las luces integradas de la e-bike?",
+      "answer": "Muy poca. Un juego de luces LED delanteras y traseras alimentadas por la batería principal consume entre 3 y 6 vatios por hora. En una ruta de 3 horas gastarás unos 15 Wh en total, lo que equivale aproximadamente a apenas 1 o 1,5 kilómetros de autonomía."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "como-cargar-rutas-gpx-garmin-wahoo-igpsport"
+  ],
+  "wordCount": 1519,
+  "readTime": "8 min de lectura"
+}

@@ -1,0 +1,183 @@
+{
+  "id": 107,
+  "slug": "como-centrar-freno-disco-bicicleta-roza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Cómo Quitar el Roce del Freno de Disco de tu Bicicleta en 3 Minutos",
+  "metaDescription": "Método correcto de alineación de pinza, limpieza del rotor con alcohol isopropílico y comprobación de pistones perezosos o disco doblado.",
+  "primaryKeyword": "como centrar freno disco bicicleta roza",
+  "secondaryKeywords": [
+    "como centrar freno disco bicicleta roza espana",
+    "como centrar freno disco bicicleta roza latinoamerica",
+    "guia practica como centrar freno disco bicicleta roza"
+  ],
+  "amazonBrandsModels": [
+    "Crankbrothers M19",
+    "Park Tool AWS-10"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / E-Bike (Frenos Disco)",
+    "sizingStandard": "Tornillos pinza Allen 4 mm o 5 mm · Par apriete 6–8 Nm",
+    "compatibility": "Sistemas Post Mount & Flat Mount (hidráulicos y mecánicos)",
+    "keyAlert": "Nunca toques el disco de freno con los dedos desnudos ni pulverices lubricante cerca: la grasa contamina las pastillas y provoca chirridos agudos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar el roce de un freno de disco hidráulico en 3 minutos, comprueba primero que la rueda esté bien asentada en las punteras; después afloja media vuelta los dos tornillos que fijan la pinza al cuadro, presiona con fuerza la maneta de freno y, sin soltarla, vuelve a apretar ambos tornillos de forma alterna a 6–8 Nm. Si el roce es intermitente (solo en un punto del giro), el disco está ligeramente alabeado y deberás enderezarlo.",
+  "products": [
+    {
+      "name": "Crankbrothers M19",
+      "badge": "Multiherramienta completa ruta",
+      "bestFor": "Ajustar pinzas de freno, potencia y cualquier tornillo en ruta o casa",
+      "priceRange": "28 – 36 € / $",
+      "keySpecs": [
+        "19 funciones incluyendo llaves Allen 2, 2.5, 3, 4, 5, 6 y 8 mm",
+        "Llave Torx T10 y T25 para tornillos de discos de freno",
+        "Tronchacadenas compatible de 8 a 12 velocidades",
+        "Estuche metálico compacto con peso de 175 g"
+      ],
+      "pros": [
+        "Incluye la Torx T25 imprescindible si se afloja un rotor de 6 tornillos",
+        "Acero de alta resistencia que no redondea cabezas Allen",
+        "Tamaño compacto ideal para bolsa de sillín o maillot"
+      ],
+      "cons": [
+        "Al ser corta, ofrece menos palanca que una llave fija de taller",
+        "No incluye eslabón rápido de cadena integrado"
+      ],
+      "analysis": "La Crankbrothers M19 es una de las multiherramientas más fiables de Amazon para resolver roces de freno tanto en casa como en mitad de una salida. Incorpora las llaves Allen de 4 y 5 mm necesarias para soltar la pinza de freno de cualquier bici Shimano o SRAM, además de la punta Torx T25 específica para apretar los seis tornillos del rotor si alguno vibra. Su cuerpo lateral texturizado permite aplicar firmeza incluso con guantes puestos o manos húmedas.",
+      "queryES": "Crankbrothers M19 multiherramienta bicicleta",
+      "queryUS": "Crankbrothers M19 multi tool bike"
+    },
+    {
+      "name": "Park Tool AWS-10",
+      "badge": "Llave fija de taller",
+      "bestFor": "Mantenimiento doméstico preciso sin redondear los tornillos de las pinzas",
+      "priceRange": "12 – 18 € / $",
+      "keySpecs": [
+        "Juego plegable de llaves Allen 1.5, 2, 2.5, 3, 4, 5 y 6 mm",
+        "Acero industrial Bondhus Protanium de alta dureza",
+        "Mango ergonómico compuesto más resistente que el acero",
+        "Puntas biseladas para encajar limpio en tornillos embutidos"
+      ],
+      "pros": [
+        "Ajuste milimétrico que evita dañar tornillos blandos de aluminio",
+        "Brazo más largo para trabajar cómodo alrededor de los radios",
+        "Durabilidad de por vida en taller doméstico"
+      ],
+      "cons": [
+        "No incluye punta Torx T25 (solo llaves hexagonales)",
+        "Algo más voluminosa para llevar en maillot de carretera"
+      ],
+      "analysis": "Si ajustas frenos o cambios con frecuencia en casa, las llaves baratas suelen tener tolerancias holgadas que acaban pasando de rosca los tornillos de 4 o 5 mm de la pinza. La Park Tool AWS-10 utiliza acero de grado industrial con biselado exacto y un mango rígido que facilita apretar de forma alterna mientras sujetas la maneta de freno con la otra mano.",
+      "queryES": "Park Tool AWS-10 llaves allen bicicleta",
+      "queryUS": "Park Tool AWS-10 fold up hex wrench"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-0-descartar-rueda-mal-asentada",
+      "heading": "Paso previo: comprueba que la rueda esté bien asentada en el cuadro",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar ningún tornillo de la pinza, asegúrate de que el roce no haya aparecido justo después de desmontar la rueda para meter la bici en el coche o reparar un pinchazo. En bicicletas con cierre rápido tradicional (QR de 9 mm), basta con que el eje quede inclinado medio milímetro en las punteras para que el disco roce de forma continua.",
+        "Apoya la bicicleta en el suelo sobre sus dos ruedas, abre la palanca del cierre rápido, deja que el peso del cuadro asiente el eje al fondo de las punteras y vuelve a cerrar con firmeza. Si tu bici lleva eje pasante (Thru-Axle de 12 mm), comprueba simplemente que esté apretado a su par (8–12 Nm)."
+      ]
+    },
+    {
+      "id": "metodo-rapido-alinear-pinza",
+      "heading": "Método rápido en 3 minutos para alinear la pinza hidráulica",
+      "level": 2,
+      "paragraphs": [
+        "Si la rueda está bien colocada y el roce persiste, el procedimiento estándar funciona en el 80 % de los casos. Localiza los dos tornillos Allen (normalmente de 4 mm en carretera Flat Mount o 5 mm en MTB Post Mount) que sujetan el cuerpo de la pinza al cuadro o al adaptador.",
+        "Aflójalos entre media vuelta y una vuelta completa hasta que la pinza pueda desplazarse lateralmente con la mano sin caerse. Ahora aprieta con fuerza la maneta de freno correspondiente (puedes sujetarla con una goma elástica si estás solo) para que las pastillas abracen el disco y autocentren la pinza. Sin soltar la maneta, ve apretando primero un tornillo y luego el otro poco a poco (1/4 de vuelta cada vez) hasta llegar a 6–8 Nm."
+      ],
+      "callout": {
+        "label": "Por qué se mueve la pinza al apretar",
+        "text": "Si al apretar fuerte el último cuarto de vuelta el tornillo arrastra la pinza lateralmente, coloca una arandela fina entre la cabeza del tornillo y la pinza o sujeta la pinza con los dedos mientras aprietas progresivamente."
+      }
+    },
+    {
+      "id": "diagnostico-roce-continuo-vs-intermitente",
+      "heading": "Diagnóstico rápido: roce continuo vs roce intermitente (tic-tic-tic)",
+      "level": 2,
+      "paragraphs": [
+        "No todos los roces tienen el mismo origen. Haz girar la rueda en el aire y escucha atentamente el sonido mientras miras a través de la ranura de la pinza poniendo un folio blanco en el suelo como contraste para ver la luz entre las pastillas y el disco."
+      ],
+      "table": {
+        "caption": "Guía de diagnóstico según el tipo de roce del freno de disco",
+        "headers": [
+          "Síntoma al girar la rueda",
+          "Causa más probable",
+          "Solución correcta"
+        ],
+        "rows": [
+          [
+            "Roce continuo en toda la vuelta",
+            "Pinza descentrada o pistón sucio/perezoso",
+            "Centrar pinza o limpiar y empujar pistones atrás"
+          ],
+          [
+            "Roce intermitente (solo en un punto)",
+            "Disco de freno ligeramente doblado (alabeado)",
+            "Enderezar suavemente con llave específica o llave inglesa limpia"
+          ],
+          [
+            "Roce tras cambiar pastillas nuevas",
+            "Pistones no retraídos del todo o exceso de líquido",
+            "Empujar pistones con desmontable plástico antes de montar"
+          ],
+          [
+            "Chirrido agudo + poca frenada",
+            "Pastillas contaminadas con aceite o grasa",
+            "Limpiar disco con alcohol isopropílico y cambiar/lijar pastillas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-alinear-a-ojo-y-pistones",
+      "heading": "Qué hacer si el método de apretar la maneta falla: ajuste visual y pistones",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones, aunque sueltes la pinza y frenes fuerte, uno de los dos pistones hidráulicos sale más rápido que el otro (pistón perezoso) y deja la pinza torcida al apretar. En ese caso, retira la rueda, saca las pastillas y limpia los laterales de los pistones con un bastoncillo humedecido en alcohol isopropílico, empujándolos suavemente hacia dentro con un desmontable de plástico plano (nunca uses un destornillador metálico sobre pistones cerámicos porque los partirías).",
+        "Si el disco está recto pero sigue rozando ligeramente por un lado tras usar el truco de la maneta, realiza el ajuste visual: afloja solo uno de los dos tornillos lo justo para mover ese extremo de la pinza un milímetro mirando a contraluz hasta ver una línea blanca idéntica a ambos lados del rotor, y vuelve a apretar."
+      ],
+      "bullets": [
+        "Usa siempre alcohol isopropílico para limpiar el disco; el alcohol sanitario común deja residuos.",
+        "En frenos mecánicos de cable, recuerda que solo se mueve una pastilla: ajusta primero la pastilla fija interna con su ruleta lateral.",
+        "Si enderezas un disco doblado, limpia la herramienta con alcohol antes de tocar la pista de frenado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que el freno de disco roce un poco después de una bajada larga?",
+      "answer": "Sí, puede ocurrir de forma temporal por la dilatación térmica del rotor tras calentarse mucho en un descenso prolongado. Si el roce desaparece solo cuando el disco se enfría tras un par de minutos llaneando, no necesitas tocar nada."
+    },
+    {
+      "question": "¿Puedo usar un trozo de papel o tarjeta doblada para centrar la pinza?",
+      "answer": "Sí, es un truco muy efectivo. Coloca una galga o una tarjeta de visita doblada por la mitad abrazando el disco dentro de la pinza, aprieta la maneta, fija los tornillos y retira la tarjeta: te garantiza una luz mínima uniforme a ambos lados."
+    },
+    {
+      "question": "¿Por qué rozan las pastillas nuevas si antes no rozaba nada?",
+      "answer": "Porque los pistones habían ido saliendo conforme se desgastaban las pastillas viejas. Al poner pastillas nuevas más gruesas sin empujar los pistones completamente hacia el fondo de la pinza, queda menos espacio para el rotor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "compatibilidad-ejes-pasantes-cassette-rodillo"
+  ],
+  "wordCount": 1269,
+  "readTime": "7 min de lectura"
+}

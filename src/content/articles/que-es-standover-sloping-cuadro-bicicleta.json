@@ -1,0 +1,190 @@
+{
+  "id": 132,
+  "slug": "que-es-standover-sloping-cuadro-bicicleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Qué es el Standover y el Sloping de un Cuadro y Cómo Medirlo",
+  "metaDescription": "Aprende por qué la altura del tubo superior al suelo (standover) es clave para bajar de la bici sin golpearte en MTB y ciudad.",
+  "primaryKeyword": "que es standover sloping cuadro bicicleta",
+  "secondaryKeywords": [
+    "que es standover sloping cuadro bicicleta espana",
+    "que es standover sloping cuadro bicicleta latinoamerica",
+    "guia practica que es standover sloping cuadro bicicleta"
+  ],
+  "amazonBrandsModels": [
+    "Moma Bikes GTT 29",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Urbana / Gravel / Carretera",
+    "sizingStandard": "Margen Standover: 2–3 cm (Carretera) | 5–8 cm (MTB)",
+    "compatibility": "Comparar Standover Height (mm) con Entrepierna con zapatillas (mm)",
+    "keyAlert": "Un cuadro con mucho sloping (tubo inclinado) reduce el standover y permite mayor seguridad al bajarse en parado sin perder longitud de Reach."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El standover (altura libre al suelo) es la distancia vertical desde el suelo hasta la parte superior del tubo horizontal del cuadro en su punto medio. Para elegir talla sin riesgo de golpearte al bajarte del sillín en parado, tu entrepierna con zapatillas debe superar el standover de la bici en al menos 2–3 cm en carretera y 5–8 cm en MTB. El sloping es el grado de inclinación descendente de ese tubo superior.",
+  "products": [
+    {
+      "name": "Moma Bikes GTT 29 Bicicleta de Montaña",
+      "badge": "Ejemplo de sloping moderno",
+      "bestFor": "Ciclistas que buscan un cuadro MTB de aluminio 29\" con tubo superior inclinado cómodo al bajar.",
+      "priceRange": "390 – 470 € / $",
+      "keySpecs": [
+        "Cuadro de aluminio 6061 con marcado sloping para bajar el standover",
+        "Ruedas de 29 pulgadas con frenos de disco hidráulicos",
+        "Transmisión Shimano Altus/Tourney de 24 velocidades",
+        "Tallas M/L y L/XL adaptadas a estaturas medias y altas"
+      ],
+      "pros": [
+        "El tubo superior inclinado facilita subir y bajar en paradas imprevistas",
+        "Frenos hidráulicos y ruedas de 29\" equilibradas"
+      ],
+      "cons": [
+        "Si mides menos de 1,64 m, revisa bien la altura libre respecto a una 27,5\""
+      ],
+      "analysis": "La Moma Bikes GTT 29 ilustra perfectamente cómo el diseño con sloping permite montar ruedas grandes de 29 pulgadas sin disparar la altura del tubo horizontal. Al caer el tubo superior hacia la tija del sillín, ganas varios centímetros de margen standover en el centro del cuadro para apoyar los pies en tierra con seguridad.",
+      "queryES": "Moma Bikes GTT 29 bicicleta",
+      "queryUS": "Moma Bikes GTT 29 mountain bike"
+    },
+    {
+      "name": "Pro Bike Tool Llave Dinamométrica 2-20 Nm",
+      "badge": "Ajuste seguro de tija expuesta",
+      "bestFor": "Regular con seguridad la mayor longitud de tija que queda fuera en cuadros con sloping.",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm con aviso sonoro de clic",
+        "Puntas Allen de 4, 5 y 6 mm para abrazaderas de sillín y potencia",
+        "Construcción robusta en acero cromo-vanadio con estuche",
+        "Precisión certificada ideal para tijas de aluminio o carbono"
+      ],
+      "pros": [
+        "Evita que la tija resbale al llevar mayor palanca fuera del cuadro",
+        "Previene fisuras por exceso de apriete en el collarín"
+      ],
+      "cons": [
+        "No incluye adaptadores para ejes de pedalier"
+      ],
+      "analysis": "En bicicletas con mucho sloping, el tubo vertical del cuadro es más corto y la tija del sillín sobresale bastantes centímetros más que en un cuadro clásico horizontal. Eso genera mayor palanca sobre la abrazadera del cuadro, haciendo imprescindible apretar el tornillo exactamente al par marcado (habitualmente 5-6 Nm) con una llave dinamométrica fiable.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench set 2-20 Nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-standover-como-se-mide",
+      "heading": "Qué es exactamente el Standover Height y cómo se mide en tu bicicleta",
+      "level": 2,
+      "paragraphs": [
+        "El Standover (o Standover Height en las tablas geométricas en inglés) mide la distancia vertical exacta desde el suelo hasta el borde superior del tubo horizontal del cuadro, tomada justo en el punto medio entre el eje del pedalier y la pipa de dirección (donde te quedas de pie al bajarte del sillín en un semáforo).",
+        "Para comprobar si una bicicleta tiene un standover seguro para ti, ponte de pie a horcajadas sobre el cuadro con las zapatillas de ciclismo puestas y los dos pies planos en el suelo. Si el tubo horizontal te presiona o apenas te deja levantar la rueda delantera 2 centímetros del suelo, ese cuadro es demasiado alto para tu entrepierna."
+      ],
+      "bullets": [
+        "En carretera: busca entre 2 y 3 cm de espacio libre entre tu entrepierna y el tubo.",
+        "En gravel y urbana: busca entre 3 y 5 cm de margen.",
+        "En MTB de sendero: busca entre 5 y 8 cm para poder echar pie a tierra en terreno inclinado."
+      ]
+    },
+    {
+      "id": "que-es-sloping-y-por-que-existe",
+      "heading": "Qué es el Sloping del cuadro y cómo revolucionó el tallaje moderno",
+      "level": 2,
+      "paragraphs": [
+        "Hasta finales de los años noventa, casi todas las bicicletas tenían un tubo superior completamente paralelo al suelo (geometría clásica horizontal). El problema era que, para hacer un cuadro lo bastante largo para un ciclista con piernas cortas, el tubo horizontal quedaba altísimo.",
+        "El sloping consiste en inclinar el tubo superior hacia abajo desde la pipa de dirección hasta la unión con la tija del sillín. Al acortar el triángulo principal, se consiguen tres ventajas inmediatas: el cuadro es más ligero y rígido, la tija del sillín sobresale más actuando como un pequeño resorte que absorbe vibraciones, y el standover baja notablemente haciendo la bici mucho más segura al bajarse."
+      ]
+    },
+    {
+      "id": "tabla-standover-entrepierna-disciplina",
+      "heading": "Tabla práctica: margen de Standover recomendado según disciplina",
+      "level": 2,
+      "paragraphs": [
+        "Compara tu medida de entrepierna (con zapatillas puestas, unos +2 cm sobre tu medida descalzo) con el dato de Standover Height que aparece en la ficha técnica de cualquier bicicleta."
+      ],
+      "table": {
+        "caption": "Relación entre entrepierna con zapatillas y Standover máximo seguro del cuadro",
+        "headers": [
+          "Entrepierna con zapatillas",
+          "Standover máx. Carretera (-2,5 cm)",
+          "Standover máx. Gravel/Urbana (-4 cm)",
+          "Standover máx. MTB (-6 cm)"
+        ],
+        "rows": [
+          [
+            "74 cm (740 mm)",
+            "715 mm",
+            "700 mm",
+            "680 mm"
+          ],
+          [
+            "78 cm (780 mm)",
+            "755 mm",
+            "740 mm",
+            "720 mm"
+          ],
+          [
+            "82 cm (820 mm)",
+            "795 mm",
+            "780 mm",
+            "760 mm"
+          ],
+          [
+            "86 cm (860 mm)",
+            "835 mm",
+            "820 mm",
+            "800 mm"
+          ],
+          [
+            "90 cm (900 mm)",
+            "875 mm",
+            "860 mm",
+            "840 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-talla-tubo-vertical-engana",
+      "heading": "Por qué el sloping hace que la «talla en centímetros» ya no baste",
+      "level": 2,
+      "paragraphs": [
+        "En un cuadro con mucho sloping, medir la longitud real del tubo del sillín puede resultar engañoso: una bici de talla M puede tener un tubo vertical real de solo 44 cm, aunque su equivalencia virtual (proyectada en horizontal) sea de 54 cm. Por eso las marcas serias publican tanto el Seat Tube Length como el Effective Top Tube, el Stack, el Reach y el Standover.",
+        "Si tienes piernas relativamente cortas para tu estatura, un cuadro con marcado sloping (o un cuadro urbano de barra baja / step-through) te permitirá disfrutar de la longitud horizontal correcta para tu espalda sin sacrificar seguridad al detenerte."
+      ],
+      "callout": {
+        "label": "Ojo en tallas pequeñas de MTB 29\"",
+        "text": "Si mides menos de 1,62 m y quieres una MTB con ruedas de 29 pulgadas, comprueba el standover en la ficha: en algunos cuadros económicos sin suficiente sloping el tubo superior queda muy alto cerca de la potencia."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo que una bicicleta de carretera tenga mucho sloping?",
+      "answer": "Al contrario, los cuadros compactos con sloping suelen ser ligeramente más ligeros, más rígidos en el triángulo trasero y mucho más cómodos porque dejan más tija de sillín al aire para flexar sobre asfalto rugoso. Es puramente una preferencia estética frente a los cuadros clásicos horizontales."
+    },
+    {
+      "question": "¿Dónde mido el standover si el tubo superior está muy inclinado?",
+      "answer": "Los fabricantes suelen medir el standover justo en la vertical del punto medio del tubo horizontal, o a una distancia fija por delante del eje de pedalier. Si la bici es para ti, la prueba real más fiable es pararte sobre ella justo delante de la punta del sillín, que es donde apoyas los pies al bajar."
+    },
+    {
+      "question": "¿El tamaño de rueda cambia el standover de una bicicleta?",
+      "answer": "Sí. Pasar de ruedas de 26\" a 29\" eleva el eje delantero y trasero unos 3,8 centímetros, lo que obliga a los diseñadores a aumentar el sloping en las tallas S y M para mantener un standover manejable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad"
+  ],
+  "wordCount": 1142,
+  "readTime": "6 min de lectura"
+}

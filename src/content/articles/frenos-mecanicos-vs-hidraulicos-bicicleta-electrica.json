@@ -1,0 +1,188 @@
+{
+  "id": 291,
+  "slug": "frenos-mecanicos-vs-hidraulicos-bicicleta-electrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Por Qué los Frenos Hidráulicos Son Clave en una Bicicleta Eléctrica de +20 kg",
+  "metaDescription": "Distancia de frenado bajo lluvia, fatiga en las manos y diámetro mínimo recomendado de discos (160 vs 180 mm) en e-bikes urbanas y e-MTB.",
+  "primaryKeyword": "frenos mecanicos vs hidraulicos bicicleta electrica",
+  "secondaryKeywords": [
+    "frenos mecanicos vs hidraulicos bicicleta electrica espana",
+    "frenos mecanicos vs hidraulicos bicicleta electrica latinoamerica",
+    "guia practica frenos mecanicos vs hidraulicos bicicleta electrica"
+  ],
+  "amazonBrandsModels": [
+    "Eleglide M2",
+    "Park Tool AWS-10"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "E-Bike Urbana / Plegable / E-MTB (+20 kg)",
+    "sizingStandard": "Rotores 160 mm (urbana llana) · 180–203 mm (e-MTB / carga / cuestas)",
+    "compatibility": "Anclaje Post Mount / Flat Mount · Aceite mineral o DOT",
+    "keyAlert": "Una e-bike de 23 kg rodando a 25 km/h genera casi el doble de energía cinética que una bici muscular de 12 kg; los frenos mecánicos se quedan cortos en mojado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En bicicletas eléctricas que superan los 20 kg, los frenos de disco hidráulicos ofrecen hasta un 30–35 % menos de distancia de frenado bajo lluvia y requieren la mitad de fuerza en los dedos que los frenos mecánicos de cable. Además, sus pistones se autoajustan al desgaste de las pastillas y permiten montar rotores de 180 mm con control preciso a un solo dedo en descensos prolongados.",
+  "products": [
+    {
+      "name": "Eleglide M2",
+      "badge": "E-MTB con frenos hidráulicos",
+      "bestFor": "Quienes buscan una e-bike en Amazon por debajo de 900 € con frenada hidráulica real de serie",
+      "priceRange": "780 – 899 € / $",
+      "keySpecs": [
+        "Frenos de disco hidráulicos delantero y trasero con corte de motor eléctrico",
+        "Motor 250 W EPAC y batería extraíble de 36 V 15 Ah (540 Wh)",
+        "Ruedas de 27,5\" o 29\" según versión y horquilla hidráulica bloqueable",
+        "Transmisión Shimano de 24 velocidades"
+      ],
+      "pros": [
+        "Incluye frenos hidráulicos en un rango de precio donde abundan los mecánicos",
+        "Gran autonomía real (70–100 km) gracias a los 540 Wh",
+        "Sensores de corte de motor en ambas manetas para mayor seguridad"
+      ],
+      "cons": [
+        "Peso total cercano a los 22–23 kg",
+        "Llega premontada al 85 % y requiere ajustar cambios y ruedas al sacarla de caja"
+      ],
+      "analysis": "La Eleglide M2 es uno de los ejemplos más claros en Amazon de por qué conviene invertir un poco más frente a e-bikes económicas de 550 €. Al incorporar frenos de disco hidráulicos con sensor de corte eléctrico en las manetas, detiene sus 22,5 kg con dos dedos sin fatigar las manos en bajadas urbanas o pistas forestales, evitando además el reajuste semanal de tensión de cable.",
+      "queryES": "Eleglide M2 bicicleta electrica",
+      "queryUS": "Eleglide M2 electric mountain bike"
+    },
+    {
+      "name": "Park Tool AWS-10",
+      "badge": "Ajuste rápido de pinzas",
+      "bestFor": "Revisar y centrar pinzas de freno hidráulicas o mecánicas en casa sin dañar tornillos",
+      "priceRange": "12 – 18 € / $",
+      "keySpecs": [
+        "Llaves Allen plegables de 1.5, 2, 2.5, 3, 4, 5 y 6 mm",
+        "Acero industrial Bondhus Protanium de alta precisión",
+        "Mango compuesto ergonómico",
+        "Puntas biseladas"
+      ],
+      "pros": [
+        "Permite centrar pinzas de freno y ajustar tensión de cables mecánicos al milímetro",
+        "No redondea las cabezas Allen de las pinzas",
+        "Compacta para guardar en la bolsa del sillín"
+      ],
+      "cons": [
+        "No incluye llave Torx T25 para tornillos del disco",
+        "Sin función dinamométrica"
+      ],
+      "analysis": "Tanto si ya tienes una bicicleta eléctrica con frenos mecánicos como si acabas de estrenar una hidráulica, necesitarás centrar la pinza periódicamente cuando cambies pastillas o desmontes una rueda. La Park Tool AWS-10 ofrece las medidas exactas de 4 y 5 mm con acero de taller para apretar sin pasar de rosca.",
+      "queryES": "Park Tool AWS-10 llaves allen",
+      "queryUS": "Park Tool AWS-10 hex wrench"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-peso-e-bike-frenado",
+      "heading": "La física detrás de una e-bike: por qué 23 kg cambian la distancia de frenado",
+      "level": 2,
+      "paragraphs": [
+        "Una bicicleta eléctrica urbana o de montaña suele pesar entre 20 y 28 kg, prácticamente el doble que una bicicleta convencional de aluminio. Además, el motor mantiene una velocidad constante de 25 km/h incluso en falsos llanos o con viento en contra, lo que eleva la velocidad media real en ciudad.",
+        "La energía cinética crece proporcionalmente a la masa total (ciclista + e-bike + mochila) y al cuadrado de la velocidad. Eso significa que tus frenos deben disipar mucha más energía en forma de calor en cada semáforo o bajada, haciendo evidente la diferencia entre un sistema mecánico de un pistón móvil y un sistema hidráulico de doble pistón."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: frenos de disco mecánicos vs hidráulicos en bicicletas eléctricas",
+        "headers": [
+          "Parámetro",
+          "Disco Mecánico (cable)",
+          "Disco Hidráulico (aceite)"
+        ],
+        "rows": [
+          [
+            "Pistones que empujan el disco",
+            "1 móvil + 1 fijo (flexa el rotor)",
+            "2 pistones opuestos simultáneos"
+          ],
+          [
+            "Fuerza necesaria en maneta",
+            "Alta (3–4 dedos en frenadas de emergencia)",
+            "Baja (1–2 dedos con modulación fina)"
+          ],
+          [
+            "Desgaste de pastillas",
+            "Requiere reajuste manual frecuente del cable",
+            "Autoajustable automáticamente"
+          ],
+          [
+            "Rendimiento bajo lluvia",
+            "Pierde tacto por fricción y humedad en funda",
+            "Estable (circuito cerrado sellado)"
+          ],
+          [
+            "Mantenimiento anual",
+            "Cambio de cable/funda barato en casa",
+            "Purgado cada 1–2 años (aceite mineral)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diametro-discos-160-vs-180-vs-203",
+      "heading": "Diámetro de disco recomendado en e-bikes: 160 mm, 180 mm o 203 mm",
+      "level": 2,
+      "paragraphs": [
+        "No solo importa si la pinza es hidráulica o mecánica; el diámetro del rotor marca la capacidad de palanca y refrigeración. En bicicletas eléctricas plegables ligeras o urbanas de ciudad llana, los rotores de 160 mm cumplen con solvencia si llevas frenos hidráulicos.",
+        "Sin embargo, si pesas más de 85 kg, llevas silla infantil o alforjas cargadas, o bajas puertos y senderos en una e-MTB, un disco de 160 mm se recalienta rápido provocando 'fading' (pérdida de frenada y olor a quemado). En ese escenario conviene subir al menos el disco delantero a 180 mm (o 203 mm en e-MTB de enduro) mediante un simple adaptador Post Mount de 15 €."
+      ],
+      "callout": {
+        "label": "Sensores de corte de motor",
+        "text": "Si actualizas los frenos mecánicos de tu e-bike económica por unos hidráulicos, busca kits específicos para e-bike (como Shimano MT200 versión e-bike o Tektro HD-E350) que incorporen el conector eléctrico de 2 pines para cortar la asistencia al frenar."
+      }
+    },
+    {
+      "id": "pastillas-resina-vs-semimetalicas",
+      "heading": "Pastillas orgánicas (resina) frente a semimetálicas en bicis eléctricas",
+      "level": 2,
+      "paragraphs": [
+        "Debido al mayor peso de la e-bike, las pastillas de freno se consumen aproximadamente al doble de velocidad que en una bicicleta muscular. Las pastillas orgánicas o de resina ofrecen una mordida silenciosa desde frío y son suaves con los discos básicos, ideales para ciudad seca.",
+        "Si vives en zonas lluviosas o haces desniveles largos en e-MTB, las pastillas semimetálicas o sinterizadas resisten temperaturas mucho más altas sin cristalizarse y alargan los intervalos de cambio."
+      ],
+      "bullets": [
+        "Revisa el grosor del ferodo cada 500 km en ciudad: si baja de 1 mm, sustituye las pastillas antes de rayar el disco.",
+        "Limpia los rotores con alcohol isopropílico si notas chirridos tras rodar por charcos con aceite de calzada."
+      ]
+    },
+    {
+      "id": "cuando-es-aceptable-freno-mecanico",
+      "heading": "Cuándo sigue siendo aceptable un freno de disco mecánico en e-bike",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los hidráulicos son claramente superiores, los frenos mecánicos siguen presentes en e-bikes plegables de menos de 650 € (como Hitway BK5 o Bodywel T16). Resultan aceptables únicamente si tu peso es ligero-medio, ruedas por trayectos urbanos llanos a ritmo tranquilo y revisas cada mes el tensor de cable y la pastilla fija interior.",
+        "Si tu ciudad tiene cuestas pronunciadas o sueles circular bajo lluvia frecuente, prioriza desde la compra un modelo con frenos hidráulicos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es difícil cambiar los frenos mecánicos de una e-bike por unos hidráulicos?",
+      "answer": "En bicicletas con cableado externo es relativamente sencillo y cuesta entre 65 y 95 € el kit completo (Shimano MT200). El único detalle técnico en e-bikes es verificar si las manetas originales llevan cable sensor de corte de motor (conector de 2 o 3 pines) para montar manetas compatibles o sensores magnéticos."
+    },
+    {
+      "question": "¿Cada cuánto hay que purgar unos frenos hidráulicos de bicicleta eléctrica?",
+      "answer": "Los frenos hidráulicos con aceite mineral (Shimano, Tektro, Magura) suelen funcionar sin purgado durante 1 o 2 años de uso normal. Solo necesitan purgado cuando notas la maneta esponjosa o llega casi hasta el puño al apretar."
+    },
+    {
+      "question": "¿Por qué chillan tanto los frenos de disco de mi e-bike nueva?",
+      "answer": "Casi siempre ocurre por no haber realizado el rodaje inicial de las pastillas (20 frenadas progresivas de 25 a 5 km/h sin bloquear) o por haber tocado el disco con las manos manchadas de grasa durante el montaje desde la caja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon"
+  ],
+  "wordCount": 1171,
+  "readTime": "6 min de lectura"
+}

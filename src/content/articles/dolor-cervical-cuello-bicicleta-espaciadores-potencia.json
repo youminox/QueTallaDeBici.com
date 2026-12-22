@@ -1,0 +1,204 @@
+{
+  "id": 103,
+  "slug": "dolor-cervical-cuello-bicicleta-espaciadores-potencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Dolor Cervical y de Hombros en Bici: Cómo Subir el Manillar Correctamente",
+  "metaDescription": "Uso de espaciadores de dirección, inversión de potencia positiva y ajuste del alcance de las manetas para rodar relajado durante horas.",
+  "primaryKeyword": "dolor cervical cuello bicicleta espaciadores potencia",
+  "secondaryKeywords": [
+    "dolor cervical cuello bicicleta espaciadores potencia espana",
+    "dolor cervical cuello bicicleta espaciadores potencia latinoamerica",
+    "guia practica dolor cervical cuello bicicleta espaciadores potencia"
+  ],
+  "amazonBrandsModels": [
+    "Satori UP2+ Regulable",
+    "Redshift ShockStop Stem"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Urbana",
+    "sizingStandard": "Tubo dirección 1-1/8\" (28,6 mm) / Manillar 31,8 mm",
+    "compatibility": "Espaciadores 5–10 mm / Potencias 60–110 mm (±6° a ±35°)",
+    "keyAlert": "Nunca pongas una potencia positiva sin dejar al menos 2–3 mm del tubo de horquilla dentro de la tapa superior, o uses alargadores excesivos en horquillas de carbono."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El dolor cervical y de trapecios al pedalear suele deberse a un exceso de caída entre sillín y manillar (drop) o a un alcance demasiado largo que obliga a hiperextender el cuello para mirar la carretera. La solución más efectiva sigue un orden claro: primero recoloca los espaciadores debajo de la potencia, después invierte la potencia a ángulo positivo (+6° o +17°) o acórtala 10–20 mm, y por último revisa la rotación de las manetas.",
+  "products": [
+    {
+      "name": "Satori UP2+ Regulable",
+      "badge": "Máxima altura regulable",
+      "bestFor": "Bicicletas urbanas, híbridas y trekking donde buscas elevar el manillar con exactitud",
+      "priceRange": "28 – 38 € / 32 – 42 $",
+      "keySpecs": [
+        "Potencia de aluminio forjado 3D con ángulo regulable de 0° a +60°",
+        "Compatible con tubos de horquilla Ahead de 1-1/8\" (28,6 mm) y manillares de 31,8 mm",
+        "Longitudes habituales de 90 mm o 110 mm con tornillo de bloqueo seguro",
+        "Peso aproximado de 350 gramos"
+      ],
+      "pros": [
+        "Permite probar distintas alturas en una sola potencia hasta encontrar tu postura sin dolor",
+        "Sube el manillar hasta 5–6 cm respecto a una potencia plana convencional",
+        "Construcción robusta de aluminio con escala graduada lateral"
+      ],
+      "cons": [
+        "Algo más pesada que una potencia fija de carretera o MTB",
+        "No recomendada para saltos ni uso agresivo de MTB enduro"
+      ],
+      "analysis": "La potencia regulable Satori UP2+ es la herramienta más práctica en Amazon cuando tienes claro que tu bicicleta te queda demasiado baja o larga y quieres recuperar una postura cómoda en ciudad, cicloturismo o rutas recreativas. Su articulación graduada permite pasar de una posición neutra a +30° o +45° en un minuto con una llave Allen, acercando y elevando el manillar al mismo tiempo para descargar al instante la musculatura cervical y los hombros.",
+      "queryES": "satori up2 potencia regulable",
+      "queryUS": "satori up2 adjustable bike stem"
+    },
+    {
+      "name": "Redshift ShockStop Stem",
+      "badge": "Confort + amortiguación",
+      "bestFor": "Gravel y carretera gran fondo donde las vibraciones cargan hombros y cuello",
+      "priceRange": "175 – 210 € / 189 – 219 $",
+      "keySpecs": [
+        "Potencia con suspensión por elastómeros intercambiables (hasta 20 mm de recorrido)",
+        "Disponible en ángulo ±6° (longitudes 80–120 mm) y versión alta +30° (80–100 mm)",
+        "Compatible con manillares estándar de 31,8 mm y direcciones de 1-1/8\"",
+        "Incluye 5 elastómeros para ajustar la dureza según tu peso y postura"
+      ],
+      "pros": [
+        "Filtra impactos secos y vibraciones de alta frecuencia que fatigan el trapecio y las muñecas",
+        "La versión +30° eleva el manillar manteniendo una estética limpia de gravel/carretera",
+        "Cero mantenimiento frente a horquillas hidráulicas"
+      ],
+      "cons": [
+        "Precio elevado para presupuestos ajustados",
+        "Añade unos 130–150 gramos respecto a una potencia de aluminio fija"
+      ],
+      "analysis": "Muchas veces el dolor de cuello y hombros no viene solo de la altura del manillar, sino de la tensión isométrica continua que ejercen los brazos para absorber el asfalto roto o la grava. La Redshift ShockStop reduce drásticamente esa fatiga filtrando hasta el 70 % de las vibraciones del tren delantero mediante dos elastómeros internos, y su variante de +30° resuelve además problemas de altura en cuadros deportivos.",
+      "queryES": "redshift shockstop potencia",
+      "queryUS": "redshift shockstop suspension stem"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-biomecanicas-dolor-cervical",
+      "heading": "Por qué duelen las cervicales y los hombros al pedalear",
+      "level": 2,
+      "paragraphs": [
+        "Sobre la bicicleta, el torso se inclina hacia delante mientras la mirada necesita apuntar al frente para anticipar el tráfico y los baches. Cuanto más bajo y alejado esté el manillar respecto al sillín, mayor ángulo de extensión tienen que mantener las vértebras cervicales y mayor tensión constante soportan los músculos trapecios y elevadores de la escápula. Si además bloqueas los codos rectos porque el manillar te queda lejos, cada irregularidad del asfalto golpea directamente contra la cintura escapular.",
+        "Otro culpable silencioso es el sillín demasiado inclinado hacia abajo: al resbalar hacia la punta, tus brazos tienen que empujar continuamente hacia atrás contra las manetas para sujetar el peso del cuerpo, sobrecargando hombros, muñecas y cuello a partir de la primera hora."
+      ]
+    },
+    {
+      "id": "espaciadores-direccion-invertir-potencia",
+      "heading": "Paso 1 y 2 sin gastar dinero: espaciadores de dirección e invertir la potencia",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar componentes nuevos, comprueba si tu bicicleta todavía tiene margen de ajuste gratuito. Mira debajo y encima de la potencia: si ves anillas espaciadoras colocadas por encima de la potencia (entre la potencia y la tapa superior de dirección), puedes pasarlas debajo para subir el manillar entre 5 mm y 20 mm sin gastar un euro. Para hacerlo, afloja primero los dos tornillos laterales de la potencia, retira la tapa superior, cambia el orden de los espaciadores, vuelve a apretar suavemente la tapa superior hasta eliminar la holgura de la dirección y, finalmente, alinea la rueda y aprieta la potencia a su par (normalmente 5–6 Nm).",
+        "El segundo ajuste gratuito consiste en darle la vuelta a la potencia. La gran mayoría de potencias de carretera, gravel y MTB vienen montadas de serie con ángulo negativo (-6° o -7°). Si la desmontas y la colocas invertida (+6° o +7°), ganarás aproximadamente entre 1,5 y 2,5 centímetros de altura en el manillar y acortarás unos milímetros el alcance horizontal."
+      ],
+      "table": {
+        "caption": "Ganancia real de altura y reducción de alcance según cada modificación",
+        "headers": [
+          "Ajuste realizado",
+          "Altura ganada aprox.",
+          "Cambio en alcance (Reach)",
+          "Coste aproximado"
+        ],
+        "rows": [
+          [
+            "Mover 15 mm de espaciadores abajo",
+            "+14 mm",
+            "-5 mm (acerca ligeramente)",
+            "0 € (solo llave Allen)"
+          ],
+          [
+            "Invertir potencia de 100 mm (-6° a +6°)",
+            "+20 mm",
+            "-2 mm",
+            "0 €"
+          ],
+          [
+            "Cambiar a potencia 80 mm +17°",
+            "+32 mm",
+            "-24 mm",
+            "20 – 35 €"
+          ],
+          [
+            "Manillar doble altura (+20 mm rise)",
+            "+20 mm",
+            "Según backsweep",
+            "25 – 50 €"
+          ],
+          [
+            "Alargador de tubo de dirección (solo aluminio)",
+            "+40 a +70 mm",
+            "-15 mm",
+            "15 – 25 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "acortar-potencia-y-girar-manillar",
+      "heading": "Paso 3: acortar la potencia y revisar la posición de las manetas",
+      "level": 2,
+      "paragraphs": [
+        "Si tras subir espaciadores e invertir la potencia sigues sintiendo que vas estirado y con los codos bloqueados, el problema está en el alcance (reach). Pasar de una potencia de 100 o 110 mm a una de 80 o 90 mm con ángulo positivo (+17° o +35°) transforma por completo la comodidad de un cuadro deportivo sin volver nerviosa la dirección. Un truco rápido para comprobar si vas demasiado largo es rodar en llano apoyando las manos en las manetas y mirar hacia el buje delantero: en una postura equilibrada, el manillar suele tapar aproximadamente el eje de la rueda.",
+        "En bicicletas de carretera y gravel, revisa también la rotación del manillar y de las manetas STI: si las manetas apuntan hacia abajo, tus muñecas caen y tiran de los hombros hacia delante. Girar el manillar apenas 3 o 4 grados hacia arriba permite apoyar las palmas de forma neutra y flexionar ligeramente los codos."
+      ],
+      "bullets": [
+        "Lleva siempre los codos ligeramente flexionados (unos 15°) para que actúen como amortiguadores naturales.",
+        "Comprueba que el sillín está nivelado (0°): un sillín caído de punta sobrecarga los hombros.",
+        "En carretera, un manillar demasiado ancho (44 cm cuando tus hombros miden 40 cm) abre los brazos y carga el trapecio."
+      ]
+    },
+    {
+      "id": "peligro-alargadores-horquilla-carbono",
+      "heading": "Precaución crítica: alargadores de tubo de dirección y horquillas de carbono",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon abundan los extensores metálicos de tubo de horquilla que prometen subir el manillar hasta 7 o 10 centímetros. Aunque funcionan aceptablemente en bicicletas urbanas o de montaña con tubo de dirección de acero o aluminio macizo (respetando siempre el par de apriete), están terminantemente desaconsejados si tu bicicleta tiene el tubo de la horquilla de fibra de carbono.",
+        "El expansor interno de una horquilla de carbono no está diseñado para soportar la palanca adicional de un alargador externo; hacerlo puede fisurar el tubo de carbono bajo la potencia en un bache o frenada fuerte. Si tienes horquilla de carbono y ya agotaste los espaciadores, la única vía segura es montar una potencia más corta con mayor ángulo positivo (+17° o +30°) o un manillar específico con elevación (riser bar)."
+      ],
+      "callout": {
+        "label": "Regla de seguridad en la tapa de potencia",
+        "text": "Al montar cualquier potencia, el borde superior del tubo de la horquilla debe quedar apenas 2 o 3 mm por debajo del borde superior de la potencia (o usar un espaciador fino de 5 mm encima si es carbono) para que el tornillo superior abrace zona sólida."
+      }
+    },
+    {
+      "id": "habitos-sobre-la-bici-descargar-cuello",
+      "heading": "Hábitos posturales en ruta que previenen la sobrecarga cervical",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la geometría perfectamente ajustada, mantener la cabeza inmóvil durante tres horas fatiga cualquier musculatura. Acostúmbrate cada 20 o 30 minutos a soltar una mano del manillar unos segundos, bajar los hombros alejándolos conscientemente de las orejas y realizar rotaciones suaves de cuello cuando ruedes por un tramo despejado.",
+        "Por último, revisa dos detalles de equipamiento que suelen pasar desapercibidos: la visera de tu casco (si llevas una visera baja de MTB en posición de carretera te obliga a levantar más la barbilla para ver por debajo) y las gafas de ciclismo (una montura con marco superior grueso reduce el campo visual superior y te fuerza a hiperextender las cervicales)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Subir el manillar con una potencia más corta vuelve inestable la bicicleta?",
+      "answer": "Acortar una potencia de 100 mm a 80 mm hace que la dirección reaccione ligeramente más rápido al girar, pero en bicicletas de carretera, gravel o MTB modernas sigue siendo totalmente estable y predecible. Solo conviene evitar potencias extremas por debajo de 50 mm en cuadros de carretera diseñados para 100 mm."
+    },
+    {
+      "question": "¿Puedo poner un alargador de potencia en una bicicleta de carretera con horquilla de carbono?",
+      "answer": "No es seguro. Los fabricantes prohíben instalar extensores de tubo de dirección sobre tubos de carbono por riesgo de rotura por fatiga y palanca. Utiliza en su lugar una potencia corta con ángulo positivo de +17° o +30°."
+    },
+    {
+      "question": "¿Por qué me duele solo un lado del cuello o un hombro al pedalear?",
+      "answer": "Un dolor unilateral suele indicar una asimetría: manillar ligeramente torcido respecto a la rueda delantera, una cala mal alineada que rota la cadera, o llevar siempre el sillín demasiado alto haciendo que caigas hacia tu pierna más corta o débil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "compatibilidad-ejes-pasantes-cassette-rodillo"
+  ],
+  "wordCount": 1584,
+  "readTime": "8 min de lectura"
+}

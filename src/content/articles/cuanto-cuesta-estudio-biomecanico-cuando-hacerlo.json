@@ -1,0 +1,189 @@
+{
+  "id": 275,
+  "slug": "cuanto-cuesta-estudio-biomecanico-cuando-hacerlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "¿Cuándo Merece la Pena un Estudio Biomecánico Profesional y Qué Incluye?",
+  "metaDescription": "Qué puede resolver un autoajuste con fórmulas en casa y cuándo acudir a un biomecánico con análisis 3D y mapa de presiones.",
+  "primaryKeyword": "cuanto cuesta estudio biomecanico cuando hacerlo",
+  "secondaryKeywords": [
+    "cuanto cuesta estudio biomecanico cuando hacerlo espana",
+    "cuanto cuesta estudio biomecanico cuando hacerlo latinoamerica",
+    "guia practica cuanto cuesta estudio biomecanico cuando hacerlo"
+  ],
+  "amazonBrandsModels": [
+    "Pro Bike Tool 2-20 Nm",
+    "Selle Italia SLR Boost Superflow"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Triatlón",
+    "sizingStandard": "Precio medio: 120 – 250 € (o 100 – 220 USD)",
+    "compatibility": "Captura 3D dinámica + Ajuste de calas + Mapa de presiones",
+    "keyAlert": "Haz el estudio biomecánico ANTES de cortar el tubo de la horquilla de una bici nueva o comprar un cuadro caro por catálogo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un estudio biomecánico profesional completo cuesta entre 120 y 250 € en España (100 a 220 USD en Latinoamérica) e incluye valoración física en camilla, alineación precisa de calas, análisis de pedaleo en movimiento (2D/3D) y ajuste de sillín, potencia y manillar. Merece la pena si sufres dolores recurrentes tras ajustar en casa, si superas 6–8 horas semanales o antes de comprar una bicicleta de gama alta.",
+  "products": [
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Para aplicar ajustes milimétricos en casa",
+      "bestFor": "Ciclistas que realizan su propio autoajuste inicial o mantienen las medidas del biomecánico",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Rango de apriete 2–20 Nm calibrado con precisión ±4%",
+        "Puntas Allen y Torx compatibles con tijas, sillines y potencias",
+        "Carraca reversible de 72 dientes",
+        "Funda protectora rígida"
+      ],
+      "pros": [
+        "Permite mover el sillín 2 mm o cambiar una potencia sin dañar el carbono",
+        "Mucho más económica que una visita de taller",
+        "Indispensable si desmontas el manillar o sillín para viajar en avión"
+      ],
+      "cons": [
+        "No sustituye el ojo clínico de un especialista si hay lesiones",
+        "Requiere volver el dial al mínimo tras cada uso"
+      ],
+      "analysis": "Tanto si decides empezar ajustando tu bicicleta en casa con fórmulas de entrepierna y plomada como si ya has pasado por un estudio biomecánico profesional, necesitarás replicar con seguridad el apriete de tija, raíles de sillín, calas y tapa de potencia. La Pro Bike Tool 2-20 Nm te permite realizar microajustes de 2 milímetros sin miedo a fisurar componentes de carbono ni pasar las cabezas de los tornillos.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench 2-20 Nm"
+    },
+    {
+      "name": "Selle Italia SLR Boost Superflow",
+      "badge": "Referencia ergonómica tras estudio de presiones",
+      "bestFor": "Ciclistas de carretera y gravel que buscan aliviar presión perineal con corte corto",
+      "priceRange": "115 – 145 € / $",
+      "keySpecs": [
+        "Disponible en anchos S3 (130 mm) y L3 (145 mm) según distancia de isquiones",
+        "Canal central Superflow extragrande",
+        "Longitud compacta de 248 mm para evitar roces",
+        "Raíles de manganeso o titanio según versión"
+      ],
+      "pros": [
+        "Permite elegir talla exacta S3 o L3 tras medir tus huesos isquiones",
+        "Reduce drásticamente el adormecimiento en postura deportiva",
+        "Acabado muy ligero y duradero"
+      ],
+      "cons": [
+        "Relleno firme pensado para usar con culotte de buena badana",
+        "Requiere nivelación precisa al instalarlo"
+      ],
+      "analysis": "Uno de los hallazgos más habituales en un estudio biomecánico con manta de presiones es descubrir que el ciclista lleva un sillín demasiado estrecho o con forma inadecuada para su rotación pélvica. El Selle Italia SLR Boost Superflow es uno de los modelos más recetados en estudios de carretera gracias a su diseño corto de 248 mm y su disponibilidad real en dos tallas de anchura (130 mm y 145 mm).",
+      "queryES": "Selle Italia SLR Boost Superflow sillin",
+      "queryUS": "Selle Italia SLR Boost Superflow saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-incluye-estudio-biomecanico",
+      "heading": "Qué incluye realmente un buen estudio biomecánico (y qué no es)",
+      "level": 2,
+      "paragraphs": [
+        "Un estudio biomecánico serio no consiste en sentarte cinco minutos en una tienda y mirar con un nivel de burbuja si doblas la rodilla. Una sesión profesional dura entre 90 y 150 minutos y comienza siempre fuera de la bicicleta, valorando en camilla tu flexibilidad de isquiotibiales, movilidad de cadera, simetría de piernas y tipo de pisada.",
+        "A continuación, el especialista ajusta las calas de tus zapatillas (a menudo añadiendo cuñas o plantillas si detecta pronación o dismetría), te graba pedaleando en tu propia bicicleta sobre un rodillo con marcadores reflectantes (sistemas 2D o 3D como Retül, STT o Gebiomized) para medir los ángulos dinámicos de rodilla, cadera y tobillo bajo carga real, y te entrega un informe final con todas las coordenadas milimétricas de tu bicicleta."
+      ],
+      "bullets": [
+        "Valoración física previa: detecta acortamientos musculares y dismetrías reales.",
+        "Ajuste de calas y pies: alinea el apoyo metatarsal y corrige rotación tibial.",
+        "Cinemática 2D/3D en movimiento: mide ángulos bajo esfuerzo real, no en parado.",
+        "Mapa de presiones (opcional en gama alta): analiza dónde apoyas en el sillín."
+      ]
+    },
+    {
+      "id": "tabla-precios-niveles-biomecanica",
+      "heading": "Tabla de precios orientativos según el tipo de estudio",
+      "level": 2,
+      "paragraphs": [
+        "Los precios varían según la ciudad, la tecnología utilizada y si el estudio incluye una segunda bicicleta o revisión de seguimiento."
+      ],
+      "table": {
+        "caption": "Rango de precios y alcance habitual de estudios biomecánicos",
+        "headers": [
+          "Nivel de estudio",
+          "Precio orientativo",
+          "Tecnología / Incluye",
+          "Recomendado para..."
+        ],
+        "rows": [
+          [
+            "Ajuste básico en tienda (Static / 2D)",
+            "60 – 95 € / $",
+            "Goniómetro o cámara 2D básica",
+            "Iniciación y compra de primera bici"
+          ],
+          [
+            "Estudio completo dinámico (3D)",
+            "140 – 220 € / $",
+            "Camilla + 3D + calas + informe PDF",
+            "Ciclistas habituales con dolor o > 5 h/semana"
+          ],
+          [
+            "Estudio avanzado + Mapa presiones",
+            "220 – 300 € / $",
+            "3D + manta de presión sillín/pies",
+            "Triatlón, competición o lesiones crónicas"
+          ],
+          [
+            "Pre-fit antes de comprar bicicleta",
+            "80 – 130 € / $",
+            "Potro ajustable para definir talla exacta",
+            "Comprar bici cara con cockpit integrado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "autoajuste-en-casa-vs-profesional",
+      "heading": "Cuándo basta un autoajuste en casa y cuándo pagar a un profesional",
+      "level": 2,
+      "paragraphs": [
+        "Si montas en bicicleta 2 o 3 horas a la semana en salidas recreativas y no tienes dolores articulares, no necesitas gastar 200 euros de entrada. Aplicando la fórmula de entrepierna × 0,885 para la altura del sillín, alineando las calas entre el primer y quinto metatarso y manteniendo una postura cómoda de hombros, resolverás el 85% de los ajustes básicos en casa.",
+        "Sin embargo, debes acudir a un biomecánico profesional en cuatro escenarios claros: 1) Cuando aparece un dolor persistente en rodilla, lumbar, cuello o manos dormidas que no desaparece tras pequeños ajustes; 2) Cuando entrenas más de 6–8 horas semanales o preparas marchas de gran fondo; 3) Antes de comprar una bicicleta de gama media-alta con manillar integrado de carbono (un pre-fit de 100 € te evita equivocarte en una compra de 4.000 €); y 4) Tras una lesión de rodilla, cadera o espalda."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de ir",
+        "text": "Lleva al estudio tus zapatillas habituales, tu culotte de ciclismo real y avisa si piensas cambiar de sillín o potencia; muchos centros tienen sillines de prueba para que no compres a ciegas."
+      }
+    },
+    {
+      "id": "senales-buen-biomecanico",
+      "heading": "Cómo distinguir un buen biomecánico de un simple vendedor",
+      "level": 2,
+      "paragraphs": [
+        "Desconfía de cualquier estudio que te coloque directamente sobre la bici sin preguntarte por tu historial de lesiones, sin evaluarte en camilla ni mirar tus zapatillas. Tampoco te fíes de quien aplica 'fórmulas rígidas' iguales para todo el mundo (como forzar un ángulo de rodilla idéntico sin considerar la rigidez de tus isquiotibiales).",
+        "Un buen especialista te explica el porqué de cada cambio, respeta tu confort por encima de modas aerodinámicas extremas e incluye una revisión gratuita a las 3–4 semanas por si necesitas un pequeño retoque tras adaptar tu musculatura a la nueva posición."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El estudio biomecánico incluye el cambio de potencia o sillín si hace falta?",
+      "answer": "Normalmente el precio del estudio cubre el trabajo del especialista, las mediciones y pequeñas cuñas de cala. Si necesitas sustituir la potencia, el manillar o el sillín por otra medida, esos componentes se pagan aparte (aunque muchos estudios aplican descuento si los compras allí)."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que repetir un estudio biomecánico?",
+      "answer": "Si mantienes la misma bicicleta, disciplina y estado físico, no hace falta repetirlo cada año. Solo conviene revisarlo si cambias de bicicleta, cambias de zapatillas/pedales, sufres una lesión importante o notas que tu flexibilidad ha cambiado mucho con los años."
+    },
+    {
+      "question": "¿Se puede hacer un estudio biomecánico en bicicleta de montaña o gravel?",
+      "answer": "Sí, exactamente igual que en carretera. De hecho, en MTB y gravel es muy útil para equilibrar el reparto de peso entre ambas ruedas, aliviar la carga en muñecas y ajustar la altura óptima del sillín con tija telescópica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "como-empezar-zwift-mywhoosh-rouvy-rodillo"
+  ],
+  "wordCount": 1204,
+  "readTime": "6 min de lectura"
+}

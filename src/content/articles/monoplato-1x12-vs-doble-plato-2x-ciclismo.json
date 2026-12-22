@@ -1,0 +1,184 @@
+{
+  "id": 219,
+  "slug": "monoplato-1x12-vs-doble-plato-2x-ciclismo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Monoplato (1x12) vs Doble Plato (2x): Rango de Desarrollos y Cuál Conviene",
+  "metaDescription": "Analizamos simplicidad mecánica, saltos entre piñones, peso y rango total en MTB, gravel y carretera para acertar en tu próxima bici.",
+  "primaryKeyword": "monoplato 1x12 vs doble plato 2x ciclismo",
+  "secondaryKeywords": [
+    "monoplato 1x12 vs doble plato 2x ciclismo espana",
+    "monoplato 1x12 vs doble plato 2x ciclismo latinoamerica",
+    "guia practica monoplato 1x12 vs doble plato 2x ciclismo"
+  ],
+  "amazonBrandsModels": [
+    "Park Tool CC-4",
+    "Squirt Long Lasting Lube"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Gravel / Carretera / Ciclocross",
+    "sizingStandard": "Rango 1x12 (500–520 %) vs 2x11/12 (550–620 %)",
+    "compatibility": "Núcleos Shimano MicroSpline / SRAM XD vs HG",
+    "keyAlert": "En transmisiones 1x12, cambia la cadena al alcanzar el 0,5 % de estiramiento con galga precisa; esperar al 0,75 % destruye el cassette de 12v."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El monoplato (1x12) es el estándar indiscutible en MTB y gravel técnico por su simplicidad mecánica, ausencia de salidas de cadena y menor peso, ofreciendo hasta un 520 % de rango con cassettes 10-52T. El doble plato (2x11 o 2x12) sigue siendo superior en carretera y gravel rápido porque ofrece saltos mucho más suaves entre piñones (sin huecos de cadencia en pelotón) y un rango total mayor para descensos por encima de 55 km/h.",
+  "products": [
+    {
+      "name": "Park Tool CC-4",
+      "badge": "Medidor Preciso 12v",
+      "bestFor": "Controlar el desgaste al 0,5 % en cadenas de 11 y 12 velocidades",
+      "priceRange": "15 – 22 € / $",
+      "keySpecs": [
+        "Galga láser de 3 puntos que mide el desgaste real entre rodillos",
+        "Indicadores específicos de 0,5 % (para 11/12v) y 0,75 % (para 8–10v)",
+        "Compatible con todas las cadenas de 5 a 12 velocidades (incluida SRAM T-Type)",
+        "Acero cortado con precisión sin deformación"
+      ],
+      "pros": [
+        "Mucho más preciso que las galgas económicas de 2 puntos en cadenas de 12v",
+        "Evita tener que sustituir cassettes de 150–300 € antes de tiempo",
+        "Cuesta menos que una sola cadena nueva"
+      ],
+      "cons": [
+        "Solo sirve para medir desgaste (no endereza patillas ni abre eslabones)",
+        "Requiere apoyar un dedo ligeramente sobre la cadena al medir"
+      ],
+      "analysis": "Un cassette de 12 velocidades para monoplato (10-51T o 10-52T) cuesta entre tres y cuatro veces más que un cassette tradicional de 9 o 10 velocidades. La galga Park Tool CC-4 mide el estiramiento exacto al 0,5 % sin verse engañada por el desgaste superficial de los rodillos, avisándote en el momento justo para cambiar la cadena y estirar la vida del cassette durante 3 o 4 cadenas.",
+      "queryES": "Park Tool CC-4 medidor desgaste cadena 12v",
+      "queryUS": "Park Tool CC-4 chain checker 12 speed"
+    },
+    {
+      "name": "Squirt Long Lasting Lube",
+      "badge": "Cera Limpia 1x12",
+      "bestFor": "Reducir el cruce de cadena y la pasta abrasiva en monoplato MTB/Gravel",
+      "priceRange": "12 – 18 € / $",
+      "keySpecs": [
+        "Emulsión de cera seca que no pega polvo ni arena",
+        "Reduce el desgaste lateral en los extremos del cassette 1x12",
+        "Bote de 120 ml de larga duración",
+        "Fácil limpieza con trapo seco"
+      ],
+      "pros": [
+        "Minimiza el ruido de la cadena al cruzarla hacia el piñón grande de 51/52 dientes",
+        "Alarga significativamente la vida de las roldanas de 12v",
+        "Mantiene el cuadro y los gemelos sin manchas negras"
+      ],
+      "cons": [
+        "Exige desengrasar por completo la cadena antes de la primera aplicación",
+        "Hay que aplicarla horas antes de salir para que seque"
+      ],
+      "analysis": "Las transmisiones monoplato trabajan con ángulos de cruce de cadena más pronunciados en los piñones extremos (10T y 51/52T). Usar una cera seca limpia como Squirt Long Lasting Lube evita que el polvo del camino forme pasta abrasiva entre los eslabones estrechos de 12 velocidades, manteniendo cambios precisos y silenciosos.",
+      "queryES": "Squirt Long Lasting Lube cera cadena",
+      "queryUS": "Squirt Long Lasting Dry Lube"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-rango-y-como-se-compara",
+      "heading": "Rango total y saltos entre piñones: los números reales",
+      "level": 2,
+      "paragraphs": [
+        "Para comparar objetivamente un monoplato frente a un doble plato se utiliza el porcentaje de rango: la división entre el desarrollo más largo y el más corto multiplicada por 100. Un cassette monoplato moderno de 12 velocidades 10-52T ofrece un rango del 520 % (52 / 10 = 5,2). Un grupo de carretera doble plato 50/34 con cassette 11-34T alcanza un rango total del 455 % en la misma rueda, pero con una distribución mucho más escalonada.",
+        "La gran diferencia no es tanto el techo o el suelo del rango, sino el tamaño del salto entre un piñón y el siguiente. En carretera o gravel llano rodando a 35 km/h en grupo, pasar de un piñón de 15 dientes a uno de 17 en un cassette 1x12 supone un salto brusco de cadencia (casi 10 rpm de golpe), mientras que un sistema 2x tiene piñones intermedios de 15, 16 y 17 dientes para mantener el ritmo perfecto."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre configuraciones 1x12 y 2x actuales",
+        "headers": [
+          "Sistema",
+          "Desarrollo típico",
+          "Rango total",
+          "Saltos entre marchas",
+          "Disciplina ideal"
+        ],
+        "rows": [
+          [
+            "MTB 1x12 (Shimano / SRAM)",
+            "Plato 32T + 10-51/52T",
+            "510 – 520 %",
+            "Medios-Grandes",
+            "MTB XC, Trail, Enduro"
+          ],
+          [
+            "Gravel 1x12 (XPLR / GRX)",
+            "Plato 40T + 10-44/51T",
+            "440 – 510 %",
+            "Medios",
+            "Gravel técnico y barro"
+          ],
+          [
+            "Gravel 2x11/12 (GRX)",
+            "48/31T + 11-34/36T",
+            "479 – 506 %",
+            "Suaves",
+            "Gravel mixto, alforjas, asfalto"
+          ],
+          [
+            "Carretera 2x12 (105 / Rival)",
+            "50/34T + 11-34T",
+            "455 %",
+            "Muy suaves (1 diente)",
+            "Carretera, puertos, grupeta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ventajas-mecanicas-del-monoplato",
+      "heading": "Por qué el monoplato conquistó el MTB y el gravel aventurero",
+      "level": 2,
+      "paragraphs": [
+        "Eliminar el desviador delantero, su mando izquierdo, el cableado adicional y el segundo plato ahorra entre 250 y 350 gramos, pero su verdadera ventaja está en el barro y los baches. Al usar un plato con dentado 'Narrow-Wide' (dientes anchos y estrechos alternados) junto a un cambio trasero con embrague de tensión (Shadow+ / Cage Lock), la cadena prácticamente nunca se sale aunque bajes por trialeras de piedras.",
+        "Además, simplifica la cabeza del ciclista cuando estás agotado: solo tienes un mando para subir o bajar marchas sin tener que pensar en cruzar la cadena o anticipar cuándo bajar al plato pequeño antes de un repecho."
+      ],
+      "bullets": [
+        "Cero roces de cadena contra la jaula del desviador delantero.",
+        "Mayor espacio libre en el cuadro para montar cubiertas más anchas y evacuar barro."
+      ]
+    },
+    {
+      "id": "cuando-sigue-ganando-el-doble-plato",
+      "heading": "Por qué el doble plato (2x) sigue siendo rey en carretera y cicloturismo",
+      "level": 2,
+      "paragraphs": [
+        "En carretera abierta, el monoplato obliga a elegir: si pones un plato grande de 46T para no quedarte corto bajando a 60 km/h, la subida de un puerto del 12 % se vuelve durísima; si pones un plato de 40T para subir cómodo, te quedarás haciendo molinillo en cuanto la carretera pique hacia abajo.",
+        "El doble plato 50/34T (en carretera) o 48/31T (en gravel) te da lo mejor de ambos mundos: un plato grande para volar en llano y bajadas con saltos de un solo diente entre piñones medios, y un plato pequeño para subir puertos largos con cadencia alegre."
+      ],
+      "callout": {
+        "label": "Coste de mantenimiento oculto",
+        "text": "Ten en cuenta que los cassettes gigantes de 12 velocidades (como el SRAM GX 10-52T o Shimano XT 10-51T) cuestan entre 110 y 220 €, mientras que un cassette de 11 velocidades 11-34T para doble plato cuesta alrededor de 45–60 €."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pasar mi bicicleta antigua de doble o triple plato a monoplato 1x12?",
+      "answer": "En la mayoría de casos sí, pero depende del núcleo de tu rueda trasera. Los cassettes 1x12 con piñón pequeño de 10 dientes requieren núcleo Shimano MicroSpline o SRAM XD; si tu rueda lleva núcleo HG estándar antiguo, tendrás que usar cassettes 11-50T compatibles como los de SRAM NX/SX o SunRace."
+    },
+    {
+      "question": "¿Se desgasta más rápido la cadena en monoplato que en doble plato?",
+      "answer": "Sí, ligeramente más rápido, debido al mayor ángulo lateral que adopta la cadena en los extremos del cassette y al menor tamaño de algunos piñones de trabajo. Lubricar con cera seca y vigilar el estiramiento al 0,5 % evita averías caras."
+    },
+    {
+      "question": "¿Qué tamaño de plato único elegir para empezar en MTB 29\"?",
+      "answer": "Para el 85 % de ciclistas recreativos y rutas con desnivel normal, un plato de 32 dientes combinado con un cassette 10-51T o 11-50T es el equilibrio perfecto. Si estás muy en forma o vives en zona llana, sube a 34 dientes; si subes muros muy duros o llevas bici pesada, baja a 30 dientes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "diferencia-calas-shimano-sh51-vs-sh56"
+  ],
+  "wordCount": 1164,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,201 @@
+{
+  "id": 213,
+  "slug": "selle-italia-slr-boost-vs-fizik-argo",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Selle Italia SLR Boost vs Fizik Argo: Comparativa de Sillines Cortos",
+  "metaDescription": "Enfrentamos los dos sillines cortos más buscados en carretera y gravel: forma plana vs ondulada, canal antiprostático, anchos disponibles y precio.",
+  "primaryKeyword": "selle italia slr boost vs fizik argo",
+  "secondaryKeywords": [
+    "selle italia slr boost vs fizik argo espana",
+    "selle italia slr boost vs fizik argo latinoamerica",
+    "comparativa selle italia slr boost vs fizik argo amazon"
+  ],
+  "amazonBrandsModels": [
+    "Selle Italia SLR Boost Superflow",
+    "Fizik Vento Argo R5"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / Gran Fondo",
+    "sizingStandard": "SLR Boost: S3 (130 mm) y L3 (145 mm) | Argo: 140 mm y 150 mm",
+    "compatibility": "Raíles redondos de 7 mm (compatibles con cualquier tija estándar)",
+    "keyAlert": "El SLR Boost tiene un perfil más plano ideal si te mueves sobre el sillín; el Fizik Argo es más ondulado en la trasera para «encajar» la pelvis en una posición fija."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entre los dos sillines cortos de referencia en Amazon, el Selle Italia SLR Boost Superflow es la mejor elección si buscas un perfil casi plano, libertad de movimiento longitudinal, un canal central completamente abierto y un ancho estrecho de 130 mm (o 145 mm L3). Por su parte, el Fizik Vento Argo R5 destaca por su trasera ligeramente elevada que estabiliza la pelvis, su punta caída que alivia presión al acoplarte y sus anchos de 140 mm o 150 mm a un precio algo menor.",
+  "comparisonTable": {
+    "caption": "Selle Italia SLR Boost Superflow vs. Fizik Vento Argo R5: duelo técnico",
+    "headers": [
+      "Característica",
+      "Selle Italia SLR Boost Superflow",
+      "Fizik Vento Argo R5"
+    ],
+    "rows": [
+      [
+        "Longitud total",
+        "248 mm",
+        "265 mm"
+      ],
+      [
+        "Anchuras disponibles",
+        "130 mm (S3) y 145 mm (L3)",
+        "140 mm y 150 mm"
+      ],
+      [
+        "Perfil lateral",
+        "Plano / neutro",
+        "Ligera onda trasera + punta caída"
+      ],
+      [
+        "Canal antiprostático",
+        "Muy amplio y abierto (Superflow)",
+        "Recorte central ergonómico moderado"
+      ],
+      [
+        "Material de raíles",
+        "Manganeso 7 mm (TM)",
+        "Aleación S-Alloy 7 mm"
+      ],
+      [
+        "Peso aproximado",
+        "208 g (S3) / 218 g (L3)",
+        "225 g (140 mm) / 232 g (150 mm)"
+      ],
+      [
+        "Precio orientativo",
+        "110 – 145 € / $",
+        "95 – 120 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Selle Italia SLR Boost Superflow",
+      "badge": "Más ligero y canal más abierto",
+      "bestFor": "Ciclistas flexibles que rotan la pelvis, prefieren perfil plano o tienen isquiones estrechos (S3)",
+      "priceRange": "110 – 145 € / $",
+      "keySpecs": [
+        "Longitud corta de 248 mm con diseño neutro plano",
+        "Gran recorte central Superflow que elimina el contacto en la zona perineal",
+        "Dos tallas claras: S3 (130 mm) para isquiones estrechos y L3 (145 mm) para medios/anchos",
+        "Raíles de manganeso de 7 mm con amplio margen de ajuste en tija"
+      ],
+      "pros": [
+        "Alivio perineal sobresaliente gracias al enorme agujero central Superflow",
+        "Ofrece talla S3 de 130 mm (muy difícil de encontrar en sillines cortos modernos)",
+        "Más ligero que el Fizik R5 (~17 g menos) y muy permisivo al cambiar de postura"
+      ],
+      "cons": [
+        "Acolchado bastante firme: exige un culotte con badana de calidad en rutas de +4 h",
+        "La carcasa plana ofrece menos soporte trasero en subidas muy empinadas"
+      ],
+      "analysis": "El Selle Italia SLR Boost Superflow traslada la legendaria silueta del SLR clásico al formato compacto de 248 mm. Su punto fuerte es la neutralidad: al tener una superficie relativamente plana de atrás hacia delante, te permite deslizarte hacia la punta cuando ruedas acoplado en llano a 40 km/h o retrasarte ligeramente al subir sentado un puerto sin sentir escalones ni bordes molestos. El recorte Superflow es uno de los más amplios del mercado, liberando por completo la presión en el perineo tanto en hombres como en mujeres. Si tienes los isquiones estrechos (menos de 11 cm) y sufres rozaduras en sillines de 140–145 mm, su versión S3 de 130 mm es prácticamente insustituible.",
+      "queryES": "Selle Italia SLR Boost Superflow sillin",
+      "queryUS": "Selle Italia SLR Boost Superflow saddle"
+    },
+    {
+      "name": "Fizik Vento Argo R5",
+      "badge": "Más estable y mejor precio",
+      "bestFor": "Quienes buscan apoyo firme atrás en subidas y prefieren anchos de 140 o 150 mm",
+      "priceRange": "95 – 120 € / $",
+      "keySpecs": [
+        "Longitud de 265 mm con punta caída para facilitar la rotación pélvica",
+        "Espuma Type 1 de perfil bajo y reactiva con carcasa de nailon reforzada con carbono",
+        "Disponible en 140 mm y 150 mm de anchura",
+        "Recorte central desarrollado mediante mapeo de presiones"
+      ],
+      "pros": [
+        "La ligera elevación trasera «sujeta» la cadera evitando que te escurras hacia atrás",
+        "Algo más económico y con una punta ligeramente más amable al apoyarte en llano",
+        "Opciones de 140 mm y 150 mm ideales para la mayoría de ciclistas de gran fondo y gravel"
+      ],
+      "cons": [
+        "No existe en ancho estrecho de 130 mm",
+        "Si te gusta moverte mucho adelante y atrás, su forma ondulada te fija más en un punto"
+      ],
+      "analysis": "El Fizik Vento Argo R5 (junto con su hermano Tempo Argo más acolchado para resistencia) representa la visión moderna de sillín corto con soporte pélvico. Con 265 mm de largo es 17 mm más largo que el SLR Boost, pero su nariz caída permite inclinar el torso hacia delante sin clavar la punta en los tejidos blandos. Su perfil trasero ligeramente levantado crea una cuna sutil que te ayuda a hacer palanca con los glúteos cuando subes puertos sentado a cadencia baja. Además, sus 140 mm y 150 mm encajan muy bien con la anatomía media-ancha, y su precio suele rondar los 20–25 € menos que el Selle Italia equivalente.",
+      "queryES": "Fizik Vento Argo R5 sillin",
+      "queryUS": "Fizik Vento Argo R5 saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-plano-vs-perfil-ondulado-diferencia-clave",
+      "heading": "Forma plana (SLR Boost) vs. forma ondulada (Fizik Argo): qué siente tu cuerpo",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia más importante entre ambos no son los 15 gramos de peso ni el precio, sino su perfil lateral. El Selle Italia SLR Boost es un sillín plano: está pensado para ciclistas con buena movilidad pélvica a los que les gusta cambiar de postura durante la ruta, adelantándose en el llano y retrasándose en las subidas.",
+        "El Fizik Vento Argo tiene una ligera curva ascendente en la cola y una nariz caída. Eso crea un «punto dulce» muy definido donde tus isquiones quedan encajados. Si tiendes a escurrirte hacia delante o te falta estabilidad en la cadera al hacer fuerza, esa cola elevada del Argo te dará un apoyo extra muy agradable."
+      ]
+    },
+    {
+      "id": "como-elegir-tu-ancho-exacto-130-140-145-150",
+      "heading": "Cómo acertar el ancho exacto según tu distancia de isquiones",
+      "level": 2,
+      "paragraphs": [
+        "Un sillín corto de diseño perfecto será una tortura si eliges mal su anchura. Mide la distancia entre los centros de tus dos huesos isquiones en casa (sentándote sobre un cartón corrugado) y suma entre 20 y 25 mm para obtener el ancho de sillín recomendado.",
+        "Si el resultado está entre 130 y 135 mm, tu única opción real entre estos dos modelos es el Selle Italia SLR Boost S3 (130 mm). Si necesitas entre 140 y 145 mm, compiten directamente el Fizik Argo 140 mm y el SLR Boost L3 (145 mm). Y si tus isquiones son anchos y buscas 150 mm, el Fizik Argo 150 mm cubre ese hueco."
+      ]
+    },
+    {
+      "id": "instalacion-y-ajuste-de-retroceso-en-sillines-cortos",
+      "heading": "Cuidado al instalar un sillín corto: no midas desde la punta",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al pasar de un sillín tradicional de 275–280 mm a un sillín corto de 248–265 mm es colocar la punta exactamente a la misma distancia del manillar que el sillín viejo. Como el SLR Boost y el Argo tienen la nariz recortada entre 15 y 30 mm, si los alineas por la punta retrasarás tu cadera demasiado respecto al eje de pedalier.",
+        "Alinea siempre tu sillín nuevo tomando como referencia el punto de apoyo de los isquiones (donde el sillín mide unos 70–75 mm de ancho, o unos 12–13 cm desde la parte trasera) para mantener exactamente la misma posición biomecánica de tus rodillas."
+      ],
+      "callout": {
+        "label": "Nivelación recomendada",
+        "text": "En el Fizik Argo, nivela el sillín colocando el nivel sobre los dos tercios delanteros (no sobre la cola elevada) para que no apunte hacia abajo en exceso."
+      }
+    },
+    {
+      "id": "veredicto-slr-boost-vs-fizik-argo",
+      "heading": "Veredicto: cuál elegir según tu tipo de ciclismo",
+      "level": 2,
+      "paragraphs": [
+        "Compra el Selle Italia SLR Boost Superflow si buscas máxima liberación perineal gracias a su gran agujero central, tienes isquiones estrechos (talla S3 de 130 mm) o prefieres una base plana para moverte con libertad en bicicleta de carretera.",
+        "Compra el Fizik Vento Argo R5 si prefieres un sillín que sujete la pelvis en su sitio en subidas y gravel, necesitas un ancho de 140 o 150 mm o quieres ahorrar unos 20–25 € manteniendo un acabado de primer nivel."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Nota sobre variantes: SLR Boost TM vs Kit Carbonio y Vento Argo vs Tempo Argo",
+    "paragraphs": [
+      "En Amazon encontrarás distintas versiones de ambos modelos: en Selle Italia, la versión «TM Superflow» (raíles de manganeso, ~115 €) ofrece exactamente la misma forma que la «Kit Carbonio» (raíles de carbono, +220 €) por la mitad de precio, pesando solo 60 g más.",
+      "En Fizik, ten en cuenta que el «Vento Argo» es la versión firme y deportiva, mientras que el «Tempo Argo» lleva un acolchado ligeramente más grueso pensado para gran fondo y gravel de muchas horas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Valen los raíles del SLR Boost TM y del Fizik Argo R5 para cualquier tija de sillín?",
+      "answer": "Sí. Ambos modelos analizados utilizan raíles metálicos redondos estándar de 7 × 7 mm, compatibles con el 100 % de las nueces de tija convencionales. Solo las versiones tope de gama con raíles ovalados de carbono (7 × 9 mm o 7 × 10 mm) requieren adaptadores específicos."
+    },
+    {
+      "question": "¿Sirven estos sillines cortos para hacer rodillo en casa?",
+      "answer": "Son excelentes para el rodillo porque al ser cortos evitan rozar la punta cuando pedaleas en posición algo más erguida y el recorte central alivia mucho la presión continuada al no levantarte tanto del sillín como en la calle."
+    },
+    {
+      "question": "¿Cuál de los dos es más blando y cómodo para rutas de más de 4 horas?",
+      "answer": "Ninguno es un sillín «sofá» blando, pero el Fizik Argo R5 (y especialmente su variante Tempo Argo) tiene una espuma ligeramente más progresiva en la parte trasera que el SLR Boost, que resulta más firme y minimalista."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma"
+  ],
+  "wordCount": 1444,
+  "readTime": "7 min de lectura"
+}

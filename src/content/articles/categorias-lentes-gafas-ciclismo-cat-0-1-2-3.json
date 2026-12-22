@@ -1,0 +1,196 @@
+{
+  "id": 135,
+  "slug": "categorias-lentes-gafas-ciclismo-cat-0-1-2-3",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Categorías de Lentes en Gafas de Ciclismo (Cat 0, 1, 2 y 3) y Transmisión VLT",
+  "metaDescription": "Qué porcentaje de luz deja pasar cada categoría de filtro y qué tinte (transparente, amarillo, rosado o espejo) funciona mejor según el clima.",
+  "primaryKeyword": "categorias lentes gafas ciclismo cat 0 1 2 3",
+  "secondaryKeywords": [
+    "categorias lentes gafas ciclismo cat 0 1 2 3 espana",
+    "categorias lentes gafas ciclismo cat 0 1 2 3 latinoamerica",
+    "guia practica categorias lentes gafas ciclismo cat 0 1 2 3"
+  ],
+  "amazonBrandsModels": [
+    "Rockbros Gafas Fotocromaticas",
+    "Kapvoe Fotocromaticas"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel",
+    "sizingStandard": "Norma EN ISO 12312-1 (Cat 0 a Cat 4 / VLT %)",
+    "compatibility": "Protección UV400 (100% UVA/UVB)",
+    "keyAlert": "Nunca uses lentes de Categoría 4 en bicicleta: son ilegales para circular y demasiado oscuras para cambios de sombra."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las categorías 0, 1, 2 y 3 miden el porcentaje de transmisión de luz visible (VLT) según la norma ISO 12312-1. La Categoría 0 (80–100% VLT) es transparente para noche o lluvia; la Cat 1 (43–80%) sirve para días nublados y bosque cerrado; la Cat 2 (18–43%) cubre clima mixto y senderos; y la Cat 3 (8–18%) bloquea el sol intenso en carretera abierta.",
+  "products": [
+    {
+      "name": "Rockbros Gafas Fotocromaticas",
+      "badge": "Más vendida en Amazon",
+      "bestFor": "Ciclistas que salen al amanecer o entran en bosques y necesitan transición automática Cat 1 a Cat 3",
+      "priceRange": "22 – 32 € / $",
+      "keySpecs": [
+        "Lente fotocromática policarbonato UV400 (VLT ~85% a 15%)",
+        "Peso ligero de unos 29 gramos",
+        "Puente nasal de goma ajustable y marco interno para graduar",
+        "Montura TR90 flexible resistente a impactos"
+      ],
+      "pros": [
+        "Evita tener que cambiar cristales al entrar en zonas sombrías",
+        "Precio imbatible con funda rígida e inserto óptico incluidos",
+        "Pantalla amplia que protege bien del viento y mosquitos"
+      ],
+      "cons": [
+        "El oscurecimiento completo tarda unos 30–45 segundos",
+        "En días de calor extremo no oscurece tanto como una Cat 3 fija"
+      ],
+      "analysis": "Las gafas fotocromáticas de Rockbros resuelven el dilema clásico entre Categoría 1 y Categoría 3 para el 90% de las salidas. Su policarbonato reacciona a la radiación ultravioleta pasando de un tinte casi transparente (aprox. 85% VLT) a un tono gris humo cercano a Categoría 3 en pleno sol, manteniendo siempre protección UV400 contra insectos, gravilla y viento.",
+      "queryES": "Rockbros gafas ciclismo fotocromaticas",
+      "queryUS": "Rockbros photochromic cycling glasses"
+    },
+    {
+      "name": "Kapvoe Fotocromaticas",
+      "badge": "Kit con lentes intercambiables",
+      "bestFor": "Ciclistas de MTB y carretera que quieren lente fotocromática más cristales de alto contraste",
+      "priceRange": "25 – 35 € / $",
+      "keySpecs": [
+        "Lente fotocromática principal + 3 o 4 lentes de repuesto (Cat 0, Cat 2, Cat 3)",
+        "Filtro UV400 y ventilación superior antivaho",
+        "Incluye clip para lentes graduadas",
+        "Patillas antideslizantes de goma hidrofílica"
+      ],
+      "pros": [
+        "Versatilidad total: tienes lente fotocromática y fija espejo Cat 3",
+        "Buena ventilación en subidas lentas de MTB",
+        "Excelente relación equipamiento-precio"
+      ],
+      "cons": [
+        "Cambiar las lentes en la montura requiere algo de tacto",
+        "El tratamiento antivaho se desgasta si se limpia en seco"
+      ],
+      "analysis": "El paquete de Kapvoe destaca por combinar una pantalla fotocromática para días variables con cristales fijos polarizados o de espejo Categoría 3 para verano puro y lente amarilla o transparente Categoría 0 para salidas nocturnas. Su diseño envolvente sella bien los laterales frente a corrientes de aire en descensos rápidos.",
+      "queryES": "Kapvoe gafas ciclismo fotocromaticas",
+      "queryUS": "Kapvoe photochromic cycling sunglasses"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-vlt-y-norma-iso",
+      "heading": "Qué es el VLT y cómo se clasifican las categorías 0, 1, 2, 3 y 4",
+      "level": 2,
+      "paragraphs": [
+        "El parámetro técnico que determina lo oscura que es una lente deportiva es el VLT (Visible Light Transmission), expresado en porcentaje del 0% al 100%. Una lente con un 90% de VLT deja pasar casi toda la luz ambiente hasta tu retina, mientras que una lente con un 12% de VLT bloquea el 88% de la luminosidad solar.",
+        "La norma europea EN ISO 12312-1 agrupa estos porcentajes en cinco categorías oficiales (0 a 4). Es importante no confundir oscuridad con protección ultravioleta: una lente transparente de Categoría 0 fabricada en policarbonato de calidad bloquea el 100% de los rayos UVA y UVB (UV400) igual que una lente negra de Categoría 3."
+      ],
+      "table": {
+        "caption": "Tabla de categorías de filtro solar (ISO 12312-1), VLT y uso recomendado en ciclismo",
+        "headers": [
+          "Categoría",
+          "Transmisión VLT",
+          "Nivel de tinte",
+          "Condiciones ciclistas ideales"
+        ],
+        "rows": [
+          [
+            "Cat 0",
+            "80% – 100%",
+            "Transparente o muy claro",
+            "Noche, lluvia intensa, amanecer, bosque muy cerrado"
+          ],
+          [
+            "Cat 1",
+            "43% – 80%",
+            "Tinte suave (amarillo, naranja, rosa)",
+            "Días muy nublados, niebla, senderos MTB con sombra"
+          ],
+          [
+            "Cat 2",
+            "18% – 43%",
+            "Tinte medio (ámbar, marrón, rojo)",
+            "Sol y nubes alternos, grava o carretera con árboles"
+          ],
+          [
+            "Cat 3",
+            "8% – 18%",
+            "Oscuro / Espejo intenso",
+            "Sol fuerte de verano, alta montaña y carretera despejada"
+          ],
+          [
+            "Cat 4",
+            "3% – 8%",
+            "Muy oscuro (alta montaña/glaciar)",
+            "PROHIBIDA para ciclismo en carretera y conducción"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "color-base-tinte-contraste",
+      "heading": "El color del cristal importa tanto como la categoría: amarillo, rosado, gris o espejo",
+      "level": 2,
+      "paragraphs": [
+        "Dos lentes con idéntico 20% de VLT (Categoría 2) ofrecen percepciones visuales muy distintas según su tinte base. Los tintes neutros (gris o humo) reducen la intensidad luminosa de manera uniforme sin alterar los colores reales del tráfico ni las señales, siendo los favoritos en ciclismo de carretera.",
+        "Por el contrario, los tintes cálidos (amarillo, ámbar, cobre o rosado/Prizm) filtran selectivamente la luz azul de onda corta que produce deslumbramiento difuso, aumentando el contraste del terreno. En MTB y gravel, una lente marrón o rosada de Categoría 2 permite distinguir raíces, piedras sueltas y cambios de agarre bajo los árboles mucho mejor que una lente gris oscura."
+      ],
+      "bullets": [
+        "Transparente (Cat 0): cero distorsión cromática; protege de viento, barro e insectos de noche.",
+        "Amarillo / Naranja (Cat 1): realza relieves y baches en niebla, lluvia o atardecer.",
+        "Rosado / Cobre (Cat 2): el mejor contraste para asfalto rugoso y senderos mixtos.",
+        "Gris / Azul espejo (Cat 3): máximo descanso ocular bajo el sol vertical del mediodía."
+      ]
+    },
+    {
+      "id": "fotocromaticas-vs-lentes-fijas",
+      "heading": "Lentes fotocromáticas frente a cristales fijos intercambiables",
+      "level": 2,
+      "paragraphs": [
+        "Las lentes fotocromáticas cambian de Categoría 1 a Categoría 3 automáticamente mediante moléculas sensibles a la radiación UV. Son la opción más cómoda si entrenas a primera hora de la mañana, ruedas en otoño-invierno o haces rutas de MTB que alternan pistas soleadas con bosques frondosos donde una lente fija Cat 3 te dejaría ciego.",
+        "Sin embargo, tienen dos limitaciones físicas: reaccionan más lento cuando hace mucho frío (en verano oscurecen menos debido a que el calor inhibe parcialmente la reacción química) y al entrar de golpe en un túnel largo de carretera tardan entre 30 y 60 segundos en aclararse. Si vives en una zona de sol constante todo el año, una buena lente fija Categoría 2 o 3 con tratamiento oleofóbico suele ofrecer mayor nitidez óptica."
+      ],
+      "callout": {
+        "label": "Precaución con lentes polarizadas",
+        "text": "Evita lentes excesivamente polarizadas en carretera si usas ciclocomputador LCD antiguo o si buscas detectar placas de hielo y manchas de aceite en el asfalto, ya que el filtro polarizado elimina precisamente los reflejos brillantes que delatan el pavimento resbaladizo."
+      }
+    },
+    {
+      "id": "seguridad-policarbonato-ajuste-casco",
+      "heading": "Material de la lente y compatibilidad con las patillas del casco",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier gafa destinada al ciclismo debe montar lentes de policarbonato inastillable, nunca cristal mineral ni acrílico rígido. A 40 km/h, una piedrecilla lanzada por la rueda de un compañero o un coche puede impactar contra la lente; el policarbonato absorbe el golpe sin fragmentarse en astillas hacia el ojo.",
+        "En cuanto a la ergonomía, comprueba que las patillas sean rectas y finas para apoyar por fuera de las correas en Y del casco, nunca por debajo. Llevar las patillas apretadas bajo las correas del casco impide que las gafas salgan despedidas en caso de caída, pero también puede clavarse en las sienes tras dos horas de ruta y descolocar el ajuste del barboquejo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la categoría más polivalente si solo quiero unas gafas para todo el año?",
+      "answer": "La más polivalente es una lente fotocromática de rango Cat 1–3 (aproximadamente 80% a 15% de VLT). Si prefieres lente fija sin fotocromático, una Categoría 2 (20–30% VLT) en tono cobre o rosado cubre desde días nublados hasta mañanas soleadas."
+    },
+    {
+      "question": "¿Las gafas fotocromáticas sirven para rodar de noche?",
+      "answer": "Depende de su VLT mínimo en reposo. Las fotocromáticas buenas que parten de Categoría 0 (80–85% VLT, prácticamente transparentes) sí sirven para rodar de noche con foco. Las que parten de Categoría 1 tintada (45–55% VLT) restan demasiada visibilidad nocturna."
+    },
+    {
+      "question": "¿Por qué se empañan las gafas al subir puertos y cómo evitarlo?",
+      "answer": "El empañamiento ocurre cuando el sudor caliente choca contra una lente fría sin flujo de aire suficiente. Elige pantallas con aberturas de ventilación superiores, apoya las gafas ligeramente separadas de las cejas y lávalas con agua tibia y jabón neutro en lugar de frotarlas en seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "moma-bikes-gtt-29-analisis-opiniones"
+  ],
+  "wordCount": 1263,
+  "readTime": "7 min de lectura"
+}

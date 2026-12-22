@@ -1,0 +1,193 @@
+{
+  "id": 177,
+  "slug": "que-es-factor-q-pedales-bicicleta-rodillas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Qué es el Factor Q en Pedales y Bielas y Cómo Afecta a tus Caderas y Rodillas",
+  "metaDescription": "Entiende la distancia lateral entre pedales, cuándo usar ejes más largos (+4 mm) o arandelas separadoras si tienes caderas anchas.",
+  "primaryKeyword": "que es factor q pedales bicicleta rodillas",
+  "secondaryKeywords": [
+    "que es factor q pedales bicicleta rodillas espana",
+    "que es factor q pedales bicicleta rodillas latinoamerica",
+    "guia practica que es factor q pedales bicicleta rodillas"
+  ],
+  "amazonBrandsModels": [
+    "Shimano 105 PD-R7000",
+    "Shimano PD-M520"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Biomecánica",
+    "sizingStandard": "Carretera ~145–150 mm | MTB ~168–178 mm",
+    "compatibility": "Rosca pedal 9/16\" | Ejes +4 mm (Shimano) / Espaciadores",
+    "keyAlert": "Un Factor Q demasiado estrecho para el ancho de tus caderas fuerza las rodillas hacia dentro (valgo) y sobrecarga la cara externa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Factor Q es la distancia lateral total medida en milímetros entre las caras externas de ambas bielas (donde se enroscan los pedales). En carretera suele rondar los 145–150 mm, mientras que en MTB alcanza 168–178 mm. Si tienes caderas anchas, piernas en X o notas roce de talones contra las bielas, ampliar el Factor Q mediante calas, arandelas de 1–2 mm o pedales con eje +4 mm alinea tus rodillas y evita lesiones.",
+  "products": [
+    {
+      "name": "Shimano 105 PD-R7000",
+      "badge": "Carretera con opción de eje +4 mm",
+      "bestFor": "Ciclistas de ruta y biomecánicos que necesitan precisión lateral con opción de eje largo",
+      "priceRange": "95 – 120 € / $",
+      "keySpecs": [
+        "Cuerpo de composite de carbono ancho para máxima transferencia",
+        "Disponible en eje estándar (52 mm) y versión +4 mm (56 mm) en Ultegra/Dura-Ace",
+        "Tensión de desenganche regulable con indicador visual",
+        "Peso aproximado: 265 g el par"
+      ],
+      "pros": [
+        "Base de apoyo amplia que estabiliza el pie lateralmente",
+        "Rodamientos sellados de altísima durabilidad",
+        "Compatible con calas SPD-SL de 0°, 2° y 6°"
+      ],
+      "cons": [
+        "La versión oficial con eje +4 mm suele empezar en gama Ultegra PD-R8000",
+        "No aptos para caminar tramos largos fuera de la bici"
+      ],
+      "analysis": "Los pedales Shimano 105 PD-R7000 son el estándar de referencia en carretera por su estabilidad lateral y suavidad de rodamientos. Su distancia del centro del pedal al brazo de la biela es de 52 mm en versión estándar, lo que ofrece un Factor Q total muy compacto. Para ciclistas con caderas anchas o pies grandes que rozan el brazo de la biela, Shimano ofrece también sus equivalentes superiores (como Ultegra R8000) directamente en versión con eje +4 mm por lado, ampliando el Factor Q total en 8 mm sin comprometer la resistencia de la rosca.",
+      "queryES": "Shimano 105 PD-R7000 pedales carretera",
+      "queryUS": "Shimano 105 PD-R7000 pedals"
+    },
+    {
+      "name": "Shimano PD-M520",
+      "badge": "Referencia SPD con margen de cala",
+      "bestFor": "Ciclistas de MTB y gravel que necesitan ajustar el ancho lateral desde la zapatilla",
+      "priceRange": "35 – 48 € / $",
+      "keySpecs": [
+        "Sistema SPD de dos tornillos con 4° de flotación",
+        "Distancia estándar de centro de pedal a biela: 55 mm",
+        "Tensión de muelle ajustable en ambas caras",
+        "Cuerpo compacto de aluminio y eje de acero cromoly"
+      ],
+      "pros": [
+        "Las calas SPD permiten cierto ajuste lateral en la placa de la zapatilla",
+        "Eje de acero robusto compatible con arandelas separadoras de 1–2 mm",
+        "Fiabilidad total en barro, agua y polvo"
+      ],
+      "cons": [
+        "Menor plataforma de apoyo si se usan zapatillas de suela blanda",
+        "Requiere revisar la alineación de la cala para no variar el ángulo al desplazarla"
+      ],
+      "analysis": "En bicicletas de montaña y gravel, el propio diseño de las bielas ya aporta un Factor Q más ancho para librar las vainas traseras gruesas. El Shimano PD-M520 combina una longitud de eje equilibrada con la versatilidad de las zapatillas SPD de dos tornillos, donde la placa interna suele permitir desplazar la cala un par de milímetros hacia el interior o exterior de la suela para afinar la distancia entre tus pies sin gastar dinero extra en extensores.",
+      "queryES": "Shimano PD-M520 pedales SPD",
+      "queryUS": "Shimano PD-M520 SPD pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-factor-q-vs-stance-width",
+      "heading": "Factor Q vs Stance Width: no son exactamente lo mismo",
+      "level": 2,
+      "paragraphs": [
+        "En biomecánica ciclista se confunden a menudo dos medidas relacionadas pero distintas. El Factor Q es una medida fija del cuadro y las bielas: la distancia horizontal de extremo a extremo entre las caras exteriores de la biela izquierda y la biela derecha. Cuanto más ancha es la caja de pedalier o más curvas hacia fuera son las bielas (como en MTB para librar neumáticos anchos), mayor es el Factor Q.",
+        "El Stance Width (ancho de pisada o separación real entre pies), en cambio, es la distancia entre el centro de tu pie izquierdo y el centro de tu pie derecho sobre los pedales. Esta medida sí puedes modificarla fácilmente sin cambiar de bielas jugando con tres variables: el desplazamiento lateral de las calas en la zapatilla, la longitud del eje del pedal y el uso de arandelas o extensores."
+      ],
+      "bullets": [
+        "Factor Q = Biela a Biela (depende del fabricante del grupo y cuadro).",
+        "Stance Width = Centro de pie a centro de pie (ajustable mediante calas y eje de pedal)."
+      ]
+    },
+    {
+      "id": "tabla-factor-q-disciplinas",
+      "heading": "Tabla de Factor Q habitual por disciplina de ciclismo",
+      "level": 2,
+      "paragraphs": [
+        "Cada modalidad de ciclismo necesita una anchura distinta para dejar paso a los neumáticos traseros en el cuadro. Si pasas de una bici de montaña a una de carretera, notarás de inmediato la diferencia en la separación de tus rodillas."
+      ],
+      "table": {
+        "caption": "Valores típicos de Factor Q según tipo de bicicleta y transmisión",
+        "headers": [
+          "Disciplina",
+          "Factor Q típico (bielas)",
+          "Longitud eje pedal habitual",
+          "Sensación biomecánica"
+        ],
+        "rows": [
+          [
+            "Pista / Contrarreloj",
+            "140 – 145 mm",
+            "52 – 53 mm",
+            "Muy estrecho, máxima aerodinámica"
+          ],
+          [
+            "Carretera (Shimano / SRAM)",
+            "145 – 150 mm",
+            "52 – 55 mm",
+            "Estándar neutro para caderas medias"
+          ],
+          [
+            "Gravel (GRX / Wide)",
+            "151 – 158 mm",
+            "53 – 55 mm",
+            "Ligero margen extra de estabilidad"
+          ],
+          [
+            "MTB XC / Trail (Boost)",
+            "168 – 178 mm",
+            "55 mm",
+            "Amplio control y despeje en senderos"
+          ],
+          [
+            "Fat Bike / E-MTB motor central",
+            "180 – 205 mm",
+            "55 mm",
+            "Muy ancho; requiere adaptar caderas sensibles"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "senales-de-que-necesitas-mas-o-menos-factor-q",
+      "heading": "Señales de que tu Factor Q actual está perjudicando tus rodillas",
+      "level": 2,
+      "paragraphs": [
+        "La rodilla trabaja como una bisagra diseñada para flexionarse y extenderse en un plano recto alineado con la cadera y el tobillo. Cuando la distancia lateral entre ambos pedales no coincide con la anatomía de tu pelvis o la forma de tus piernas (genu varo o genu valgo), la rótula se desliza descentrada en cada pedalada.",
+        "Si sientes dolor en la cara externa de la rodilla (cintilla iliotibial), notas que tus rodillas tienden a rozar el tubo horizontal superior al pedalear, o ves marcas de roce de tus zapatillas y talones en el brazo de las bielas, es un síntoma claro de que necesitas aumentar tu ancho de pisada. Por el contrario, si tienes caderas estrechas y sientes molestias en la cara interna de la rodilla o sobrecarga en los abductores sobre una MTB o e-bike muy ancha, necesitas reducir esa distancia."
+      ],
+      "callout": {
+        "label": "Regla rápida de ajuste",
+        "text": "Antes de comprar extensores de 20 mm, prueba desplazando ambas calas al máximo hacia el interior de la zapatilla (lo que separa tus pies 4–5 mm) o añade una arandela de acero de 1–2 mm en la rosca del pedal."
+      }
+    },
+    {
+      "id": "como-modificar-ancho-pisada-con-seguridad",
+      "heading": "Cómo ampliar el Factor Q de forma segura: calas, arandelas y ejes +4 mm",
+      "level": 2,
+      "paragraphs": [
+        "Tienes tres formas ordenadas de menor a mayor impacto para ajustar la separación lateral de tus pies:",
+        "1) Ajuste en las calas: mover la cala hacia el borde interno (medial) de la suela desplaza tu zapatilla hacia fuera, alejándola de la biela entre 2 y 3 mm por pie sin gastar dinero. 2) Arandelas espaciadoras de pedal: son arandelas finas de acero inoxidable de 1 mm o 2 mm que se colocan en la rosca del pedal antes de apretarlo en la biela. Nunca superes los 2 mm en arandelas para que queden suficientes hilos de rosca mordiendo en la biela de aluminio o carbono. 3) Pedales de eje largo (+4 mm): marcas como Shimano (Ultegra/Dura-Ace +4 mm) o Look/Speedplay ofrecen ejes más largos de fábrica que añaden 8 mm totales de forma 100% estructural."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Son seguros los extensores de pedal de 16 o 20 mm?",
+      "answer": "Los extensores largos de 16–20 mm aumentan mucho la palanca sobre la rosca de la biela y pueden causar fisuras en bielas de carbono o aluminio ligero si pesas más de 80 kg o haces sprints fuertes. Solo deben usarse bajo prescripción biomecánica o médica en casos concretos."
+    },
+    {
+      "question": "¿Un Factor Q más estrecho siempre da más vatios?",
+      "answer": "No. Aunque un Factor Q compacto mejora ligeramente la aerodinámica frontal en contrarreloj, forzar a un ciclista de caderas anchas a pedalear con los pies demasiado juntos reduce su comodidad, altera la alineación de la rodilla y acaba restando potencia en rutas largas."
+    },
+    {
+      "question": "¿Puedo poner una arandela separadora solo en un pedal?",
+      "answer": "Sí, pero únicamente si un estudio biomecánico confirma una dismetría o asimetría pélvica clara en una sola pierna. En uso general sin lesiones, aplica siempre el mismo ajuste simétrico en ambos lados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "mejores-bicicletas-electricas-plegables-calidad-precio"
+  ],
+  "wordCount": 1312,
+  "readTime": "7 min de lectura"
+}

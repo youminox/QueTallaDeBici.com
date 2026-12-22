@@ -1,0 +1,199 @@
+{
+  "id": 224,
+  "slug": "suntour-sp12-ncx-vs-cane-creek-thudbuster",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "SR Suntour SP12 NCX vs Cane Creek Thudbuster ST: Comparativa de Tijas",
+  "metaDescription": "Duelo entre las dos tijas con suspensión de paralelogramo referentes en Amazon: muelle vs elastómero, peso, holgura y relación calidad-precio.",
+  "primaryKeyword": "suntour sp12 ncx vs cane creek thudbuster",
+  "secondaryKeywords": [
+    "suntour sp12 ncx vs cane creek thudbuster espana",
+    "suntour sp12 ncx vs cane creek thudbuster latinoamerica",
+    "comparativa suntour sp12 ncx vs cane creek thudbuster amazon"
+  ],
+  "amazonBrandsModels": [
+    "SR Suntour SP12 NCX",
+    "Cane Creek Thudbuster ST"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Gravel / Urbana / E-Bike / Cicloturismo",
+    "sizingStandard": "50 mm recorrido (NCX) vs 50 mm (Thudbuster ST G4)",
+    "compatibility": "Diámetros 27,2 / 30,9 / 31,6 mm | Requiere ~100–110 mm libres",
+    "keyAlert": "Ambas tienen un retroceso (offset) de 25 mm o similar y elevan la altura mínima: mide el espacio libre de tu tija actual antes de comprar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La SR Suntour SP12 NCX es la campeona absoluta en relación calidad-precio en Amazon (75–95 €): ofrece 50 mm de recorrido suave en paralelogramo con muelle interno y elimina los golpes lumbares por menos de la mitad que sus rivales. La Cane Creek Thudbuster ST (Generación 4) cuesta el doble (170–210 €), pero pesa 120 gramos menos, permite cambiar elastómeros sin herramientas y mantiene cero holguras laterales tras miles de kilómetros en gravel exigente.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: SR Suntour SP12 NCX vs Cane Creek Thudbuster ST",
+    "headers": [
+      "Especificación",
+      "SR Suntour SP12 NCX",
+      "Cane Creek Thudbuster ST (G4)"
+    ],
+    "rows": [
+      [
+        "Mecanismo",
+        "Paralelogramo + Muelle helicoidal",
+        "Paralelogramo + Elastómero uretano"
+      ],
+      [
+        "Recorrido",
+        "50 mm",
+        "50 mm"
+      ],
+      [
+        "Peso aprox. (27,2 mm)",
+        "765 – 790 g",
+        "580 g"
+      ],
+      [
+        "Altura mínima requerida (Stack)",
+        "~110 mm fuera del cuadro",
+        "~100 mm fuera del cuadro"
+      ],
+      [
+        "Ajuste por peso",
+        "Tornillo de precarga + cambio de muelle",
+        "Cambio rápido de elastómero sin herramientas"
+      ],
+      [
+        "Rango de precio",
+        "75 – 95 € / $",
+        "170 – 210 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SR Suntour SP12 NCX",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "E-bikes urbanas, cicloturismo y gravel buscando máximo confort por debajo de 100 €",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Diseño de paralelogramo con 50 mm de recorrido activo en diagonal",
+        "Muelle helicoidal interno con ajuste de precarga por llave Allen inferior",
+        "Disponible en 27,2 mm y 31,6 mm (350 mm y 400 mm de largo)",
+        "Soporta ciclistas de 60 a 100 kg de serie (muelles blando/duro opcionales)"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Thudbuster ofreciendo los mismos 50 mm de recorrido",
+        "Sensibilidad inicial muy suave ante pequeños adoquines y juntas de asfalto",
+        "El paralelogramo mantiene constante la distancia entre sillín y pedalier al comprimirse"
+      ],
+      "cons": [
+        "Pesa cerca de 780 gramos (alrededor de 200 g más que la Cane Creek)",
+        "Con mucho uso en polvo o barro puede coger una ligera holgura en los casquillos"
+      ],
+      "analysis": "La SR Suntour SP12 NCX es uno de los componentes con mayor índice de satisfacción en Amazon porque transforma por completo la comodidad de cualquier bicicleta rígida por menos de 90 euros. A diferencia de las tijas telescópicas baratas de pistón recto —que se atascan por fricción lateral y cambian la altura de tus rodillas al hundirse—, su paralelogramo articulado retrocede ligeramente hacia atrás y abajo siguiendo la trayectoria natural del impacto. Incluye un tornillo inferior para regular la dureza del muelle y admite una funda de neopreno económica para proteger las articulaciones del polvo.",
+      "queryES": "SR Suntour SP12 NCX tija suspension",
+      "queryUS": "SR Suntour SP12 NCX suspension seatpost"
+    },
+    {
+      "name": "Cane Creek Thudbuster ST",
+      "badge": "Referencia Premium Gravel",
+      "bestFor": "Gravel exigente, bikepacking y ciclistas que buscan ligereza y durabilidad sin holguras",
+      "priceRange": "170 – 210 € / $",
+      "keySpecs": [
+        "Cuarta generación (G4) con 50 mm de recorrido y elastómero intercambiable",
+        "Peso contenido de ~580 g (casi 200 g más ligera que la NCX)",
+        "Cambio de elastómero con la mano sin herramientas ni desmontar la tija",
+        "Diámetros nativos de 27,2 / 30,9 / 31,6 mm con carga máxima de 115 kg"
+      ],
+      "pros": [
+        "Elastómero progresivo que no rebota ni hace efecto muelle al pedalear rápido",
+        "Casquillos sellados de precisión con mínima holgura lateral tras años de uso",
+        "Nuez de un solo tornillo lateral comodísima para regular inclinación del sillín"
+      ],
+      "cons": [
+        "Precio elevado (en torno a 180–200 €)",
+        "Requiere comprar el elastómero adecuado si estás en los extremos de peso"
+      ],
+      "analysis": "La Cane Creek Thudbuster ST (Short Travel, 50 mm) es la elección preferida de los viajeros de gravel y bikepacking de larga distancia. Su ventaja frente al muelle metálico de la Suntour reside en el comportamiento del elastómero de uretano: absorbe el golpe fuerte pero ofrece una amortiguación natural sin rebote elástico, evitando que rebotes sobre el sillín cuando aumentas la cadencia en llano. Además, ahorrar casi 200 gramos de peso en la parte alta de la bicicleta y contar con una pinza de sillín infinitamente más precisa al ajustar la inclinación justifica su sobreprecio en bicicletas deportivas.",
+      "queryES": "Cane Creek Thudbuster ST G4 tija suspension",
+      "queryUS": "Cane Creek Thudbuster ST G4 suspension seatpost"
+    }
+  ],
+  "sections": [
+    {
+      "id": "muelle-vs-elastomero-comportamiento",
+      "heading": "Muelle helicoidal (Suntour) frente a elastómero (Cane Creek) en ruta",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas tijas comparten el mismo principio mecánico de paralelogramo de cuatro barras y los mismos 50 mm de recorrido, la sensación sobre el sillín es distinta. El muelle metálico de la SR Suntour SP12 NCX es extremadamente sensible a las vibraciones pequeñas de baja intensidad (adoquines, asfalto rugoso), flotando con mucha suavidad en paseos urbanos y e-bikes.",
+        "El elastómero de la Cane Creek Thudbuster ST resulta ligeramente más firme al principio, pero brilla cuando ruedas a ritmos vivos de gravel por pistas bacheadas: al no tener efecto rebote como un muelle de acero, mantiene tu cadera quieta sin oscilaciones parásitas cuando pedaleas a 90 rpm."
+      ]
+    },
+    {
+      "id": "altura-minima-y-retroceso-antes-de-comprar",
+      "heading": "Comprueba la altura mínima libre (Stack) antes de pedirla",
+      "level": 2,
+      "paragraphs": [
+        "Este es el detalle técnico que más devoluciones provoca: ninguna tija de paralelogramo puede bajarse hasta el ras del cierre del cuadro porque el mecanismo articulado necesita unos 100 a 110 mm de espacio libre entre el cierre del sillín y los raíles.",
+        "Mide con una regla cuánta tija metálica tienes visible hoy fuera del cuadro (desde el cierre hasta los raíles del sillín). Si llevas menos de 11 cm fuera porque tu cuadro es grande para ti, estas tijas subirán demasiado tu sillín y no podrás extender la pierna correctamente."
+      ],
+      "bullets": [
+        "Diámetro exacto: revisa el número grabado en tu tija actual (27,2 mm, 30,9 mm o 31,6 mm).",
+        "Funda protectora: en la Suntour NCX es muy recomendable usar su funda de neopreno para evitar pellizcos y entrada de barro en los ejes."
+      ],
+      "callout": {
+        "label": "Nota sobre el retroceso (Offset)",
+        "text": "La Suntour SP12 NCX tiene un retroceso de 25 mm desde el eje del tubo hasta la nuez. Si en tu tija actual ya llevas el sillín empujado todo lo posible hacia delante, al montar la NCX podrías quedar algo retrasado respecto al manillar."
+      }
+    },
+    {
+      "id": "durabilidad-mantenimiento-y-ruidos",
+      "heading": "Mantenimiento, holgura lateral y durabilidad a largo plazo",
+      "level": 2,
+      "paragraphs": [
+        "La Cane Creek Thudbuster ST requiere prácticamente cero mantenimiento: basta con limpiar el polvo de la superficie y sustituir el bloque de elastómero cada dos o tres años si notas que pierde algo de elasticidad tras miles de kilómetros bajo el sol o el frío invernal. Sus casquillos autolubricados mantienen el sillín firme sin juego lateral.",
+        "La SR Suntour SP12 NCX necesita mantener lubricados los pasadores de pivote del paralelogramo con unas gotas de aceite seco de teflón cada pocos meses y cubrirla con una funda protectora de neopreno si sales bajo lluvia con barro. Si descuidas esa limpieza, el polvo abrasivo puede generar una ligera holgura de rotación en el sillín tras un año de uso diario, aunque resulta fácil de mitigar manteniendo la zona limpia y engrasada."
+      ]
+    },
+    {
+      "id": "alternativas-cuando-elegir-tija-carbono-flex",
+      "heading": "Cuándo conviene una tija rígida de carbono en lugar de suspensión",
+      "level": 2,
+      "paragraphs": [
+        "Si ruedas exclusivamente por asfalto en buen estado con una bicicleta de carretera ligera, añadir casi 600 u 800 gramos en la tija puede resultar excesivo. En ese escenario, una tija fija de fibra de carbono de 27,2 mm ofrece suficiente flexión pasiva sin piezas móviles ni mantenimiento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir: SR Suntour SP12 NCX o Cane Creek Thudbuster ST",
+    "paragraphs": [
+      "Compra la SR Suntour SP12 NCX si tienes una bicicleta eléctrica urbana, una bici de trekking o una híbrida donde 200 gramos extra no importan y buscas el máximo alivio lumbar al mejor precio posible. Con menos de 95 euros resuelve el dolor de espalda de raíz.",
+      "Compra la Cane Creek Thudbuster ST (G4) si montas en una bicicleta ligera de gravel o bikepacking, si pesas más de 95 kg y quieres afinar la dureza fácilmente con elastómeros intercambiables, o si buscas un componente libre de holguras para acumular decenas de miles de kilómetros por pistas rotas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede montar un sillín con raíles ovalados de carbono en estas tijas?",
+      "answer": "La Cane Creek Thudbuster ST incluye o admite pinzas compatibles con raíles estándar 7x7 mm y versiones para 7x9 mm, mientras que la Suntour SP12 NCX estándar aprieta de arriba abajo y suele ser compatible principalmente con raíles metálicos redondos de 7x7 mm."
+    },
+    {
+      "question": "¿Qué pasa si peso más de 100 kg con la Suntour SP12 NCX?",
+      "answer": "El muelle estándar de fábrica está calibrado para ciclistas de 65 a 95 kg. Si pesas entre 95 y 120 kg, conviene adquirir por separado el muelle duro (color rojo) de SR Suntour para evitar hacer tope en baches grandes."
+    },
+    {
+      "question": "¿Puedo usar un casquillo reductor de 27,2 a 30,9 mm?",
+      "answer": "Sí, ambas marcas funcionan bien con casquillos adaptadores largos de aluminio (mínimo 100 mm) si tu cuadro tiene un diámetro intermedio como 30,9 mm y compras la tija en 27,2 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "cera-seca-vs-aceite-lubricante-cadena-bicicleta"
+  ],
+  "wordCount": 1392,
+  "readTime": "7 min de lectura"
+}

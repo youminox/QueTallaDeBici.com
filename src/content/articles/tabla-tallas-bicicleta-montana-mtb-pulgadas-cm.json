@@ -1,0 +1,215 @@
+{
+  "id": 81,
+  "slug": "tabla-tallas-bicicleta-montana-mtb-pulgadas-cm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas de Bicicleta de Montaña (MTB): Pulgadas, cm y Letras",
+  "metaDescription": "Equivalencia completa entre pulgadas (14\" a 22\"), centímetros y tallas S/M/L/XL en bicicletas MTB rígidas y de doble suspensión.",
+  "primaryKeyword": "tabla tallas bicicleta montana mtb pulgadas cm",
+  "secondaryKeywords": [
+    "tabla tallas bicicleta montana mtb pulgadas cm espana",
+    "tabla tallas bicicleta montana mtb pulgadas cm latinoamerica",
+    "guia practica tabla tallas bicicleta montana mtb pulgadas cm"
+  ],
+  "amazonBrandsModels": [
+    "Moma Bikes GTT 29",
+    "Shimano PD-M520"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB XC / Trail / Enduro",
+    "sizingStandard": "Entrepierna (cm) × 0,21\" o × 0,54 cm",
+    "compatibility": "Ruedas 27,5\" y 29\" · Tallas 14\" a 22\" (XS–XXL)",
+    "keyAlert": "En MTB actuales con mucho slooping, compara el Reach del cuadro además de la altura del tubo vertical."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular tu talla de bicicleta de montaña (MTB), multiplica tu medida de entrepierna en centímetros por 0,21 para obtener las pulgadas del cuadro (o por 0,54 para centímetros). Una estatura de 170–178 cm con 79–83 cm de entrepierna suele corresponder a una talla M (17\"–18\" o 43–46 cm), aunque en geometrías modernas conviene contrastar también el reach.",
+  "products": [
+    {
+      "name": "Moma Bikes GTT 29",
+      "badge": "MTB de iniciación en aluminio",
+      "bestFor": "Ciclistas que buscan su primera MTB de 29 pulgadas en tallas M/L o L/XL",
+      "priceRange": "320 – 390 € / $",
+      "keySpecs": [
+        "Cuadro de aluminio 6061 en tallas M/L (17\"–18\") y L/XL (19\"–20\")",
+        "Ruedas de 29 pulgadas con frenos de disco hidráulicos",
+        "Transmisión Shimano de 24 velocidades (3×8)",
+        "Horquilla delantera con suspensión de 100 mm y bloqueo"
+      ],
+      "pros": [
+        "Relación precio-prestaciones ajustada para pistas y senderos fáciles",
+        "Frenada hidráulica superior a los frenos mecánicos de gama básica",
+        "Geometría cómoda y poco agresiva para rutas recreativas"
+      ],
+      "cons": [
+        "Oferta limitada de tallas intermedias (no hay XS ni XXL)",
+        "Peso superior frente a cuadros de gama media-alta"
+      ],
+      "analysis": "La Moma Bikes GTT 29 ilustra bien cómo funcionan los tallajes agrupados en bicicletas de montaña de acceso. Disponible habitualmente en equivalencias M/L (para estaturas aproximadas de 1,68 a 1,80 m) y L/XL (de 1,80 a 1,92 m), permite iniciarse en pistas forestales con ruedas de 29 pulgadas y frenos de disco hidráulicos sin disparar el presupuesto. Si te encuentras cerca del límite inferior de la talla M/L, recuerda comprobar la altura libre sobre el tubo horizontal (standover) para bajar del sillín con seguridad en paradas imprevistas.",
+      "queryES": "Moma Bikes GTT 29 bicicleta montana",
+      "queryUS": "29 inch mountain bike aluminum hydraulic disc"
+    },
+    {
+      "name": "Shimano PD-M520",
+      "badge": "Pedales automáticos de referencia",
+      "bestFor": "Estabilizar la posición del pie y aprovechar la talla correcta del cuadro en MTB",
+      "priceRange": "30 – 42 € / $",
+      "keySpecs": [
+        "Sistema SPD de doble cara con regulación de tensión independiente",
+        "Eje de cromoly sellado con rodamientos de bajo mantenimiento",
+        "Diseño abierto que evacúa el barro con facilidad",
+        "Incluye calas Shimano SM-SH51"
+      ],
+      "pros": [
+        "Durabilidad sobresaliente durante miles de kilómetros",
+        "Fijan la posición exacta del metatarso sobre el eje del pedal",
+        "Precio muy contenido frente a pedales de gamas superiores"
+      ],
+      "cons": [
+        "Requieren zapatillas con calas SPD de dos tornillos",
+        "Plataforma pequeña si se pedalea ocasionalmente con calzado normal"
+      ],
+      "analysis": "Una talla de cuadro bien elegida pierde parte de su eficacia si el pie baila sobre el pedal en zonas bacheadas. Los Shimano PD-M520 son el estándar indiscutible en montaña y gravel porque permiten ajustar la dureza de desenganche desde el primer día y colocan la suela a una altura constante respecto al eje. Al instalar las calas, alinear el eje del pedal ligeramente por detrás de la articulación del primer metatarsiano evita sobrecargas en el tendón de Aquiles y mantiene estable la altura de sillín calculada.",
+      "queryES": "Shimano PD-M520 pedales mtb",
+      "queryUS": "Shimano PD-M520 SPD mountain bike pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-equivalencia-pulgadas-cm-letras",
+      "heading": "Tabla completa de tallas MTB: pulgadas, centímetros, letras y estatura",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las bicicletas de carretera, que tradicionalmente se expresan en centímetros, el mundo del ciclismo de montaña nació en Estados Unidos midiendo el tubo vertical en pulgadas. Por eso es habitual ver cuadros marcados como 17\" o 19\" en lugar de 43 cm o 48 cm, mientras que muchos fabricantes europeos optan directamente por letras (XS, S, M, L, XL).",
+        "La siguiente tabla reúne la equivalencia estándar entre pulgadas, centímetros, talla comercial y medidas corporales orientativas para bicicletas MTB rígidas de Cross Country (XC) y Trail ligero. Úsala como punto de partida antes de revisar la geometría específica del modelo que te interesa."
+      ],
+      "table": {
+        "caption": "Tabla de equivalencia de tallas MTB según estatura y entrepierna",
+        "headers": [
+          "Talla (Letra)",
+          "Pulgadas",
+          "Centímetros",
+          "Estatura recomendada",
+          "Entrepierna aprox."
+        ],
+        "rows": [
+          [
+            "XS",
+            "13\" – 14\"",
+            "33 – 36 cm",
+            "150 – 160 cm",
+            "68 – 73 cm"
+          ],
+          [
+            "S",
+            "15\" – 16\"",
+            "38 – 41 cm",
+            "160 – 170 cm",
+            "73 – 78 cm"
+          ],
+          [
+            "M",
+            "17\" – 18\"",
+            "43 – 46 cm",
+            "170 – 180 cm",
+            "78 – 84 cm"
+          ],
+          [
+            "L",
+            "19\" – 20\"",
+            "48 – 51 cm",
+            "180 – 190 cm",
+            "84 – 89 cm"
+          ],
+          [
+            "XL",
+            "21\" – 22\"",
+            "53 – 56 cm",
+            "190 – 200 cm",
+            "89 – 94 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "formula-entrepierna-mtb",
+      "heading": "Cómo calcular tu talla exacta de MTB con la fórmula de la entrepierna",
+      "level": 2,
+      "paragraphs": [
+        "Dos personas que miden exactamente 1,75 m pueden necesitar tallas distintas si una tiene las piernas largas y el tronco corto, y la otra presenta la proporción inversa. Por ello, la medida de entrepierna es mucho más fiable que la estatura total para determinar la longitud del tubo vertical y evitar quedarte sin margen de tija.",
+        "Para medirte correctamente, colócate descalzo con los talones pegados a la pared y los pies separados unos 15 cm. Sujeta un libro de lomo rígido entre las piernas ejerciendo una presión similar a la del sillín y mide la distancia desde el suelo hasta el borde superior del libro. Con ese dato en centímetros, aplica la fórmula correspondiente:"
+      ],
+      "bullets": [
+        "Talla MTB en pulgadas = Entrepierna (cm) × 0,21 (Ejemplo: 81 cm × 0,21 = 17,01 pulgadas → talla 17\" o M).",
+        "Talla MTB en centímetros = Entrepierna (cm) × 0,54 (Ejemplo: 81 cm × 0,54 = 43,7 cm).",
+        "Para pasar de pulgadas a centímetros manualmente, multiplica las pulgadas por 2,54."
+      ],
+      "callout": {
+        "label": "Precaución con las tijas telescópicas",
+        "text": "Si usas tija telescópica (dropper post) de 150–170 mm de recorrido, asegúrate de que el tubo vertical del cuadro no sea demasiado alto para poder bajarla del todo."
+      }
+    },
+    {
+      "id": "rigida-vs-doble-suspension-y-ruedas-29",
+      "heading": "Diferencias entre MTB rígidas, doble suspensión y ruedas de 29 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "En bicicletas rígidas de Cross Country (XC) la postura suele ser algo más estirada para priorizar la tracción en subida, por lo que muchos ciclistas que dudan entre dos tallas prefieren la menor si buscan agilidad en senderos revirados, o la mayor si priorizan estabilidad en pistas rápidas. En bicicletas de doble suspensión orientadas a Trail o Enduro, el tubo horizontal presenta un slooping muy pronunciado que deja bastante espacio libre sobre el cuadro.",
+        "El diámetro de rueda (27,5\" frente a 29\") también influye en las tallas extremas. Aunque una rueda de 29 pulgadas rueda mejor sobre obstáculos, en tallas XS y S (por debajo de 1,62 m) puede obligar a elevar demasiado el manillar para que la horquilla no interfiera con el tubo diagonal. Por eso algunas marcas equipan 27,5\" en tallas XS/S y 29\" desde la M en adelante, o recurren a montajes Mullet (29\" delante, 27,5\" detrás)."
+      ]
+    },
+    {
+      "id": "por-que-mirar-el-reach-y-standover",
+      "heading": "Por qué el Reach y el Standover importan más que las pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Hoy en día, medir únicamente el tubo de sillín en pulgadas resulta insuficiente. Un cuadro de Trail moderno en talla M puede tener un tubo vertical de apenas 42 cm (16,5\") para dar cabida a una tija telescópica larga, pero ofrecer un alcance horizontal (reach) de 455 mm, mucho más largo que una MTB de hace diez años.",
+        "Antes de confirmar tu talla en la ficha del fabricante, revisa dos cotas clave: el Reach (distancia horizontal desde el centro del eje de pedalier hasta el centro superior de la pipa de dirección) y el Standover (altura desde el suelo hasta el tubo superior). Deberías contar con al menos 5 a 8 cm de margen entre tu entrepierna y el tubo horizontal cuando estás de pie sobre la bici con las zapatillas puestas."
+      ],
+      "bullets": [
+        "Reach orientativo en talla M moderna: 430–450 mm en XC; 450–470 mm en Trail/Enduro.",
+        "Si tienes tronco largo y piernas cortas, prioriza el Reach aunque el tubo de sillín parezca bajo.",
+        "Si tienes piernas muy largas y tronco corto, vigila la longitud máxima de inserción de tija."
+      ]
+    },
+    {
+      "id": "que-hacer-si-estas-entre-dos-tallas",
+      "heading": "Qué hacer si estás justo entre dos tallas de bicicleta de montaña",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común caer en la frontera entre una talla M y una L (por ejemplo, midiendo 1,79 m con 84 cm de entrepierna). En ese escenario no existe una regla única, sino una elección según tu estilo de conducción y tu complexión física. Elegir la talla inferior te dará una bicicleta más manejable, fácil de levantar en saltos o escalones y con menor distancia entre ejes.",
+        "Optar por la talla superior aporta mayor aplomo a alta velocidad, más espacio en el puesto de conducción para respirar en subidas largas y una potencia más corta sin que las rodillas se acerquen al manillar. Recuerda que siempre es más sencillo adaptar una bici ligeramente pequeña (subiendo un poco la tija o poniendo una potencia de 10 mm más) que intentar encoger un cuadro que te obliga a ir estirado en cada bajada técnica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué talla de MTB necesito si mido 1,75 m?",
+      "answer": "Con 1,75 m de estatura correspondes de forma estándar a una talla M (17\" a 18\" o 43–46 cm). Si tu entrepierna supera los 84 cm y prefieres una postura estable en pistas rápidas, comprueba si el Reach de la talla L de ese fabricante concreto se adapta bien a tus brazos."
+    },
+    {
+      "question": "¿Una bicicleta de 29 pulgadas tiene tallas distintas a una de 27,5?",
+      "answer": "La talla del cuadro (S, M, L, XL) se corresponde con tu estatura y entrepierna independientemente de la rueda. Sin embargo, las bicis de 29 pulgadas tienen un eje de dirección más alto y mayor distancia entre ejes, lo que se nota especialmente en ciclistas por debajo de 1,62 m."
+    },
+    {
+      "question": "¿Cómo saber si mi bicicleta de montaña actual me queda pequeña?",
+      "answer": "Las señales más claras son llevar la tija del sillín por encima de su marca de inserción mínima, sentir que las rodillas golpean el manillar al girar cerrado en subidas técnicas o sufrir tensión en la zona lumbar por ir demasiado encorvado sobre una distancia sillín-manillar muy corta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "giro-agilis-mips-casco-ciclismo-analisis"
+  ],
+  "wordCount": 1552,
+  "readTime": "8 min de lectura"
+}

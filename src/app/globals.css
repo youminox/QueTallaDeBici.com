@@ -1,0 +1,303 @@
+@import "tailwindcss";
+
+/* ===== Precision Cycling Biomechanics Tokens (prunex1.com 60fps visual engine) ===== */
+:root {
+  --carbon-bg: #0b111c;
+  --carbon-stage: #111827;
+  --carbon-card: #162032;
+  --tour-amber: #f59e0b;
+  --tour-amber-deep: #d97706;
+  --climb-emerald: #10b981;
+  --climb-emerald-deep: #059669;
+  --sky-cadence: #0ea5e9;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #e2e8f0;
+  --surface: #f8fafc;
+  --display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --wrap: 1220px;
+}
+
+@theme inline {
+  --color-carbon: #0b111c;
+  --color-tour: #f59e0b;
+  --color-climb: #10b981;
+  --font-display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--surface);
+    line-height: 1.68;
+    overflow-x: hidden;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--display);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+  .wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: clamp(16px, 4.5vw, 32px);
+    padding-right: clamp(16px, 4.5vw, 32px);
+  }
+  :focus-visible {
+    outline: 3px solid var(--tour-amber);
+    outline-offset: 2px;
+  }
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+@layer components {
+  /* ===== Carbon Stage (Hero & Headers) ===== */
+  .cycling-stage {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    color: #fff;
+    background:
+      radial-gradient(52% 62% at 84% 24%, rgba(245, 158, 11, 0.2) 0%, transparent 65%),
+      radial-gradient(48% 58% at 14% 22%, rgba(16, 185, 129, 0.17) 0%, transparent 62%),
+      radial-gradient(45% 45% at 55% 96%, rgba(14, 165, 233, 0.14) 0%, transparent 70%),
+      linear-gradient(160deg, #070b12 0%, #0f172a 52%, #0b1320 100%);
+  }
+
+  .hero-aurora {
+    position: absolute;
+    inset: -25%;
+    z-index: -2;
+    background:
+      radial-gradient(30% 28% at 72% 38%, rgba(245, 158, 11, 0.24), transparent 70%),
+      radial-gradient(28% 32% at 32% 62%, rgba(16, 185, 129, 0.22), transparent 70%),
+      radial-gradient(24% 24% at 62% 72%, rgba(14, 165, 233, 0.15), transparent 70%);
+    animation: auroraSpin 30s linear infinite;
+    will-change: transform;
+    opacity: 0.9;
+    pointer-events: none;
+  }
+
+  @keyframes auroraSpin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.065) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.065) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse at 55% 45%, #000 30%, transparent 76%);
+    -webkit-mask-image: radial-gradient(ellipse at 55% 45%, #000 30%, transparent 76%);
+    pointer-events: none;
+  }
+
+  /* ===== Buttons & Micro-interactions ===== */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-family: var(--display);
+    font-weight: 700;
+    padding: 0.85rem 1.45rem;
+    border-radius: 999px;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, color 0.18s ease;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .btn:active {
+    transform: scale(0.98);
+  }
+  .btn-amber {
+    color: #0b111c;
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    box-shadow: 0 14px 28px -12px rgba(245, 158, 11, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  }
+  .btn-amber:hover {
+    box-shadow: 0 18px 34px -12px rgba(245, 158, 11, 0.88);
+    transform: translateY(-1px);
+  }
+  .btn-emerald {
+    color: #052e16;
+    background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+    box-shadow: 0 14px 28px -12px rgba(16, 185, 129, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  }
+  .btn-emerald:hover {
+    box-shadow: 0 20px 34px -12px rgba(16, 185, 129, 0.85);
+    transform: translateY(-1px);
+  }
+  .btn-glass {
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(8px);
+  }
+  .btn-glass:hover {
+    background: rgba(255, 255, 255, 0.16);
+  }
+
+  .shine {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .shine::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.42) 48%, transparent 66%);
+    transform: translateX(-125%);
+    animation: shineSweep 3.8s ease-in-out infinite;
+    z-index: -1;
+    pointer-events: none;
+  }
+  @keyframes shineSweep {
+    0%, 58% {
+      transform: translateX(-125%);
+    }
+    86%, 100% {
+      transform: translateX(125%);
+    }
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--climb-emerald-deep);
+  }
+  .eyebrow::before {
+    content: "";
+    width: 16px;
+    height: 3px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, var(--tour-amber), var(--climb-emerald));
+    transform: skewX(-24deg);
+  }
+
+  /* ===== Cards & Pointer Spotlight (.spot) ===== */
+  .bike-card {
+    position: relative;
+    border-radius: 20px;
+    border: 1px solid var(--line);
+    background: #fff;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+  .bike-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(245, 158, 11, 0.5);
+    box-shadow: 0 20px 42px -24px rgba(11, 17, 28, 0.25);
+  }
+
+  .spot {
+    position: relative;
+    overflow: hidden;
+  }
+  .spot::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(245, 158, 11, 0.1), transparent 55%);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+  }
+  .spot:hover::before {
+    opacity: 1;
+  }
+
+  /* ===== Dual-Direction 60fps Marquee ===== */
+  .marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 2.5rem;
+  }
+  .marquee-track {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 2.5rem;
+    min-width: 100%;
+    animation: marqueeScroll 38s linear infinite;
+    will-change: transform;
+  }
+  .marquee.reverse .marquee-track {
+    animation-direction: reverse;
+    animation-duration: 46s;
+  }
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes marqueeScroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(calc(-100% - 2.5rem));
+    }
+  }
+
+  /* ===== Scroll Reveal (GPU-accelerated opacity + translate3d) ===== */
+  [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    transition: opacity 0.55s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  [data-magnetic] {
+    transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-aurora,
+  .marquee-track,
+  .shine::after {
+    animation: none !important;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

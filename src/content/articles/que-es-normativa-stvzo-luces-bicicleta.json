@@ -1,0 +1,189 @@
+{
+  "id": 56,
+  "slug": "que-es-normativa-stvzo-luces-bicicleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-visibilidad-seguridad",
+  "title": "Qué es la Homologación StVZO en Luces de Bicicleta y Por Qué No Deslumbra",
+  "metaDescription": "Diferencia entre haz cónico tradicional y haz recortado StVZO, medición en Lux frente a Lúmenes y cuándo conviene cada óptica.",
+  "primaryKeyword": "que es normativa stvzo luces bicicleta",
+  "secondaryKeywords": [
+    "que es normativa stvzo luces bicicleta espana",
+    "que es normativa stvzo luces bicicleta latinoamerica",
+    "guia practica que es normativa stvzo luces bicicleta"
+  ],
+  "amazonBrandsModels": [
+    "Sigma Aura 80 USB",
+    "Magicshine EVO 1700"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Urbana / Cicloturismo / Carretera Nocturna",
+    "sizingStandard": "Corte horizontal superior (Cut-off) · Medición en Lux a 10 m",
+    "compatibility": "Indicador K-Number grabado en carcasa (ej. K 1642) + Luz fija obligatoria",
+    "keyAlert": "La homologación StVZO prohíbe los modos parpadeantes en Alemania; en España y América sigue siendo válida como óptica antideslumbrante superior."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La normativa StVZO (Straßenverkehrs-Zulassungs-Ordnung) es el reglamento alemán de homologación de tráfico que exige a las luces de bicicleta proyectar un haz con corte horizontal superior, igual que las luces de cruce de un coche. Esto concentra toda la potencia sobre el asfalto sin deslumbrar a quienes circulan de frente y prohíbe los modos destellantes en Alemania, midiendo su eficacia en Lux a 10 metros.",
+  "products": [
+    {
+      "name": "Sigma Aura 80 USB",
+      "badge": "StVZO pura urbana",
+      "bestFor": "Desplazamientos urbanos, carril bici y cicloturismo con tráfico de frente",
+      "priceRange": "35 – 48 € / $",
+      "keySpecs": [
+        "Homologación oficial StVZO con código K grabado",
+        "80 Lux de iluminancia máxima con alcance de 90 metros",
+        "4 modos fijos sin parpadeo (80 / 60 / 40 / 20 Lux)",
+        "Guía luminosa lateral para ser visto en cruces"
+      ],
+      "pros": [
+        "Cero deslumbramiento en carriles bici estrechos",
+        "Excelente aprovechamiento de la batería (hasta 15 h en modo bajo)",
+        "Precio muy accesible y montaje rápido sin herramientas"
+      ],
+      "cons": [
+        "Sin modo intermitente diurno para carretera abierta",
+        "El corte superior impide ver ramas altas en senderos de MTB"
+      ],
+      "analysis": "La Sigma Aura 80 USB es el ejemplo clásico de cómo funciona una óptica StVZO bien diseñada. En lugar de montar el LED mirando directamente hacia delante como una linterna, el diodo apunta hacia un reflector parabólico superior que moldea la luz en forma de trapecio sobre el pavimento. Obtienes una alfombra homogénea sin puntos calientes cegadores justo delante de la rueda, lo que permite que tus pupilas se adapten mejor a la oscuridad y veas con claridad hasta 90 metros por delante.",
+      "queryES": "Sigma Aura 80 USB StVZO",
+      "queryUS": "Sigma Aura 80 USB bike light"
+    },
+    {
+      "name": "Magicshine EVO 1700",
+      "badge": "Óptica híbrida corte + larga",
+      "bestFor": "Ciclistas de carretera y gravel que quieren corte antideslumbrante en ciudad y haz largo en pistas",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Lente de corte horizontal tipo StVZO en modo luz corta",
+        "Modo luz larga abierto de 1.700 lúmenes para pistas sin tráfico",
+        "Mando inalámbrico al manillar y USB-C",
+        "Cuerpo de aluminio CNC con certificación IPX6"
+      ],
+      "pros": [
+        "Combina lo mejor de ambos mundos: respeto al tráfico y potencia MTB/gravel",
+        "Cambio instantáneo entre corta y larga sin soltar el manillar",
+        "Montaje integrado limpio bajo soporte adelantado"
+      ],
+      "cons": [
+        "No lleva código K alemán por incluir modo parpadeante y luz larga abierta",
+        "Requiere soporte tipo GoPro compatible en el manillar"
+      ],
+      "analysis": "Para muchos ciclistas de carretera y gravel fuera de Alemania, el problema de las luces StVZO estrictas es que carecen de modo largo para bajadas sin farolas y de modo flash diurno. La Magicshine EVO 1700 resuelve esa limitación adoptando la geometría de corte horizontal en su luz de cruce —por lo que no deslumbra en absoluto cuando vas por ciudad o te cruzas con coches— pero añadiendo un segundo canal de luz larga abierta de hasta 1.700 lúmenes activable con un clic desde el manillar.",
+      "queryES": "Magicshine EVO 1700 luz bicicleta",
+      "queryUS": "Magicshine EVO 1700 bike light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-haz-recortado",
+      "heading": "Cómo funciona el haz recortado (Cut-off) frente a una linterna normal",
+      "level": 2,
+      "paragraphs": [
+        "Una luz de bicicleta tradicional utiliza un reflector circular simétrico similar al de una linterna de mano. Al apuntarla hacia el horizonte para ver lejos, la mitad superior del haz proyecta luz por encima del manillar directamente hacia los ojos de conductores, peatones y otros ciclistas; si la inclinas mucho hacia abajo para no deslumbrar, solo iluminas los primeros 5 metros delante de tu rueda.",
+        "La óptica StVZO elimina este dilema mediante un reflector asimétrico o una lente prismática: corta de forma tajante toda la luz por encima de la línea horizontal y la redirige hacia el asfalto. Así consigues iluminar de forma uniforme tanto los primeros 3 metros como los 60–90 metros de distancia sin desperdiciar energía hacia el cielo."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre luz estándar de haz cónico y luz homologada StVZO",
+        "headers": [
+          "Característica",
+          "Luz estándar (haz cónico)",
+          "Luz homologada StVZO"
+        ],
+        "rows": [
+          [
+            "Forma del haz",
+            "Círculo simétrico (ilumina hacia arriba y abajo)",
+            "Trapecio recortado por arriba (como un coche)"
+          ],
+          [
+            "Deslumbramiento",
+            "Alto si supera 400 lm o apunta al frente",
+            "Nulo si está bien nivelada"
+          ],
+          [
+            "Unidad de medida oficial",
+            "Lúmenes (lm)",
+            "Lux (lx) medidos a 10 metros"
+          ],
+          [
+            "Modos parpadeantes",
+            "Sí (flash diurno y nocturno)",
+            "Prohibidos en certificación oficial StVZO"
+          ],
+          [
+            "Uso ideal",
+            "MTB senderos con ramas, uso diurno flash",
+            "Ciudad, carril bici, carretera con tráfico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-significa-numero-k-y-lux",
+      "heading": "Qué significan el código K (K-Number) y la escala de Lux",
+      "level": 2,
+      "paragraphs": [
+        "Para que una luz lleve legalmente el sello StVZO debe superar pruebas de laboratorio de la autoridad federal alemana KBA (Kraftfahrt-Bundesamt). Cuando supera la inspección fotométrica, el fabricante graba en la carcasa una onda sinusoidal seguida de la letra K y un número de registro (por ejemplo, K 1642).",
+        "En lugar de anunciar lúmenes, estas luces especifican su potencia en Lux medidos en el punto más brillante a 10 metros de distancia: 20–30 Lux equivalen a una luz básica urbana de cercanía, 50–80 Lux cubren con solvencia ciudad y carreteras secundarias rápidas, y 100–150 Lux ofrecen una iluminación comparable a la de una motocicleta ligera."
+      ],
+      "callout": {
+        "label": "Cómo nivelar una luz StVZO",
+        "text": "Coloca la bici a 5 metros de una pared en un lugar plano y ajusta la inclinación hasta que el borde superior nítido del haz quede unos 5–10 cm por debajo de la altura real del foco en el manillar."
+      }
+    },
+    {
+      "id": "por-que-prohibe-parpadeo",
+      "heading": "Por qué la normativa StVZO prohíbe las luces parpadeantes",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto que sorprende a muchos ciclistas fuera de Alemania es que ninguna luz StVZO pura tiene modo estroboscópico o parpadeante. La legislación alemana considera que el parpadeo dificulta a los demás conductores calcular con precisión la distancia y la velocidad a la que se aproxima el ciclista durante la noche.",
+        "Sin embargo, en España (según instrucción de la DGT) y en la mayoría de países de América sí se permite el modo parpadeante en luces traseras o diurnas siempre que no produzcan deslumbramiento, por lo que muchos ciclistas combinan una luz delantera con corte antideslumbrante para la noche y una trasera con flash diurno."
+      ]
+    },
+    {
+      "id": "cuando-no-conviene-stvzo",
+      "heading": "Cuándo NO te conviene una luz StVZO estricta",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la óptica recortada es imbatible sobre asfalto, tiene dos escenarios donde muestra sus límites. El primero es el MTB nocturno por bosques cerrados: el corte horizontal deja en total oscuridad las ramas bajas situadas a la altura de tu cabeza o pecho y reduce la visibilidad al entrar en peraltes muy inclinados.",
+        "El segundo escenario es el ciclismo de carretera puramente diurno, donde una luz delantera compacta con modo flash de 100–200 lúmenes resulta más eficaz para llamar la atención en cruces a plena luz del sol que una luz fija StVZO."
+      ],
+      "bullets": [
+        "Si haces 100 % ciudad o carril bici: elige StVZO pura (Sigma Aura 80, Busch & Müller).",
+        "Si alternas ciudad, carretera y pistas de gravel: elige corte híbrido con luz larga (Magicshine EVO 1700).",
+        "Si haces solo MTB nocturno técnico: elige foco de haz abierto + luz en el casco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio usar luces StVZO en España o Latinoamérica?",
+      "answer": "No. La StVZO es una normativa nacional alemana, no obligatoria en España ni en América. Sin embargo, comprar una luz con óptica StVZO o corte antideslumbrante en España es muy recomendable porque te da mejor visibilidad sobre el asfalto y evita deslumbrar a conductores y peatones."
+    },
+    {
+      "question": "¿A cuántos lúmenes equivalen 80 Lux en una luz StVZO?",
+      "answer": "No existe una conversión matemática exacta porque depende de la anchura del haz, pero una luz StVZO de 80 Lux bien diseñada ofrece una visibilidad útil sobre la carretera equivalente a un foco estándar de haz cónico de unos 450 a 600 lúmenes, gastando mucha menos batería."
+    },
+    {
+      "question": "¿Las luces traseras también tienen homologación StVZO?",
+      "answer": "Sí. Las luces traseras StVZO emiten una luz roja fija continua con un ángulo de dispersión amplio de hasta 220 grados y sin modo parpadeante, garantizando visibilidad desde ángulos laterales en rotondas e intersecciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-bicicleta-potentes-recargables-usb",
+    "magicshine-evo-1700-luz-delantera-antideslumbrante-analisis",
+    "cuantos-lumenes-necesito-luz-bicicleta-ciudad-mtb",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar"
+  ],
+  "wordCount": 1255,
+  "readTime": "6 min de lectura"
+}

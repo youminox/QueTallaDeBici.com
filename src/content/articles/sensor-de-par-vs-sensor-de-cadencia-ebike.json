@@ -1,0 +1,185 @@
+{
+  "id": 111,
+  "slug": "sensor-de-par-vs-sensor-de-cadencia-ebike",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Sensor de Par vs Sensor de Cadencia en E-Bikes: Cómo Cambia el Pedaleo",
+  "metaDescription": "Entiende por qué una bicicleta eléctrica con sensor de par responde al instante a tu fuerza y consume menos batería que una con sensor de cadencia.",
+  "primaryKeyword": "sensor de par vs sensor de cadencia ebike",
+  "secondaryKeywords": [
+    "sensor de par vs sensor de cadencia ebike espana",
+    "sensor de par vs sensor de cadencia ebike latinoamerica",
+    "guia practica sensor de par vs sensor de cadencia ebike"
+  ],
+  "amazonBrandsModels": [
+    "Hitway BK5",
+    "Moma Bikes E-26.2"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "E-Bike Urbana / Plegable / Trekking / E-MTB",
+    "sizingStandard": "Sensor PAS magnético (todo/nada por giro) vs Sensor de par/torque (proporcional en Nm)",
+    "compatibility": "Normativa EPAC 250 W / corte a 25 km/h en Europa y 20 mph (Class 1) en EE. UU.",
+    "keyAlert": "Dos bicicletas eléctricas con el mismo motor de 250 W y la misma batería de 500 Wh pueden ofrecer sensaciones y autonomías completamente distintas según qué sensor monten."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sensor de cadencia mide únicamente si los pedales están girando y entrega una potencia fija según el nivel de asistencia elegido, generando una sensación de 'empujón' artificial con cierto retardo al arrancar. El sensor de par mide en tiempo real cuánta fuerza aplicas sobre los pedales y multiplica tu esfuerzo de forma instantánea y proporcional, ofreciendo un pedaleo natural y hasta un 25-35 % más de autonomía.",
+  "products": [
+    {
+      "name": "Hitway BK5 Bicicleta Eléctrica Plegable",
+      "badge": "Ejemplo típico de sensor de cadencia",
+      "bestFor": "Desplazamientos urbanos económicos donde prefieres avanzar con mínimo esfuerzo físico en los pedales",
+      "priceRange": "520 – 650 € / $",
+      "keySpecs": [
+        "Motor trasero de 250 W con sensor de cadencia magnético en pedalier",
+        "Batería extraíble de 36V 8,4Ah integrada",
+        "Ruedas compactas de 16 pulgadas y cuadro plegable",
+        "Velocidad asistida hasta 25 km/h con 3 niveles PAS"
+      ],
+      "pros": [
+        "Precio muy accesible para iniciarse en movilidad eléctrica urbana",
+        "Permite desplazarse casi sin sudar apenas moviendo los pies en vacío"
+      ],
+      "cons": [
+        "Ligero retardo de medio segundo al arrancar en semáforos o cuestas",
+        "Sensación menos progresiva al dosificar velocidad lenta entre peatones"
+      ],
+      "analysis": "La Hitway BK5 ilustra perfectamente el comportamiento de las e-bikes urbanas económicas con sensor de cadencia: basta con girar las bielas suavemente sin apenas hacer fuerza para que el motor entregue toda la potencia del modo seleccionado. Es una opción muy cómoda para llegar a la oficina sin esfuerzo físico, aunque menos intuitiva en maniobras lentas o carriles estrechos.",
+      "queryES": "Hitway BK5 bicicleta electrica plegable",
+      "queryUS": "Hitway BK5 folding electric bike"
+    },
+    {
+      "name": "Moma Bikes E-26.2 / E-Bikes Urbanas",
+      "badge": "Referencia urbana equilibrada",
+      "bestFor": "Trayectos mixtos de ciudad y paseos largos con postura cómoda y buena autonomía",
+      "priceRange": "950 – 1.150 € / $",
+      "keySpecs": [
+        "Motor brushless de 250 W con batería integrada de larga duración (hasta 80 km)",
+        "Ruedas de 26\" o 28\" con cuadro de aluminio hidroformado",
+        "Frenos de disco hidráulicos y suspensión delantera",
+        "Display LCD con 5 niveles de asistencia"
+      ],
+      "pros": [
+        "Estabilidad y comodidad superiores gracias a ruedas grandes y horquilla",
+        "Servicio técnico y repuestos accesibles en España y Europa"
+      ],
+      "cons": [
+        "Peso superior a una bici convencional (en torno a 22 kg)"
+      ],
+      "analysis": "En el segmento intermedio de bicicletas eléctricas urbanas y de trekking como las Moma Bikes, la gestión electrónica de la entrega de potencia permite afrontar repechos urbanos y trayectos diarios de 15-25 km con solvencia. Si además das el salto a gamas equipadas con sensor de par en eje central (Bosch, Shimano STEPS o Bafang con torque), notarás al instante la diferencia de fluidez y ahorro de batería.",
+      "queryES": "Moma Bikes bicicleta electrica",
+      "queryUS": "electric commuter bike torque sensor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-un-sensor-de-cadencia",
+      "heading": "Cómo funciona un sensor de cadencia (PAS magnético) en la práctica",
+      "level": 2,
+      "paragraphs": [
+        "El sensor de cadencia —habitual en bicicletas eléctricas económicas de menos de 1.000 euros— consiste en un disco con varios imanes montado junto al eje de pedalier y un lector fijo en el cuadro. Su única función es detectar si las bielas están girando y a qué velocidad (revoluciones por minuto), sin saber si estás apretando con 50 vatios en llano o empujando con 300 vatios en una rampa del 12 %.",
+        "En cuanto los imanes pasan por delante del sensor (normalmente tras un cuarto o media vuelta de pedal), la controladora activa el motor al nivel fijo que tengas seleccionado en la pantalla. Esto provoca dos sensaciones características: un pequeño retardo al arrancar desde parado en un semáforo y la posibilidad de ir a 25 km/h 'pedaleando en el aire' sin hacer apenas fuerza, simplemente moviendo las piernas."
+      ]
+    },
+    {
+      "id": "como-funciona-un-sensor-de-par-torque",
+      "heading": "Cómo funciona un sensor de par (torque) y por qué parece magia",
+      "level": 2,
+      "paragraphs": [
+        "El sensor de par incorpora galgas extensiométricas de precisión en el eje de pedalier o en la puntera trasera capaces de medir la torsión exacta del metal en Newton-metro (Nm) cada milisegundo. En lugar de esperar a que des media vuelta de pedal, detecta la presión de tu pie en el instante mismo en que apoyas el peso para arrancar.",
+        "La asistencia es totalmente proporcional: si pedaleas suave por un paseo con peatones, el motor te acompaña con suavidad; si aprietas fuerte al levantarte en una cuesta empinada, el motor multiplica tu potencia de inmediato (por ejemplo, añadiendo un 100 % o un 250 % extra de lo que tú produces). La sensación es la de tener unas piernas biónicas completamente naturales, sin tirones ni desconexiones bruscas."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-sensor-par-vs-cadencia",
+      "heading": "Comparativa técnica: sensor de par frente a sensor de cadencia",
+      "level": 2,
+      "paragraphs": [
+        "Aunque sobre el papel dos bicicletas puedan anunciar un motor de 250 W y 45 Nm, la experiencia de uso y el consumo eléctrico cambian radicalmente entre ambos sensores. La siguiente tabla resume las diferencias reales en ruta."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre sensor de par y sensor de cadencia en e-bikes",
+        "headers": [
+          "Característica",
+          "Sensor de Cadencia",
+          "Sensor de Par (Torque)"
+        ],
+        "rows": [
+          [
+            "Qué mide",
+            "Solo si giran los pedales (sí/no y RPM)",
+            "Fuerza real aplicada sobre el pedal (Nm)"
+          ],
+          [
+            "Respuesta al arrancar",
+            "Retardo de 0,3 – 0,8 segundos (tirones)",
+            "Instantánea al apoyar el pie"
+          ],
+          [
+            "Sensación de pedaleo",
+            "Artificial / efecto 'ciclomotor'",
+            "Natural, fluida y deportiva"
+          ],
+          [
+            "Consumo de batería",
+            "Mayor (entrega potencia fija aunque no aprietes)",
+            "Hasta 25–35 % menos consumo real"
+          ],
+          [
+            "Control en curvas o terreno técnico",
+            "Menor (puede seguir empujando medio segundo al parar)",
+            "Total (corta en el instante en que dejas de apretar)"
+          ],
+          [
+            "Precio habitual de la e-bike",
+            "500 – 1.200 € / $",
+            "1.400 – 4.000+ € / $"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Por qué rinde más la batería con sensor de par",
+        "text": "Con un sensor de par, en los tramos favorables o al llanear suave el motor reduce automáticamente su entrega porque tú apenas haces fuerza, reservando la batería para las subidas donde realmente necesitas el apoyo."
+      }
+    },
+    {
+      "id": "cual-conviene-segun-tu-uso",
+      "heading": "Cuál te conviene según cómo vayas a usar tu bicicleta eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el sensor de par es técnicamente superior en casi todo, no siempre es la única opción válida. Si tienes una lesión de rodilla, buscas desplazarte al trabajo con traje sin hacer absolutamente ningún esfuerzo físico o cuentas con un presupuesto ajustado por debajo de los 900 euros, una bicicleta con sensor de cadencia cumple perfectamente: te permite avanzar a 25 km/h simplemente acompañando el giro de los pedales.",
+        "En cambio, si te gusta sentir que sigues montando en bicicleta, haces rutas largas donde importa estirar la autonomía de la batería, subes senderos de montaña (E-MTB) o circulas por ciudad densa donde arrancas y frenas constantemente entre tráfico y peatones, merece cada euro invertir en una e-bike equipada con sensor de par."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede cambiar un sensor de cadencia por un sensor de par en una e-bike ya comprada?",
+      "answer": "En la mayoría de bicicletas económicas no es sencillo ni rentable, porque el sensor de par requiere una controladora específica programada para leer señales de torque y un eje de pedalier compatible. Es mucho mejor elegir la bicicleta con el sensor adecuado desde la compra."
+    },
+    {
+      "question": "¿Todas las bicicletas con motor central llevan sensor de par?",
+      "answer": "Casi todas las de marcas reconocidas (Bosch, Shimano, Yamaha, Brose, Fazua y motores centrales modernos de Bafang como el M420/M500) integran sensor de par de serie. Sin embargo, algunos kits centrales antiguos o muy baratos (como ciertos Bafang BBS01/BBS02 básicos) funcionan solo por cadencia."
+    },
+    {
+      "question": "¿Por qué algunas e-bikes con motor en rueda trasera sí tienen sensor de par?",
+      "answer": "Actualmente existen marcas urbanas y de gravel ligero que combinan un motor silencioso en el buje trasero con un eje de pedalier con sensor de par integrado. Logran un peso muy contenido y una respuesta natural casi idéntica a la de un motor central."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "cuando-cambiar-cadena-bicicleta-desgaste-05-075"
+  ],
+  "wordCount": 1211,
+  "readTime": "6 min de lectura"
+}

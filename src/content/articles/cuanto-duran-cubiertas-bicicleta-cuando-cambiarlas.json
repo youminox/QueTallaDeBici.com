@@ -1,0 +1,195 @@
+{
+  "id": 240,
+  "slug": "cuanto-duran-cubiertas-bicicleta-cuando-cambiarlas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Cuántos Kilómetros Duran las Cubiertas de Bicicleta y Testigos de Desgaste",
+  "metaDescription": "Cómo comprobar los hoyuelos testigos TWI en cubiertas de carretera, tacos agrietados en MTB y por qué la trasera se desgasta el doble de rápido.",
+  "primaryKeyword": "cuanto duran cubiertas bicicleta cuando cambiarlas",
+  "secondaryKeywords": [
+    "cuanto duran cubiertas bicicleta cuando cambiarlas espana",
+    "cuanto duran cubiertas bicicleta cuando cambiarlas latinoamerica",
+    "guia practica cuanto duran cubiertas bicicleta cuando cambiarlas"
+  ],
+  "amazonBrandsModels": [
+    "Continental Grand Prix 5000",
+    "Schwalbe Marathon Plus"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Urbana",
+    "sizingStandard": "Carretera 3.500–6.000 km · MTB 2.000–4.000 km · Urbana 8.000+ km",
+    "compatibility": "Testigos TWI (hoyuelos) · Perfil cuadrado · Grietas laterales",
+    "keyAlert": "Cuando la cubierta trasera empieza a pinchar cada dos salidas por desgaste fino de la banda central, ha llegado el momento de cambiarla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cubierta trasera de carretera suele durar entre 3.500 y 5.500 km (mientras que la delantera aguanta 7.000–10.000 km), una de MTB entre 2.000 y 3.500 km según el terreno y una cubierta urbana reforzada supera los 8.000 km. Debes cambiarla cuando desaparezcan los hoyuelos testigos (TWI) en carretera, la banda central se vuelva plana y cuadrada, asomen hilos de la carcasa o los tacos laterales de MTB se agrieten.",
+  "products": [
+    {
+      "name": "Continental Grand Prix 5000",
+      "badge": "Referencia con testigos TWI claros",
+      "bestFor": "Carretera de alto rendimiento con durabilidad equilibrada y control visual exacto",
+      "priceRange": "42 – 55 € / $ (unidad)",
+      "keySpecs": [
+        "Dos pequeños hoyuelos TWI (Tread Wear Indicator) en la banda central",
+        "Compuesto BlackChili con banda antipinchazos Vectran Breaker",
+        "Duración media trasera de 4.000–5.500 km en asfalto normal",
+        "Disponible en 25, 28, 30 y 32 mm"
+      ],
+      "pros": [
+        "Testigos de desgaste muy fáciles de revisar con una linterna",
+        "Gran equilibrio entre agarre rápido y resistencia kilométrica",
+        "La versión delantera supera fácilmente los 8.000 km"
+      ],
+      "cons": [
+        "Si bloqueas la rueda trasera en una frenada brusca puedes gastar un plano puntual",
+        "Precio medio-alto frente a cubiertas básicas de entrenamiento"
+      ],
+      "analysis": "Las Continental Grand Prix 5000 son el mejor ejemplo de cómo vigilar el desgaste sin adivinar a ojo. En su banda de rodadura llevan grabados dos pequeños hoyuelos circulares llamados TWI (Tread Wear Indicator). Mientras sigas viendo profundidad en esos dos puntitos, tienes goma suficiente; en el instante en que la banda se alisa al ras de los hoyuelos, la cubierta ha cumplido su ciclo seguro y conviene sustituirla antes de que empiecen los pinchazos en cadena.",
+      "queryES": "Continental Grand Prix 5000 cubierta",
+      "queryUS": "Continental Grand Prix 5000 tire"
+    },
+    {
+      "name": "Schwalbe Marathon Plus",
+      "badge": "Campeona de durabilidad urbana",
+      "bestFor": "Desplazamientos diarios y cicloturismo donde se buscan 10.000+ km sin pinchar",
+      "priceRange": "32 – 45 € / $ (unidad)",
+      "keySpecs": [
+        "Capa SmartGuard de 5 mm de caucho elástico altamente resistente a cristales y chinchetas",
+        "Flancos laterales reforzados contra grietas por baja presión (Anti-Aging)",
+        "Banda reflectante lateral para visibilidad nocturna en ciudad",
+        "Vida útil habitual entre 8.000 y 12.000 km"
+      ],
+      "pros": [
+        "Prácticamente inmune a pinchazos cotidianos en ciudad y vías verdes",
+        "Goma muy duradera que soporta miles de kilómetros cargando alforjas",
+        "Flancos resistentes al agrietamiento solar"
+      ],
+      "cons": [
+        "Peso elevado (entre 750 y 1.000 g según medida)",
+        "Montaje algo rígido en llantas estrechas (requiere buenos desmontables)"
+      ],
+      "analysis": "Si usas la bicicleta para ir a trabajar o viajar con alforjas y no quieres estar pendiente de cambiar cubiertas cada temporada, la Schwalbe Marathon Plus es la referencia histórica en longevidad. Su gruesa banda SmartGuard azul de 5 mm no solo frena cristales y espinas antes de llegar a la cámara, sino que ofrece un volumen de goma capaz de superar los 10.000 kilómetros en uso urbano sin perder tracción.",
+      "queryES": "Schwalbe Marathon Plus cubierta",
+      "queryUS": "Schwalbe Marathon Plus bike tire"
+    }
+  ],
+  "sections": [
+    {
+      "id": "duracion-media-cubiertas-por-disciplina",
+      "heading": "Cuántos kilómetros duran las cubiertas según tu modalidad de ciclismo",
+      "level": 2,
+      "paragraphs": [
+        "No existe una cifra única porque la vida útil de una cubierta o llanta depende directamente de la dureza del compuesto de goma, el peso del ciclista, el estado del asfalto o sendero y las presiones de inflado. Las cubiertas ligeras de competición llevan gomas blandas con mucho agarre que se consumen rápido, mientras que las cubiertas de entrenamiento o cicloturismo priorizan compuestos más duros y gruesos.",
+        "Además, en todas las bicicletas la rueda trasera soporta aproximadamente el 60 % del peso total y recibe toda la tracción de la cadena al acelerar o subir puertos, por lo que suele desgastarse al doble de velocidad que la rueda delantera."
+      ],
+      "table": {
+        "caption": "Duración orientativa en kilómetros de cubiertas traseras y delanteras",
+        "headers": [
+          "Tipo de cubierta",
+          "Rueda trasera aprox.",
+          "Rueda delantera aprox.",
+          "Factor principal de desgaste"
+        ],
+        "rows": [
+          [
+            "Carretera competición (goma blanda)",
+            "2.500 – 3.500 km",
+            "5.000 – 7.000 km",
+            "Abrasión del asfalto y peso"
+          ],
+          [
+            "Carretera endurance / entrenamiento",
+            "4.000 – 6.000 km",
+            "8.000 – 11.000 km",
+            "Cortes por gravilla y presión"
+          ],
+          [
+            "Gravel mixta (taco bajo)",
+            "2.500 – 4.000 km",
+            "5.000 – 7.000 km",
+            "Tracción en tierra suelta"
+          ],
+          [
+            "MTB XC / Trail (taco medio)",
+            "1.800 – 3.200 km",
+            "3.500 – 5.500 km",
+            "Frenadas derrapando y roca"
+          ],
+          [
+            "Urbana reforzada (ej. Marathon Plus)",
+            "8.000 – 12.000 km",
+            "12.000+ km",
+            "Envejecimiento por sol/tiempo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-leer-testigos-twi-y-senales-cambio",
+      "heading": "Cómo comprobar el desgaste: testigos TWI, perfil cuadrado y grietas",
+      "level": 2,
+      "paragraphs": [
+        "En cubiertas lisas de carretera, marcas como Continental, Michelin o Vittoria incluyen pequeños agujeros circulares (TWI) en el centro de la banda de rodadura. Mientras el agujero sea visible, queda goma de seguridad. Si tu modelo no trae testigos, fija la vista en la forma del perfil: una cubierta trasera gastada pierde su redondez natural y adquiere una banda central plana con dos aristas laterales ('perfil cuadrado') que vuelve torpe el paso por curva.",
+        "En bicicletas de montaña (MTB) y gravel, el desgaste se mide por la altura y nitidez de los tacos. Cuando los tacos centrales se han redondeado o igualado con la base de la carcasa, la bici pierde tracción subiendo de pie y alarga la frenada en tierra suelta. Si además ves grietas secas en la base de los tacos laterales o los hilos textiles de la carcasa asomando por un corte, cámbiala de inmediato."
+      ],
+      "bullets": [
+        "Si empiezas a pinchar cada dos o tres salidas sin razón aparente, la goma está demasiado fina.",
+        "Los cortes profundos en el flanco lateral (donde no hay banda antipinchazos) obligan a sustituir la cubierta aunque sea nueva.",
+        "El caucho endurecido y agrietado tras 4 o 5 años en el garaje pierde todo agarre en mojado aunque conserve dibujo."
+      ]
+    },
+    {
+      "id": "por-que-nunca-pasar-trasera-gastada-delante",
+      "heading": "El truco de rotación correcta (y por qué nunca poner la usada delante)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos ciclistas, al ver la cubierta trasera gastada y la delantera todavía a media vida, piensan en rotarlas como en un coche. ¡Error peligroso en bicicleta! Si pasas una cubierta trasera desgastada o cuadrada a la rueda delantera, comprometes el agarre direccional y la frenada principal, multiplicando el riesgo de caída en una curva húmeda.",
+        "La rotación segura en ciclismo funciona al revés: cuando la cubierta trasera llega al final de su vida útil, tírala a reciclaje, pasa la cubierta delantera (que aún conserva redondez y buen agarre) a la rueda trasera, y monta la cubierta completamente nueva en la rueda delantera, donde necesitas el 100 % de adherencia y protección."
+      ],
+      "callout": {
+        "label": "Regla de seguridad",
+        "text": "Lleva siempre la cubierta más nueva y con mejor dibujo en la rueda delantera: un reventón o deslizamiento delante es mucho más difícil de controlar que detrás."
+      }
+    },
+    {
+      "id": "como-alargar-vida-util-cubiertas",
+      "heading": "Consejos prácticos para alargar la vida útil de tus cubiertas sin perder agarre",
+      "level": 2,
+      "paragraphs": [
+        "El hábito que más kilómetros regala a tus neumáticos es revisar la presión antes de salir. Rodar con la rueda demasiado desinflada flexiona en exceso los flancos laterales, provocando grietas prematuras ('mordidas de serpiente' o desgaste de carcasa), mientras que inflar en exceso concentra todo el roce en una tira estrecha del centro.",
+        "Evita también bloquear la rueda trasera derrapando en asfalto y guarda la bicicleta alejada de la luz solar directa o de motores eléctricos que emitan ozono (como calderas o compresores), ya que el sol y el ozono resecan el caucho aunque no ruedes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo rodar con la cubierta trasera algo cuadrada si todavía no se ven los hilos?",
+      "answer": "Puedes terminar tus salidas locales en seco con precaución, pero notarás que la bici cae de golpe al tumbar en curvas y tendrás muchos más pinchazos. En cuanto desaparezca el testigo TWI conviene pedir el recambio."
+    },
+    {
+      "question": "¿Caducan las cubiertas de bicicleta aunque tengan pocos kilómetros?",
+      "answer": "El caucho se degrada con los años, el sol y los cambios de temperatura. Una cubierta con más de 4 o 5 años suele presentar microgrietas en los flancos y endurecimiento de la goma, perdiendo agarre en asfalto mojado."
+    },
+    {
+      "question": "¿Duran lo mismo las cubiertas Tubeless que las de cámara?",
+      "answer": "El desgaste de la banda de rodadura es prácticamente idéntico, aunque las cubiertas Tubeless permiten seguir rodando tras pequeños cortes y pinchazos que en una cubierta con cámara ya te habrían obligado a parar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis"
+  ],
+  "wordCount": 1284,
+  "readTime": "7 min de lectura"
+}

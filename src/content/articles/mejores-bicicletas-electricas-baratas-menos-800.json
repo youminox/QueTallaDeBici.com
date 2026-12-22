@@ -1,0 +1,247 @@
+{
+  "id": 134,
+  "slug": "mejores-bicicletas-electricas-baratas-menos-800",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Mejores Bicicletas Eléctricas Baratas por Menos de 800 €/$ en Amazon",
+  "metaDescription": "Selección verificada de e-bikes económicas fiables por debajo de 800 €/$: Hitway BK5, Jasion EB5, Bodywel A26 y Eleglide M1 Plus.",
+  "primaryKeyword": "mejores bicicletas electricas baratas menos 800",
+  "secondaryKeywords": [
+    "mejores bicicletas electricas baratas menos 800 espana",
+    "mejores bicicletas electricas baratas menos 800 latinoamerica",
+    "comparativa mejores bicicletas electricas baratas menos 800 amazon"
+  ],
+  "amazonBrandsModels": [
+    "Hitway BK5",
+    "Jasion EB5",
+    "Bodywel A26",
+    "Eleglide M1 Plus"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "E-Bike Urbana / Plegable / MTB Recreativa",
+    "sizingStandard": "Baterías 300–468 Wh | Motores 250 W EPAC (UE) / 350–500 W (USA)",
+    "compatibility": "Comprueba siempre si necesitas homologación EPAC 250 W / 25 km/h en tu país",
+    "keyAlert": "En e-bikes baratas de menos de 800 €, revisa siempre los Wh reales de batería (V × Ah) y asegúrate de que monte frenos de disco."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por menos de 800 €/$ en Amazon, la Eleglide M1 Plus destaca como la opción más completa para uso mixto urbano y pistas gracias a su batería de 450 Wh, transmisión Shimano de 21 velocidades y ruedas de 27,5 o 29 pulgadas. Para ciudad con barra baja de acceso fácil brilla la Bodywel A26, mientras que la Hitway BK5 es la mejor plegable económica y la Jasion EB5 lidera en precio mínimo en USA/Latinoamérica.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores bicicletas eléctricas baratas por menos de 800 €/$ en Amazon",
+    "headers": [
+      "Modelo",
+      "Formato / Rueda",
+      "Batería (Wh reales)",
+      "Motor / Normativa",
+      "Autonomía real aprox.",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Eleglide M1 Plus",
+        "E-MTB rígida 27,5\" / 29\"",
+        "36 V × 12,5 Ah (450 Wh)",
+        "250 W EPAC (25 km/h)",
+        "40 – 65 km",
+        "680 – 790 € / $"
+      ],
+      [
+        "Bodywel A26",
+        "Urbana barra baja 26\"",
+        "36 V × 15 Ah (540 Wh)",
+        "250 W EPAC (25 km/h)",
+        "45 – 75 km",
+        "650 – 780 € / $"
+      ],
+      [
+        "Hitway BK5",
+        "Plegable compacta 16\"",
+        "36 V × 8,4 Ah (302 Wh)",
+        "250 W EPAC (25 km/h)",
+        "25 – 40 km",
+        "450 – 550 € / $"
+      ],
+      [
+        "Jasion EB5",
+        "E-MTB urbana 26\"",
+        "36 V × 10 Ah (360 Wh)",
+        "350 W / 500 W pico (USA)",
+        "30 – 45 km",
+        "400 – 520 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eleglide M1 Plus",
+      "badge": "Mejor e-bike mixta bajo 800 €",
+      "bestFor": "Ciclistas que combinan desplazamientos urbanos diarios con caminos de tierra los fines de semana.",
+      "priceRange": "680 – 790 € / $",
+      "keySpecs": [
+        "Batería extraíble de 36 V y 12,5 Ah (450 Wh reales)",
+        "Motor trasero de 250 W limitado a 25 km/h (legal EPAC en Europa)",
+        "Cambio Shimano de 21 velocidades y frenos de disco mecánicos",
+        "Horquilla con bloqueo de 100 mm y ruedas de 27,5\" o 29\""
+      ],
+      "pros": [
+        "450 Wh reales y transmisión Shimano de 21 marchas por menos de 790 €",
+        "Compatible con app móvil para bloqueo inteligente y niveles de asistencia",
+        "Opción de rueda 27,5\" (estaturas medias) y 29\" (estaturas altas)"
+      ],
+      "cons": [
+        "Frenos de disco mecánicos en lugar de hidráulicos",
+        "Sensor de cadencia básico (tarda media pedalada en activar el empuje)"
+      ],
+      "analysis": "La Eleglide M1 Plus es la compra más equilibrada por debajo de 800 euros si buscas una bicicleta eléctrica con aspecto y comportamiento de MTB real. Frente a modelos urbanos de una sola velocidad o baterías pequeñas de 280 Wh, su pack de 450 Wh permite afrontar recorridos mixtos de 40 a 65 km reales con tranquilidad. Además, mantener un cambio Shimano de 21 velocidades te permite subir rampas empinadas eligiendo un piñón grande para ayudar al motor sin recalentarlo. Cumple con la normativa europea EPAC de 250 W y 25 km/h, evitando multas en carril bici.",
+      "queryES": "Eleglide M1 Plus bicicleta electrica",
+      "queryUS": "Eleglide M1 Plus electric bike"
+    },
+    {
+      "name": "Bodywel A26",
+      "badge": "Mejor urbana barra baja",
+      "bestFor": "Uso diario en ciudad, personas que prefieren cuadro bajo para subir fácil y gran batería.",
+      "priceRange": "650 – 780 € / $",
+      "keySpecs": [
+        "Batería integrada extraíble de 36 V y 15 Ah (540 Wh reales)",
+        "Cuadro urbano de acceso bajo (step-through) en aluminio",
+        "Motor de 250 W con pantalla LCD y conectividad app",
+        "Incluye guardabarros, luz delantera/trasera y portabultos trasero"
+      ],
+      "pros": [
+        "540 Wh de batería líder en esta franja de precio",
+        "Equipada de serie para ciudad con guardabarros, luces y transportín",
+        "Postura erguida comodísima para tráfico urbano"
+      ],
+      "cons": [
+        "Peso total de unos 24 kg algo elevado si debes subir escaleras",
+        "Ruedas de 26\" pensadas solo para asfalto y parques urbanos"
+      ],
+      "analysis": "La Bodywel A26 ataca directamente el punto débil de muchas urbanas económicas: suele venir equipada con una enorme batería de 540 Wh reales que te permite ir a trabajar toda la semana con una sola carga. Su cuadro de barra baja facilita subir y bajar vestido con ropa normal o abrigo sin tener que pasar la pierna por encima del sillín, y llega lista para la calle con guardabarros metálicos, luces LED y portabultos trasero para alforjas. Es una herramienta de movilidad urbana muy racional por menos de 780 €.",
+      "queryES": "Bodywel A26 bicicleta electrica urbana",
+      "queryUS": "Bodywel A26 electric commuter bike"
+    },
+    {
+      "name": "Hitway BK5",
+      "badge": "Mejor plegable barata",
+      "bestFor": "Trayectos cortos combinados con metro, autobús, coche o pisos sin ascensor amplio.",
+      "priceRange": "450 – 550 € / $",
+      "keySpecs": [
+        "Cuadro plegable compacto con ruedas de 16 pulgadas",
+        "Batería extraíble de 36 V y 8,4 Ah (302 Wh)",
+        "Motor de 250 W EPAC asistido hasta 25 km/h",
+        "Frenos de disco mecánicos y luces LED integradas"
+      ],
+      "pros": [
+        "Precio muy ajustado por debajo de 550 €",
+        "Cabe en el maletero de casi cualquier utilitario o bajo una mesa",
+        "Legal para circular por carriles bici europeos sin seguro"
+      ],
+      "cons": [
+        "Autonomía real limitada a 25-35 km en uso urbano",
+        "Ruedas de 16\" sensibles a baches profundos o adoquines"
+      ],
+      "analysis": "Si necesitas una bicicleta eléctrica que se pliegue en veinte segundos para meterla en el maletero o subirla a un apartamento pequeño, la Hitway BK5 es la opción más económica y funcional de Amazon. Con 302 Wh de batería, está pensada para recorridos urbanos diarios de 5 a 15 km por trayecto donde las ruedas de 16 pulgadas agilizan las arrancadas entre semáforos. Su tija de sillín y potencia telescópica permiten adaptarla desde 1,55 m hasta 1,85 m de estatura con facilidad.",
+      "queryES": "Hitway BK5 bicicleta electrica plegable",
+      "queryUS": "Hitway BK5 folding electric bike"
+    },
+    {
+      "name": "Jasion EB5",
+      "badge": "Superventas económica USA/LatAm",
+      "bestFor": "Usuarios en América que buscan potencia extra (350W/500W) al mínimo precio.",
+      "priceRange": "400 – 520 € / $",
+      "keySpecs": [
+        "Motor trasero de 350 W (hasta 500 W pico) con velocidad hasta 32 km/h (20 mph)",
+        "Batería extraíble de 36 V y 10 Ah (360 Wh)",
+        "Horquilla de suspensión delantera y transmisión Shimano de 7 velocidades",
+        "Peso contenido de unos 22,5 kg con frenos de disco mecánicos"
+      ],
+      "pros": [
+        "Precio imbatible en Amazon USA alrededor de 400-480 $",
+        "Incluye acelerador de puño/pulgar (válido en EE. UU. Clase 2)",
+        "Aceleración ágil para cuestas urbanas moderadas"
+      ],
+      "cons": [
+        "Por su motor >250 W y acelerador NO cumple normativa EPAC sin matrícula en España/UE",
+        "Componentes básicos de entrada que requieren revisión inicial"
+      ],
+      "analysis": "La Jasion EB5 domina el ranking de e-bikes baratas en Amazon Estados Unidos y Latinoamérica gracias a un precio que a menudo ronda los 450 dólares. Ofrece un motor de 350 W nominales (500 W pico) capaz de alcanzar 32 km/h y superar cuestas urbanas con facilidad, acompañado de una batería extraíble de 360 Wh y cambio de 7 velocidades. Es importante subrayar la diferencia legal: en EE. UU. encaja como e-bike Clase 2 con acelerador, pero en España y la Unión Europea su potencia y acelerador independiente la dejan fuera de la categoría de bicicleta EPAC.",
+      "queryES": "Jasion EB5 bicicleta electrica",
+      "queryUS": "Jasion EB5 electric bike"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-epac-espana-vs-america",
+      "heading": "Normativa legal antes de comprar: Europa (250 W) vs América (350–750 W)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dejarte tentar por un motor de 500 W o 750 W con acelerador en Amazon, comprueba la legislación de tu país. En España y toda la Unión Europea, para que una bicicleta eléctrica pueda circular por carril bici sin seguro, matrícula ni permiso de conducir (normativa EPAC), el motor no puede superar los 250 W nominales, la asistencia debe cortarse a los 25 km/h y solo puede ayudar mientras pedaleas (sin acelerador independiente por encima de 6 km/h).",
+        "En Estados Unidos y gran parte de Latinoamérica las normativas de Clase 1, 2 y 3 permiten motores de hasta 500–750 W y aceleradores hasta 32 km/h (20 mph), donde modelos como la Jasion EB5 son completamente legales."
+      ],
+      "bullets": [
+        "Para España y UE: elige modelos EPAC certificados como Eleglide M1 Plus, Bodywel A26 o Hitway BK5.",
+        "Para USA y Latinoamérica: modelos de 350–500 W como Jasion EB5 ofrecen mayor empuje en subida.",
+        "Guarda siempre la factura y ficha técnica en el móvil por si te la solicitan."
+      ]
+    },
+    {
+      "id": "que-recortan-las-ebikes-bajo-800",
+      "heading": "Qué recortan las e-bikes baratas de menos de 800 € (y qué vigilar)",
+      "level": 2,
+      "paragraphs": [
+        "Para vender una bicicleta eléctrica completa por 500 o 750 euros, los fabricantes ahorran en tres componentes específicos: utilizan frenos de disco mecánicos en lugar de hidráulicos, montan sensores de cadencia simples en el pedalier (en vez de sensores de par progresivos) y emplean baterías de 300 a 450 Wh con celdas estándar.",
+        "Ninguno de estos tres recortes es un problema para desplazamientos urbanos o paseos suaves si eres consciente de ello. Únicamente acostúmbrate a anticipar un par de metros la frenada con discos mecánicos y revisa la tensión de los cables tras el primer mes de uso."
+      ],
+      "callout": {
+        "label": "Cuidado con el peso si vives sin ascensor",
+        "text": "Una e-bike económica pesa entre 20 y 25 kg. Si tienes que subir dos pisos por escaleras cada día, prioriza una plegable compacta de 16\" o asegúrate de tener trastero en planta baja."
+      }
+    },
+    {
+      "id": "mantenimiento-bateria-barata",
+      "heading": "Cómo cuidar la batería de tu e-bike económica para que dure 4 años",
+      "level": 2,
+      "paragraphs": [
+        "El componente más caro de una e-bike barata es su batería: reemplazarla fuera de garantía cuesta entre 180 y 280 euros. Para maximizar su vida útil, utiliza siempre el cargador original incluido en la caja y evita dejarla enchufada días enteros tras completarse la carga.",
+        "Si vas a guardar la bicicleta durante semanas en invierno sin usarla, déjala cargada entre el 50 % y el 70 % en un lugar seco dentro de casa (nunca al 0 % ni a la intemperie bajo heladas)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar en Amazon según tu ciudad y uso diario",
+    "paragraphs": [
+      "Si buscas la e-bike más polivalente por debajo de 800 € en Europa para combinar asfalto y caminos de tierra sin incumplir la ley EPAC, la Eleglide M1 Plus es la ganadora indiscutible por su batería de 450 Wh y sus 21 marchas Shimano. Si tu uso es 100 % urbano y valoras subir cómodo sin levantar la pierna y olvidarte de cargar la batería cada dos días, la Bodywel A26 con sus 540 Wh y equipamiento completo es superior.",
+      "Para quienes combinan bicicleta con transporte público o maletero, la Hitway BK5 resuelve el espacio al mejor precio. Y si compras desde Estados Unidos o Latinoamérica buscando una eléctrica sencilla con acelerador por menos de 500 dólares, la Jasion EB5 ofrece una relación potencia-precio difícil de igualar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede pedalear con una bicicleta eléctrica barata si se acaba la batería?",
+      "answer": "Sí, puedes pedalear normalmente usando los cambios mecánicos, aunque notarás los 22-24 kg de peso de la bici especialmente en subidas. En modelos con marchas (como Eleglide M1 Plus o Jasion EB5) es mucho más llevadero volver a casa que en bicis de una sola marcha."
+    },
+    {
+      "question": "¿Puedo usar una e-bike barata bajo la lluvia?",
+      "answer": "Soportan lluvia ligera y salpicaduras de charcos (habitualmente certificación IPX4/IP54 en componentes eléctricos), pero no debes sumergir el motor ni dejar la bici aparcada bajo un diluvio durante horas sin funda. Seca el puerto de carga y los conectores al llegar a casa."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse por completo una batería de 360 a 540 Wh?",
+      "answer": "Los cargadores estándar de 2 amperios incluidos en estas gamas tardan entre 5 y 7 horas en realizar una carga completa desde el 10 % hasta el 100 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad"
+  ],
+  "wordCount": 1740,
+  "readTime": "9 min de lectura"
+}

@@ -1,0 +1,200 @@
+{
+  "id": 169,
+  "slug": "camaras-tpu-vs-butilo-vs-tubeless-comparativa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Cámaras Ultraligeras TPU vs Butilo vs Tubeless: Peso, Rodadura y Pinchazos",
+  "metaDescription": "Por qué las cámaras TPU de 35 g están arrasando como repuesto y uso diario, precauciones con frenos de zapata y cómo parchearlas.",
+  "primaryKeyword": "camaras tpu vs butilo vs tubeless comparativa",
+  "secondaryKeywords": [
+    "camaras tpu vs butilo vs tubeless comparativa espana",
+    "camaras tpu vs butilo vs tubeless comparativa latinoamerica",
+    "guia practica camaras tpu vs butilo vs tubeless comparativa"
+  ],
+  "amazonBrandsModels": [
+    "Cycplus AS2 Pro",
+    "Continental Grand Prix 5000"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB XC",
+    "sizingStandard": "TPU (~30–45 g) vs Butilo (~100–130 g) vs Tubeless (~60 ml líquido)",
+    "compatibility": "Frenos de disco (todas) / Frenos de zapata (solo TPU homologadas)",
+    "keyAlert": "No montes cámaras TPU genéricas en llantas de carbono con freno de zapata: el calor en puertos largos puede derretir la cámara."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cámaras de TPU (poliuretano termoplástico) pesan entre 30 y 45 gramos —un tercio que el butilo tradicional—, ofrecen menor resistencia a la rodadura casi al nivel del tubeless y ocupan un 70 % menos espacio en el bolsillo o bolsa de sillín. Frente al tubeless son más limpias y sencillas de mantener, aunque el tubeless sigue ganando frente a pequeños pinchazos diarios gracias al sellante líquido.",
+  "products": [
+    {
+      "name": "Cycplus AS2 Pro",
+      "badge": "Inflador seguro para TPU",
+      "bestFor": "Inflar cámaras TPU sin quemar la válvula ni pasarse de presión",
+      "priceRange": "85 – 110 € / $",
+      "keySpecs": [
+        "Mini compresor eléctrico de 120 gramos con pantalla digital de PSI/Bar",
+        "Auto-parada exacta al alcanzar la presión programada",
+        "Incluye manguera extensora flexible obligatoria para válvulas TPU",
+        "Carga rápida USB-C en 30 minutos (hasta 2–3 cubiertas de ruta)"
+      ],
+      "pros": [
+        "La manguera extensora aísla la válvula de plástico TPU del calor de la boquilla",
+        "Precisión digital de presión para no reventar cubiertas ni sobreinflar TPU",
+        "Cabe en cualquier bolsillo del maillot junto a dos cámaras TPU"
+      ],
+      "cons": [
+        "Precio superior al de una minibomba manual tradicional",
+        "Sin la manguera puesta puede calentar la base de válvulas de resina"
+      ],
+      "analysis": "Un detalle poco conocido de las cámaras TPU (como RideNow, Tubolito o Pirelli P Zero SmarTUBE) es que muchas llevan vástago de válvula de polímero sensible al calor directo. El mini inflador eléctrico Cycplus AS2 Pro incluye un latiguillo extensor flexible y control digital de PSI que permite inflarlas en ruta en menos de un minuto sin riesgo de deformar la válvula.",
+      "queryES": "cycplus as2 pro inflador bicicleta",
+      "queryUS": "cycplus as2 pro bike pump"
+    },
+    {
+      "name": "Continental Grand Prix 5000",
+      "badge": "Cubierta reina para TPU",
+      "bestFor": "Carretera rápida con cámara TPU o butilo buscando mínima rodadura",
+      "priceRange": "48 – 65 € / $",
+      "keySpecs": [
+        "Compuesto BlackChili de agarre superior en seco y mojado",
+        "Protección antipinchazos Vectran Breaker bajo la banda",
+        "Peso ligero (~225 g en 700x28C) para versión de cámara",
+        "Disponible en 25C, 28C, 30C y 32C (también versión S TR tubeless)"
+      ],
+      "pros": [
+        "Combinada con cámara TPU de 36 g ahorra ~150 g en las dos ruedas",
+        "Fácil de talonar en carretera si pinchas frente a modelos tubeless rígidos",
+        "Equilibrio imbatible entre velocidad, agarre y resistencia"
+      ],
+      "cons": [
+        "Precio algo superior a cubiertas de entrenamiento como Grand Sport",
+        "La versión estándar no es compatible con montaje sin cámara (tubeless)"
+      ],
+      "analysis": "Montar unas cubiertas Continental Grand Prix 5000 de 28 mm con cámaras de TPU de 35 gramos logra un conjunto más ligero que el montaje tubeless equivalente, con una resistencia a la rodadura casi idéntica y sin tener que rellenar líquido sellante cada tres meses.",
+      "queryES": "continental grand prix 5000 700x28",
+      "queryUS": "continental grand prix 5000 700x28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-tpu-butilo-tubeless",
+      "heading": "Comparativa técnica: TPU frente a butilo tradicional y tubeless",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el sistema interno de tus neumáticos ya no se reduce a 'cámara pesada o tubeless engorroso'. El auge del TPU ha creado un punto intermedio muy atractivo para ciclistas de carretera y como repuesto universal."
+      ],
+      "table": {
+        "caption": "Diferencias reales por rueda en ciclismo de carretera (700×28C)",
+        "headers": [
+          "Parámetro",
+          "Cámara Butilo",
+          "Cámara TPU",
+          "Tubeless (Líquido)"
+        ],
+        "rows": [
+          [
+            "Peso por rueda",
+            "100 – 130 g",
+            "28 – 45 g",
+            "60 g líquido + 10 g cinta/válvula"
+          ],
+          [
+            "Resistencia a rodadura",
+            "Referencia (más fricción)",
+            "Muy baja (~2–3 W menos por rueda)",
+            "Mínima (igual o 0,5 W mejor que TPU)"
+          ],
+          [
+            "Resistencia a pellizcos",
+            "Media",
+            "Media-Alta (material elástico)",
+            "Inmune a pellizcos de cámara"
+          ],
+          [
+            "Pinchazos pequeños (pinchos)",
+            "Pierde aire rápido",
+            "Pierde aire rápido",
+            "Se sella solo en marcha"
+          ],
+          [
+            "Mantenimiento anual",
+            "Ninguno",
+            "Ninguno (revisar presión)",
+            "Rellenar líquido cada 3–4 meses"
+          ],
+          [
+            "Tamaño de repuesto",
+            "Grande (~1 cámara ocupa mucho)",
+            "Diminuto (caben 3 en el mismo espacio)",
+            "Requiere mechas + bomba/CO2"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ventajas-reales-de-las-camaras-tpu",
+      "heading": "Por qué las cámaras TPU han cambiado la bolsa de sillín",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si eres un defensor fiel del tubeless en tus ruedas de diario, llevar una o dos cámaras de TPU como repuesto de emergencia es una ventaja objetiva. Una cámara TPU doblada tiene el tamaño aproximado de una barrita energética pequeña y pesa menos de 40 gramos, frente al bulto enorme de una cámara de butilo de 115 gramos.",
+        "En uso diario en bicicleta de carretera, sustituir dos cámaras de butilo por dos de TPU elimina entre 140 y 180 gramos en el punto más alejado del eje de la rueda (peso rotacional), lo que aporta una sensación ligeramente más viva al acelerar, además de ahorrar entre 4 y 6 vatios combinados de fricción interna."
+      ],
+      "bullets": [
+        "Ahorro de peso rotacional inmediato sin cambiar llantas ni cubiertas.",
+        "Retienen el aire mejor que las antiguas cámaras de látex (solo pierden 2–4 PSI a la semana).",
+        "Disponibles en versiones económicas (RideNow, Offbondage) y premium (Tubolito, Pirelli)."
+      ]
+    },
+    {
+      "id": "precauciones-frenos-zapata-y-montaje",
+      "heading": "Precauciones críticas: frenos de zapata, inflado previo y válvulas",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras TPU tienen dos reglas de oro que debes respetar para no sufrir reventones. La primera afecta a las bicicletas antiguas con frenos de zapata a la llanta (especialmente en aros de carbono): en descensos largos de puerto, la pista de frenado puede superar los 120 °C y deformar o derretir el poliuretano termoplástico. Solo algunas TPU específicas (como Tubolito S-Tubo o modelos explícitamente certificados) soportan freno a la llanta; si tienes discos, no existe ningún problema.",
+        "La segunda regla es nunca inflar una cámara TPU por encima de 0,5 bar (7 PSI) fuera de la cubierta. A diferencia del butilo, el TPU se estira de forma permanente si lo inflas al aire libre y no vuelve a su tamaño original, arrugándose luego al meterlo dentro del neumático. Dales apenas dos soplidos suaves para que cojan forma redonda, colócalas dentro de la cubierta sin usar desmontables metálicos y entonces infla a tu presión de marcha."
+      ],
+      "callout": {
+        "label": "Cómo parchear una cámara TPU",
+        "text": "Los parches negros vulcanizados tradicionales de goma NO pegan sobre el plástico TPU. Necesitas parches autoadhesivos específicos para TPU (suelen venir 4–6 en la caja o en kits económicos) tras limpiar la zona con una toallita de alcohol."
+      }
+    },
+    {
+      "id": "cuando-sigue-ganando-el-tubeless",
+      "heading": "Cuándo seguir apostando por Tubeless y cuándo elegir TPU",
+      "level": 2,
+      "paragraphs": [
+        "En MTB y Gravel, el sistema tubeless sigue siendo el rey indiscutible. Poder rodar a presiones bajas (1,4–2,2 bar) sin riesgo de llantazo por pellizco de cámara y sellar automáticamente cientos de pequeños pinchos de zarza a lo largo del año compensa sobradamente el trabajo de reponer líquido sellante.",
+        "En carretera, en cambio, la batalla está muy igualada: si ruedas por carreteras limpias, sales pocos días al mes o odias mancharte con sellante seco en las válvulas, la combinación de cubierta de calidad más cámara TPU te ofrece prácticamente la misma velocidad y ligereza con cero mantenimiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar bombonas de CO2 con una cámara TPU?",
+      "answer": "Sí, pero con precaución si la cámara lleva válvula de plástico: el frío extremo del gas CO2 al expandirse puede volver quebradizo el polímero o aflojar el obús. Aplica el CO2 en ráfagas cortas o usa cámaras TPU con vástago metálico."
+    },
+    {
+      "question": "¿Se puede reutilizar una cámara TPU si cambio de cubierta a una más ancha?",
+      "answer": "Depende del rango impreso en la cámara, pero ten cuidado: el TPU se amolda al ancho exacto donde se infló por primera vez. Si pasas una cámara usada en 700x25C a una cubierta de 32C, podría quedar demasiado estirada y perder resistencia."
+    },
+    {
+      "question": "¿Las cámaras TPU pinchan más fácil que las de butilo?",
+      "answer": "No necesariamente. Frente a pinchos afilados o cristales ambos materiales ceden de forma similar, pero el TPU tiene mayor elasticidad frente a pellizcos suaves contra la llanta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+    "que-es-normativa-stvzo-luces-bicicleta"
+  ],
+  "wordCount": 1188,
+  "readTime": "6 min de lectura"
+}

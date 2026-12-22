@@ -1,0 +1,189 @@
+{
+  "id": 197,
+  "slug": "bateria-integrada-vs-bateria-intercambiable-foco-bici",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-visibilidad-seguridad",
+  "title": "Foco con Batería Integrada USB-C vs Pila 18650/21700 Intercambiable",
+  "metaDescription": "Ventajas de cada formato para bikepacking, rutas nocturnas largas de invierno y vida útil del foco pasados 3 años.",
+  "primaryKeyword": "bateria integrada vs bateria intercambiable foco bici",
+  "secondaryKeywords": [
+    "bateria integrada vs bateria intercambiable foco bici espana",
+    "bateria integrada vs bateria intercambiable foco bici latinoamerica",
+    "guia practica bateria integrada vs bateria intercambiable foco bici"
+  ],
+  "amazonBrandsModels": [
+    "Fenix BC26R",
+    "Magicshine EVO 1700"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Bikepacking / MTB Nocturno / Carretera Invierno / Urbana",
+    "sizingStandard": "Celdas Litio-Ion 18650 (2.600–3.500 mAh) vs 21700 (4.000–5.000 mAh)",
+    "compatibility": "Carga directa USB-C (5V 2A) · Protección IPX6 / IP68",
+    "keyAlert": "Una celda 21700 de 5.000 mAh ofrece hasta un 45 % más de autonomía real que una 18650 clásica con apenas 20 gramos extra."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los focos con batería integrada USB-C ofrecen cuerpos más compactos, mejor sellado frente a la lluvia y facilidad para cargar en cualquier enchufe, siendo ideales para ciudad y salidas nocturnas de 1 a 3 horas. Los focos con batería intercambiable (18650 o 21700) permiten llevar celdas de repuesto en rutas de bikepacking o ultraciclismo de toda la noche y evitar que el foco acabe en la basura cuando la batería se degrade tras 3–4 años.",
+  "products": [
+    {
+      "name": "Fenix BC26R",
+      "badge": "Batería 21700 intercambiable",
+      "bestFor": "Bikepacking, MTB nocturno de larga duración y ciclistas que quieren un foco para 8–10 años",
+      "priceRange": "78 – 95 € / $",
+      "keySpecs": [
+        "Pila de litio 21700 de 5.000 mAh extraíble y recargable por USB-C en el foco",
+        "1.600 lúmenes máximos con haz ancho de 100 grados",
+        "Cuerpo de aluminio aeronáutico con certificación IP68 (sumergible)",
+        "Soporte de liberación rápida en el manillar"
+      ],
+      "pros": [
+        "Cambias la pila agotada por una de repuesto en 15 segundos en plena noche",
+        "Cuando la batería pierda capacidad en 3 años, compras una celda nueva por 15 €",
+        "Construcción indestructible resistente a golpes y barro extremo"
+      ],
+      "cons": [
+        "Haz abierto sin corte horizontal superior (exige inclinarlo hacia abajo en ciudad)",
+        "Tamaño cilíndrico algo más largo que focos planos integrados"
+      ],
+      "analysis": "La Fenix BC26R demuestra por qué los focos de batería intercambiable siguen siendo imbatibles en rutas de aventura y MTB nocturno. Su celda estándar 21700 de 5.000 mAh se carga directamente mediante el puerto USB-C del propio foco, pero si sales a una prueba nocturna de 8 horas basta con llevar una segunda pila cargada en el bolsillo del maillot para duplicar la autonomía al instante sin depender de powerbanks ni cables colgando por la potencia.",
+      "queryES": "Fenix BC26R luz bicicleta 21700",
+      "queryUS": "Fenix BC26R bike light 21700"
+    },
+    {
+      "name": "Magicshine EVO 1700",
+      "badge": "Batería integrada compacta",
+      "bestFor": "Carretera, gravel y desplazamientos diarios donde prima estética limpia y lente antideslumbrante",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Batería interna integrada de 4.000 mAh con carga rápida USB-C",
+        "1.700 lúmenes con corte antideslumbrante en luz corta + modo largo",
+        "Mando remoto inalámbrico al manillar",
+        "Montaje integrado bajo soporte de ciclocomputador (tipo GoPro)"
+      ],
+      "pros": [
+        "Diseño ultralimpio y compacto que desaparece bajo el soporte del GPS",
+        "Óptica de corte horizontal superior superior a cualquier linterna cilíndrica",
+        "Sellado estanco de fábrica sin tapas roscadas que puedan fallar"
+      ],
+      "cons": [
+        "No puedes sustituir la batería fácilmente cuando se degrade tras cientos de ciclos",
+        "Para rutas de toda la noche necesitas conectarle un powerbank externo"
+      ],
+      "analysis": "La Magicshine EVO 1700 representa la cara opuesta: al sellar una batería de 4.000 mAh dentro de una carcasa plana de aluminio, consigue un centro de gravedad muy cercano al manillar y una lente óptica avanzada con luz corta y larga. Para salidas de 2 a 4 horas de invierno tras el trabajo resulta mucho más cómoda y estética que un foco tubular con pilas sueltas.",
+      "queryES": "Magicshine EVO 1700 luz bicicleta",
+      "queryUS": "Magicshine EVO 1700 bike light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-bateria-integrada-vs-extraible",
+      "heading": "Diferencias prácticas entre batería integrada y celda 18650/21700",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre un foco de batería sellada y uno de batería intercambiable va mucho más allá de cómo se recarga en casa. Afecta al peso, a la estética en el manillar, a la capacidad de reacción si te quedas sin luz en mitad de un puerto y, sobre todo, a la vida útil real del producto pasados tres años.",
+        "Las celdas de iones de litio pierden en torno al 20 % de su capacidad tras 400–500 ciclos de carga completos o si pasan meses guardadas descargadas. En un foco sellado, reemplazar esa batería exige abrir carcasas pegadas o soldar cables; en un foco con celda 18650 o 21700 desenroscas la tapa trasera como en una linterna clásica."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: foco de batería integrada vs batería intercambiable",
+        "headers": [
+          "Criterio",
+          "Batería Integrada (USB-C)",
+          "Pila Intercambiable (18650 / 21700)"
+        ],
+        "rows": [
+          [
+            "Autonomía en ruta larga",
+            "Limitada a su carga (o requiere powerbank)",
+            "Ilimitada llevando celdas de repuesto"
+          ],
+          [
+            "Vida útil del foco",
+            "3–5 años (ligada a la batería interna)",
+            "8–12 años (cambias la pila por 12–18 €)"
+          ],
+          [
+            "Tamaño y montaje",
+            "Muy compacto, formas planas bajo GPS",
+            "Formato cilíndrico algo más largo"
+          ],
+          [
+            "Óptica antideslumbrante",
+            "Muy común (corte tipo StVZO / EVO)",
+            "Menos habitual (predomina haz redondo)"
+          ],
+          [
+            "Rendimiento en frío (< 0 °C)",
+            "Se descarga más rápido sin recambio",
+            "Llevas pila de repuesto caliente en el maillot"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-es-18650-vs-21700",
+      "heading": "Qué significan los códigos 18650 y 21700 en baterías de ciclismo",
+      "level": 2,
+      "paragraphs": [
+        "Los números de las pilas recargables de litio describen literalmente sus dimensiones físicas: una batería 18650 mide 18 mm de diámetro por 65 mm de longitud, mientras que una 21700 mide 21 mm de diámetro por 70 mm de largo.",
+        "Aunque la diferencia física parece pequeña, el aumento de volumen permite a las celdas 21700 almacenar hasta 5.000 mAh frente a los 3.000–3.500 mAh máximos reales de una 18650. Si compras un foco de batería extraíble hoy, prioriza siempre el estándar 21700 porque ofrece cerca de una hora extra de luz potente."
+      ],
+      "callout": {
+        "label": "Precaución al comprar pilas sueltas",
+        "text": "Compra únicamente celdas 18650 o 21700 de marcas reales (Samsung, LG, Panasonic, Fenix) con circuito de protección PCB integrado; evita pilas genéricas baratas que anuncian '9.900 mAh' imposibles."
+      }
+    },
+    {
+      "id": "bikepacking-y-frio-invernal",
+      "heading": "Bikepacking, brevets y frío invernal: dónde gana cada sistema",
+      "level": 2,
+      "paragraphs": [
+        "En viajes de bikepacking de varios días o brevets nocturnas (200–600 km), las baterías integradas tienen un punto débil: cuando llegan al 10 % necesitas conectar un powerbank externo mediante cable USB-C mientras pedaleas, dejando el puerto de carga expuesto a la lluvia y a las vibraciones de la pista.",
+        "Además, el frío intenso por debajo de 2 °C reduce temporalmente el voltaje de las baterías de litio hasta un 25 %. Con un foco de pila intercambiable como la Fenix BC26R, puedes guardar la celda de repuesto en un bolsillo interior de la chaqueta al calor del cuerpo e intercambiarla en 15 segundos sin cables."
+      ],
+      "bullets": [
+        "Uso urbano y salidas de 1–3 h: batería integrada USB-C (más cómoda y con óptica recortada).",
+        "Bikepacking, ultradistancia y MTB de invierno: pila 21700 intercambiable.",
+        "Si usas foco integrado con powerbank, sella la conexión USB-C con cinta aislante si llueve."
+      ]
+    },
+    {
+      "id": "como-alargar-vida-util-bateria",
+      "heading": "Cómo alargar la vida útil de cualquier batería de foco ciclista",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si optas por batería integrada como por celda extraíble, el peor enemigo del litio es el almacenamiento prolongado al 0 % de carga durante los meses de verano en los que apenas sales de noche. Si guardas el foco descargado de mayo a octubre, la celda puede entrar en descarga profunda irreversible.",
+        "Al terminar la temporada invernal, carga el foco aproximadamente al 50–60 % y guárdalo en un cajón fresco lejos de radiadores o del maletero del coche al sol. Cada tres meses, compruébalo brevemente y vuelve a darle un toque de carga si ha bajado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar un foco de bicicleta mientras se carga con un powerbank?",
+      "answer": "La mayoría de focos modernos con puerto USB-C (como la Magicshine EVO 1700 o Fenix BC26R) permiten carga pasante (pass-through) en modos bajo o medio, pero conviene comprobarlo en el manual porque algunos modelos limitan la potencia máxima mientras cargan para evitar sobrecalentamiento."
+    },
+    {
+      "question": "¿Las pilas 18650 o 21700 sirven para cualquier foco?",
+      "answer": "No son intercambiables entre sí por tamaño (la 21700 es más gruesa y larga). Además, algunos focos requieren pilas con polo positivo sobresaliente ('button top') y circuito de protección, mientras que otros aceptan polos planos ('flat top')."
+    },
+    {
+      "question": "¿Cuánto cuesta reemplazar una batería 21700 de repuesto?",
+      "answer": "Una celda 21700 de 5.000 mAh de calidad garantizada con circuito de protección cuesta entre 12 € y 22 € en Amazon, mucho menos que comprar un foco delantero nuevo de gama media-alta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-bicicleta-potentes-recargables-usb",
+    "magicshine-evo-1700-luz-delantera-antideslumbrante-analisis",
+    "cuantos-lumenes-necesito-luz-bicicleta-ciudad-mtb",
+    "garmin-edge-540-ciclocomputador-gps-analisis"
+  ],
+  "wordCount": 1223,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,183 @@
+{
+  "id": 300,
+  "slug": "guia-tallas-bicicletas-brompton-manillar-tija",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Guía de Tallas Brompton: Manillar Low/Mid/High y Tija Estándar vs Extendida",
+  "metaDescription": "Aunque el cuadro Brompton es único, elegir bien entre tija estándar, extendida (+60 mm) o telescópica y altura de manillar cambia por completo tu postura.",
+  "primaryKeyword": "guia tallas bicicletas brompton manillar tija",
+  "secondaryKeywords": [
+    "guia tallas bicicletas brompton manillar tija espana",
+    "guia tallas bicicletas brompton manillar tija latinoamerica",
+    "guia practica guia tallas bicicletas brompton manillar tija"
+  ],
+  "amazonBrandsModels": [
+    "Brooks England B17",
+    "Ergon GP1"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Urbana Plegable Premium / Intermodal (Brompton 16\")",
+    "sizingStandard": "Tija Estándar (< 84 cm entrepierna), Extendida +60 mm (84–89 cm), Telescópica (> 89 cm)",
+    "compatibility": "Manillar Low (S, 925 mm), Mid (M, 1.015 mm) y High (H, 1.072 mm)",
+    "keyAlert": "En Brompton no eliges talla de cuadro sino combinación de tija (altura de pierna) y manillar (inclinación de espalda)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todas las bicicletas Brompton comparten un único tamaño de cuadro, pero su talla real se configura combinando tres longitudes de tija de sillín y tres alturas de manillar. Si tu entrepierna mide menos de 84 cm te basta la tija estándar; entre 84 y 89 cm necesitas la tija extendida (+60 mm); y por encima de 89 cm la telescópica. El manillar Low (S) da postura deportiva, el Mid (M) es el estándar polivalente y el High (H) ofrece conducción erguida.",
+  "products": [
+    {
+      "name": "Brooks England B17",
+      "badge": "Sillín icónico Brompton",
+      "bestFor": "Ciclistas urbanos y viajeros de Brompton que buscan confort duradero adaptado a su anatomía",
+      "priceRange": "110 – 140 € / $",
+      "keySpecs": [
+        "Cuero vegetal curtido que se amolda progresivamente a tus isquiones",
+        "Raíles estándar de 7×7 mm compatibles con el pentaclip de Brompton",
+        "Versión Standard (175 mm ancho) ideal para manillares Mid y High",
+        "Fabricación artesanal en Inglaterra con remaches de acero"
+      ],
+      "pros": [
+        "Comodidad legendaria en trayectos diarios sin culote tras el periodo de doma",
+        "Estética clásica que encaja perfectamente con la filosofía Brompton",
+        "Durabilidad de décadas si se hidrata con grasa Proofide cada 6 meses"
+      ],
+      "cons": [
+        "Requiere protegerlo de la lluvia intensa con funda cuando aparcas fuera",
+        "Peso superior (~520 g) frente a sillines sintéticos ligeros"
+      ],
+      "analysis": "El Brooks B17 es el complemento clásico por excelencia de una Brompton con manillar Mid o High. Gracias al adaptador Pentaclip de la tija Brompton, puedes montarlo y ajustar con precisión milimétrica tanto el ángulo como el retroceso hacia atrás —algo muy útil si mides más de 1,80 m y quieres ganar un par de centímetros de alcance extra hacia el manillar.",
+      "queryES": "Brooks England B17 sillin cuero",
+      "queryUS": "Brooks England B17 leather saddle"
+    },
+    {
+      "name": "Ergon GP1",
+      "badge": "Mejora ergonómica manillar",
+      "bestFor": "Eliminar el hormigueo en manos y muñecas en el manillar recto Low o Mid de Brompton",
+      "priceRange": "32 – 42 € / $",
+      "keySpecs": [
+        "Plataforma anatómica que alinea la muñeca y reparte la presión palmar",
+        "Abrazadera exterior Lock-On de aluminio para manillares de 22,2 mm",
+        "Disponible en Small y Large (versión estándar o BioKork)",
+        "Compatible con manillar Low, Mid y High (cortando o ajustando según año)"
+      ],
+      "pros": [
+        "Alivia de inmediato la fatiga en muñecas sobre adoquines y juntas de asfalto",
+        "No giran ni se deslizan bajo la lluvia",
+        "Mejora muchísimo el confort del manillar recto tipo Low (S)"
+      ],
+      "cons": [
+        "En algunos manillares Brompton antiguos de barra estrecha había que recortar 5 mm la goma",
+        "Añaden un toque más voluminoso al plegado si el ala apunta muy abajo"
+      ],
+      "analysis": "Debido a las ruedas pequeñas de 16 pulgadas de Brompton, las vibraciones del asfalto llegan con mayor nitidez al manillar que en una bicicleta de rueda grande. Montar unos puños ergonómicos Ergon GP1 transforma la comodidad en trayectos diarios de 20–40 minutos, especialmente si has elegido el manillar Low (S) donde cargas algo más de peso sobre las manos.",
+      "queryES": "Ergon GP1 punos bicicleta",
+      "queryUS": "Ergon GP1 bike grips"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-tija-brompton",
+      "heading": "Tija Estándar, Extendida (+60 mm) o Telescópica: cómo acertar según tu entrepierna",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar una Brompton es fijarse solo en la estatura total y pedir la tija estándar cuando tienes las piernas largas. Una tija corta te obligará a pedalear con las rodillas encogidas, perdiendo potencia y sobrecargando la rótula.",
+        "Mide tu entrepierna descalzo (o con el calzado habitual de paseo) apoyado contra una pared. Si supera los 84 cm (normalmente a partir de 1,78–1,80 m de estatura), necesitas obligatoriamente la tija extendida (+60 mm) o la telescópica para extender correctamente la pierna."
+      ],
+      "table": {
+        "caption": "Guía oficial de elección de tija de sillín en bicicletas Brompton",
+        "headers": [
+          "Tipo de tija Brompton",
+          "Entrepierna recomendada",
+          "Altura máx. sillín al pedal",
+          "Impacto en el plegado"
+        ],
+        "rows": [
+          [
+            "Estándar (Standard)",
+            "Hasta 84 cm (~1,50–1,79 m)",
+            "Hasta ~74 cm",
+            "Sillín baja al ras (plegado mínimo)"
+          ],
+          [
+            "Extendida (+60 mm)",
+            "84 – 89 cm (~1,79–1,88 m)",
+            "Hasta ~80 cm",
+            "El sillín sobresale 6 cm más arriba al plegar"
+          ],
+          [
+            "Telescópica (Telescopic)",
+            "Más de 89 cm (> 1,88 m)",
+            "Hasta ~86 cm",
+            "Queda igual de compacta que la estándar al plegar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "manillar-low-mid-high-s-m-h",
+      "heading": "Manillar Low (S), Mid (M) o High (H): altura, alcance y postura real",
+      "level": 2,
+      "paragraphs": [
+        "El segundo parámetro clave de ajuste en Brompton es la altura del manillar (que antes se denominaba S, M y H, y ahora Low, Mid y High). Cada modelo combina una potencia de longitud distinta con una forma de manillar recta o de doble altura.",
+        "El manillar Low (S) es recto, sitúa los puños a 925 mm del suelo y ofrece una postura deportiva inclinada ideal para ciclistas de hasta 1,75 m o quienes vienen de bici de carretera. El Mid (M) sitúa los puños a 1.015 mm y es el superventas polivalente. El High (H) sube hasta 1.072 mm, pensado para ciclistas altos (> 1,82 m) que usan tija extendida/telescópica o para quienes buscan espalda totalmente erguida."
+      ],
+      "callout": {
+        "label": "No puedes cambiar solo el manillar después",
+        "text": "Ten en cuenta que la columna de dirección (potencia plegable) tiene una altura distinta para cada tipo (Low, Mid, High) y los cables cambian de longitud; conviene acertar desde la compra."
+      }
+    },
+    {
+      "id": "truco-pentaclip-ganar-alcance",
+      "heading": "El truco del Pentaclip y el sillín para ciclistas altos (> 1,85 m)",
+      "level": 2,
+      "paragraphs": [
+        "Si eres alto y sientes que el manillar queda un poco cerca de tus rodillas, el adaptador de sillín propio de Brompton (Pentaclip) esconde una ventaja biomecánica poco conocida: puedes girarlo 180 grados al montarlo en la tija para retrasar la posición de las mordazas unos 2 centímetros hacia atrás.",
+        "Combinando el Pentaclip orientado hacia atrás con un sillín de raíles largos como el Brooks B17 o un sillín deportivo estándar, amplías la distancia entre sillín y manillar logrando una postura mucho más desahogada."
+      ],
+      "bullets": [
+        "Pentaclip hacia delante: acerca el sillín al manillar (ideal para estaturas 1,50–1,65 m).",
+        "Pentaclip hacia atrás: aleja el sillín 2 cm extra (ideal para +1,80 m).",
+        "La tija telescópica es además muy útil si dos personas de distinta altura comparten la misma Brompton."
+      ]
+    },
+    {
+      "id": "plegado-tija-extendida-vs-telescopica",
+      "heading": "Tija Extendida (+60 mm) frente a Telescópica: cuál elegir al plegar",
+      "level": 2,
+      "paragraphs": [
+        "La tija extendida es más ligera y económica que la telescópica, y permite plegar la bici en un solo movimiento bajando la tija hasta el fondo; el único detalle es que el sillín queda 6 cm más alto que en la estándar cuando está plegada (aun así cabe en casi cualquier maletero).",
+        "La tija telescópica consta de dos tramos: el tramo superior se ajusta a tu altura con una palanca rápida extra y se recoge dentro del tramo inferior cuando pliegas la bicicleta, logrando la altura mínima exacta de la tija estándar —muy práctico si guardas la Brompton en taquillas estrechas o la metes en fundas de viaje en avión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la combinación de talla más vendida en Brompton para alguien de 1,75 m?",
+      "answer": "Para una estatura media de 1,75 m (entrepierna en torno a 79–82 cm), la combinación más equilibrada y polivalente es manillar Mid (M) con tija Estándar."
+    },
+    {
+      "question": "¿Se puede cambiar la tija estándar por una tija extendida más adelante?",
+      "answer": "Sí, a diferencia del manillar/potencia que requiere cambiar columna y cables, la tija del sillín se sustituye en dos minutos sin herramientas complejas y se vende como repuesto oficial."
+    },
+    {
+      "question": "¿Puedo poner cualquier sillín comprado en Amazon en una Brompton?",
+      "answer": "Sí. El adaptador Pentaclip de serie de Brompton es compatible con cualquier sillín estándar que utilice raíles redondos metálicos de 7×7 mm (como Brooks B17, Selle Royal o Ergon)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "mejores-llaves-dinamometricas-bicicleta-carbono"
+  ],
+  "wordCount": 1188,
+  "readTime": "6 min de lectura"
+}

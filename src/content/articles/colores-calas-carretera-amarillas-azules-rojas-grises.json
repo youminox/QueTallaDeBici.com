@@ -1,0 +1,198 @@
+{
+  "id": 127,
+  "slug": "colores-calas-carretera-amarillas-azules-rojas-grises",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Colores de Calas de Carretera (Shimano y Look): Grados de Libertad Angular",
+  "metaDescription": "Diferencia exacta entre 6° (amarillas), 2° (azules) y 0° (rojas) en Shimano SPD-SL y entre 9°, 4,5° y 0° en Look Keo para cuidar tus rodillas.",
+  "primaryKeyword": "colores calas carretera amarillas azules rojas grises",
+  "secondaryKeywords": [
+    "colores calas carretera amarillas azules rojas grises espana",
+    "colores calas carretera amarillas azules rojas grises latinoamerica",
+    "guia practica colores calas carretera amarillas azules rojas grises"
+  ],
+  "amazonBrandsModels": [
+    "Shimano SM-SH11 Amarillas",
+    "Look Keo Grip Grises"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Ciclismo de Carretera / Rodillo Indoor",
+    "sizingStandard": "Shimano SPD-SL (0°/2°/6°) | Look Keo (0°/4,5°/9°)",
+    "compatibility": "Zapatillas de ruta estándar de 3 tornillos (no compatibles entre sí)",
+    "keyAlert": "Una cala roja Shimano tiene 0° de flotación (fija), pero una cala roja Look Keo tiene 9° (máxima libertad). Nunca las confundas por el color."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En pedales Shimano SPD-SL, las calas amarillas (SM-SH11) ofrecen 6° de libertad angular (las más seguras para rodillas), las azules (SM-SH10/12) 2° y las rojas (SM-SH10) 0° fijos. En Look Keo el código de colores es opuesto: las rojas tienen 9° de flotación, las grises 4,5° (las más equilibradas) y las negras 0° fijos. Nunca mezcles calas Shimano y Look.",
+  "products": [
+    {
+      "name": "Shimano SM-SH11 Calas SPD-SL Amarillas (6°)",
+      "badge": "Más seguras en Shimano",
+      "bestFor": "Ciclistas de carretera que usan pedales Shimano SPD-SL y buscan proteger las rodillas.",
+      "priceRange": "15 – 22 € / $",
+      "keySpecs": [
+        "6° de libertad angular (3° hacia cada lado desde el centro)",
+        "Punto de pivote situado en el centro de la cala",
+        "Inserciones de goma amarilla antideslizantes para caminar",
+        "Incluye juego de 6 tornillos y arandelas rectangulares de fijación"
+      ],
+      "pros": [
+        "Permiten microajustes naturales del pie en cada pedalada sin sobrecargar ligamentos",
+        "Topes de goma duraderos que evitan resbalones en cafeterías o portales"
+      ],
+      "cons": [
+        "Solo compatibles con pedales Shimano SPD-SL (nunca con Look Keo)"
+      ],
+      "analysis": "Las Shimano SM-SH11 amarillas son las calas que vienen de serie con casi todos los pedales Shimano de carretera (desde los RS500 hasta los Dura-Ace). Sus 6 grados de flotación perdonan pequeñas imprecisiones de montaje y permiten que el talón oscile suavemente durante salidas largas de fondo sin castigar la rodilla.",
+      "queryES": "Shimano SM-SH11 calas amarillas",
+      "queryUS": "Shimano SM-SH11 yellow SPD-SL cleats"
+    },
+    {
+      "name": "Look Keo Grip Calas Grises (4,5°)",
+      "badge": "Estándar equilibrado en Look",
+      "bestFor": "Usuarios de pedales Look Keo, Favero Assioma o Garmin Vector/Rally RK.",
+      "priceRange": "16 – 23 € / $",
+      "keySpecs": [
+        "4,5° de libertad angular equilibrada (2,25° por lado)",
+        "Versión Grip con almohadillas de TPU antideslizantes en la base",
+        "Compatibles con pedales Look Keo y potenciómetros Favero Assioma",
+        "Indicador de desgaste visible integrado en el cuerpo de la cala"
+      ],
+      "pros": [
+        "Compromiso perfecto entre estabilidad al esprintar y salud articular",
+        "La versión Grip evita resbalones peligrosos sobre suelo mojado o mármol"
+      ],
+      "cons": [
+        "Se desgastan algo más rápido al caminar que las Shimano SPD-SL"
+      ],
+      "analysis": "Las Look Keo Grip grises representan el punto dulce del ecosistema Look gracias a sus 4,5 grados de flotación. Sujetan el pie con algo más de firmeza que las Shimano amarillas al ponerse de pie, pero conservan suficiente margen lateral para que la rodilla no trabaje bloqueada. Además funcionan en los populares pedales con potenciómetro Favero Assioma.",
+      "queryES": "Look Keo Grip calas grises",
+      "queryUS": "Look Keo Grip gray cleats"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-flotacion-angular",
+      "heading": "Qué es la libertad angular (flotación) y por qué protege tus rodillas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pedaleas, la rodilla no sube y baja como un pistón perfecto en un plano bidimensional: la tibia realiza ligeras rotaciones naturales a medida que la biela pasa por el punto muerto superior e inferior, y también cuando te pones de pie para subir un repecho o esprintar.",
+        "La libertad angular o «flotación» (float) mide cuántos grados puede girar tu talón lateralmente mientras el pie permanece anclado en el pedal antes de que el muelle comience a descalar. Si eliminas por completo ese margen (0°) sin un estudio biomecánico milimétrico previo, toda esa torsión absorbida por el pedal pasa directamente a los meniscos y ligamentos de la rodilla."
+      ]
+    },
+    {
+      "id": "codigo-colores-shimano-vs-look",
+      "heading": "Cuidado con los colores: Shimano SPD-SL y Look Keo significan cosas opuestas",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los despistes más peligrosos en tiendas online es guiarse solo por el color de la cala. En el sistema Shimano SPD-SL, el color rojo equivale a 0 grados de flotación (cala totalmente fija para competición extrema o pista). En cambio, en el sistema Look Keo, el color rojo equivale a 9 grados de flotación (la cala más suelta y permisiva del mercado).",
+        "Además, aunque ambos sistemas utilizan zapatillas de carretera con el mismo patrón triangular de tres tornillos, la geometría de enganche de la cala es completamente incompatible: una cala Look Keo no encaja en un pedal Shimano SPD-SL, y viceversa."
+      ],
+      "callout": {
+        "label": "Compatibilidad con potenciómetros",
+        "text": "Los pedales con potenciómetro Favero Assioma y Garmin Rally RK utilizan el estándar Look Keo (calas negras, grises o rojas), mientras que los Garmin Rally RS usan el estándar Shimano SPD-SL."
+      }
+    },
+    {
+      "id": "tabla-colores-calas-shimano-look",
+      "heading": "Tabla maestra de colores de calas: Shimano SPD-SL vs Look Keo",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta tabla de referencia rápida para identificar de un vistazo los grados de libertad y el perfil de ciclista recomendado para cada color en las dos marcas líderes de carretera."
+      ],
+      "table": {
+        "caption": "Grados de libertad angular según marca y color de cala de carretera",
+        "headers": [
+          "Sistema / Marca",
+          "Color / Modelo",
+          "Libertad angular",
+          "Punto de pivote",
+          "Ciclista recomendado"
+        ],
+        "rows": [
+          [
+            "Shimano SPD-SL",
+            "Amarilla (SM-SH11)",
+            "6° (3° por lado)",
+            "Central",
+            "Principiantes, gran fondo y rodillas sensibles"
+          ],
+          [
+            "Shimano SPD-SL",
+            "Azul (SM-SH12)",
+            "2° (1° por lado)",
+            "Delantero",
+            "Ciclistas experimentados con buen ajuste biomecánico"
+          ],
+          [
+            "Shimano SPD-SL",
+            "Roja (SM-SH10)",
+            "0° (Fija)",
+            "Sin pivote",
+            "Solo pista, esprínters y ajuste profesional exacto"
+          ],
+          [
+            "Look Keo",
+            "Roja (Keo Grip)",
+            "9° (4,5° por lado)",
+            "Central",
+            "Principiantes o ciclistas con mucha rotación natural de pie"
+          ],
+          [
+            "Look Keo",
+            "Gris (Keo Grip)",
+            "4,5° (2,25° por lado)",
+            "Central",
+            "El estándar más equilibrado para todo uso en carretera"
+          ],
+          [
+            "Look Keo",
+            "Negra (Keo Grip)",
+            "0° (Fija)",
+            "Sin pivote",
+            "Solo competición pura tras estudio biomecánico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-cambiar-calas-desgaste",
+      "heading": "Cuándo cambiar tus calas de carretera y cómo no perder la posición",
+      "level": 2,
+      "paragraphs": [
+        "Las calas de carretera están fabricadas en plástico compuesto y sufren mucho cada vez que caminas por asfalto o gravilla. Cuando las puntas de color (especialmente las pestañas delanteras o traseras) se desgastan hasta llegar a la capa negra interna, o cuando notas holgura vertical (un «clack-clack» al tirar hacia arriba del pedal), ha llegado el momento de sustituirlas.",
+        "Para no perder tu ajuste exacto al poner unas nuevas, rodea con un rotulador permanente blanco o plateado el contorno de la cala vieja sobre la suela de la zapatilla antes de desatornillarla, o bien utiliza una plantilla de montaje de calas. Coloca las nuevas exactamente dentro de la silueta marcada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se ganan más vatios con calas fijas de 0° (rojas Shimano / negras Look) que con amarillas o grises?",
+      "answer": "En términos fisiológicos para un ciclista amateur, la diferencia de transferencia de potencia es prácticamente nula (menos del 1 % en esprints máximos), mientras que el riesgo de sufrir tendinitis lateral de rodilla por bloquear la articulación aumenta de forma drástica."
+    },
+    {
+      "question": "¿Puedo usar calas Look Keo normales sin versión Grip?",
+      "answer": "Sí encajan igual en el pedal, pero las calas sin recubrimiento de goma Grip son extremadamente resbaladizas sobre baldosas lisas, suelos de portal o asfalto mojado. Por uno o dos euros de diferencia, elige siempre la versión Keo Grip."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la cala azul Shimano SM-SH12 y la amarilla SM-SH11 además de los grados?",
+      "answer": "Además de reducir la flotación de 6° a 2°, la cala azul sitúa el punto de pivote en la parte delantera (bajo los dedos) en lugar de en el centro del metatarso, lo que transmite una sensación de mayor sujeción lateral manteniendo un mínimo respiro articular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa"
+  ],
+  "wordCount": 1096,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,197 @@
+{
+  "id": 51,
+  "slug": "diferencia-calas-shimano-sh51-vs-sh56",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Calas Shimano SH51 (Negras) vs SH56 (Plateadas): Diferencias y Cuál Usar",
+  "metaDescription": "Desenganche lateral único frente a desenganche multidireccional ideal para principiantes en SPD y ciudad: pros, contras y seguridad.",
+  "primaryKeyword": "diferencia calas shimano sh51 vs sh56",
+  "secondaryKeywords": [
+    "diferencia calas shimano sh51 vs sh56 espana",
+    "diferencia calas shimano sh51 vs sh56 latinoamerica",
+    "guia practica diferencia calas shimano sh51 vs sh56"
+  ],
+  "amazonBrandsModels": [
+    "Shimano SM-SH56",
+    "Shimano SM-SH51"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Gravel / Spinning / Urbano",
+    "sizingStandard": "Anclaje SPD universal de 2 tornillos",
+    "compatibility": "SH51 (Desenganche único) / SH56 (Multidireccional)",
+    "keyAlert": "Si tiras fuerte hacia arriba en sprints o saltos con calas SH56, el pie puede liberarse por sorpresa."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre las calas Shimano SH51 (negras) y SH56 (plateadas) reside en el ángulo de liberación. Las SH51 ofrecen desenganche lateral único girando el talón hacia fuera, aportando máxima sujeción en MTB técnico y sprints. Las SH56 son multidireccionales: permiten sacar el pie girando el talón o tirando en diagonal hacia arriba, siendo ideales para principiantes, ciudad y spinning.",
+  "products": [
+    {
+      "name": "Shimano SM-SH56",
+      "badge": "La opción más segura para empezar",
+      "bestFor": "Principiantes en automáticos, ciclismo urbano, cicloturismo y clases de spinning",
+      "priceRange": "13 – 19 € / $",
+      "keySpecs": [
+        "Acabado plateado con letra M grabada",
+        "Desenganche multidireccional (lateral, diagonal y superior)",
+        "Compatible con todos los pedales Shimano SPD (excepto PD-M858)",
+        "Incluye placas de tuerca y tornillos"
+      ],
+      "pros": [
+        "Libera el pie por instinto ante frenazos imprevistos",
+        "Elimina el miedo a caer parado en semáforos",
+        "Facilita mucho el aprendizaje en pedales mixtos"
+      ],
+      "cons": [
+        "Riesgo de desenganche accidental al tirar fuerte del pedal hacia arriba",
+        "Sensación algo menos firme en trialeras o sprints explosivos"
+      ],
+      "analysis": "La Shimano SM-SH56 está diseñada específicamente para reducir la curva de aprendizaje de los pedales automáticos. Gracias a unos biseles más redondeados en los extremos de la cala, el pie no necesita un giro horizontal perfecto para liberar el muelle del pedal: ante un susto en ciudad o una pérdida de equilibrio en una subida rota, un tirón reflejo en diagonal hacia arriba y atrás suele bastar para apoyar el pie en el suelo a tiempo. Es la cala que Shimano incluye de serie en sus pedales urbanos y mixtos como los PD-EH500 o PD-T8000.",
+      "queryES": "Shimano SM-SH56 calas multidireccionales",
+      "queryUS": "Shimano SM-SH56 multi-release cleats"
+    },
+    {
+      "name": "Shimano SM-SH51",
+      "badge": "Control total en MTB y Gravel",
+      "bestFor": "Ciclistas experimentados, MTB técnico, gravel rápido y sprints",
+      "priceRange": "12 – 18 € / $",
+      "keySpecs": [
+        "Acabado negro mate en acero forjado",
+        "Desenganche lateral único hacia el exterior",
+        "Retención mecánica firme bajo tracción vertical",
+        "Compatible con toda la gama SPD estándar"
+      ],
+      "pros": [
+        "Cero salidas involuntarias al tirar hacia arriba o saltar",
+        "Transmisión más directa al pedalear de pie",
+        "Mayor resistencia percibida en bajadas con piedra suelta"
+      ],
+      "cons": [
+        "Exige interiorizar el giro de talón antes de detenerse",
+        "Menos permisiva para quienes se inician en tráfico urbano"
+      ],
+      "analysis": "La Shimano SM-SH51 es la cala estándar que acompaña a prácticamente todos los pedales de montaña y competición SPD como los M520, M540 o XT M8100. Sus aristas superiores son planas y rectas para bloquearse firmemente bajo las mordazas del pedal cuando tiras de la biela hacia arriba en un repecho duro o al levantar la rueda trasera para superar una raíz. La única forma de soltarla es rotar el talón lateralmente, un gesto que se automatiza en pocas salidas y aporta una confianza total cuando el terreno se complica.",
+      "queryES": "Shimano SM-SH51 calas negras",
+      "queryUS": "Shimano SM-SH51 single release cleats"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-mecanica-visual",
+      "heading": "Diferencia mecánica y cómo distinguirlas a simple vista",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista ambas calas parecen idénticas porque comparten la misma distancia entre los dos tornillos y funcionan en los mismos pedales SPD de Shimano, Wellgo o Ritchey. Sin embargo, presentan dos detalles clave para identificarlas rápidamente: el color del acero y la geometría de los bordes.",
+        "La SH51 es de color negro y tiene los hombros laterales rectos, pensados para impedir que la cala escape hacia arriba bajo ninguna circunstancia. Por el contrario, la SH56 es plateada (o gris metálico brillante), lleva grabada la letra 'M' de Multi-Release en su base y cuenta con un biselado diagonal en las esquinas traseras que permite que la mordaza del pedal ceda al tirar hacia arriba con ángulo."
+      ],
+      "bullets": [
+        "Color: SH51 es negra mate; SH56 es plateada.",
+        "Marcaje: busca el código 'SH51' o 'SH56 M' troquelado en la cara superior de la cala.",
+        "Compatibilidad: ambas encajan en los mismos pedales SPD y zapatillas de 2 agujeros."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-sh51-sh56",
+      "heading": "Tabla comparativa: Shimano SH51 vs Shimano SH56",
+      "level": 2,
+      "paragraphs": [
+        "Elegir una u otra no depende de tu nivel físico, sino de cómo utilizas los pedales y por qué terrenos te mueves. Esta comparativa resume el comportamiento real de ambos modelos en cada situación."
+      ],
+      "table": {
+        "caption": "Comparativa técnica y de uso entre calas Shimano SH51 y SH56",
+        "headers": [
+          "Característica",
+          "Shimano SM-SH51 (Negras)",
+          "Shimano SM-SH56 (Plateadas)"
+        ],
+        "rows": [
+          [
+            "Dirección de desenganche",
+            "Única: giro lateral del talón",
+            "Multidireccional: lateral, diagonal y hacia arriba"
+          ],
+          [
+            "Seguridad en sprints / tirones",
+            "Máxima: no suelta al tirar hacia arriba",
+            "Media: puede soltarse con tirones bruscos"
+          ],
+          [
+            "Curva de aprendizaje",
+            "Requiere práctica previa en parado",
+            "Muy intuitiva desde el primer día"
+          ],
+          [
+            "Uso recomendado",
+            "MTB técnico, Gravel, CX, Carretera SPD",
+            "Ciudad, iniciación, cicloturismo, spinning"
+          ],
+          [
+            "Flotación angular",
+            "~4 grados",
+            "~4 grados"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-elegir-sh56",
+      "heading": "Cuándo te conviene usar las calas plateadas SH56",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de comprar tus primeros pedales automáticos, las SH56 son tu mejor seguro contra la clásica caída tonta a cero kilómetros por hora al llegar a un semáforo. Cuando el cerebro todavía no ha memorizado el movimiento lateral del talón, ante un imprevisto reacciona intentando levantar el pie directamente hacia el suelo. Con una SH51 el pie queda atrapado; con la SH56 el talón suele librarse a tiempo.",
+        "También son muy recomendables para desplazamientos urbanos diarios con paradas constantes entre coches, rutas suaves de cicloturismo con alforjas donde no realizas aceleraciones explosivas, o para bicicletas de spinning en casa y gimnasio donde muchas personas prefieren una salida fácil en caso de calambre."
+      ],
+      "callout": {
+        "label": "Ajuste de tensión del pedal",
+        "text": "Si montas calas SH56, empieza con la tensión del muelle del pedal al mínimo y súbela dos o tres clics si notas que el pie sale demasiado fácil al pedalear de pie."
+      }
+    },
+    {
+      "id": "cuando-elegir-sh51",
+      "heading": "Cuándo debes dar el salto a las calas negras SH51",
+      "level": 2,
+      "paragraphs": [
+        "A medida que ganas confianza con los pedales automáticos, empiezas a aprovechar no solo el empuje hacia abajo, sino también la tracción en repechos muy empinados o al superar obstáculos en montaña. En ese punto, las SH56 pueden jugar en tu contra: si levantas el pedal bruscamente en un bache o al esprintar de pie, la cala puede desengancharse en pleno esfuerzo y hacer que golpees el cuadro o pierdas el control.",
+        "Con las SH51 eliminas por completo ese riesgo. Además, en descensos técnicos de MTB con piedras o raíces, los impactos laterales involuntarios del pie no liberarán la zapatilla del pedal con tanta facilidad como en las multidireccionales, dándote una sensación de conexión sólida con la bicicleta."
+      ]
+    },
+    {
+      "id": "error-comun-combinar-calas",
+      "heading": "El error de mezclar calas y el papel del muelle del pedal",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle importante es no mezclar una cala SH51 en un pie y una SH56 en el otro, salvo casos muy concretos de rehabilitación tras lesión de tobillo donde un pie tenga limitada la rotación externa. Llevar sistemas distintos en cada pierna genera sensaciones asimétricas de desenganche que confunden en situaciones rápidas.",
+        "Por otro lado, recuerda que la firmeza con la que se sujeta tu pie depende tanto de la cala como del tornillo de tensión del pedal (marcados con signos + y -). Si tienes unas SH51 y sientes que te cuesta sacar el pie, no las cambies de inmediato: afloja dos vueltas hacia el signo menos (-) la llave Allen de 3 mm en cada cara del pedal antes de darlas por difíciles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las calas Shimano SH56 sirven para cualquier pedal SPD?",
+      "answer": "Sí, funcionan con casi todos los pedales Shimano SPD estándar (M520, M540, XT, EH500, ES600, etc.) y con la mayoría de pedales compatibles de dos tornillos. La única excepción oficial de Shimano es el antiguo modelo PD-M858, ya descatalogado."
+    },
+    {
+      "question": "¿Las calas SH56 tienen más flotación lateral que las SH51 para las rodillas?",
+      "answer": "No. Ambas calas ofrecen exactamente la misma flotación libre (en torno a 4 grados) mientras pedaleas de forma normal. La diferencia entre ambas no está en cuánto gira el pie antes de tocar tope, sino en las direcciones hacia las que puede escapar la cala al forzar la salida."
+    },
+    {
+      "question": "¿Con qué modelo vienen los pedales Shimano M520 nuevos?",
+      "answer": "Los pedales deportivos de montaña como los PD-M520, PD-M540 o Deore XT incluyen de fábrica un par de calas negras SM-SH51. En cambio, los pedales urbanos, mixtos o Light Action como los PD-EH500 o PD-T8000 suelen incluir las plateadas SM-SH56."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "normativa-luces-bicicleta-espana-dgt-parpadeante"
+  ],
+  "wordCount": 1288,
+  "readTime": "7 min de lectura"
+}

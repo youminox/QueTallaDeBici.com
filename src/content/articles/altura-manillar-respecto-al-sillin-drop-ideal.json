@@ -1,0 +1,196 @@
+{
+  "id": 253,
+  "slug": "altura-manillar-respecto-al-sillin-drop-ideal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Diferencia de Altura entre Sillín y Manillar (Drop) Según Modalidad",
+  "metaDescription": "Cuántos centímetros debe quedar el manillar por debajo o por encima del sillín en carretera racing, gran fondo, gravel, MTB XC y ciudad.",
+  "primaryKeyword": "altura manillar respecto al sillin drop ideal",
+  "secondaryKeywords": [
+    "altura manillar respecto al sillin drop ideal espana",
+    "altura manillar respecto al sillin drop ideal latinoamerica",
+    "guia practica altura manillar respecto al sillin drop ideal"
+  ],
+  "amazonBrandsModels": [
+    "Ritchey Comp 4-Axis",
+    "Satori UP2+ Regulable"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gran Fondo / Gravel / MTB / Urbana",
+    "sizingStandard": "Drop = Altura sillín al suelo − Altura manillar al suelo (cm)",
+    "compatibility": "Ajustable mediante espaciadores de dirección y ángulo de potencia",
+    "keyAlert": "Un exceso de drop (> 10 cm) sin suficiente flexibilidad lumbar provoca dolor cervical, compresión de manos y pérdida de potencia en subidas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia de altura entre sillín y manillar (drop) depende de tu disciplina y flexibilidad: en carretera racing oscila entre 7 y 11 cm por debajo del sillín; en carretera gran fondo y gravel entre 3 y 6 cm; en MTB XC entre 2 y 5 cm; en MTB Trail/Enduro queda prácticamente a nivel (0 a -2 cm); y en bicicleta urbana el manillar suele ir entre 0 y +5 cm por encima del sillín.",
+  "products": [
+    {
+      "name": "Ritchey Comp 4-Axis Potencia ±6° / ±17°",
+      "badge": "Ajuste fino en carretera y MTB",
+      "bestFor": "Modificar el drop entre 1 y 3 cm simplemente invirtiendo el ángulo de la potencia.",
+      "priceRange": "32 – 45 € / $",
+      "keySpecs": [
+        "Aluminio 6061 forjado en 3D con placa frontal ancha de 4 tornillos",
+        "Disponible en longitudes de 60 a 130 mm y ángulos de 6° o 17°",
+        "Compatible con manillares de 31,8 mm y tubos de dirección de 1-1/8\"",
+        "Diseño reversible: puedes montarla con ángulo positivo o negativo"
+      ],
+      "pros": [
+        "Invertir una potencia de ±6° o ±17° cambia la altura del manillar sin cortar el tubo",
+        "Rigidez contrastada y peso contenido (~128 g en 100 mm)"
+      ],
+      "cons": [
+        "Comprueba antes que los cables de freno/cambio tengan margen si subes el manillar"
+      ],
+      "analysis": "Si ya has agotado los espaciadores de la horquilla y necesitas subir o bajar el manillar para clavar tu drop ideal, cambiar a una potencia reversible como la Ritchey Comp 4-Axis es la solución más limpia y económica. En longitud de 100 mm, pasar de -6° a +6° eleva el manillar unos 2 centímetros exactos sin alterar la estabilidad de la dirección.",
+      "queryES": "Ritchey Comp 4-Axis potencia bicicleta",
+      "queryUS": "Ritchey Comp 4-Axis bike stem"
+    },
+    {
+      "name": "Satori UP2+ Potencia Regulable 0° a +90°",
+      "badge": "Máxima elevación urbana y trekking",
+      "bestFor": "Ciclistas urbanos o con molestias cervicales que necesitan subir el manillar por encima del sillín.",
+      "priceRange": "30 – 45 € / $",
+      "keySpecs": [
+        "Rango de inclinación regulable de 0° a +90° con escala lateral",
+        "Compatible con direcciones ahead de 1-1/8\" (28,6 mm) y manillar 31,8 mm",
+        "Bloqueo dentado de seguridad en aluminio forjado",
+        "Disponible en 90 mm y 110 mm de longitud"
+      ],
+      "pros": [
+        "Elimina el exceso de drop en bicicletas deportivas convertidas a uso urbano",
+        "Permite probar diferentes alturas en ruta hasta encontrar la postura sin dolor"
+      ],
+      "cons": [
+        "Peso superior (~265 g) y estética más gruesa que una potencia fija"
+      ],
+      "analysis": "Cuando un ciclista con poca flexibilidad lumbar o dolor cervical compra una bicicleta híbrida o MTB rígida y nota que el manillar queda demasiado bajo, la Satori UP2+ permite elevar el manillar hasta varios centímetros por encima del sillín en cuestión de minutos, transformando una postura agresiva en un paseo erguido muy cómodo.",
+      "queryES": "Satori UP2 potencia regulable",
+      "queryUS": "Satori UP2 adjustable stem"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-drop-sillin-manillar",
+      "heading": "Cómo medir exactamente tu drop actual en casa en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Medir la diferencia de altura entre sillín y manillar (conocida en biomecánica como Saddle-to-Bar Drop) es muy sencillo y solo requiere un suelo plano y un metro rígido. Coloca la bicicleta apoyada verticalmente contra una pared y asegúrate de que ambos neumáticos estén inflados a su presión normal.",
+        "Mide primero la distancia vertical desde el suelo hasta el punto más alto de la parte central del sillín (por ejemplo, 98 cm). Después mide la distancia vertical desde el suelo hasta la parte superior del tubo central del manillar junto a la potencia (por ejemplo, 92 cm). La resta (98 − 92 = 6 cm) es tu drop exacto. Si el manillar está más alto que el sillín, el resultado será negativo (postura positiva erguida)."
+      ],
+      "bullets": [
+        "Mide siempre tras haber fijado primero la altura correcta del sillín (entrepierna × 0,885).",
+        "En bicicletas de doble suspensión MTB, ten en cuenta el hundimiento inicial (sag) de horquilla y amortiguador al sentarte.",
+        "Anota tu cifra en centímetros antes de cambiar espaciadores o potencias."
+      ]
+    },
+    {
+      "id": "tabla-drop-ideal-modalidad",
+      "heading": "Tabla de drop recomendado según modalidad, estatura y flexibilidad",
+      "level": 2,
+      "paragraphs": [
+        "No existe una cifra única válida para todos: un ciclista de 1,90 m con piernas largas lleva el sillín mucho más alto y tolera naturalmente más drop que alguien de 1,62 m. Usa esta tabla como guía realista según tu disciplina y movilidad de cadera."
+      ],
+      "table": {
+        "caption": "Diferencia de altura recomendada entre sillín y manillar según modalidad",
+        "headers": [
+          "Disciplina / Perfil",
+          "Drop recomendado (cm)",
+          "Posición del manillar",
+          "Objetivo biomecánico"
+        ],
+        "rows": [
+          [
+            "Carretera Racing / Competición",
+            "7 a 11 cm",
+            "Muy por debajo del sillín",
+            "Máxima aerodinámica y transferencia en llano"
+          ],
+          [
+            "Carretera Gran Fondo / Cicloturismo",
+            "3 a 6 cm",
+            "Moderadamente por debajo",
+            "Comodidad cervical y respiratoria en >4 horas"
+          ],
+          [
+            "Gravel y All-Road",
+            "2 a 5 cm",
+            "Ligeramente por debajo",
+            "Control en bajadas rotas sin cargar muñecas"
+          ],
+          [
+            "MTB Cross-Country (XC)",
+            "2 a 5 cm",
+            "Por debajo del sillín",
+            "Evitar que la rueda delantera se levante en rampas"
+          ],
+          [
+            "MTB Trail / Enduro",
+            "0 a 2 cm (o +1 cm)",
+            "Casi a nivel del sillín",
+            "Confianza y control en descensos empinados"
+          ],
+          [
+            "Bicicleta Urbana / Paseo",
+            "-5 a 0 cm (manillar arriba)",
+            "Al nivel o por encima del sillín",
+            "Visibilidad en tráfico y espalda erguida"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-modificar-altura-manillar",
+      "heading": "4 formas prácticas de subir o bajar el manillar sin cambiar de bicicleta",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas reducir el drop para aliviar el cuello o aumentar el drop para ir más aerodinámico, dispones de cuatro ajustes mecánicos ordenados de más simple a más avanzado. El primero es mover los espaciadores (anillas) situados debajo y encima de la potencia: recuerda que por encima de la potencia no suele quedar margen si el tubo de la horquilla ya viene cortado de fábrica.",
+        "El segundo recurso es darle la vuelta a la potencia actual: casi todas las potencias estándar tienen un ángulo de ±6° o ±7°; girarla hacia arriba eleva el manillar unos 2 centímetros gratis. El tercero es montar un manillar de doble altura (riser bar de +15 o +25 mm) en MTB o un manillar compacto con menos caída en carretera. Por último, puedes instalar un extensor de tubo de dirección o una potencia regulable en bicis urbanas."
+      ],
+      "callout": {
+        "label": "Señal de exceso de drop",
+        "text": "Si cuando agarras la parte baja del manillar de carretera sientes que tus muslos golpean el abdomen o te cuesta respirar hondo en subidas, tienes demasiado drop: sube el manillar entre 1 y 2 cm."
+      }
+    },
+    {
+      "id": "relacion-flexibilidad-isquiotibiales",
+      "heading": "Por qué tu flexibilidad lumbar manda más que la estética profesional",
+      "level": 2,
+      "paragraphs": [
+        "Imitar los 12 centímetros de drop de los ciclistas profesionales del Tour suele acabar en dolor cervical, adormecimiento perineal y pérdida de vatios reales si trabajas ocho horas sentado en una oficina. Cuando tus isquiotibiales son cortos y fuerzas un manillar muy bajo, la pelvis rota hacia atrás redondeando la zona lumbar, lo que obliga a hiperextender el cuello hacia arriba para poder mirar la carretera.",
+        "Una postura con 4 o 5 centímetros de drop te permite mantener la espalda plana, respirar con el diafragma libre y aguantar acoplado en la parte baja del manillar durante kilómetros reales, siendo al final más rápido que yendo incómodo en una postura agresiva insostenible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si bajo el manillar 1 cm debo cambiar también la altura del sillín?",
+      "answer": "No, la altura del sillín depende exclusivamente de la longitud de tu pierna respecto a los pedales. Bajar o subir el manillar no altera la distancia sillín-pedalier, aunque sí puede invitar a inclinar medio grado la punta del sillín si notas presión delante al bajar mucho el manillar."
+    },
+    {
+      "question": "¿Cuántos espaciadores puedo poner como máximo debajo de la potencia?",
+      "answer": "En horquillas con tubo de dirección de fibra de carbono, casi todos los fabricantes limitan la pila máxima de espaciadores debajo de la potencia a 30 o 40 milímetros por seguridad estructural. En horquillas de aluminio o acero el margen puede ser mayor."
+    },
+    {
+      "question": "¿Es malo llevar el manillar más alto que el sillín en una MTB?",
+      "answer": "Para paseos tranquilos o ciudad con una MTB es muy cómodo, pero en montaña real con subidas empinadas por encima del 15 %, llevar el manillar alto quita peso de la rueda delantera haciendo que la bici haga «caballito» y pierda dirección al subir."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "elite-suito-t-rodillo-inteligente-analisis"
+  ],
+  "wordCount": 1280,
+  "readTime": "7 min de lectura"
+}

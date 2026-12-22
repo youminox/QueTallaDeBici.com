@@ -1,0 +1,189 @@
+{
+  "id": 235,
+  "slug": "como-regular-altura-manillar-bicicleta-ahead-rosca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Cómo Subir o Bajar el Manillar en Dirección Ahead (1-1/8\") y de Rosca",
+  "metaDescription": "Guía paso a paso para ajustar la altura del puesto de mando sin dejar holgura en la dirección y respetando el límite máximo de inserción.",
+  "primaryKeyword": "como regular altura manillar bicicleta ahead rosca",
+  "secondaryKeywords": [
+    "como regular altura manillar bicicleta ahead rosca espana",
+    "como regular altura manillar bicicleta ahead rosca latinoamerica",
+    "guia practica como regular altura manillar bicicleta ahead rosca"
+  ],
+  "amazonBrandsModels": [
+    "Satori UP2+ Regulable",
+    "Delta Stem Riser"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Urbana / MTB / Carretera / Híbrida",
+    "sizingStandard": "Ahead: Ø 1-1/8\" (28,6 mm) | Rosca: Ø 22,2 mm o 25,4 mm",
+    "compatibility": "Respetar orden de apriete: 1º tapa superior (sin holgura), 2º tornillos laterales",
+    "keyAlert": "En horquillas con tubo de carbono, nunca montes extensores metálicos internos ni superes 30–40 mm de espaciadores bajo la potencia."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para regular la altura del manillar identifica primero tu dirección: en sistemas antiguos de rosca (potencia en L con un único tornillo superior) basta aflojar ese tornillo, golpearlo suavemente hacia abajo para soltar la cuña y deslizar el tubo sin pasar la marca de inserción mínima. En sistemas modernos Ahead (sin rosca, con espaciadores bajo la potencia), puedes mover las anillas espaciadoras, invertir la potencia hacia arriba o instalar una potencia regulable o extensor de tubo de aluminio.",
+  "products": [
+    {
+      "name": "Satori UP2+ Regulable",
+      "badge": "Potencia regulable 0° a 90°",
+      "bestFor": "Ganar altura y acercar el manillar en bicis urbanas, trekking o MTB con dirección Ahead 1-1/8\"",
+      "priceRange": "28 – 38 € / $",
+      "keySpecs": [
+        "Ángulo ajustable desde 0° hasta +90° con escala graduada",
+        "Compatible con tubos de horquilla Ahead de 1-1/8\" (28,6 mm)",
+        "Disponible para manillares de 31,8 mm (estándar moderno) o 25,4 mm",
+        "Aluminio forjado 3D en longitudes de 90 mm o 110 mm"
+      ],
+      "pros": [
+        "Permite elevar el manillar hasta 5–7 cm sin añadir extensores feos",
+        "Al inclinarla hacia arriba también acorta ligeramente el alcance",
+        "Construcción muy sólida y libre de ruidos si se aprieta al par correcto"
+      ],
+      "cons": [
+        "Más pesada (~290 g) que una potencia fija de carretera",
+        "No apta para enduro agresivo ni saltos de MTB"
+      ],
+      "analysis": "La potencia Satori UP2+ es la solución mecánica más limpia para corregir dolores cervicales o lumbares en bicicletas con dirección Ahead cuyo tubo de horquilla ya viene cortado de fábrica. Al permitir ajustar el ángulo hasta +90°, eleva notablemente el manillar y acerca los puños al cuerpo para lograr una postura mucho más erguida y cómoda.",
+      "queryES": "Satori UP2 potencia regulable bicicleta",
+      "queryUS": "Satori UP2 adjustable bike stem"
+    },
+    {
+      "name": "Delta Stem Riser",
+      "badge": "Extensor de tubo Ahead",
+      "bestFor": "Elevar entre 4 y 10 cm el manillar en horquillas metálicas Ahead manteniendo tu potencia actual",
+      "priceRange": "22 – 32 € / $",
+      "keySpecs": [
+        "Prolongador de aluminio forjado para horquillas Ahead 1-1/8\" (28,6 mm)",
+        "Incluye espaciadores para regular la elevación deseada (hasta ~10 cm)",
+        "Apriete mediante doble tornillo lateral y araña superior larga",
+        "Compatible exclusivamente con tubos de dirección de acero o aluminio"
+      ],
+      "pros": [
+        "Permite conservar tu potencia y manillar originales",
+        "Elevación muy amplia para transformar bicis deportivas en urbanas cómodas",
+        "Instalación sencilla en 15 minutos con llave Allen de 5 mm"
+      ],
+      "cons": [
+        "PROHIBIDO en horquillas con tubo de dirección de fibra de carbono",
+        "Al subir tanto, debes comprobar que los cables de freno y cambio lleguen sin tensarse"
+      ],
+      "analysis": "Cuando invertir la potencia y mover los espaciadores no es suficiente en una bicicleta híbrida o de montaña con tubo de dirección de aluminio o acero, el extensor Delta Stem Riser añade varios centímetros reales de altura de forma segura y estable.",
+      "queryES": "extensor manillar bicicleta ahead",
+      "queryUS": "Delta Cycle stem riser bike"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-ahead-vs-rosca",
+      "heading": "Cómo saber si tu bicicleta lleva dirección de rosca o sistema Ahead",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar ningún tornillo, mira la parte superior de la potencia donde gira la dirección. Si ves una pieza en forma de 'L' o '7' con un único tornillo vertical en el centro superior (a menudo tapado por un tapón de goma) y una tuerca grande hexagonal en la base junto al cuadro, tienes una dirección tradicional de rosca (habitual en bicicletas clásicas, plegables económicas y bicis de paseo).",
+        "Si por el contrario ves una potencia abrazada lateralmente por dos tornillos al tubo de la horquilla, con varias anillas espaciadoras debajo y una tapa redonda arriba con un tornillo central, tienes un sistema moderno Ahead de 1-1/8\" (28,6 mm). Cada sistema se regula de forma completamente distinta."
+      ],
+      "table": {
+        "caption": "Comparativa de ajuste: Dirección de Rosca frente a Dirección Ahead (1-1/8\")",
+        "headers": [
+          "Característica",
+          "Dirección de Rosca (Clásica)",
+          "Dirección Ahead (Moderna)"
+        ],
+        "rows": [
+          [
+            "Identificación visual",
+            "1 tornillo vertical arriba + tuerca en base",
+            "2 tornillos laterales + tapa superior + anillas"
+          ],
+          [
+            "Cómo subir/bajar",
+            "Deslizar el tubo hacia arriba/abajo",
+            "Mover anillas, invertir potencia o cambiar potencia"
+          ],
+          [
+            "Rango de ajuste nativo",
+            "Amplio (hasta 6–10 cm sin piezas)",
+            "Limitado al largo del tubo cortado (2–4 cm)"
+          ],
+          [
+            "Límite crítico",
+            "Marca 'MAX / MIN INSERT' grabada en el tubo",
+            "La potencia debe morder el tubo al menos en el tornillo superior"
+          ],
+          [
+            "Error típico",
+            "Sacar el tubo por encima de la marca segura",
+            "Dejar holgura en dirección por mal orden de apriete"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-ajustar-direccion-rosca",
+      "heading": "Paso a paso en dirección de rosca: cuidado con la cuña y el límite",
+      "level": 2,
+      "paragraphs": [
+        "En una bicicleta de rosca, el ajuste es muy rápido: primero afloja el tornillo Allen central superior unas 3 o 4 vueltas sin sacarlo del todo. Verás que la potencia sigue bloqueada; dale un golpe seco hacia abajo con un mazo de goma (o con un taco de madera y martillo) sobre la cabeza del tornillo para liberar la cuña cónica expandida en el interior de la horquilla.",
+        "Una vez suelta, sube o baja la potencia hasta la altura deseada, alinea el manillar perpendicular a la rueda delantera y vuelve a apretar firmemente el tornillo superior. Muy importante: jamás dejes visible la línea horizontal con muescas que pone 'MIN INSERT' o 'MAX', o la potencia podría partirse o salirse de golpe."
+      ]
+    },
+    {
+      "id": "como-ajustar-direccion-ahead-sin-holgura",
+      "heading": "Paso a paso en sistema Ahead: el orden exacto para evitar holguras",
+      "level": 2,
+      "paragraphs": [
+        "En el sistema Ahead, si tienes anillas espaciadoras por encima de la potencia, puedes pasarlas debajo para subir el manillar (o al revés para bajarlo y adoptar una postura más aerodinámica). También puedes desmontar la potencia y darle la vuelta: la mayoría de potencias tienen un ángulo de +6° o +7° si las montas hacia arriba, ganando entre 1,5 y 2 cm frente a montarlas invertidas.",
+        "Al volver a montar todo en una dirección Ahead, el orden de apriete es sagrado para no dejar juego en los rodamientos ni gripar la dirección: 1º Afloja completamente los dos tornillos laterales de la potencia. 2º Aprieta suavemente el tornillo de la tapa superior hasta que desaparezca la holgura (compruébalo frenando la rueda delantera y empujando la bici adelante y atrás mientras tocas la unión horquilla-cuadro), pero asegurando que el manillar gire libre y suave sin frenarse. 3º Alinea el manillar recto y aprieta por fin los dos tornillos laterales de la potencia de forma alterna hasta su par (habitualmente 5–6 Nm)."
+      ],
+      "bullets": [
+        "Regla del borde superior: el borde del tubo de la horquilla debe quedar 2–3 mm por debajo del borde superior de la potencia (o de la última anilla) para que la tapa pueda hacer presión.",
+        "Si ya no tienes anillas arriba para subir más: usa una potencia con mayor ángulo (+17° o +35°), una potencia regulable (Satori UP2+) o un manillar de doble altura (riser bar).",
+        "Comprueba los cables: si subes más de 4 cm, gira el manillar a ambos topes para verificar que las fundas de freno y cambio no tiran tensas."
+      ],
+      "callout": {
+        "label": "Advertencia vital en carbono",
+        "text": "Si tu bicicleta tiene horquilla con tubo de dirección de carbono, utiliza siempre llave dinamométrica (4–5 Nm máximo), no coloques extensores metálicos tipo Stem Riser y deja un máximo de 30–40 mm de espaciadores bajo la potencia."
+      }
+    },
+    {
+      "id": "alternativas-manillar-doble-altura-potencia",
+      "heading": "Alternativas limpias si no puedes subir más el tubo de dirección",
+      "level": 2,
+      "paragraphs": [
+        "Si tu bicicleta lleva dirección Ahead y el tubo de la horquilla ya fue cortado a ras de la potencia en tienda, mover anillas ya no es posible. En ese caso, tienes tres opciones fiables: montar una potencia fija con mayor ángulo positivo (+17° o +35°), sustituir la potencia por una regulable como la Satori UP2+, o cambiar el manillar plano por un manillar de doble altura (riser bar) con 25 o 40 mm de elevación.",
+        "Cambiar el manillar por uno de doble altura es la alternativa más estética y rígida en MTB y bicicletas híbridas, además de ser totalmente segura en horquillas con tubo de carbono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura ideal del manillar respecto al sillín?",
+      "answer": "Depende de tu disciplina y flexibilidad: en bicicletas urbanas y de paseo, el manillar suele ir igual o entre 2 y 6 cm por encima del sillín. En MTB XC y gravel suele ir al mismo nivel o 1–3 cm por debajo; y en carretera deportiva entre 4 y 10 cm por debajo del sillín."
+    },
+    {
+      "question": "¿Puedo poner un extensor de potencia Ahead si mi horquilla es de carbono?",
+      "answer": "No. Los extensores metálicos generan una palanca enorme sobre el extremo superior del tubo de dirección y pueden aplastar o fisurar un tubo de fibra de carbono. En horquillas de carbono, gana altura cambiando a un manillar de doble altura o a una potencia fija con ángulo positivo (+17°)."
+    },
+    {
+      "question": "¿Por qué cruje la dirección después de subir el manillar en sistema Ahead?",
+      "answer": "Generalmente ocurre por dos motivos: o apretaste primero los tornillos laterales antes que la tapa superior (dejando el conjunto flojo), o quedó un milímetro de holgura en la tapa superior. Afloja los tornillos laterales, da un cuarto de vuelta más a la tapa superior y vuelve a apretar los laterales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "mejores-cascos-bicicleta-mips-carretera-mtb"
+  ],
+  "wordCount": 1427,
+  "readTime": "7 min de lectura"
+}

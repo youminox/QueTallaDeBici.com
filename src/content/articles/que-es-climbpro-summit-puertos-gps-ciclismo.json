@@ -1,0 +1,189 @@
+{
+  "id": 163,
+  "slug": "que-es-climbpro-summit-puertos-gps-ciclismo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Qué es ClimbPro (Garmin) y Summit (Wahoo) y Cómo Aprovecharlo en Puertos",
+  "metaDescription": "Aprende a regular tu esfuerzo viendo el porcentaje de pendiente restante y los colores de cada tramo en directo sobre el manillar.",
+  "primaryKeyword": "que es climbpro summit puertos gps ciclismo",
+  "secondaryKeywords": [
+    "que es climbpro summit puertos gps ciclismo espana",
+    "que es climbpro summit puertos gps ciclismo latinoamerica",
+    "guia practica que es climbpro summit puertos gps ciclismo"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Edge 540",
+    "Wahoo Elemnt Bolt V2"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB Maratón",
+    "sizingStandard": "Detección automática >500 m distancia y >3 % pendiente media",
+    "compatibility": "Garmin ClimbPro Libre (x40/1040) / Wahoo Summit Freeride",
+    "keyAlert": "Los colores (verde, amarillo, naranja, rojo) indican la dureza de cada tramo futuro del puerto, no el esfuerzo que llevas en ese instante."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "ClimbPro (en Garmin Edge) y Summit (en Wahoo Elemnt) son funciones de gestión de ascensos que muestran automáticamente el perfil gráfico de un puerto en tiempo real: metros de desnivel restantes, distancia hasta la cima, pendiente media y un código de colores que anticipa las rampas más duras. En los modelos recientes (Edge 540/840/1040 y Bolt V2/Roam V2), funcionan incluso sin haber cargado una ruta previa.",
+  "products": [
+    {
+      "name": "Garmin Edge 540",
+      "badge": "ClimbPro libre de serie",
+      "bestFor": "Ciclistas que quieren ClimbPro sin ruta previa, GNSS multibanda y 26 h de batería",
+      "priceRange": "330 – 399 € / 349 – 399 $",
+      "keySpecs": [
+        "ClimbPro Free (modo libre) con base de datos de puertos integrada en el dispositivo",
+        "Pantalla de 2,6\" a color con 7 botones físicos y GNSS multibanda",
+        "Muestra distancia restante, desnivel acumulado pendiente y código de 4 colores por tramo",
+        "Autonomía de hasta 26 horas en uso real"
+      ],
+      "pros": [
+        "Detecta puertos automáticamente aunque salgas a explorar sin track GPX",
+        "Permite filtrar qué subidas mostrar (todas, medias/grandes o solo grandes puertos)",
+        "Excelente precisión barométrica y GPS en carreteras de alta montaña"
+      ],
+      "cons": [
+        "Requiere mantener actualizados los mapas de tu región en Garmin Express para tener todos los puertos",
+        "Sin pantalla táctil (si la prefieres, el Edge 840 tiene el mismo ClimbPro)"
+      ],
+      "analysis": "El Garmin Edge 540 democratizó el ClimbPro libre sin ruta previa que antes estaba reservado al carísimo Edge 1040. Nada más acercarte a la base de una subida catalogada, el GPS despliega una pantalla dedicada mostrando exactamente cuánto queda para coronar y dónde están las rampas rojas del 12 % para que no gastes tus reservas antes de tiempo.",
+      "queryES": "garmin edge 540",
+      "queryUS": "garmin edge 540 cycling computer"
+    },
+    {
+      "name": "Wahoo Elemnt Bolt V2",
+      "badge": "Summit Freeride sencillo",
+      "bestFor": "Quienes prefieren configuración inmediata desde el móvil y lectura de alto contraste",
+      "priceRange": "260 – 299 € / 279 – 299 $",
+      "keySpecs": [
+        "Función Summit Freeride incluida mediante actualización gratuita de firmware",
+        "Pantalla de 2,2\" a 64 colores con LEDs superiores programables",
+        "Muestra perfil de subida por colores, distancia restante y pendiente actual/media",
+        "Autonomía de 15 horas y configuración 100 % desde la app Wahoo"
+      ],
+      "pros": [
+        "Interfaz muy limpia con números grandes fáciles de leer con gafas oscuras",
+        "Configuración de filtros de ascenso rápida desde el smartphone",
+        "Precio más económico que los Garmin de la serie x40"
+      ],
+      "cons": [
+        "Batería de 15 horas frente a las 26 h del Edge 540",
+        "Pantalla más pequeña que muestra menos datos simultáneos debajo del perfil"
+      ],
+      "analysis": "El Wahoo Elemnt Bolt V2 recibió la función Summit Freeride para competir cara a cara con el ClimbPro libre de Garmin. Al acercarte a una subida, cambia automáticamente a la pantalla de ascenso con un código de colores muy contrastado y te avisa mediante sus LEDs superiores cuando coronas la cima.",
+      "queryES": "wahoo elemnt bolt v2",
+      "queryUS": "wahoo elemnt bolt v2 gps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-climbpro-y-summit",
+      "heading": "Cómo funcionan ClimbPro y Summit en la práctica cuando empieza un puerto",
+      "level": 2,
+      "paragraphs": [
+        "Subir un puerto desconocido de 10 kilómetros sin referencia visual suele provocar el error clásico de arrancar demasiado fuerte en los primeros 3 km suaves y llegar vacío a las rampas finales del 11 %. ClimbPro (en Garmin) y Summit Segments (en Wahoo) eliminan esa incertidumbre convirtiendo los datos topográficos del mapa en una gráfica predictiva en directo.",
+        "Cuando entras en la base de una ascensión que cumple los criterios mínimos (habitualmente al menos 500 metros de longitud y un 3 % de pendiente media), el ciclocomputador pita suavemente y abre la pantalla de ascenso. Un icono o línea vertical marca tu posición exacta sobre la silueta de la montaña, actualizando metro a metro la distancia que falta hasta la cima, el desnivel positivo restante y los dos o tres campos de datos que tú elijas debajo (por ejemplo, vatios, pulso y cadencia)."
+      ]
+    },
+    {
+      "id": "significado-colores-tramos-pendiente",
+      "heading": "Qué significa cada color en la gráfica de ClimbPro y Summit",
+      "level": 2,
+      "paragraphs": [
+        "El perfil de la montaña no se pinta de un solo tono: se divide en bloques coloreados según el porcentaje de inclinación real de cada tramo futuro. Entender ese código de colores de un vistazo te permite saber si después de una curva de herradura viene un falso llano verde para recuperar el aliento o un muro rojo donde conviene subir un par de piñones antes de entrar.",
+        "Ten en cuenta que tanto Garmin como Wahoo utilizan escalas de colores ligeramente distintas, pero la lógica intuitiva es la misma: tonos fríos o verdes para rampas suaves, amarillo/naranja para dureza media y rojo o morado para porcentajes extremos."
+      ],
+      "table": {
+        "caption": "Código orientativo de colores por porcentaje de pendiente",
+        "headers": [
+          "Color en gráfica",
+          "Pendiente aproximada",
+          "Estrategia de regulación recomendada"
+        ],
+        "rows": [
+          [
+            "Verde / Gris",
+            "0 % – 3 %",
+            "Falso llano o descanso: aprovecha para hidratarte y bajar pulsaciones"
+          ],
+          [
+            "Amarillo",
+            "3,1 % – 6 %",
+            "Ritmo constante aeróbico (Z3/tempo), cadencia fluida"
+          ],
+          [
+            "Naranja",
+            "6,1 % – 9 %",
+            "Puerto exigente: controla no pasar de tu umbral al inicio"
+          ],
+          [
+            "Rojo",
+            "9,1 % – 12 %",
+            "Rampa dura: mete piñón grande y dosifica antes de que acabe"
+          ],
+          [
+            "Rojo oscuro / Morado",
+            "> 12 %",
+            "Muro puntual: ponte de pie si hace falta para no perder cadencia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "modo-con-ruta-vs-modo-libre-sin-gpx",
+      "heading": "Diferencia entre ClimbPro/Summit con ruta GPX y en modo libre",
+      "level": 2,
+      "paragraphs": [
+        "Los ciclocomputadores de generación anterior (como el Garmin Edge 530 o el Wahoo Bolt V1) solo podían mostrar ClimbPro si llevabas previamente una ruta GPX cargada y activada. Si salías a rodar sin ruta o te desviabas del track en una carretera secundaria, la función desaparecía.",
+        "En los dispositivos actuales (Garmin Edge 540, 840, 1040, 1050 y Wahoo Bolt V2 / Roam V2), el mapa base precargado ya incluye los perfiles de miles de subidas catalogadas en carretera y pista. En cuanto giras hacia una carretera que sube, el GPS predice el ascenso más probable y muestra el gráfico en modo libre. Si llevas ruta GPX cargada, además añade una lista previa con todos los puertos del día (por ejemplo, 'Subida 2 de 4') para que administres fuerzas pensando en toda la etapa."
+      ],
+      "callout": {
+        "label": "Configura el filtro de sensibilidad",
+        "text": "En terrenos muy rompepiernas con decenas de repechos cortos de 400 metros, tener activo ClimbPro para 'todas las subidas' puede resultar molesto por los avisos continuos. Cámbialo en ajustes a 'Subidas medias/grandes' para que solo salte en puertos reales."
+      }
+    },
+    {
+      "id": "como-aprovecharlo-entrenamiento-y-marchas",
+      "heading": "Cómo usarlo para dosificar en marchas cicloturistas y rutas de gravel",
+      "level": 2,
+      "paragraphs": [
+        "El mayor valor de ClimbPro y Summit aparece en marchas cicloturistas largas o viajes a puertos míticos que solo subes una vez al año. Sabiendo que te faltan exactamente 420 metros de desnivel positivo y que los últimos 2 kilómetros pasan a rojo oscuro, evitas cebarte siguiendo una rueda más rápida en la zona amarilla inicial.",
+        "Además, en gravel o MTB donde los cambios de rasante engañan visualmente, ver que tras la siguiente curva el tramo vuelve a verde te da un impulso psicológico enorme para apretar en un repecho duro sabiendo que el descanso está a solo 200 metros."
+      ],
+      "bullets": [
+        "Personaliza los 2–4 campos inferiores de la pantalla ClimbPro con Potencia 3s, Pulso y Cadencia.",
+        "Activa el tono de aviso al entrar en la subida si llevas normalmente la pantalla fija en el mapa.",
+        "Mantén actualizados los mapas TopoActive (Garmin) o mapas regionales (Wahoo) por Wi-Fi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona ClimbPro o Summit en rutas de MTB y gravel?",
+      "answer": "Sí, funciona en cualquier disciplina siempre que la subida tenga suficiente pendiente y longitud. En senderos muy estrechos no cartografiados en el mapa base funcionará cuando lleves una ruta GPX cargada; en pistas principales y carreteras funciona también en modo libre."
+    },
+    {
+      "question": "¿Qué Garmin tienen ClimbPro libre sin necesidad de cargar ruta?",
+      "answer": "Todos los modelos de la serie actual: Garmin Edge 540, Edge 840, Edge 1040 (y sus variantes Solar), Edge 1050 y el nuevo Edge Explore 2 tras actualización. Los modelos antiguos 530 y 830 solo ofrecen ClimbPro siguiendo un track cargado."
+    },
+    {
+      "question": "¿Gasta mucha más batería llevar activado ClimbPro o Summit?",
+      "answer": "El consumo adicional es prácticamente despreciable (menos de un 2–3 % en una ruta de montaña), ya que el dispositivo ya está calculando la altitud barométrica y leyendo el mapa en segundo plano de todas formas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "que-es-normativa-stvzo-luces-bicicleta"
+  ],
+  "wordCount": 1301,
+  "readTime": "7 min de lectura"
+}

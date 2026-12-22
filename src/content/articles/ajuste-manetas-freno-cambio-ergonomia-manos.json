@@ -1,0 +1,174 @@
+{
+  "id": 314,
+  "slug": "ajuste-manetas-freno-cambio-ergonomia-manos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Cómo Ajustar la Inclinación y el Alcance (Reach) de las Manetas de Freno",
+  "metaDescription": "Alinea muñecas y antebrazos en MTB y carretera usando el tornillo de alcance libre para frenar con un dedo sin dolor en bajadas.",
+  "primaryKeyword": "ajuste manetas freno cambio ergonomia manos",
+  "secondaryKeywords": [
+    "ajuste manetas freno cambio ergonomia manos espana",
+    "ajuste manetas freno cambio ergonomia manos latinoamerica",
+    "guia practica ajuste manetas freno cambio ergonomia manos"
+  ],
+  "amazonBrandsModels": [
+    "Ergon GP1",
+    "Crankbrothers M19"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Gravel / Carretera / Urbana",
+    "sizingStandard": "Ángulo de maneta MTB 30°–45° | Tornillo Reach (Allen 2 / 2,5 mm o dial)",
+    "compatibility": "Frenos hidráulicos Shimano/SRAM/Tektro y manetas de carretera",
+    "keyAlert": "No aprietes demasiado las abrazaderas de freno en manillares de carbono o aluminio ligero (4–5 Nm): deben sujetar firme pero poder girar en una caída para no partir la maneta."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar ergonómicamente las manetas de freno y evitar dolor de muñecas, antebrazos y dedos en bajadas, súbete a la bici en tu postura habitual y gira las manetas de modo que el dorso de tu mano y el antebrazo formen una línea recta continua (habitualmente 30°–45° hacia abajo en MTB, y manetas horizontales o ligeramente hacia arriba en carretera). Después, regula el tornillo de alcance (Reach) para apoyar cómodamente el dedo índice en la punta de la palanca sin estirar los nudillos.",
+  "products": [
+    {
+      "name": "Ergon GP1",
+      "badge": "Puños ergonómicos anti-hormigueo",
+      "bestFor": "Bicicletas urbanas, trekking y MTB maratón para eliminar el adormecimiento palmar",
+      "priceRange": "32 – 42 € / $",
+      "keySpecs": [
+        "Ala ergonómica amplia que reparte la presión lejos del nervio cubital",
+        "Disponible en talla Small (manos pequeñas) y Large (manos grandes)",
+        "Abrazadera Lock-On de aluminio forjado que impide que el puño gire",
+        "Goma alemana hipoalergénica resistente a UV y sudor"
+      ],
+      "pros": [
+        "Elimina casi por completo el hormigueo en los dedos meñique y anular en rutas largas",
+        "Fácil de orientar exactamente a la misma inclinación que tus manetas de freno"
+      ],
+      "cons": [
+        "Menos ágil en enduro agresivo donde cambias mucho el agarre al saltar"
+      ],
+      "analysis": "Incluso con las manetas perfectamente colocadas, unos puños cilíndricos duros concentran todo el peso de tu torso sobre una franja estrecha de la palma comprimiendo el nervio cubital. Los Ergon GP1 añaden una plataforma anatómica que mantiene la muñeca neutra en línea con el antebrazo; combinados con una inclinación correcta de las manetas de freno, acaban con la fatiga de manos en rutas de varias horas.",
+      "queryES": "Ergon GP1 punos bicicleta ergonomicos",
+      "queryUS": "Ergon GP1 ergonomic bike grips"
+    },
+    {
+      "name": "Crankbrothers M19",
+      "badge": "Multiherramienta para ajustar en ruta",
+      "bestFor": "Ajustar en marcha el tornillo de Reach (2/2,5 mm) y abrazaderas de manetas (4/5 mm)",
+      "priceRange": "28 – 36 € / $",
+      "keySpecs": [
+        "19 funciones incluyendo llaves Allen 2, 2,5, 3, 4, 5, 6 y 8 mm + Torx T10/T25",
+        "Tronchacadenas integrado compatible con 8–12 velocidades",
+        "Acero de alta resistencia en cuerpo de aluminio compacto (175 g)",
+        "Estuche protector incluido"
+      ],
+      "pros": [
+        "Incluye las llaves finas de 2 y 2,5 mm necesarias para el tornillo de alcance de muchas manetas",
+        "Muy compacta y duradera para llevar siempre en el maillot o bolsa"
+      ],
+      "cons": [
+        "Cuerpo algo corto para hacer palanca en ejes pasantes muy duros"
+      ],
+      "analysis": "La postura perfecta de las manetas casi nunca se clava en el garaje: se descubre en la primera bajada larga de montaña o puerto de carretera. Llevar una multiherramienta completa con puntas pequeñas de 2 mm y 2,5 mm y Torx T25 como la Crankbrothers M19 te permite afinar la inclinación y el alcance de las palancas en medio de la ruta en treinta segundos.",
+      "queryES": "Crankbrothers M19 multiherramienta bicicleta",
+      "queryUS": "Crankbrothers M19 multi tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-la-linea-recta-muneca-antebrazo",
+      "heading": "La regla de la línea recta: inclinación correcta en MTB vs. Carretera",
+      "level": 2,
+      "paragraphs": [
+        "El error más común en bicicletas nuevas salidas de tienda es llevar las manetas de freno de MTB demasiado horizontales (paralelas al suelo). Para alcanzar la palanca en esa posición, tienes que doblar las muñecas hacia arriba en extensión forzada, comprimiendo el túnel carpiano y provocando hormigueo en los dedos a los veinte minutos.",
+        "La postura biomecánica correcta exige que, cuando estás sentado o ligeramente de pie en posición de ataque con el dedo índice sobre el freno, el dorso de tu mano y tu antebrazo formen una línea recta sin quiebres. En MTB y bicicletas urbanas con manillar plano esto equivale normalmente a inclinar las manetas entre 30° y 45° hacia abajo. En manillares curvos de carretera y gravel, la parte superior de las gomas (escaladoras) debe formar una transición plana o ligeramente ascendente (0° a +5°) desde la curva del manillar."
+      ]
+    },
+    {
+      "id": "como-ajustar-el-alcance-reach-de-la-palanca",
+      "heading": "Cómo usar el tornillo de alcance (Reach) para frenar con un dedo sin fatiga",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las manetas modernas —tanto hidráulicas de MTB como STI de carretera y gravel— esconden un pequeño tornillo de ajuste de alcance (Reach Adjust) o una ruleta manual que acerca o aleja la palanca de freno respecto al puño o la cinta del manillar, sin alterar la potencia de frenada.",
+        "Si tienes manos pequeñas o sientes que en bajadas largas se te agarrotan los antebrazos («arm pump»), acerca la palanca hacia el manillar hasta que la primera falange de tu dedo índice (en MTB) o los dedos índice y corazón (en carretera desde abajo) apoyen con naturalidad en la curva exterior de la maneta sin tener que estirar toda la mano."
+      ],
+      "table": {
+        "caption": "Guía de ajuste rápido de manetas según modalidad y tamaño de mano",
+        "headers": [
+          "Parámetro",
+          "MTB / Gravel Manillar Plano",
+          "Carretera / Gravel (Drop Bar)"
+        ],
+        "rows": [
+          [
+            "Inclinación ideal",
+            "30° – 45° hacia abajo (línea recta antebrazo)",
+            "Escaladoras a 0° – +5° (continuación del manillar)"
+          ],
+          [
+            "Posición lateral (MTB)",
+            "Desplazadas hacia dentro para frenar con 1 dedo (índice)",
+            "Simétricas a ambos lados (medir con cinta)"
+          ],
+          [
+            "Ajuste de Reach",
+            "Palanca cerca: apoyo en la 1.ª–2.ª falange del índice",
+            "Acercar tornillo bajo la goma si cuesta frenar abajo"
+          ],
+          [
+            "Par de apriete abrazadera",
+            "4 – 5 Nm (que gire en caída fuerte sin romper)",
+            "5 – 6 Nm según fabricante del manillar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "posicion-lateral-en-mtb-frenar-con-un-dedo",
+      "heading": "El truco de MTB: desliza la abrazadera hacia dentro para frenar con un solo dedo",
+      "level": 2,
+      "paragraphs": [
+        "En bicicletas de montaña con frenos de disco hidráulicos modernos ya no hace falta frenar con dos o tres dedos. De hecho, frenar con dos dedos te deja solo dos dedos agarrando el puño y reduce drásticamente el control del manillar en zonas de piedras.",
+        "Desliza la abrazadera del freno hacia el centro del manillar dejando entre 1,5 y 2,5 centímetros de separación respecto al borde interior del puño. Así tu dedo índice caerá exactamente en el extremo curvo de la palanca (donde hay máxima palanca mecánica), mientras tus otros tres dedos y el pulgar sujetan el manillar con firmeza total."
+      ],
+      "callout": {
+        "label": "Simetría exacta en carretera",
+        "text": "En manillares de carretera, antes de encintar o apretar definitivo, coloca una regla rígida apoyada por debajo de las puntas inferiores del manillar o mide desde el centro de la potencia para verificar que ambas manetas están exactamente a la misma altura."
+      }
+    },
+    {
+      "id": "alineacion-de-los-pulsadores-de-cambio",
+      "heading": "No olvides los pulsadores de cambio y el mando de tija telescópica",
+      "level": 2,
+      "paragraphs": [
+        "Una vez fijada la posición cómoda de los frenos, ajusta las palancas de cambio (y el mando remoto de la tija telescópica o bloqueo de horquilla) de modo que tu pulgar las alcance con un movimiento corto sin tener que soltar el agarre del puño ni girar la muñeca hacia dentro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde está el tornillo para acercar las manetas en Shimano o SRAM?",
+      "answer": "En frenos hidráulicos MTB de gama media-alta suele ser una pequeña ruleta lateral o un tornillo Allen de 2 mm situado en la parte interior o frontal de la palanca. En manetas de carretera Shimano STI, levanta la goma superior por delante para ver el tornillo Allen de 2 mm de ajuste de Reach."
+    },
+    {
+      "question": "¿Es malo girar las manetas de carretera ligeramente hacia dentro?",
+      "answer": "Un giro sutil hacia dentro de unos 5°–10° (muy habitual en gravel y carretera moderna) resulta muy ergonómico porque sigue el ángulo natural de las muñecas y reduce ligeramente la anchura frontal aerodinámica, siempre que no dificulte el accionamiento de las palancas de cambio hacia dentro."
+    },
+    {
+      "question": "¿Por qué se me duermen las manos en bajadas largas incluso con buen ajuste?",
+      "answer": "Además de revisar la inclinación y acercar el Reach de la maneta, comprueba si llevas el sillín inclinado hacia abajo (lo que te hace resbalar y cargar demasiado peso en las manos) o si necesitas bajar ligeramente la presión de la cubierta delantera y la horquilla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "como-calcular-talla-bicicleta-altura-entrepierna"
+  ],
+  "wordCount": 1218,
+  "readTime": "6 min de lectura"
+}

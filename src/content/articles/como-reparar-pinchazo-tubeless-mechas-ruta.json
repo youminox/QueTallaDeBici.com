@@ -1,0 +1,184 @@
+{
+  "id": 199,
+  "slug": "como-reparar-pinchazo-tubeless-mechas-ruta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Cómo Reparar un Pinchazo Tubeless en Ruta con Mechas en 60 Segundos",
+  "metaDescription": "Cuándo el líquido sellante no basta, cómo insertar una mecha con punzón sin dañar la cinta de fondo de llanta y cuándo poner cámara.",
+  "primaryKeyword": "como reparar pinchazo tubeless mechas ruta",
+  "secondaryKeywords": [
+    "como reparar pinchazo tubeless mechas ruta espana",
+    "como reparar pinchazo tubeless mechas ruta latinoamerica",
+    "guia practica como reparar pinchazo tubeless mechas ruta"
+  ],
+  "amazonBrandsModels": [
+    "Cycplus AS2 Pro",
+    "Crankbrothers M19"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Gravel / Carretera Tubeless",
+    "sizingStandard": "Mechas finas 1,5 mm (Carretera/Gravel) · Mechas gruesas 3,5 mm (MTB)",
+    "compatibility": "Neumáticos Tubeless Ready con líquido sellante de látex",
+    "keyAlert": "No empujes el punzón de la mecha demasiado profundo en llantas de perfil bajo: podrías perforar la cinta de fondo de llanta y perder el sellado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si un pinchazo en rueda tubeless supera los 3–4 mm y el líquido sellante no logra taponarlo tras girar el agujero hacia abajo, inserta una mecha de caucho con el punzón en ángulo recto dejando 5–8 mm fuera, gira un cuarto de vuelta y retira el punzón suavemente sujetando los extremos. Reinfla la cubierta a su presión de trabajo (2–3 bar en MTB/gravel) con un mini inflador eléctrico o bomba, y gira la rueda para que el látex selle alrededor de la mecha.",
+  "products": [
+    {
+      "name": "Cycplus AS2 Pro",
+      "badge": "Mini inflador eléctrico ruta",
+      "bestFor": "Reinflar cubiertas tubeless tras poner una mecha sin gastar bombonas de CO2",
+      "priceRange": "85 – 110 € / $",
+      "keySpecs": [
+        "Tamaño bolsillo (70 × 49 × 28 mm) y peso pluma de 120 g",
+        "Presión máxima de 120 PSI (8,2 bar) con pantalla LED digital",
+        "Parada automática al alcanzar la presión programada",
+        "Compatible con válvulas Presta y Schrader con carga rápida USB-C"
+      ],
+      "pros": [
+        "Evita que el CO2 frío coagule y estropee el líquido sellante tubeless dentro de la rueda",
+        "Cabe en el maillot o bolsa de sillín igual que un par de cartuchos CO2",
+        "Infla 2 ruedas completas de carretera o 3 de MTB/gravel con una sola carga"
+      ],
+      "cons": [
+        "Emite ruido metálico fuerte durante los 40–60 segundos de inflado",
+        "Se calienta la boquilla tras inflar dos ruedas seguidas (incluye funda silicona)"
+      ],
+      "analysis": "El Cycplus AS2 Pro es el compañero perfecto para un kit de mechas tubeless. Muchos ciclistas llevan bombonas de CO2 en ruta, pero el gas helado del CO2 reacciona con muchos líquidos sellantes a base de amoniaco o látex natural creando grumos sólidos ('monstruos de látex') y obligando a cambiar el líquido al llegar a casa. Con este mini compresor eléctrico de 120 gramos reinflas la cubierta con aire normal tras insertar la mecha, ves la presión exacta en BAR o PSI en su pantalla y sigues rodando en un minuto.",
+      "queryES": "Cycplus AS2 Pro mini inflador bicicleta",
+      "queryUS": "Cycplus AS2 Pro mini bike pump"
+    },
+    {
+      "name": "Crankbrothers M19",
+      "badge": "Multiherramienta fiable",
+      "bestFor": "Acompañar al kit de mechas si toca desmontar rueda, eje o cortar sobrante",
+      "priceRange": "28 – 36 € / $",
+      "keySpecs": [
+        "19 funciones incluyendo Allen 2 a 8 mm para ejes pasantes",
+        "Llaves Torx T10 y T25 más tronchacadenas",
+        "Estuche metálico protector de 175 g",
+        "Acero de alta resistencia"
+      ],
+      "pros": [
+        "Imprescindible si el corte es demasiado grande y debes desmontar el eje pasante para poner cámara",
+        "Cuerpo compacto duradero",
+        "Excelente relación calidad-precio"
+      ],
+      "cons": [
+        "No integra punzón de mechas en el propio cuerpo (para eso existe el kit Cigar Tool aparte)",
+        "Sin desmontables de cubierta incluidos"
+      ],
+      "analysis": "Aunque las mechas evitan desmontar la rueda en el 90 % de los pinchazos tubeless, siempre debes estar preparado para el 10 % restante: una raja lateral en el flanco que obliga a sacar el eje pasante y meter una cámara de repuesto. La Crankbrothers M19 aporta la llave Allen de 6 mm u 8 mm necesaria para aflojar ejes pasantes modernos sin redondearlos.",
+      "queryES": "Crankbrothers M19 multiherramienta",
+      "queryUS": "Crankbrothers M19 multi tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-esperar-al-liquido-y-cuando-usar-mecha",
+      "heading": "Cuándo dejar actuar al líquido sellante y cuándo poner una mecha",
+      "level": 2,
+      "paragraphs": [
+        "El primer instinto al oír el silbido de un pinchazo tubeless no debe ser detenerse y clavar una mecha de inmediato. Si es un pincho fino de zarza o un cristal pequeño (< 3 mm), detente, gira la rueda para que el agujero quede abajo del todo (a las 6 en punto) y espera 15–20 segundos a que el líquido se acumule y selle el orificio.",
+        "Solo debes recurrir a la mecha cuando el agujero supera los 3–4 mm, cuando escupe chorros de látex sin cerrar o cuando el pinchazo está en una zona donde la cubierta flexiona mucho y vuelve a abrirse al volver a rodar."
+      ],
+      "table": {
+        "caption": "Guía rápida de actuación ante un pinchazo en rueda tubeless",
+        "headers": [
+          "Tamaño / Ubicación del corte",
+          "Solución en ruta",
+          "Grosor de mecha recomendado"
+        ],
+        "rows": [
+          [
+            "Pinchazo fino < 3 mm en banda rodadura",
+            "Gira agujero abajo y deja sellar al líquido",
+            "Ninguna"
+          ],
+          [
+            "Corte 3 – 5 mm en banda rodadura",
+            "1 mecha fina o mediana",
+            "1,5 mm (carretera/gravel) o 3,5 mm (MTB)"
+          ],
+          [
+            "Corte 6 – 8 mm en MTB/Gravel",
+            "2 mechas juntas o 1 mecha gruesa doblada",
+            "3,5 mm (doble inserción)"
+          ],
+          [
+            "Raja lateral > 8 mm junto al aro o flanco",
+            "Limpiar, poner parche interno/billete y meter cámara",
+            "La mecha no aguanta en flanco rajado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-poner-mecha-sin-danar-llanta",
+      "heading": "Paso a paso para insertar la mecha en 60 segundos sin perforar la cinta",
+      "level": 2,
+      "paragraphs": [
+        "1) Localiza el pinchazo y retira el pincho, clavo o cristal con cuidado; si la rueda aún tiene aire, no la desinfles del todo porque la cubierta firme ofrece resistencia para clavar el punzón. 2) Enhebra la mecha en el ojal del punzón centrándola por la mitad (si es un pinchazo pequeño en carretera o gravel, usa mecha fina de 1,5 mm; en MTB, la de 3,5 mm).",
+        "3) Introduce el punzón empujando firme y recto —no en ángulo demasiado inclinado si la cubierta es estrecha— solo hasta que quede aproximadamente un centímetro de mecha asomando por fuera. En llantas de perfil bajo de MTB, vigila no clavar el punzón hasta el fondo para no atravesar la cinta tubeless del fondo de llanta. 4) Gira el punzón un cuarto de vuelta, retíralo despacio sujetando o dejando que el neumático atrape la mecha, reinfla y rueda suave un minuto."
+      ],
+      "callout": {
+        "label": "No cortes la mecha al ras",
+        "text": "Deja al menos 5 mm de goma asomando por fuera tras retirar el punzón: el propio asfalto o la tierra la aplastarán formando un tapón más ancho ('seta') que impide que salga disparada."
+      }
+    },
+    {
+      "id": "co2-vs-bomba-electrica-o-manual",
+      "heading": "Por qué tener cuidado con el CO2 en neumáticos tubeless",
+      "level": 2,
+      "paragraphs": [
+        "Las bombonas de CO2 son rapidísimas, pero presentan dos inconvenientes documentados en sistemas tubeless: el gas sale a temperaturas bajo cero y puede coagular el látex líquido convirtiéndolo en una pelota sólida inútil, y además el CO2 atraviesa las paredes del caucho mucho más rápido que el aire normal, por lo que perderás presión al día siguiente.",
+        "Si usas CO2 para salir del paso en ruta, procura situar la válvula en la parte superior (a las 12 en punto) para que el chorro frío no impacte directo sobre el charco de líquido del fondo, o bien utiliza un mini inflador eléctrico como el Cycplus AS2 Pro o una bomba de mano."
+      ]
+    },
+    {
+      "id": "cuando-toca-poner-camara-y-limpiar",
+      "heading": "Plan B: cuándo rendirse con las mechas y montar cámara de repuesto",
+      "level": 2,
+      "paragraphs": [
+        "Llevar mechas no te exime de llevar una cámara de repuesto (o cámara ultraligera de TPU que ocupa el tamaño de un gel) y dos desmontables. Si la cubierta sufre una raja en el flanco lateral donde la lona es fina, la presión interna abrirá el corte y escupirá cualquier mecha que intentes poner.",
+        "En ese escenario, desenrosca la válvula tubeless (usa unos alicates pequeños o la muesca de tu herramienta si la tuerca está pegada por el látex seco), coloca un refuerzo interior sobre la raja (un parche grueso o incluso el envoltorio doblado de una barrita energética), mete la cámara e infla con suavidad."
+      ],
+      "bullets": [
+        "Lleva siempre al menos 1 cámara TPU + 2 desmontables como seguro de vida.",
+        "Comprueba cada 3–4 meses que las mechas de tu kit sigan pegajosas y no resecas.",
+        "Al llegar a casa, revisa el nivel de líquido sellante por si perdiste mucho durante el pinchazo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede seguir usando indefinidamente una cubierta con una mecha puesta?",
+      "answer": "En MTB y gravel, una mecha bien sellada suele durar toda la vida útil restante de la cubierta sin problemas. En carretera a altas presiones (5–6,5 bar), conviene considerarla una reparación de emergencia y poner un parche específico tubeless por dentro al llegar a casa si el agujero era grande."
+    },
+    {
+      "question": "¿Qué hago si la mecha sale disparada hacia fuera al inflar?",
+      "answer": "Eso ocurre cuando el agujero es demasiado ancho para una sola mecha fina o cuando falta presión/pegajosidad. Retira la mecha, inserta una más gruesa de 3,5 mm (o dos juntas en el ojal), gira la zona hacia abajo para que el líquido la impregne y no infles al máximo de golpe."
+    },
+    {
+      "question": "¿Funcionan las mechas en neumáticos tubeless de carretera a 6 bar?",
+      "answer": "Sí, pero debes usar mechas finas de 1,5 mm específicas para carretera/gravel y preferiblemente en cubiertas de 28 mm o más que trabajan entre 4,5 y 5,5 bar. A más de 7 bar las mechas tradicionales pierden eficacia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+    "giro-agilis-mips-casco-ciclismo-analisis"
+  ],
+  "wordCount": 1353,
+  "readTime": "7 min de lectura"
+}

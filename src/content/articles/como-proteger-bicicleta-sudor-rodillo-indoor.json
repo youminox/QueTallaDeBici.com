@@ -1,0 +1,191 @@
+{
+  "id": 255,
+  "slug": "como-proteger-bicicleta-sudor-rodillo-indoor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Cómo Proteger tu Bicicleta del Sudor Corrosivo al Entrenar en Rodillo",
+  "metaDescription": "Dónde ataca la sal del sudor (dirección, tornillos de potencia y manillar de aluminio) y rutina rápida de ventilación y limpieza post-sesión.",
+  "primaryKeyword": "como proteger bicicleta sudor rodillo indoor",
+  "secondaryKeywords": [
+    "como proteger bicicleta sudor rodillo indoor espana",
+    "como proteger bicicleta sudor rodillo indoor latinoamerica",
+    "guia practica como proteger bicicleta sudor rodillo indoor"
+  ],
+  "amazonBrandsModels": [
+    "Tacx Sweat Cover",
+    "Muc-Off Nano Tech"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Rodillo Indoor / Zwift / Entrenamiento en Casa",
+    "sizingStandard": "Zonas críticas: Potencia, Dirección, Manillar aluminio y Pedalier",
+    "compatibility": "Protector triangular de cuadro + Cinta aislante bajo cinta de manillar",
+    "keyAlert": "El sudor atrapado bajo la cinta del manillar corroe el aluminio por picadura oculta hasta partir el manillar en un bache."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sudor humano contiene sales minerales altamente corrosivas que, al entrenar sin viento en un rodillo indoor, gotean de forma continua sobre la potencia, los rodamientos de dirección, el tubo superior y el manillar. Para proteger tu bici coloca un protector textil antisudor (como el Tacx Sweat Cover), usa una toalla sobre el manillar, pon un ventilador potente delante y pasa un paño húmedo tras cada sesión.",
+  "products": [
+    {
+      "name": "Tacx Sweat Cover Protector de Sudor",
+      "badge": "Escudo esencial para rodillo",
+      "bestFor": "Proteger potencia, dirección, tubo superior y portabidones de las gotas de sudor en sesiones indoor.",
+      "priceRange": "18 – 25 € / $",
+      "keySpecs": [
+        "Tejido multicapa muy absorbente que intercepta el sudor antes de tocar el cuadro",
+        "Fijación elástica rápida desde la tija del sillín hasta el manillar",
+        "Lavable a máquina tras cada semana de entrenamiento",
+        "Versión disponible con bolsillo transparente para smartphone en la potencia"
+      ],
+      "pros": [
+        "Cubre directamente la zona más vulnerable: potencia, tapa de dirección y tubo superior",
+        "No roza con las rodillas al pedalear sentado ni de pie"
+      ],
+      "cons": [
+        "No sustituye a una toalla sobre las manetas si sudas mucho por las manos"
+      ],
+      "analysis": "Colocar una toalla suelta sobre el tubo horizontal suele acabar con la toalla caída en el suelo a los diez minutos o rozando los muslos. El Tacx Sweat Cover se tensa entre la tija del sillín y el manillar creando una hamaca absorbente justo debajo de tu cara y pecho, evitando que el sudor salado se filtre en los rodamientos de dirección y los portabidones.",
+      "queryES": "Tacx Sweat Cover protector sudor rodillo",
+      "queryUS": "Tacx Sweat Cover bike trainer"
+    },
+    {
+      "name": "Muc-Off Nano Tech Limpiador Spray 1L",
+      "badge": "Limpieza rápida post-rodillo",
+      "bestFor": "Neutralizar la sal del sudor en potencia, frenos y cuadro tras bajar del rodillo.",
+      "priceRange": "12 – 18 € / $",
+      "keySpecs": [
+        "Fórmula alcalina suave biodegradable segura en carbono, aluminio y anodizados",
+        "Disuelve cristales de sal seca sin necesidad de manguera",
+        "Seguro en manetas electrónicas Di2/AXS y pantallas",
+        "Botella pulverizadora de 1 litro"
+      ],
+      "pros": [
+        "Basta pulverizar sobre un paño de microfibra y repasar potencia y tubo superior",
+        "Deja una capa limpia sin residuos corrosivos"
+      ],
+      "cons": [
+        "No usar directamente en exceso dentro de los rodamientos abiertos"
+      ],
+      "analysis": "En el rodillo no manchas la bicicleta de barro, pero la cubres de sal y bebidas isotónicas pegajosas. Tener a mano un pulverizador Muc-Off Nano Tech y una microfibra junto al rodillo te permite limpiar la potencia, las manetas y los portabidones en 60 segundos al terminar la sesión antes de que la sal cristalice.",
+      "queryES": "Muc-Off Nano Tech limpiador bicicleta",
+      "queryUS": "Muc-Off Nano Tech bike cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sudor-indoor-destruye-bici",
+      "heading": "Por qué una sesión de rodillo corroe más que diez salidas bajo lluvia",
+      "level": 2,
+      "paragraphs": [
+        "En carretera abierta, el viento de marcha evapora gran parte del sudor y el agua de lluvia es dulce y relativamente neutra. En una habitación cerrada sobre el rodillo, en cambio, tu cuerpo puede perder entre 0,8 y 1,5 litros de sudor por hora cargado de cloruro sódico y ácidos orgánicos, cayendo gota a gota exactamente sobre los mismos puntos fijos durante sesenta o noventa minutos.",
+        "Cuando esa salmuera se filtra por las ranuras de la tapa de la potencia, las gomas de las manetas o bajo la cinta del manillar, provoca corrosión galvánica rápida entre tornillos de acero y piezas de aluminio: en cuestión de un invierno puedes encontrarte con tornillos de potencia soldados por el óxido, rodamientos de dirección gripados o incluso corrosión oculta en manillares de aluminio."
+      ]
+    },
+    {
+      "id": "zonas-mas-vulnerables-bicicleta",
+      "heading": "Las 5 zonas más vulnerables al sudor (y cómo blindarlas)",
+      "level": 2,
+      "paragraphs": [
+        "Conocer dónde se acumula la sal te permite prevenir averías caras con gestos sencillos antes de empezar la temporada de invierno."
+      ],
+      "bullets": [
+        "Tornillos de la potencia y tapa de dirección: aplica una microgota de grasa en la cabeza Allen de los tornillos y cubre la potencia con una toalla o protector Tacx.",
+        "Manillar de aluminio bajo la cinta: cambia la cinta cada año al terminar el invierno para inspeccionar si hay polvo blanco de aluminio oxidado.",
+        "Rodamiento superior de dirección: si notas la dirección dura o con arenilla al girar el manillar en primavera, desmonta y engrasa con grasa marina hidrófuga.",
+        "Tornillos de portabidón y desviador delantero: suelen recibir goterones de sudor y salpicaduras de bidón isotónico; límpialos tras cada sesión.",
+        "Tija de sillín en cuadros de aluminio: saca y limpia la tija cada dos meses para evitar que el sudor baje por la ranura y suelde la tija."
+      ]
+    },
+    {
+      "id": "tabla-puntos-criticos-sudor-prevencion",
+      "heading": "Tabla de daños por sudor en rodillo y prevención recomendada",
+      "level": 2,
+      "paragraphs": [
+        "Revisa esta tabla de mantenimiento preventivo para mantener tu bicicleta impecable durante toda la temporada de entrenamiento indoor."
+      ],
+      "table": {
+        "caption": "Zonas afectadas por el sudor en rodillo indoor y cómo protegerlas",
+        "headers": [
+          "Componente",
+          "Daño habitual por sudor",
+          "Prevención antes de entrenar",
+          "Mantenimiento periódico"
+        ],
+        "rows": [
+          [
+            "Manillar de aluminio",
+            "Corrosión por picadura bajo la cinta (riesgo de rotura)",
+            "Toalla sobre manillar + cinta aislante protectora debajo",
+            "Retirar cinta y revisar el metal cada 6-12 meses"
+          ],
+          [
+            "Rodamientos de dirección",
+            "Óxido y bloqueo al girar el manillar",
+            "Protector Tacx Sweat Cover sobre potencia",
+            "Engrasar con grasa marina resistente al agua antes del invierno"
+          ],
+          [
+            "Tornillería de potencia y calas",
+            "Cabezas oxidadas y roscas gripadas",
+            "Usar tornillos de acero inox o titanio con grasa",
+            "Repasar con paño húmedo tras cada sesión"
+          ],
+          [
+            "Gomas y mecanismos de manetas",
+            "Sal cristalizada que traba levas de cambio",
+            "Colocar toalla sobre escaladores al hacer series",
+            "Limpiar bajo las gomas con paño húmedo semanalmente"
+          ],
+          [
+            "Suelo y patas del rodillo",
+            "Manchas de sal y humedad",
+            "Esterilla de goma EVA debajo del conjunto",
+            "Pasar bayeta húmeda cada semana"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "importancia-ventilador-y-rutina-2-minutos",
+      "heading": "El papel del ventilador potente y la rutina de 2 minutos al terminar",
+      "level": 2,
+      "paragraphs": [
+        "La mejor inversión para proteger tu bicicleta (y ganar hasta un 10 % de rendimiento en vatios al no sobrecalentarte) es colocar un ventilador potente de suelo o tipo turbina apuntando directamente a tu torso y cara. Al generar una corriente de aire continua, gran parte del sudor se evapora directamente de tu piel antes de llegar a gotear sobre el cuadro.",
+        "Al bajarte del rodillo, dedica exactamente dos minutos a una rutina fija: retira el protector de sudor para ventilarlo, pasa un paño de microfibra humedecido con agua o limpiador suave por la potencia, las manetas, el tubo superior y los portabidones, y abre la ventana para bajar la humedad de la habitación."
+      ],
+      "callout": {
+        "label": "Truco de taller bajo la cinta",
+        "text": "Si entrenas muchas horas en rodillo con manillar de aluminio, da una vuelta limpia de cinta aislante de PVC sobre la zona superior del manillar antes de encintar: actúa como barrera impermeable frente al sudor."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El sudor también daña los cuadros y manillares de fibra de carbono?",
+      "answer": "La fibra de carbono en sí misma no se oxida como el aluminio, pero las piezas metálicas pegadas o atornilladas a ella (casquillos de portabidón, pistas de dirección de aluminio, tornillos de la potencia y manetas de cambio) sí sufren corrosión severa por la sal del sudor."
+    },
+    {
+      "question": "¿Es mejor usar una bicicleta vieja dedicada solo para el rodillo?",
+      "answer": "Si tienes una bicicleta de aluminio antigua de reserva y espacio en casa, dejarla fija en el rodillo es la solución más cómoda y protege tu bicicleta principal de carretera de todo desgaste de sudor, cadena y aprietes."
+    },
+    {
+      "question": "¿Sirve poner una toalla de baño normal sobre el manillar?",
+      "answer": "Sí, una toalla pequeña doblada sobre la parte plana del manillar y las manetas ayuda mucho, pero combínala con un protector tipo Tacx Sweat Cover en el tubo horizontal porque la toalla no cubre la unión de la potencia ni los portabidones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "garmin-edge-540-ciclocomputador-gps-analisis"
+  ],
+  "wordCount": 1200,
+  "readTime": "6 min de lectura"
+}

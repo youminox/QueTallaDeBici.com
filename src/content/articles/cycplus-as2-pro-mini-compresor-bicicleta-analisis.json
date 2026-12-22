@@ -1,0 +1,212 @@
+{
+  "id": 269,
+  "slug": "cycplus-as2-pro-mini-compresor-bicicleta-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Cycplus AS2 Pro: Análisis del Mini Compresor de Bolsillo (120 g y 120 PSI)",
+  "metaDescription": "Review del mini inflador eléctrico Cycplus AS2 Pro con pantalla digital para llevar en el maillot: cuántos inflados da por carga y uso con cámaras TPU.",
+  "primaryKeyword": "cycplus as2 pro mini compresor bicicleta analisis",
+  "secondaryKeywords": [
+    "cycplus as2 pro mini compresor bicicleta analisis espana",
+    "cycplus as2 pro mini compresor bicicleta analisis latinoamerica",
+    "comparativa cycplus as2 pro mini compresor bicicleta analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Cycplus AS2 Pro",
+    "Xiaomi Portable Electric Air Compressor 2",
+    "Lezyne Pocket Drive"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / TPU",
+    "sizingStandard": "Peso: 120 g / Medidas: 70×49×28 mm / Máx. 120 PSI (8,2 bar)",
+    "compatibility": "Válvula Presta & Schrader + Latiguillo extensor para TPU",
+    "keyAlert": "Usa siempre el latiguillo flexible incluido si inflas cámaras TPU con válvula de plástico para evitar que el calor de la boquilla la derrita."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Cycplus AS2 Pro es el mini inflador eléctrico portátil más equilibrado para llevar en el maillot o bolsa de sillín: pesa solo 120 gramos, alcanza hasta 120 PSI (8,2 bar) con auto-parada digital exacta y carga al 100 % por USB-C en 30 minutos. Da para inflar por completo dos cubiertas de carretera de 700×28C a 80 PSI (o tres ruedas de MTB a 25 PSI) por carga, sustituyendo con creces a las bombonas desechables de CO2.",
+  "comparisonTable": {
+    "caption": "Cycplus AS2 Pro frente a Xiaomi Air Compressor 2 y Lezyne Pocket Drive",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Peso real",
+      "Presión máx.",
+      "Capacidad / Ventaja clave"
+    ],
+    "rows": [
+      [
+        "Cycplus AS2 Pro",
+        "Eléctrico bolsillo",
+        "120 g",
+        "120 PSI (8,2 bar)",
+        "2–3 cubiertas ruta; pantalla digital + auto-parada"
+      ],
+      [
+        "Xiaomi Portable Electric Air Compressor 2",
+        "Eléctrico casa/mochila",
+        "490 g",
+        "150 PSI (10,3 bar)",
+        "6–8 cubiertas; ideal para casa y coche, grande para maillot"
+      ],
+      [
+        "Lezyne Pocket Drive",
+        "Manual CNC aluminio",
+        "79 g",
+        "160 PSI (11 bar)",
+        "Inflados ilimitados; requiere esfuerzo manual (~200 bombeos)"
+      ],
+      [
+        "Cycplus AS2 (Estándar)",
+        "Eléctrico sin pantalla",
+        "97 g",
+        "100 PSI (6,9 bar)",
+        "Más barato y ligero, pero sin lectura exacta de PSI"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cycplus AS2 Pro",
+      "badge": "Rey eléctrico de bolsillo",
+      "bestFor": "Ciclistas de carretera, gravel y MTB que quieren olvidarse de bombonas CO2 y bombear a mano",
+      "priceRange": "85 – 110 € / $",
+      "keySpecs": [
+        "Peso ultraligero de 120 gramos y dimensiones diminutas (70 × 49 × 28 mm)",
+        "Pantalla LED digital con preselección de presión y auto-parada (PSI / Bar)",
+        "Batería de 7,4V 420 mAh con carga rápida USB-C en 30 minutos",
+        "Incluye funda de silicona térmica, boquilla Presta/Schrader y latiguillo extensor"
+      ],
+      "pros": [
+        "Cabe sin abultar en el bolsillo del maillot o bolsa de sillín pequeña",
+        "Mide y detiene el inflado con precisión exacta en PSI o Bar",
+        "Incluye latiguillo flexible imprescindible para válvulas TPU sensibles al calor"
+      ],
+      "cons": [
+        "Hace un ruido agudo notable mientras comprime el aire (como cualquier mini compresor)",
+        "Autonomía justa para 2 cubiertas de carretera (insuficiente si pinchas 4 veces en una ruta)"
+      ],
+      "analysis": "El Cycplus AS2 Pro resuelve las dos carencias de la primera generación de mini infladores de bolsillo: incorpora una pantalla digital nítida que detiene el motor exactamente en la presión que has programado (por ejemplo, 75 PSI en carretera o 35 PSI en gravel), y añade en la caja un latiguillo extensor flexible junto con una funda de silicona aislante. ¿Por qué es tan importante ese latiguillo? Porque los mini compresores alcanzan altas temperaturas en la boquilla metálica al comprimir aire a 80 PSI; si conectas el inflador directo a una cámara TPU con válvula de plástico, puedes deformarla, mientras que el tubo extensor disipa el calor por completo. En pruebas reales de ruta, hincha una cubierta 700×28C desde cero hasta 80 PSI en unos 50–60 segundos y conserva batería suficiente para un segundo pinchazo completo.",
+      "queryES": "cycplus as2 pro mini inflador",
+      "queryUS": "cycplus as2 pro mini bike pump"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "El mejor para casa y coche",
+      "bestFor": "Ajustar presiones antes de salir en casa, talonado suave o llevar en el coche/mochila",
+      "priceRange": "38 – 50 € / $",
+      "keySpecs": [
+        "Batería de gran capacidad (2.000 mAh) capaz de inflar hasta 8–10 ruedas de bici",
+        "Presión máxima de 150 PSI con pantalla digital y linterna LED",
+        "Puerto USB-C y manguera integrada con adaptador rápido",
+        "Peso aproximado de 490 gramos"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Cycplus AS2 Pro",
+        "Batería enorme que sirve incluso para coche, moto y patinete",
+        "No se calienta casi nada en usos cortos"
+      ],
+      "cons": [
+        "Demasiado pesado (490 g) y voluminoso para llevar en el maillot de carretera",
+        "Tarda unas 3 horas en cargarse por completo"
+      ],
+      "analysis": "El Xiaomi Air Compressor 2 es un clásico imbatible por unos 45 euros si buscas un compresor digital para tener en el recibidor de casa o en el maletero del coche. Sin embargo, con casi medio kilo de peso es inviable llevarlo en la espalda en rutas deportivas, terreno donde reina el Cycplus AS2 Pro.",
+      "queryES": "xiaomi portable electric air compressor 2",
+      "queryUS": "xiaomi portable electric air compressor 2"
+    },
+    {
+      "name": "Lezyne Pocket Drive",
+      "badge": "Respaldo manual eterno",
+      "bestFor": "Rutas épicas de ultradistancia donde no quieres depender de baterías",
+      "priceRange": "28 – 36 € / $",
+      "keySpecs": [
+        "Cuerpo de aluminio CNC mecanizado con apenas 79 gramos",
+        "Manguera flexible ABS integrada que evita doblar el obús Presta",
+        "Capaz de alcanzar hasta 160 PSI (con esfuerzo físico)",
+        "Longitud mínima de 140 mm"
+      ],
+      "pros": [
+        "No se queda nunca sin batería ni sufre bajo lluvia torrencial",
+        "41 gramos más ligera que el Cycplus AS2 Pro",
+        "Manguera roscada que protege la válvula al bombear"
+      ],
+      "cons": [
+        "Inflar a 80 PSI requiere unos 200 bombeos intensos a mano",
+        "Sin manómetro integrado"
+      ],
+      "analysis": "La Lezyne Pocket Drive es la alternativa manual más fiable si haces salidas de bikepacking de varios días sin acceso a enchufes. Ocupa lo mismo que un rotulador grueso, pesa 79 gramos y nunca te dejará tirado, aunque requiere fuerza de brazos para pasar de 65 PSI.",
+      "queryES": "lezyne pocket drive minibomba",
+      "queryUS": "lezyne pocket drive mini pump"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuantos-inflados-da-cycplus-as2-pro",
+      "heading": "Rendimiento real del Cycplus AS2 Pro: cuántos inflados da por carga",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones reales con batería cargada al 100 %, el Cycplus AS2 Pro ofrece energía suficiente para inflar dos cubiertas de carretera de 700×28C desde cero hasta 80 PSI (5,5 bar), o bien dos cubiertas de 700×25C hasta 95–100 PSI. Si practicas gravel (700×40C a 38 PSI) o MTB (29×2.25\" a 25 PSI), alcanza para tres inflados completos o hasta cuatro ajustes de presión.",
+        "Ten en cuenta un detalle importante: durante el segundo inflado consecutivo el cilindro metálico se calienta bastante. Por eso la funda de silicona negra incluida en la caja debe llevarse siempre puesta para poder sujetar el compresor sin quemarte los dedos."
+      ]
+    },
+    {
+      "id": "uso-seguro-con-camaras-tpu-y-tubeless",
+      "heading": "Precaución vital al usarlo con cámaras TPU y cubiertas Tubeless",
+      "level": 2,
+      "paragraphs": [
+        "El auge de las cámaras ultraligeras de TPU (como RideNow o Tubolito) ha hecho que muchos ciclistas compren el Cycplus AS2 Pro como pareja perfecta. Si conectas la boquilla directa sin manguera sobre una válvula de plástico TPU durante 60 segundos a 80 PSI, el calor generado por la compresión puede ablandar la base de la válvula y provocar una fuga de aire.",
+        "La solución ya viene dentro de la propia caja del Cycplus AS2 Pro: enrosca siempre el latiguillo extensor flexible incluido antes de inflar cualquier cámara TPU. En cubiertas Tubeless con válvula metálica puedes usarlo directamente o con el latiguillo; además, su caudal inicial ayuda a talonar cubiertas en ruta mucho mejor que una minibomba manual lenta."
+      ],
+      "callout": {
+        "label": "No lo mojes bajo lluvia fuerte",
+        "text": "El Cycplus AS2 Pro NO es sumergible ni resistente a lluvia intensa (tiene rejillas de ventilación para refrigerar el motor). Guárdalo siempre dentro de una bolsita zip hermética o dentro de la bolsa de sillín si sales con previsión de agua."
+      }
+    },
+    {
+      "id": "as2-vs-as2-pro-vs-as2-pro-max",
+      "heading": "Diferencias entre Cycplus AS2, AS2 Pro y AS2 Pro Max",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon conviven tres modelos casi idénticos de Cycplus. El AS2 básico (97 g) carece de pantalla digital y para automáticamente al llegar a 100 PSI, por lo que no sabes a qué presión exacta estás rodando. El AS2 Pro (120 g) es el punto dulce: añade pantalla digital, auto-parada programable hasta 120 PSI y mayor batería.",
+        "Finalmente, el AS2 Pro Max (205 g) duplica la capacidad de batería para llegar a 4 cubiertas por carga, pero pierde gran parte de la ventaja de tamaño y peso ultraligero para el bolsillo del maillot."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar el Cycplus AS2 Pro en Amazon",
+    "paragraphs": [
+      "Comprueba que el anuncio especifica 'AS2 Pro' (con pantalla digital y hasta 120 PSI) y no la versión antigua AS2 sin pantalla. Al sacarlo de la caja, realiza una carga completa de 30 minutos con el cable USB-C incluido y prueba el adaptador de válvula Presta en casa antes de tu primera ruta.",
+      "Si sueles hacer rutas de más de 150 km en grupo o por zonas remotas, lleva además una pequeña cámara TPU y un juego de mechas tubeless junto al Cycplus AS2 Pro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Cycplus AS2 Pro sirve para talonar una cubierta tubeless desde cero?",
+      "answer": "Puede talonar cubiertas tubeless fáciles si los flancos ya ajustan bien a la llanta, pero no tiene el golpe instantáneo de aire de un compresor de taller o una bombona de CO2 de 25 g para cubiertas muy sueltas."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda en inflar una rueda de carretera?",
+      "answer": "Alrededor de 50 a 60 segundos para llevar una cubierta de 700×28C desde 0 hasta 80 PSI (5,5 bar), y unos 35 segundos en una cubierta de MTB de 29 pulgadas hasta 25 PSI."
+    },
+    {
+      "question": "¿Se puede llevar el Cycplus AS2 Pro en el equipaje de mano de un avión?",
+      "answer": "Sí. Su batería de 420 mAh a 7,4V equivale a apenas 3,1 Wh, muy por debajo del límite internacional de 100 Wh permitido en cabina de pasajeros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+    "como-calcular-altura-sillin-bicicleta-formula-0885"
+  ],
+  "wordCount": 1400,
+  "readTime": "7 min de lectura"
+}

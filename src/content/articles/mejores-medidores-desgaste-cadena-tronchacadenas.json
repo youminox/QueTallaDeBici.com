@@ -1,0 +1,276 @@
+{
+  "id": 160,
+  "slug": "mejores-medidores-desgaste-cadena-tronchacadenas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Mejores Medidores de Desgaste de Cadena (0,5 / 0,75) y Tronchacadenas",
+  "metaDescription": "Ahorra cientos de euros en cassettes y platos midiendo la elongación exacta: Park Tool CC-3.2, Park Tool CC-4, Pedro's Chain Checker Plus II y Topeak.",
+  "primaryKeyword": "mejores medidores desgaste cadena tronchacadenas",
+  "secondaryKeywords": [
+    "mejores medidores desgaste cadena tronchacadenas espana",
+    "mejores medidores desgaste cadena tronchacadenas latinoamerica",
+    "comparativa mejores medidores desgaste cadena tronchacadenas amazon"
+  ],
+  "amazonBrandsModels": [
+    "Park Tool CC-4",
+    "Park Tool CC-3.2",
+    "Pedro's Chain Checker Plus II",
+    "Park Tool CT-3.3"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / E-Bike (5 a 13 velocidades)",
+    "sizingStandard": "Límite 0,5 % (11–13v y E-bike) / 0,75 % (8–10v)",
+    "compatibility": "Shimano, SRAM AXS Flattop, Campagnolo y KMC",
+    "keyAlert": "Los medidores simples de dos puntos sobreestiman el desgaste al sumar la holgura del rodillo; para 11–12v usa medidores de 3 puntos como Park Tool CC-4 o Pedro's."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sustituir la cadena a tiempo (antes del 0,5 % en transmisiones de 11–12 velocidades) evita destrozar cassettes y platos que cuestan cinco veces más. El Park Tool CC-4 es el mejor medidor de desgaste del mercado gracias a su medición real en 3 puntos compatible incluso con SRAM Flattop de 12v; el Pedro's Chain Checker Plus II añade ganchos para sujetar la cadena; y el Park Tool CT-3.3 es el tronchacadenas de taller definitivo.",
+  "comparisonTable": {
+    "caption": "Comparativa de medidores de desgaste y tronchacadenas disponibles en Amazon",
+    "headers": [
+      "Herramienta",
+      "Tipo",
+      "Puntos de apoyo",
+      "Marcas de desgaste",
+      "Compatibilidad 12v / AXS",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Park Tool CC-4",
+        "Medidor desgaste",
+        "3 puntos (real)",
+        "0,5 % y 0,75 %",
+        "Sí (incluye SRAM Flattop)",
+        "Transmisiones modernas 10–13v"
+      ],
+      [
+        "Park Tool CC-3.2",
+        "Medidor desgaste",
+        "2 puntos (clásico)",
+        "0,5 % y 0,75 %",
+        "Parcial (mide rodillo)",
+        "Básico económico 8–11v"
+      ],
+      [
+        "Pedro's Chain Checker Plus II",
+        "Medidor + gancho",
+        "3 puntos (real)",
+        "0,5 % y 0,75 %",
+        "Sí (incluye llave válvula)",
+        "Taller doméstico todo en uno"
+      ],
+      [
+        "Park Tool CT-3.3",
+        "Tronchacadenas",
+        "Yunque ajustable",
+        "N/A (corta/une)",
+        "Sí (5 a 12v + 1v)",
+        "Cortar cadenas nuevas con precisión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Park Tool CC-4",
+      "badge": "Más preciso (3 puntos)",
+      "bestFor": "Bicicletas modernas de 11 y 12 velocidades (Shimano, SRAM AXS Flattop, Campagnolo)",
+      "priceRange": "15 – 22 € / 16 – 22 $",
+      "keySpecs": [
+        "Diseño de 3 puntos que aísla la holgura de los rodillos y mide solo el estiramiento del bulón",
+        "Calibrado láser en acero para lecturas exactas al 0,5 % y 0,75 %",
+        "Compatible con todas las cadenas de 5 a 13 velocidades, incluyendo SRAM T-Type y Flattop",
+        "Uso intuitivo aplicando ligera presión con un dedo sobre el brazo"
+      ],
+      "pros": [
+        "Evita cambiar cadenas prematuramente por lecturas falsas de rodillo",
+        "Aprobado oficialmente para cadenas SRAM AXS Flattop cuyos rodillos son más grandes",
+        "Compacto, plano y prácticamente indestructible"
+      ],
+      "cons": [
+        "No incluye gancho sujetacadenas como el modelo de Pedro's",
+        "Hay que acordarse de presionar suavemente el eslabón central al medir para tensar la cadena"
+      ],
+      "analysis": "El Park Tool CC-4 corrigió el defecto histórico de la mayoría de galgas baratas de Amazon. Los medidores tradicionales de dos puntas empujan dos rodillos en direcciones opuestas, sumando el juego interno del rodillo al estiramiento real entre eslabones; en cadenas nuevas de Shimano o SRAM AXS, eso provoca lecturas falsas que te hacen tirar cadenas con media vida por delante. El CC-4 apoya tres puntos sobre el mismo lado de los rodillos, aislando exclusivamente el desgaste real de los pasadores. Por unos 18 euros protege cassettes de 12 velocidades de más de 150–300 €.",
+      "queryES": "park tool cc-4 medidor cadena",
+      "queryUS": "park tool cc-4 chain checker"
+    },
+    {
+      "name": "Park Tool CC-3.2",
+      "badge": "Clásico económico",
+      "bestFor": "Bicicletas urbanas, 8–10 velocidades y comprobaciones rápidas sin presupuesto",
+      "priceRange": "10 – 15 € / 11 – 15 $",
+      "keySpecs": [
+        "Galgas pasa/no-pasa de acero cortado con precisión al 0,5 % y 0,75 %",
+        "Lectura instantánea con una mano sin tensar manualmente",
+        "Compatible con la mayoría de cadenas de 5 a 11 velocidades estándar",
+        "Orificio para colgar en el panel de herramientas"
+      ],
+      "pros": [
+        "Muy rápido de usar: simplemente lo dejas caer sobre la cadena",
+        "Económico y más preciso que las chapas sin marca de 3 €",
+        "Acero grueso que no se dobla en la caja de herramientas"
+      ],
+      "cons": [
+        "Al medir en 2 puntos, puede dar desgaste prematuro en cadenas SRAM Flattop 12v",
+        "Menos exacto que el CC-4 en transmisiones de 12 velocidades"
+      ],
+      "analysis": "El Park Tool CC-3.2 ha sido durante años la galga más vendida en Amazon por su sencillez absoluta: apoyas un extremo y si la punta del 0,5 % o del 0,75 % entra por completo entre los eslabones, toca cambiar cadena. Para bicicletas de 8, 9 o 10 velocidades cumple perfectamente, aunque si tienes una transmisión moderna de 11 o 12 velocidades vale la pena pagar los 4 o 5 euros extra del CC-4.",
+      "queryES": "park tool cc-3.2 medidor cadena",
+      "queryUS": "park tool cc-3.2 chain wear indicator"
+    },
+    {
+      "name": "Pedro's Chain Checker Plus II",
+      "badge": "Más completo",
+      "bestFor": "Mecánicos domésticos que quieren medición en 3 puntos y herramienta extra en una pieza",
+      "priceRange": "18 – 25 € / 19 – 26 $",
+      "keySpecs": [
+        "Medición real de 3 puntos para lecturas exactas al 0,5 % y 0,75 %",
+        "Incluye gancho sujetacadenas integrado para montar eslabones rápidos sin manos extra",
+        "Llave integrada para desmontar obuses de válvulas Presta tubeless",
+        "Compatible con cadenas de 1 a 12 velocidades (incluyendo SRAM Flattop)"
+      ],
+      "pros": [
+        "Tres herramientas útiles en una sola pieza plana de acero",
+        "El gancho sujetacadenas hace comodísimo cerrar un Quick-Link nuevo",
+        "Exactitud de 3 puntos equivalente al Park Tool CC-4"
+      ],
+      "cons": [
+        "Algo más voluminoso que el CC-4",
+        "Disponibilidad más intermitente en Amazon España que Park Tool"
+      ],
+      "analysis": "El Pedro's Chain Checker Plus II ofrece la misma precisión de tres puntos que el Park Tool CC-4, sumando un gancho metálico en un extremo para destensar la cadena mientras colocas el eslabón rápido y un recorte para apretar o soltar obuses de válvula Presta. Es una de las piezas más ingeniosas y rentables para cualquier taller doméstico.",
+      "queryES": "pedros chain checker plus ii",
+      "queryUS": "pedros chain checker plus ii"
+    },
+    {
+      "name": "Park Tool CT-3.3",
+      "badge": "Mejor tronchacadenas",
+      "bestFor": "Cortar cadenas nuevas de 9 a 12 velocidades con alineación perfecta del bulón",
+      "priceRange": "38 – 49 € / 40 – 50 $",
+      "keySpecs": [
+        "Cuerpo macizo de fundición con mango ergonómico largo para hacer poca fuerza",
+        "Tope deslizante ajustable para adaptarse a cadenas anchas (1v) y estrechas (12v/13v)",
+        "Compatible con Shimano, SRAM AXS Flattop, Campagnolo y KMC",
+        "Punta extractora reemplazable de acero templado (incluye recambio)"
+      ],
+      "pros": [
+        "No dobla el pasador ni tuerce las placas de la cadena al cortar, a diferencia de tronchas baratos",
+        "El estante ajustable sujeta perfectamente la cadena estrecha de 12 velocidades",
+        "Herramienta heredable para toda la vida"
+      ],
+      "cons": [
+        "Es una herramienta de taller demasiado pesada y grande para llevar en el maillot",
+        "Precio superior a tronchacadenas básicos de 12 €"
+      ],
+      "analysis": "Cuando mides tu cadena y toca poner una nueva, casi todas vienen largas (116 a 126 eslabones) y debes cortarlas a la medida exacta de tu transmisión. Un tronchacadenas barato de multiherramienta suele doblar la púa al primer esfuerzo o dejar la placa externa torcida. El Park Tool CT-3.3 alinea el eslabón sobre un yunque móvil robusto y empuja el bulón recto y sin esfuerzo con un par de giros de muñeca.",
+      "queryES": "park tool ct-3.3 tronchacadenas",
+      "queryUS": "park tool ct-3.3 chain tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-cambiar-cadena-05-vs-075",
+      "heading": "Cuándo cambiar la cadena: la regla del 0,5 % frente al 0,75 %",
+      "level": 2,
+      "paragraphs": [
+        "Una cadena no se 'estira' porque el metal de las placas ceda, sino porque la fricción abrasiva de la arena y el polvo desgasta los bulones y casquillos internos, aumentando la distancia entre eslabones. Cuando esa elongación supera cierto umbral, los rodillos dejan de apoyar en la base de los dientes del cassette y empiezan a comerse la parte superior de los piñones y los platos.",
+        "En transmisiones antiguas de 8, 9 y 10 velocidades con piñones de acero gruesos, podías apurar la cadena hasta el 0,75 % de desgaste antes de cambiarla. Sin embargo, en grupos modernos de 11, 12 y 13 velocidades (donde las tolerancias son mínimas y los piñones grandes suelen ser de aluminio o titanio) y en bicicletas eléctricas de motor central, debes cambiar la cadena estrictamente al alcanzar el 0,5 %."
+      ],
+      "table": {
+        "caption": "Límite de desgaste recomendado según número de velocidades de tu bicicleta",
+        "headers": [
+          "Transmisión",
+          "Cambiar cadena al",
+          "Si pasas del límite...",
+          "Frecuencia de revisión"
+        ],
+        "rows": [
+          [
+            "11, 12 y 13 velocidades (Carretera / MTB)",
+            "0,5 %",
+            "La cadena nueva saltará en el cassette viejo",
+            "Cada 500–750 km"
+          ],
+          [
+            "E-bike con motor central (cualquier v)",
+            "0,5 %",
+            "Desgaste acelerado de plato y cassette",
+            "Cada 400–500 km"
+          ],
+          [
+            "8, 9 y 10 velocidades",
+            "0,75 %",
+            "Toca cambiar cadena + cassette a la vez",
+            "Cada 800–1.000 km"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "La cuenta del ahorro",
+        "text": "Una cadena de 12v cuesta entre 25 y 45 €. Un cassette Shimano XT/Ultegra o SRAM GX/Force cuesta entre 110 y 220 €. Cambiar la cadena a tiempo al 0,5 % te permite usar tres o cuatro cadenas por cada cassette."
+      }
+    },
+    {
+      "id": "por-que-medidores-3-puntos-ganan-a-2-puntos",
+      "heading": "Por qué los medidores de 3 puntos son más exactos que los de 2 puntos",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has medido una cadena prácticamente nueva con una chapa barata de 2 puntos y te ha marcado que ya estaba al 0,5 %, no era culpa de la cadena: las galgas de 2 puntos apoyan en caras opuestas de dos rodillos, por lo que suman la holgura natural del rodillo al estiramiento real de los eslabones. Además, las cadenas SRAM AXS Flattop utilizan rodillos de diámetro ligeramente mayor (7,90 mm frente a 7,75 mm), lo que confunde por completo a las galgas clásicas.",
+        "Los medidores de 3 puntos como el Park Tool CC-4 o el Pedro's Chain Checker Plus II apoyan dos puntas en el mismo lado de un rodillo para eliminar ese juego libre y miden únicamente la distancia real de centro a centro entre pasadores."
+      ]
+    },
+    {
+      "id": "como-cortar-cadena-nueva-y-eslabon-rapido",
+      "heading": "Cómo cortar la cadena nueva a medida con el tronchacadenas",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar la cadena nueva, nunca la pongas sin medirla: colócala junto a la cadena vieja retirada (en el suelo, alineando eslabón por eslabón, contando el mismo número exacto de eslabones siempre que no hayas cambiado el tamaño del plato o del piñón grande). Si la cadena nueva incluye un eslabón rápido (Quick-Link / PowerLock), recuerda que el eslabón rápido sustituye a un juego completo de placas exteriores.",
+        "Para cortar, encaja la cadena en el tronchacadenas asegurando que el pin empujador quede centrado exactamente sobre el eje del bulón, gira despacio hasta que el pasador salga por el otro lado y libera el eslabón sobrante. Finalmente, une ambos extremos internos con el eslabón rápido y tira con firmeza del pedal con el freno trasero apretado hasta oír el clic de cierre."
+      ],
+      "bullets": [
+        "Nunca reutilices un eslabón rápido de 11v o 12v de un solo uso si el fabricante indica 'non-reusable'.",
+        "En cadenas Shimano direccionales de 11/12v, los logos grabados deben mirar hacia el exterior de la bici.",
+        "Guarda un eslabón rápido de repuesto de tu número de velocidades en la bolsa del sillín para emergencias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit mínimo de transmisión comprar en Amazon para ahorrar en taller",
+    "paragraphs": [
+      "Si estás montando tu primer rincón de mecánica en casa, no compres herramientas sueltas que luego no encajan con transmisiones modernas. La combinación ganadora por menos de 65 € consiste en un medidor de desgaste de 3 puntos (Park Tool CC-4 o Pedro's Chain Checker Plus II), un tronchacadenas sólido de taller (Park Tool CT-3.3) y unos alicates específicos para abrir y cerrar eslabones rápidos.",
+      "Acostúmbrate a pasar el medidor por la cadena cada vez que limpies y lubriques la bicicleta: en apenas 5 segundos sabrás exactamente cuándo pedir el recambio sin llevarte la desagradable sorpresa de que la cadena nueva salta sobre los piñones usados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué pasa si la cadena ya ha pasado del 1 % de desgaste?",
+      "answer": "Si la galga del 0,75 % o el 1 % entra holgada, los dientes del cassette ya se habrán deformado en forma de 'aleta de tiburón' para adaptarse a la cadena estirada. Si pones una cadena nueva ahora, saltará al hacer fuerza en los piñones más usados y tendrás que cambiar también el cassette."
+    },
+    {
+      "question": "¿Sirve el mismo tronchacadenas para cadenas de 9, 10, 11 y 12 velocidades?",
+      "answer": "Los tronchacadenas modernos de calidad como el Park Tool CT-3.3 tienen un soporte ajustable que sirve perfectamente desde cadenas anchas de 1 o 8 velocidades hasta las estrechas de 12 y 13 velocidades. Solo en cadenas Campagnolo de 11/12v con pin remachado se requiere además remachar la cabeza trasera."
+    },
+    {
+      "question": "¿Cuánto dura normalmente una cadena de bicicleta bien lubricada?",
+      "answer": "En carretera en seco con cera o buen lubricante suele durar entre 3.500 y 5.500 km antes de llegar al 0,5 %. En MTB con polvo, barro y agua puede reducirse a 1.200–2.000 km, y en e-bikes de motor central suele rondar los 1.000–1.800 km."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma"
+  ],
+  "wordCount": 1861,
+  "readTime": "9 min de lectura"
+}

@@ -1,0 +1,206 @@
+{
+  "id": 138,
+  "slug": "que-es-test-ftp-rodillo-como-hacerlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Qué es el Test FTP en Rodillo y Cómo Hacer el Ramp Test para Calcular tus Zonas",
+  "metaDescription": "Protocolo exacto del test en rampa y test de 20 minutos en rodillo inteligente para establecer tus 7 zonas de potencia de entrenamiento.",
+  "primaryKeyword": "que es test ftp rodillo como hacerlo",
+  "secondaryKeywords": [
+    "que es test ftp rodillo como hacerlo espana",
+    "que es test ftp rodillo como hacerlo latinoamerica",
+    "guia practica que es test ftp rodillo como hacerlo"
+  ],
+  "amazonBrandsModels": [
+    "Wahoo KICKR Core",
+    "Elite Suito-T"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Ciclismo Indoor / Carretera / MTB",
+    "sizingStandard": "FTP = Potencia media 20 min × 0,95 | Ramp Test = Max 1 min × 0,75",
+    "compatibility": "Rodillos Smart ERG (ANT+ FE-C / BLE) + Zwift / TrainerRoad",
+    "keyAlert": "Calibra el rodillo tras 10 minutos de calentamiento y usa un ventilador potente; sin refrigeración tu FTP caerá un 8–12%."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El FTP (Functional Threshold Power) es la potencia máxima media en vatios que puedes sostener durante aproximadamente una hora sin acumular fatiga incontrolable. En rodillo inteligente se estima mediante el Ramp Test (multiplicando por 0,75 la mejor potencia media del último minuto completado antes del fallo) o mediante el Test clásico de 20 minutos (multiplicando la potencia media de esos 20 minutos por 0,95).",
+  "products": [
+    {
+      "name": "Wahoo KICKR Core",
+      "badge": "Referencia entrenamiento ERG",
+      "bestFor": "Ciclistas que buscan precisión ±2% y cambios de resistencia instantáneos en Ramp Test",
+      "priceRange": "499 – 599 € / $",
+      "keySpecs": [
+        "Rodillo de transmisión directa con volante de inercia de 5,4 kg",
+        "Precisión de potencia de ±2% y hasta 1.800 W máximos",
+        "Simulación de pendiente de hasta el 16%",
+        "Conectividad ANT+ FE-C y triple canal Bluetooth"
+      ],
+      "pros": [
+        "Modo ERG extremadamente suave y preciso al subir escalones de vatios",
+        "Muy silencioso y estable para sprints intensos",
+        "Calibración automática en versiones de firmware recientes"
+      ],
+      "cons": [
+        "No incluye cassette en el paquete base (salvo packs Zwift Cog)",
+        "Patas fijas que ocupan espacio al guardarlo"
+      ],
+      "analysis": "El Wahoo KICKR Core es el rodillo más equilibrado para ejecutar test FTP con fiabilidad repetible. Su modo ERG ajusta la resistencia electromagnética con suavidad cada minuto durante un Ramp Test sin dar tirones bruscos en los pedales, y su margen de error del ±2% garantiza que las zonas de entrenamiento calculadas en casa sean coherentes semana tras semana.",
+      "queryES": "Wahoo KICKR Core rodillo",
+      "queryUS": "Wahoo KICKR Core smart trainer"
+    },
+    {
+      "name": "Elite Suito-T",
+      "badge": "Compacto y plegable",
+      "bestFor": "Quienes entrenan en pisos pequeños y necesitan plegar el rodillo tras el test",
+      "priceRange": "440 – 520 € / $",
+      "keySpecs": [
+        "Diseño ultracompacto con patas plegables y asa",
+        "Precisión de ±2,5% hasta 1.900 W y 15% pendiente",
+        "Compatible con cierres rápidos y ejes pasantes 12x142/148",
+        "Sensor de cadencia sin imanes integrado"
+      ],
+      "pros": [
+        "Se pliega en segundos ocupando apenas 15 cm de ancho",
+        "Viene prácticamente premontado de la caja",
+        "Buena respuesta en cambios rápidos de series"
+      ],
+      "cons": [
+        "Volante de inercia más ligero (3,5 kg) que el Wahoo",
+        "Requiere realizar spindown manual periódico desde la app"
+      ],
+      "analysis": "El Elite Suito-T ofrece transmisión directa precisa en un formato plegable pensado para apartamentos. Permite realizar cualquier protocolo de test FTP en plataformas como Zwift, Rouvy o MyWhoosh y guardarse bajo la cama o en un armario al terminar la sesión.",
+      "queryES": "Elite Suito-T rodillo inteligente",
+      "queryUS": "Elite Suito-T direct drive trainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-ftp-y-por-que-importa",
+      "heading": "Qué es exactamente el FTP y para qué sirve calcularlo",
+      "level": 2,
+      "paragraphs": [
+        "El Umbral de Potencia Funcional (FTP, por sus siglas en inglés) representa el límite fisiológico aproximado entre el trabajo aeróbico sostenible y la acumulación exponencial de lactato en sangre. Conocer tu FTP en vatios —y dividirlo entre tu peso corporal en kilogramos para obtener los vatios por kilo (W/kg)— permite personalizar al milímetro la intensidad de cada entrenamiento.",
+        "Entrenar por vatios en lugar de hacerlo solo por frecuencia cardíaca tiene una ventaja decisiva en rodillo: los vatios son instantáneos. En series cortas de VO2max o sprints anaeróbicos de 30 segundos, el pulso tarda casi un minuto en subir, mientras que el potenciómetro del rodillo marca la carga real desde la primera pedalada."
+      ],
+      "bullets": [
+        "Referencia orientativa amateur: entre 2,5 y 3,5 W/kg en hombres; 2,0 y 3,0 W/kg en mujeres.",
+        "Frecuencia de repetición: realiza un test nuevo cada 6 a 8 semanas de entrenamiento estructurado.",
+        "Consistencia: haz el test siempre con el mismo rodillo, a temperatura similar y tras un día de descanso previo."
+      ]
+    },
+    {
+      "id": "protocolo-ramp-test-paso-a-paso",
+      "heading": "Cómo hacer el Ramp Test (test en rampa) paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El Ramp Test es el protocolo favorito en Zwift, TrainerRoad y MyWhoosh porque no requiere saber dosificarse de antemano. Activas el modo ERG en tu rodillo inteligente y la aplicación fija una potencia objetivo que aumenta automáticamente cada minuto (habitualmente en escalones de 20 vatios, empezando desde 100 W tras un calentamiento de 5 minutos).",
+        "Tu único trabajo es mantener una cadencia cómoda y estable (entre 85 y 95 rpm) sentado en el sillín hasta que las piernas no puedan mover los pedales y la cadencia caiga por debajo de 60 rpm. El software toma la potencia media de tus mejores 60 segundos finales y la multiplica por 0,75. Por ejemplo, si tu último minuto medio fue de 320 W, tu FTP estimado será 320 × 0,75 = 240 W."
+      ],
+      "callout": {
+        "label": "Regla clave en modo ERG",
+        "text": "Durante un Ramp Test en modo ERG no cambies de marcha en el manillar ni te pongas de pie al final para rascar segundos; el rodillo ajusta la resistencia solo y ponerte de pie altera artificialmente el resultado hacia arriba."
+      }
+    },
+    {
+      "id": "protocolo-test-20-minutos-clasico",
+      "heading": "Test clásico de 20 minutos (Protocolo Allen-Coggan): cuándo elegirlo",
+      "level": 2,
+      "paragraphs": [
+        "El test de 20 minutos es más exigente mentalmente que la rampa, pero resulta mucho más fiable para ciclistas escaladores o rodadores puros. El Ramp Test tiende a sobreestimar el FTP en sprinters explosivos con gran capacidad anaeróbica y a infravalorarlo en fondistas diésel.",
+        "El protocolo completo dura unos 55 minutos: 20 minutos de calentamiento progresivo, 3 aceleraciones de 1 minuto para activar piernas, 5 minutos a tope para vaciar la reserva anaeróbica (clave para no falsear el test), 10 minutos de recuperación muy suave y finalmente el bloque cronometrado de 20 minutos al máximo esfuerzo sostenible sin ERG (en modo simulación de pendiente 1–2% usando tus marchas reales). Multiplica la potencia media de esos 20 minutos por 0,95."
+      ]
+    },
+    {
+      "id": "tabla-7-zonas-potencia-coggan",
+      "heading": "Cómo calcular tus 7 zonas de potencia a partir del resultado",
+      "level": 2,
+      "paragraphs": [
+        "Una vez obtenido tu número de FTP (por ejemplo, 250 W), todas las aplicaciones calculan automáticamente tus 7 zonas de entrenamiento según el modelo clásico del Dr. Andrew Coggan. Trabajar cada cualidad fisiológica en su porcentaje exacto evita el error más común del ciclista amateur: rodar siempre en zona gris (demasiado fuerte los días suaves y demasiado flojo los días de series)."
+      ],
+      "table": {
+        "caption": "Las 7 zonas de entrenamiento por potencia (Coggan) respecto al FTP",
+        "headers": [
+          "Zona",
+          "Nombre fisiológico",
+          "% del FTP",
+          "Ejemplo (FTP = 250 W)"
+        ],
+        "rows": [
+          [
+            "Z1",
+            "Recuperación activa",
+            "< 55%",
+            "< 138 W"
+          ],
+          [
+            "Z2",
+            "Resistencia aeróbica (Fondo)",
+            "56% – 75%",
+            "140 – 188 W"
+          ],
+          [
+            "Z3",
+            "Tempo / Sweet Spot bajo",
+            "76% – 90%",
+            "190 – 225 W"
+          ],
+          [
+            "Z4",
+            "Umbral de lactato (FTP)",
+            "91% – 105%",
+            "228 – 263 W"
+          ],
+          [
+            "Z5",
+            "VO2 Max",
+            "106% – 120%",
+            "265 – 300 W"
+          ],
+          [
+            "Z6",
+            "Capacidad anaeróbica",
+            "121% – 150%",
+            "303 – 375 W"
+          ],
+          [
+            "Z7",
+            "Potencia neuromuscular (Sprint)",
+            "> 150%",
+            "> 375 W (máximo)"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi FTP en rodillo suele ser más bajo que en carretera abierta?",
+      "answer": "Es completamente normal notar entre un 5% y un 10% menos de FTP en casa debido a tres factores: menor ventilación y disipación térmica, ausencia de balanceo natural lateral del cuadro y una menor inercia de la rueda libre frente al asfalto real."
+    },
+    {
+      "question": "¿Puedo hacer el test FTP en un rodillo básico sin medidor de potencia?",
+      "answer": "Sin potenciómetro real ni rodillo inteligente, las aplicaciones estiman una 'potencia virtual' según la curva de velocidad de tu rueda, pero depende totalmente de la presión de la cubierta y la tensión del rulo. Sirve para ver tu progreso propio en casa, pero no es comparable con cifras reales."
+    },
+    {
+      "question": "¿Qué debo hacer justo antes de empezar el test FTP?",
+      "answer": "Coloca un ventilador potente delante de la bicicleta, ten dos bidones con agua y sales a mano, calienta 10 minutos y realiza la calibración (spindown) del rodillo si tu modelo no es autocalibrable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "brooks-b17-vs-brooks-cambium-c17"
+  ],
+  "wordCount": 1190,
+  "readTime": "6 min de lectura"
+}

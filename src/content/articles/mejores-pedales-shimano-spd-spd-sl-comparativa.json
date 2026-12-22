@@ -1,0 +1,268 @@
+{
+  "id": 276,
+  "slug": "mejores-pedales-shimano-spd-spd-sl-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Mejores Pedales Shimano en Amazon: Guía Completa SPD, Mixtos y SPD-SL",
+  "metaDescription": "Comparamos toda la gama Shimano (M520, M540, XT M8100, EH500, RS500 y 105 R7000) por peso, rodamientos y modalidad ciclista.",
+  "primaryKeyword": "mejores pedales shimano spd spd sl comparativa",
+  "secondaryKeywords": [
+    "mejores pedales shimano spd spd sl comparativa espana",
+    "mejores pedales shimano spd spd sl comparativa latinoamerica",
+    "comparativa mejores pedales shimano spd spd sl comparativa amazon"
+  ],
+  "amazonBrandsModels": [
+    "Shimano PD-M520",
+    "Shimano PD-M540",
+    "Shimano PD-EH500",
+    "Shimano PD-RS500",
+    "Shimano 105 PD-R7000"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Gravel / Urbano / Carretera",
+    "sizingStandard": "Rosca universal 9/16\" | 2 tornillos (SPD) vs 3 tornillos (SPD-SL)",
+    "compatibility": "Todos incluyen calas originales Shimano (SH51, SH56 o SH11)",
+    "keyAlert": "Los pedales M520 necesitan llave fija de 15 mm o Allen de 6 mm, mientras que M540 y 105 R7000 se montan con llave Allen de 8 mm."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de la gama de pedales Shimano en Amazon, el PD-M520 sigue siendo la compra maestra en MTB y gravel por su fiabilidad imbatible a bajo precio (subiendo al M540 si quieres mejor sellado y 28 g menos). Para uso urbano y cicloturismo, el mixto PD-EH500 es el más versátil; y en carretera, el PD-RS500 facilita iniciarse mientras que el 105 PD-R7000 ofrece rigidez de carbono profesional.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores pedales Shimano SPD y SPD-SL en Amazon",
+    "headers": [
+      "Modelo Shimano",
+      "Sistema / Calas incl.",
+      "Peso (par)",
+      "Herramienta montaje",
+      "Modalidad ideal"
+    ],
+    "rows": [
+      [
+        "Shimano PD-M520",
+        "SPD 2 caras (SH51)",
+        "380 g",
+        "Llave 15 mm o Allen 6 mm",
+        "MTB, Gravel y Spinning"
+      ],
+      [
+        "Shimano PD-M540",
+        "SPD 2 caras (SH51)",
+        "352 g",
+        "Allen 8 mm",
+        "MTB XC y Gravel exigente"
+      ],
+      [
+        "Shimano PD-EH500",
+        "Mixto SPD + Plano (SH56)",
+        "383 g",
+        "Allen 8 mm",
+        "Ciudad, Trekking y Principiantes"
+      ],
+      [
+        "Shimano PD-RS500",
+        "SPD-SL carretera (SH11)",
+        "320 g",
+        "Allen 8 mm",
+        "Carretera iniciación (Light Action)"
+      ],
+      [
+        "Shimano 105 PD-R7000",
+        "SPD-SL carbono (SH11)",
+        "265 g",
+        "Allen 8 mm",
+        "Carretera deportiva y Gran Fondo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shimano PD-M520",
+      "badge": "Superventas indestructible MTB/Gravel",
+      "bestFor": "Ciclistas de montaña, gravel y rodillo que buscan el mejor pedal calidad-precio del mercado",
+      "priceRange": "35 – 48 € / $",
+      "keySpecs": [
+        "Anclaje SPD de doble cara con cuerpo abierto evacua-barro",
+        "Tensión de muelle ajustable independientemente en ambas caras",
+        "Eje de cromoly con rodamientos sellados de bajo mantenimiento",
+        "Peso: 380 g el par (incluye calas SM-SH51)"
+      ],
+      "pros": [
+        "Prácticamente indestructible: aguanta golpes contra piedras y barro años enteros",
+        "Precio económico con calas originales incluidas",
+        "Desenganche nítido y predecible en cualquier situación"
+      ],
+      "cons": [
+        "El collarín de plástico del eje requiere herramienta especial TL-PD40 para abrirlo",
+        "28 gramos más pesado que el M540"
+      ],
+      "analysis": "El Shimano PD-M520 es probablemente el componente con mejor relación durabilidad-precio de la historia del ciclismo. Su mecanismo abierto permite que el barro caiga por debajo cuando pisas la cala, garantizando el enganche incluso en días lluviosos de invierno. Aunque es un pedal de gama de entrada, sus rodamientos de bolas cónicas ruedan con suavidad durante decenas de miles de kilómetros sin coger holgura.",
+      "queryES": "Shimano PD-M520 pedales",
+      "queryUS": "Shimano PD-M520 SPD pedals"
+    },
+    {
+      "name": "Shimano PD-M540",
+      "badge": "Salto en ligereza y mantenimiento fácil",
+      "bestFor": "Ciclistas de XC y gravel que valoran menor peso y desmontaje sencillo del eje",
+      "priceRange": "55 – 70 € / $",
+      "keySpecs": [
+        "Cuerpo compacto de aluminio anodizado sin tuerca plástica externa",
+        "Eje con tuerca metálica estándar desmontable con llave fija",
+        "Peso: 352 g el par (incluye calas SM-SH51)",
+        "Sellado mejorado frente a polvo fino y agua"
+      ],
+      "pros": [
+        "Más ligero y limpio estéticamente que el M520",
+        "Mantenimiento de grasa del eje mucho más sencillo sin llave especial",
+        "Excelente evacuación de barro y tacto muy firme"
+      ],
+      "cons": [
+        "Cuesta unos 20 € más que el M520 ofreciendo el mismo enganche",
+        "No tiene caras planas para usar con zapatillas normales"
+      ],
+      "analysis": "El Shimano PD-M540 es mecánicamente casi idéntico a la gama Deore XT anterior a un precio mucho más contenido. Elimina el collarín plástico del M520 sustituyéndolo por un casquillo de aluminio sólido que facilita muchísimo engrasar los rodamientos cada dos años. Si buscas bajar unos gramos en tu bici de gravel o XC y prefieres un acabado más refinado, merece la pequeña diferencia de precio.",
+      "queryES": "Shimano PD-M540 pedales",
+      "queryUS": "Shimano PD-M540 pedals"
+    },
+    {
+      "name": "Shimano PD-EH500",
+      "badge": "Mejor pedal mixto ciudad y gravel",
+      "bestFor": "Ciclistas urbanos, viajeros y principiantes que alternan zapatillas automáticas y calzado de calle",
+      "priceRange": "65 – 85 € / $",
+      "keySpecs": [
+        "Una cara con anclaje SPD Light Action y otra cara plana con 8 pines metálicos",
+        "Incluye calas multidireccionales SM-SH56 (salida fácil)",
+        "Cuerpo de aluminio pintado muy resistente",
+        "Peso: 383 g el par"
+      ],
+      "pros": [
+        "Pines reemplazables que ofrecen agarre real con zapatillas de calle o lluvia",
+        "Muelle suave ideal para perder el miedo a los automáticos",
+        "Polivalencia total para ir a trabajar entre semana y hacer ruta el domingo"
+      ],
+      "cons": [
+        "Al arrancar hay que buscar la cara correcta girando el pedal",
+        "La cara plana queda inclinada hacia abajo si no apoyas el pie encima"
+      ],
+      "analysis": "El Shimano PD-EH500 es el estándar absoluto en pedales híbridos o mixtos. A diferencia de adaptadores plásticos baratos que resbalan cuando llueve, su cara plana cuenta con auténticos tornillos metálicos (pines) que muerden la suela de cualquier zapatilla deportiva. Por el otro lado monta el mecanismo Light Action acompañado de calas plateadas SH56 de serie para liberar el pie con mínimo esfuerzo en semáforos.",
+      "queryES": "Shimano PD-EH500 pedales mixtos",
+      "queryUS": "Shimano PD-EH500 pedals"
+    },
+    {
+      "name": "Shimano PD-RS500",
+      "badge": "Mejor puerta de entrada a carretera SPD-SL",
+      "bestFor": "Quienes pasan por primera vez a zapatillas de carretera de 3 tornillos",
+      "priceRange": "48 – 65 € / $",
+      "keySpecs": [
+        "Sistema SPD-SL de 3 tornillos con plataforma amplia de apoyo",
+        "Tensión de muelle más ligera (Light Action) para calar y descalar fácil",
+        "Placa superior de acero inoxidable antidesgaste",
+        "Peso: 320 g el par (incluye calas amarillas SM-SH11 de 6°)"
+      ],
+      "pros": [
+        "Enganche y liberación mucho más suaves que los 105 o Ultegra",
+        "Gran superficie de apoyo que evita puntos de presión en la planta",
+        "Precio muy accesible para iniciarse en carretera"
+      ],
+      "cons": [
+        "Cuerpo de aluminio algo más pesado que los de composite de carbono",
+        "Si esprintas muy fuerte puede faltarle algo de rigidez máxima"
+      ],
+      "analysis": "Dar el salto a pedales de carretera SPD-SL suele intimidar porque los pedales de gama alta tienen muelles muy duros. El Shimano PD-RS500 soluciona exactamente eso: mantiene la plataforma ancha y estable de carretera con placa metálica reemplazable, pero suaviza la tensión del muelle para que entrar y salir de la cala en cruces resulte natural desde la primera salida.",
+      "queryES": "Shimano PD-RS500 pedales carretera",
+      "queryUS": "Shimano PD-RS500 road pedals"
+    },
+    {
+      "name": "Shimano 105 PD-R7000",
+      "badge": "El estándar de carretera en carbono",
+      "bestFor": "Ciclistas habituales de carretera y gran fondo que buscan ligereza y transferencia directa",
+      "priceRange": "95 – 120 € / $",
+      "keySpecs": [
+        "Cuerpo fabricado en composite de fibra de carbono ligero",
+        "Plataforma extraancha con placa de acero inoxidable",
+        "Rodamientos sellados de eje de cartucho de larga vida útil",
+        "Peso: 265 g el par (incluye calas SM-SH11)"
+      ],
+      "pros": [
+        "Transferencia de potencia rígida y silenciosa sin crujidos",
+        "55 gramos más ligero que el RS500 con estética de gama alta",
+        "Durabilidad legendaria durante años de uso intensivo"
+      ],
+      "cons": [
+        "Muelle más firme al principio (conviene aflojarlo al mínimo las primeras salidas)",
+        "Solo disponible en eje estándar (la versión +4 mm empieza en Ultegra R8000)"
+      ],
+      "analysis": "El Shimano 105 PD-R7000 es el pedal de carretera que monta la mayoría de ciclistas experimentados porque ofrece el 95% de las prestaciones de unos Dura-Ace (misma geometría de plataforma, cuerpo de carbono y rodamientos sellados) por menos de la mitad de precio. Sus 265 gramos y su base ancha reparten la presión de forma impecable en rutas de 150 kilómetros.",
+      "queryES": "Shimano 105 PD-R7000 pedales",
+      "queryUS": "Shimano 105 PD-R7000 pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-spd-vs-spd-sl",
+      "heading": "SPD (2 tornillos) vs SPD-SL (3 tornillos): qué sistema necesita tu bici",
+      "level": 2,
+      "paragraphs": [
+        "Antes de fijarte en un modelo concreto, debes comprobar qué tipo de suela tienen tus zapatillas (o qué uso vas a darle a la bici al bajar de ella). El sistema SPD (M520, M540, EH500) utiliza una cala metálica pequeña de dos tornillos que queda embutida entre los tacos de la zapatilla, permitiendo caminar con normalidad por bares, escaleras o tierra sin resbalar.",
+        "El sistema SPD-SL (RS500, 105 R7000) utiliza una cala plástica grande de tres tornillos diseñada exclusivamente para carretera. Ofrece una plataforma mucho más ancha y estable para evitar el dolor en la planta del pie en rutas largas de asfalto, pero resulta incómoda y resbaladiza para caminar fuera de la bici."
+      ]
+    },
+    {
+      "id": "como-ajustar-tension-y-montarlos",
+      "heading": "Cómo instalarlos (rosca derecha vs izquierda) y regular la dureza",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al montar pedales nuevos en casa es confundir las roscas. El pedal derecho (marcado con una 'R') tiene rosca normal (aprieta en sentido horario), mientras que el pedal izquierdo ('L') tiene rosca inversa (aprieta girando hacia la rueda delantera, es decir, en sentido antihorario para evitar que se desenrosque al pedalear). Aplica siempre un poco de grasa en la rosca antes de instalarlos.",
+        "Todos los pedales Shimano incluyen un tornillo Allen de 3 mm en la parte trasera de cada mecanismo para regular la tensión. Si eres principiante, gira el tornillo hacia el signo menos (-) hasta que haga tope suave y súbelo apenas 1 o 2 clics; a medida que ganes confianza, podrás endurecerlo hacia el signo (+)."
+      ],
+      "callout": {
+        "label": "Regla mnemotécnica para apretar pedales",
+        "text": "Para apretar ambos pedales (izquierdo y derecho), gira siempre la llave hacia la rueda delantera de la bicicleta; para aflojarlos, gira siempre hacia la rueda trasera."
+      }
+    },
+    {
+      "id": "cuando-subir-a-xt-o-ultegra",
+      "heading": "¿Merece la pena pagar extra por Shimano XT M8100 o Ultegra R8000?",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de casos, la gama media (M540 en montaña y 105 R7000 en carretera) ofrece prácticamente la misma durabilidad y sensación de pedaleo que los XT o Ultegra, ahorrando entre 30 y 45 euros. Solo tiene sentido subir a Ultegra PD-R8000 si necesitas específicamente la versión con eje largo (+4 mm) por biomecánica, o a XT PD-M8100 si compites en XC buscando bajar los últimos 10–15 gramos en la báscula."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué pedal Shimano comprar en Amazon",
+    "paragraphs": [
+      "Si buscas pedales para MTB, gravel o spinning, el Shimano PD-M520 es la compra más segura y económica (o el M540 si prefieres 28 g menos y mantenimiento más cómodo). Si es tu primera bici urbana o te da respeto ir atado en ciudad, el mixto PD-EH500 te da lo mejor de ambos mundos.",
+      "Para carretera pura con zapatillas de 3 tornillos, empieza con el PD-RS500 si valoras un desenganche suave desde el primer día, o ve directo al 105 PD-R7000 si ya dominas los automáticos y buscas un pedal definitivo de carbono."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Vienen las calas incluidas al comprar pedales Shimano nuevos?",
+      "answer": "Sí. Todos los pedales Shimano originales nuevos vendidos por distribuidores oficiales incluyen un juego completo de calas en la caja (SH51 en los M520/M540, SH56 en los EH500 y calas amarillas SH11 de 6° en los RS500/105)."
+    },
+    {
+      "question": "¿Puedo usar pedales SPD de montaña (M520) en una bicicleta de carretera?",
+      "answer": "Sí, la rosca de la biela es idéntica (9/16\"). Muchos ciclistas de carretera que hacen cicloturismo, paran mucho a caminar o buscan comodidad en invierno montan pedales M520 o ES600 con zapatillas SPD."
+    },
+    {
+      "question": "¿Qué llave necesito para quitar unos pedales Shimano viejos?",
+      "answer": "Los modelos básicos como el M520 se aflojan con llave fija de 15 mm o Allen de 6 mm por detrás; los modelos superiores (M540, EH500, RS500, 105) se montan y desmontan únicamente con una llave Allen larga de 8 mm por la cara interior de la biela."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "que-es-mips-casco-bicicleta-merece-la-pena"
+  ],
+  "wordCount": 1630,
+  "readTime": "8 min de lectura"
+}

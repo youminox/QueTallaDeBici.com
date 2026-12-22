@@ -1,0 +1,190 @@
+{
+  "id": 61,
+  "slug": "como-ajustar-cambio-trasero-bicicleta-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Cómo Ajustar el Cambio Trasero de tu Bicicleta (Topes H/L, Tensión y Tornillo B)",
+  "metaDescription": "Tutorial completo y sencillo para eliminar saltos de piñones y ruidos en cambios Shimano y SRAM usando solo un destornillador o Allen.",
+  "primaryKeyword": "como ajustar cambio trasero bicicleta paso a paso",
+  "secondaryKeywords": [
+    "como ajustar cambio trasero bicicleta paso a paso espana",
+    "como ajustar cambio trasero bicicleta paso a paso latinoamerica",
+    "guia practica como ajustar cambio trasero bicicleta paso a paso"
+  ],
+  "amazonBrandsModels": [
+    "CXWXC Caballete Reparacion",
+    "Crankbrothers M19"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana (Shimano, SRAM, MicroSHIFT)",
+    "sizingStandard": "Tornillos H (piñón pequeño), L (piñón grande), B (distancia roldana) y tensor de cable",
+    "compatibility": "Cambios mecánicos de cable de 7 a 12 velocidades",
+    "keyAlert": "Si el cambio funciona fino en los piñones extremos pero salta en el centro del cassette, el problema casi nunca es el cable sino una patilla del cuadro doblada."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar el cambio trasero de tu bicicleta en menos de diez minutos debes seguir cuatro pasos en orden: 1) alinear el tope H con el piñón más pequeño sin tensión de cable; 2) regular la tensión del cable con el tensor de barril para que suba y baje limpio; 3) fijar el tope L en el piñón más grande para evitar que la cadena caiga hacia los radios; y 4) ajustar el tornillo B de distancia entre roldana y piñón.",
+  "products": [
+    {
+      "name": "CXWXC Caballete de Reparación para Bicicleta",
+      "badge": "Imprescindible para ajustar cómodo",
+      "bestFor": "Ajustar cambios, frenos y limpiar la transmisión en casa sin agacharte ni voltear la bici",
+      "priceRange": "55 – 75 € / $",
+      "keySpecs": [
+        "Altura telescópica regulable con mordaza giratoria 360°",
+        "Soporta hasta 30 kg (válido para carretera, MTB y muchas e-bikes)",
+        "Incluye bandeja magnética para tornillos y barra estabilizadora de manillar",
+        "Plegable para guardar en armario o maletero"
+      ],
+      "pros": [
+        "Permite pedalear con una mano y cambiar marchas con la otra cómodamente",
+        "Mordaza recubierta de goma suave que no raya la tija del sillín",
+        "Mucho más estable que intentar ajustar la bici apoyada boca abajo"
+      ],
+      "cons": [
+        "Las patas abiertas ocupan bastante superficie mientras está desplegado",
+        "En bicicletas eléctricas pesadas conviene asegurar bien los cierres rápidos"
+      ],
+      "analysis": "Intentar sincronizar un cambio trasero con la bicicleta apoyada en una pared o boca abajo sobre el sillín convierte un ajuste de cinco minutos en una tarea frustrante. Un caballete plegable como el CXWXC mantiene la rueda trasera suspendida en el aire a la altura de tus ojos, dejándote ver exactamente cómo se alinea la roldana superior con cada corona del cassette mientras giras las bielas.",
+      "queryES": "CXWXC caballete reparacion bicicleta",
+      "queryUS": "CXWXC bike repair stand"
+    },
+    {
+      "name": "Crankbrothers M19 Multiherramienta",
+      "badge": "Para ajustes en casa y en ruta",
+      "bestFor": "Llevar encima en salidas de MTB o carretera y resolver desajustes de tope o cable al instante",
+      "priceRange": "28 – 38 € / $",
+      "keySpecs": [
+        "19 funciones incluyendo llaves Allen 2 a 8 mm, Torx T25 y destornilladores Phillips/plano",
+        "Tronchacadenas integrado compatible con 8-12 velocidades",
+        "Peso de 175 g con funda metálica protectora"
+      ],
+      "pros": [
+        "Incluye exactamente el destornillador Phillips y las Allen de 2/3/5 mm que piden los cambios",
+        "Acero resistente que no redondea los tornillos pequeños H y L"
+      ],
+      "cons": [
+        "Cuerpo compacto que ofrece menos palanca que una llave de taller larga"
+      ],
+      "analysis": "Para regular los tornillos H, L y B de un cambio trasero solo necesitas un destornillador de estrella (Phillips #1 o #2) o una llave Allen de 2/3 mm en los modelos modernos de SRAM y Shimano, además de una Allen de 5 mm si tienes que soltar el prisionero del cable. La Crankbrothers M19 reúne todas esas puntas con acero de calidad para que puedas retocar el cambio tanto en casa como en mitad de una ruta.",
+      "queryES": "Crankbrothers M19 multiherramienta",
+      "queryUS": "Crankbrothers M19 multi tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-los-tres-tornillos-del-cambio",
+      "heading": "Antes de tocar nada: qué hace cada tornillo del cambio trasero",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los desajustes de cambio ocurren porque se confunde la función de los tornillos de tope (H y L) con la tensión del cable. Los tornillos H y L no sirven para indexar los piñones intermedios ni para tensar el cable: son simples barreras físicas que impiden que la cadena se salga por los dos extremos del cassette.",
+        "Antes de empezar, coloca la bicicleta en un caballete o cuélgala de forma segura para poder girar los pedales hacia delante con la mano. Sitúa el mando de cambio en la marcha más dura (piñón más pequeño) y gira en sentido horario el tensor de barril del mando o del cambio hasta cerrarlo, dejando luego una vuelta abierta para tener margen de ajuste fino."
+      ],
+      "table": {
+        "caption": "Función exacta de cada elemento de ajuste en un cambio trasero",
+        "headers": [
+          "Elemento",
+          "Qué controla",
+          "Sentido horario (apretar)",
+          "Sentido antihorario (aflojar)"
+        ],
+        "rows": [
+          [
+            "Tornillo H (High)",
+            "Tope en el piñón más pequeño",
+            "Mueve la roldana hacia adentro (hacia los radios)",
+            "Mueve la roldana hacia afuera (hacia el cuadro)"
+          ],
+          [
+            "Tornillo L (Low)",
+            "Tope en el piñón más grande",
+            "Mueve la roldana hacia afuera (aleja de los radios)",
+            "Mueve la roldana hacia adentro (acerca a los radios)"
+          ],
+          [
+            "Tensor de barril (cable)",
+            "Indexación de piñones intermedios",
+            "Destensa el cable (facilita bajar a piñones pequeños)",
+            "Tensa el cable (facilita subir a piñones grandes)"
+          ],
+          [
+            "Tornillo B (B-Tension)",
+            "Distancia vertical roldana-piñón",
+            "Aleja la roldana superior del cassette",
+            "Acerca la roldana superior al cassette"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-1-ajuste-tope-h-y-cable",
+      "heading": "Paso 1: Ajuste del tope H (piñón pequeño) y fijación del cable",
+      "level": 2,
+      "paragraphs": [
+        "Con la cadena en el piñón más pequeño y el cable ligeramente destensado (o incluso suelto del tornillo prisionero si estás montando desde cero), agáchate detrás de la rueda trasera y observa la alineación vertical entre los dientes del piñón pequeño y la roldana superior del desviador.",
+        "Gira el tornillo marcado con una 'H' hasta que el centro de la roldana superior quede alineado justo debajo del borde exterior del piñón pequeño (o perfectamente en línea recta, según indique el fabricante). Si en este paso pedaleas y notas ruido metálico o que la cadena intenta saltar hacia el segundo piñón, afloja un cuarto de vuelta el tornillo H. Una vez alineado, estira el cable con la mano sin tirar en exceso y aprieta el tornillo prisionero del cambio."
+      ]
+    },
+    {
+      "id": "paso-2-indexacion-tension-del-cable",
+      "heading": "Paso 2: Indexación de marchas mediante el tensor de barril",
+      "level": 2,
+      "paragraphs": [
+        "Ahora toca lograr que cada clic del mando corresponda exactamente con un piñón. Gira los pedales con fluidez y pulsa la maneta para subir una marcha hacia el segundo piñón más pequeño. Si la cadena duda, hace ruido de roce y no sube a la primera, falta tensión en el cable: gira el tensor de barril en sentido antihorario (como si desenroscaras) de cuarto en cuarto de vuelta hasta que suba limpia y silenciosamente.",
+        "Sigue subiendo piñón a piñón hasta el centro del cassette y luego vuelve a bajar hacia el piñón pequeño. Si sube bien hacia las coronas grandes pero le cuesta bajar hacia las pequeñas (se queda enganchada un segundo antes de caer), hay demasiada tensión en el cable: gira el tensor en sentido horario un cuarto de vuelta hasta equilibrar subida y bajada."
+      ],
+      "callout": {
+        "label": "Regla mnemotécnica rápida",
+        "text": "¿Le cuesta SUBIR a piñones grandes? Tensa el cable (desenrosca el tensor). ¿Le cuesta BAJAR a piñones pequeños? Quita tensión (enrosca el tensor)."
+      }
+    },
+    {
+      "id": "paso-3-tope-l-y-tornillo-b",
+      "heading": "Paso 3: Tope L (piñón grande) y altura del tornillo B",
+      "level": 2,
+      "paragraphs": [
+        "Sube con cuidado hasta el piñón más grande del cassette. Antes de forzar el último clic del mando, asegúrate de que el cambio no empuje la cadena más allá de la corona grande hacia los radios de la rueda. Mira desde atrás: la roldana superior debe quedar exactamente alineada bajo el centro del piñón grande. Aprieta el tornillo 'L' hasta notar un ligero contacto con el tope interno, y prueba empujando suavemente el cuerpo del cambio con el pulgar para confirmar que no puede pasarse hacia los radios.",
+        "Por último, con la cadena aún en el piñón grande (y en el plato pequeño si llevas doble plato), regula el tornillo 'B' situado en la parte trasera donde el cambio se atornilla al cuadro. Este tornillo separa o acerca la roldana superior respecto a los dientes del piñón grande. Si está demasiado cerca escucharás un traqueteo continuo; si está muy lejos perderás precisión al cambiar. La distancia ideal suele ser de unos 5 a 6 mm en carretera y entre 8 y 14 mm en cassettes grandes de MTB de 50-52 dientes (muchos cambios SRAM y Shimano actuales incluyen una plantilla blanca o línea grabada en la propia jaula para clavar esa medida)."
+      ]
+    },
+    {
+      "id": "cuando-el-problema-es-la-patilla-o-fundas",
+      "heading": "Qué revisar si el cambio sigue fallando tras ajustarlo",
+      "level": 2,
+      "paragraphs": [
+        "Si has seguido los tres pasos con rigor y el cambio funciona perfecto en los cuatro piñones pequeños y en los grandes, pero falla o salta siempre en dos piñones concretos de la zona media, detente: seguir girando el tensor no lo solucionará. Lo más probable es que la patilla fusible del cambio se haya doblado unos milímetros tras una caída o un golpe al apoyar la bicicleta.",
+        "El otro culpable silencioso en bicicletas con más de un año de uso son los cables y fundas sucios o deshilachados dentro de la maneta. Si al bajar marchas notas el clic blando y la cadena tarda varios segundos en caer por rozamiento, cambia el cable interior y la funda trasera (cuesta menos de 10 €) y el cambio volverá a ir como el primer día."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me salta la cadena al pedalear fuerte aunque el cambio esté bien ajustado?",
+      "answer": "Si la cadena salta hacia delante sobre el mismo piñón cuando aplicas potencia (sin intentar cambiarse de corona), no es un problema de ajuste del desviador sino de desgaste: la cadena o el cassette han superado su vida útil y los dientes ya no retienen los eslabones."
+    },
+    {
+      "question": "¿Se ajustan igual los cambios Shimano y SRAM mecánicos?",
+      "answer": "Sí. El principio de funcionamiento de los tornillos H, L, B y el tensor de barril en el mando es idéntico en ambas marcas. La única diferencia práctica es que muchos cambios modernos de SRAM (Eagle 12v) usan llave Allen de 2,5 o 3 mm para los topes en lugar de destornillador de estrella."
+    },
+    {
+      "question": "¿Con qué frecuencia hay que reajustar el cambio en una bicicleta nueva?",
+      "answer": "En bicicletas recién compradas es normal tener que dar media vuelta al tensor de barril tras los primeros 150-200 km, porque las fundas nuevas se asientan en los topes del cuadro y el cable pierde algo de tensión inicial. Después de ese primer reajuste suele mantenerse estable durante meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "mejores-bicicletas-plegables-urbanas-ligeras"
+  ],
+  "wordCount": 1548,
+  "readTime": "8 min de lectura"
+}

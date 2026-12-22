@@ -1,0 +1,193 @@
+{
+  "id": 35,
+  "slug": "que-es-stack-y-reach-geometria-bicicleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Qué es el Stack y el Reach en una Bicicleta y Cómo Usarlos al Elegir Talla",
+  "metaDescription": "Aprende a interpretar Stack y Reach para comparar dos bicicletas de marcas distintas con precisión milimétrica más allá de las letras S, M o L.",
+  "primaryKeyword": "que es stack y reach geometria bicicleta",
+  "secondaryKeywords": [
+    "que es stack y reach geometria bicicleta espana",
+    "que es stack y reach geometria bicicleta latinoamerica",
+    "guia practica que es stack y reach geometria bicicleta"
+  ],
+  "amazonBrandsModels": [
+    "Ritchey Comp 4-Axis",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Geometría Ciclista / Carretera / Gravel / MTB",
+    "sizingStandard": "Coordenadas cartesianas en milímetros desde el eje de pedalier (BB)",
+    "compatibility": "Comparación universal entre marcas y ajuste fino con potencia",
+    "keyAlert": "Dos bicicletas etiquetadas como «Talla M» o «54» pueden variar hasta 25 mm en Stack y 15 mm en Reach; compara siempre estos dos números."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Stack es la distancia vertical en milímetros desde el centro del eje de pedalier hasta la parte superior central de la pipa de dirección, mientras que el Reach es la distancia horizontal entre esos mismos dos puntos. Juntos forman las únicas coordenadas universales que permiten comparar el tamaño y la postura real de dos cuadros de marcas distintas sin dejarse engañar por las letras S, M o L.",
+  "products": [
+    {
+      "name": "Ritchey Comp 4-Axis",
+      "badge": "Ajuste fino de Reach",
+      "bestFor": "Modificar el alcance efectivo de tu bici en ±10 o ±20 mm sin cambiar de cuadro",
+      "priceRange": "32 – 45 € / $",
+      "keySpecs": [
+        "Aluminio 6061 forjado 3D con placa frontal de 4 tornillos",
+        "Disponible en longitudes de 60 a 130 mm (incrementos de 10 mm)",
+        "Ángulo de inclinación ±6° o ±17° (reversible para subir o bajar el manillar)",
+        "Compatible con manillares estándar de 31,8 mm y tubos de horquilla 1-1/8\""
+      ],
+      "pros": [
+        "Excelente rigidez lateral con un peso contenido (~128 g en 100 mm)",
+        "Permite invertirla para ganar ~15 mm de altura (Stack efectivo) al instante"
+      ],
+      "cons": [
+        "No compatible con sistemas de cableado totalmente integrado propietario"
+      ],
+      "analysis": "Entender el Stack y el Reach te ayuda a no equivocarte al comprar, pero si ya tienes bicicleta y sientes que vas demasiado estirado o demasiado erguido, la potencia es tu herramienta de corrección directa. La Ritchey Comp 4-Axis es un estándar fiable disponible en longitudes de 60 a 130 mm y ángulos de 6° o 17°. Pasar de una potencia de 100 mm a una de 90 mm o invertir su inclinación hacia arriba reduce el Reach efectivo y eleva el Stack en la zona de las manos sin comprometer la seguridad de la dirección.",
+      "queryES": "Ritchey Comp 4-Axis potencia bicicleta",
+      "queryUS": "Ritchey Comp 4-Axis bike stem"
+    },
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Seguridad al ajustar cockpit",
+      "bestFor": "Apretar potencia, espaciadores y manillar respetando el par exacto del fabricante",
+      "priceRange": "42 – 55 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm con puntas Allen y Torx incluidas",
+        "Clic mecánico claro al llegar al par objetivo",
+        "Válida para tubos de dirección de carbono y aluminio"
+      ],
+      "pros": [
+        "Imprescindible para no fisurar un tubo de horquilla de carbono al cambiar espaciadores",
+        "Asegura un reparto uniforme de fuerza en los 4 tornillos de la tapa frontal"
+      ],
+      "cons": [
+        "Requiere reajustar a cero el muelle interno tras terminar de usarla"
+      ],
+      "analysis": "Cada vez que cambias la altura de los espaciadores bajo la potencia para modificar el Stack efectivo o sustituyes la potencia por otra más corta, estás manipulando el tubo de la horquilla y el manillar. En componentes de aluminio o carbono, apretar los tornillos a 5 Nm con una llave dinamométrica como la Pro Bike Tool 2-20 Nm evita tanto que el manillar gire en un bache como que el tubo de dirección se marque o agriete por exceso de fuerza.",
+      "queryES": "Pro Bike Tool llave dinamometrica bicicleta 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench set 2-20 Nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-las-tallas-sml-y-54-enganan",
+      "heading": "Por qué las tallas S, M, L o 54 ya no bastan para elegir bicicleta",
+      "level": 2,
+      "paragraphs": [
+        "Hace décadas, los cuadros de carretera tenían el tubo horizontal completamente paralelo al suelo y su medida en centímetros coincidía con la altura del tubo vertical. Hoy casi todas las bicicletas de carretera, gravel y MTB tienen cuadros con slooping (tubo superior inclinado hacia abajo) y geometrías muy dispares. Una talla 54 de una bicicleta escaladora de competición no tiene nada que ver con una talla 54 de una bicicleta gran fondo (endurance).",
+        "Asimismo, una talla M en una marca estadounidense puede tener la longitud de una L en una marca europea. Para eliminar esa confusión, la industria adoptó el sistema de coordenadas Stack y Reach tomando siempre como origen fijo el centro del eje de pedalier, un punto que no cambia aunque el sillín o el tubo superior tengan formas extrañas."
+      ]
+    },
+    {
+      "id": "definicion-exacta-de-stack-y-reach",
+      "heading": "Qué es el Stack y qué es el Reach exactamente (en palabras claras)",
+      "level": 2,
+      "paragraphs": [
+        "Imagina una línea vertical perfecta que sube desde el centro del eje del pedalier hasta la altura exacta de la parte superior central del tubo de dirección (donde apoya el primer espaciador de la potencia). Esa altura vertical en milímetros es el Stack. Cuanto mayor es el Stack, más alto queda el manillar respecto a tus pies y más erguida y relajada será tu espalda.",
+        "Ahora imagina una línea horizontal perfecta desde esa misma vertical del eje de pedalier hacia delante hasta el centro superior del tubo de dirección. Esa distancia horizontal en milímetros es el Reach. Cuanto mayor es el Reach, más lejos queda la parte delantera de la bicicleta y más estirado tendrás que ir."
+      ],
+      "bullets": [
+        "Más Stack = manillar más alto = postura más cómoda y menos carga lumbar/cervical.",
+        "Menos Stack = manillar más bajo = postura más aerodinámica y agresiva.",
+        "Más Reach = cuadro más largo = necesitas brazos/torso más largos o una potencia más corta."
+      ]
+    },
+    {
+      "id": "relacion-stack-reach-ratio-postura",
+      "heading": "La relación Stack/Reach: cómo saber si una bici es cómoda o agresiva",
+      "level": 2,
+      "paragraphs": [
+        "Dividir el Stack entre el Reach de una bicicleta de carretera o gravel arroja un cociente muy revelador llamado Stack-to-Reach Ratio (STR). Si el resultado está por debajo de 1,45, estás ante una bicicleta de geometría muy deportiva o aero, pensada para ciclistas flexibles que ruedan acoplados. Si está entre 1,45 y 1,52, es una geometría equilibrada all-rounder.",
+        "Cuando el cociente supera 1,55 (por ejemplo, Stack 590 mm / Reach 375 mm = 1,57), hablamos de una bicicleta gran fondo (endurance) o gravel relajada, ideal para pasar muchas horas sobre el sillín sin sobrecargar el cuello ni las lumbares."
+      ],
+      "table": {
+        "caption": "Interpretación práctica del Stack, Reach y ratio STR en carretera y gravel",
+        "headers": [
+          "Tipo de bicicleta",
+          "Ratio Stack / Reach",
+          "Postura resultante",
+          "Perfil ideal"
+        ],
+        "rows": [
+          [
+            "Aero / Competición pura",
+            "< 1,42",
+            "Muy baja y alargada",
+            "Alta flexibilidad, competición, criteriums"
+          ],
+          [
+            "Escaladora / Polivalente",
+            "1,43 – 1,52",
+            "Deportiva equilibrada",
+            "Ciclistas habituales con buena movilidad"
+          ],
+          [
+            "Gran Fondo / Endurance",
+            "1,53 – 1,62",
+            "Erguida y descansada",
+            "Rutas de 4+ horas, menor flexibilidad lumbar"
+          ],
+          [
+            "Gravel Aventura / Bikepacking",
+            "1,55 – 1,65+",
+            "Muy estable y cómoda",
+            "Pistas rotas, viajes largos, control en bajadas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-comparar-dos-bicicletas-con-stack-y-reach",
+      "heading": "Cómo comparar tu bicicleta actual con una nueva paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una bicicleta con la que te sientes muy cómodo, busca su ficha técnica oficial en internet (o en bases de datos como Geometry Geeks) y apunta su Stack y Reach exactos, además de cuántos milímetros de espaciadores llevas debajo de la potencia y la longitud de esa potencia.",
+        "Al evaluar una bicicleta nueva, busca la talla cuyo Stack y Reach se acerquen más a los de tu bici actual (idealmente dentro de ± 10 mm). Ten en cuenta que en MTB moderno el Reach ha crecido mucho (440–485 mm en talla M/L) porque se compensa con potencias ultracortas de 35 a 50 mm; por eso nunca compares el Reach de una MTB con el de una bici de carretera."
+      ],
+      "callout": {
+        "label": "Regla de oro de ajuste",
+        "text": "Es mucho más fácil corregir 10 mm de diferencia en Reach (cambiando una potencia de 100 mm por una de 90 mm) que corregir 25 mm de falta de Stack si el tubo de la horquilla ya viene cortado de fábrica."
+      }
+    },
+    {
+      "id": "papel-del-angulo-de-sillin-y-potencia",
+      "heading": "El matiz clave: el ángulo del tubo de sillín y los espaciadores",
+      "level": 2,
+      "paragraphs": [
+        "Aunque Stack y Reach son precisos, recuerda que ambos parten del eje de pedalier, no de la punta del sillín. Si comparas dos bicis con distinto ángulo de tubo de sillín (por ejemplo, 73° frente a 74,5°), la bici con ángulo más vertical adelanta el sillín respecto al pedalier y acorta la distancia real hasta el manillar, aunque el Reach del cuadro sea idéntico.",
+        "De igual modo, cada 10 mm de espaciadores añadidos bajo la potencia suman unos 9 mm de altura vertical (Stack efectivo) y reducen unos 3 mm el Reach efectivo debido al ángulo de la dirección (~73° en carretera, ~66–68° en MTB)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo medir el Stack y el Reach de mi bicicleta en casa si no encuentro la ficha?",
+      "answer": "Sí. Apoya la rueda trasera contra una pared y mide la distancia horizontal desde la pared hasta el centro del eje de pedalier, y luego hasta el centro de la tapa de la dirección; la resta te da el Reach. Para el Stack, resta la altura desde el suelo al eje de pedalier respecto a la altura desde el suelo a la tapa de dirección."
+    },
+    {
+      "question": "¿Por qué las bicicletas de MTB modernas tienen un Reach tan largo?",
+      "answer": "En MTB actual se busca estabilidad en descensos rápidos y empinados mediante triángulos delanteros largos (Reach de 450–480 mm en talla L) combinados con ángulos de dirección lanzados y potencias muy cortas de 35–50 mm para mantener la agilidad de giro."
+    },
+    {
+      "question": "¿Qué margen de diferencia en Stack y Reach es aceptable al cambiar de bici?",
+      "answer": "Una diferencia de hasta ± 10 mm en Reach y ± 10–15 mm en Stack suele poder igualarse sin problema jugando con espaciadores bajo la potencia o cambiando la potencia por una 10 mm más larga o corta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "dolor-rodilla-bicicleta-causas-ajuste-sillin-calas"
+  ],
+  "wordCount": 1456,
+  "readTime": "7 min de lectura"
+}

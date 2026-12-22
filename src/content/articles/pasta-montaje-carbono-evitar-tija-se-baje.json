@@ -1,0 +1,187 @@
+{
+  "id": 294,
+  "slug": "pasta-montaje-carbono-evitar-tija-se-baje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Cómo Evitar que la Tija del Sillín se Baje: Pasta de Fricción para Carbono",
+  "metaDescription": "Por qué jamás debes poner grasa normal en una tija de carbono ni pasarte de Nm: uso correcto de pasta granulada de montaje.",
+  "primaryKeyword": "pasta montaje carbono evitar tija se baje",
+  "secondaryKeywords": [
+    "pasta montaje carbono evitar tija se baje espana",
+    "pasta montaje carbono evitar tija se baje latinoamerica",
+    "guia practica pasta montaje carbono evitar tija se baje"
+  ],
+  "amazonBrandsModels": [
+    "Pro Bike Tool 2-20 Nm",
+    "Finish Line Fiber Grip"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB (Cuadros y tijas de carbono)",
+    "sizingStandard": "Par apriete habitual 4–5 Nm · Reducción de par necesaria hasta 30 %",
+    "compatibility": "Uniones Carbono-Carbono y Carbono-Aluminio (tija y manillar)",
+    "keyAlert": "Nunca pongas grasa de litio o teflón en una tija de carbono: lubricarás la unión y provocarás que se deslice aunque aprietes al límite."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que la tija del sillín se baje en un cuadro de carbono sin superar el par máximo de 4–5 Nm, limpia primero la tija y el interior del tubo con alcohol isopropílico para eliminar restos de grasa o polvo. Después, aplica una capa fina de pasta de montaje granulada para carbono (como Finish Line Fiber Grip) y aprieta el cierre con llave dinamométrica al par indicado por el fabricante.",
+  "products": [
+    {
+      "name": "Finish Line Fiber Grip",
+      "badge": "Pasta de fricción referencia",
+      "bestFor": "Fijar tijas de sillín y manillares de carbono sin apretar en exceso los tornillos",
+      "priceRange": "10 – 15 € / $",
+      "keySpecs": [
+        "Gel sintético con micropartículas de sílice de alta fricción",
+        "Permite reducir el par de apriete necesario hasta en un 30 %",
+        "No daña ni corroe el carbono, aluminio ni acero",
+        "Tubo de 50 g que dura para decenas de montajes"
+      ],
+      "pros": [
+        "Detiene el deslizamiento de la tija y los crujidos molestos al pedalear",
+        "Elimina la tentación de apretar por encima de 5 Nm",
+        "Muy económica y disponible en sobres o tubo en Amazon"
+      ],
+      "cons": [
+        "Puede dejar microarañazos cosméticos muy superficiales en la laca de la tija al moverla",
+        "Conviene limpiarla y renovarla cada 6–12 meses si ajustas altura a menudo"
+      ],
+      "analysis": "Finish Line Fiber Grip es el estándar de taller para evitar el problema crónico de la tija que se hunde dos centímetros en cada salida. Sus micropartículas inertes crean miles de puntos de agarre microscópicos entre la pared interna del cuadro y la tija, manteniendo inmóvil incluso una tija aero en forma de D con solo 4 Nm de apriete.",
+      "queryES": "Finish Line Fiber Grip pasta carbono",
+      "queryUS": "Finish Line Fiber Grip carbon assembly gel"
+    },
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Dinamométrica imprescindible",
+      "bestFor": "Clavar exactamente los 4–5 Nm de la abrazadera sin aplastar el cuadro de carbono",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm con ajuste fino de 0,1 Nm",
+        "Puntas Allen de 3, 4, 5, 6, 8 mm y Torx T20/T25/T30",
+        "Clic mecánico claro al alcanzar el par objetivo",
+        "Estuche rígido de transporte"
+      ],
+      "pros": [
+        "Protege cuadros y tijas de carbono frente a fisuras por exceso de fuerza",
+        "Sirve también para potencia, manillar, discos y bielas",
+        "Excelente relación precisión-precio en Amazon"
+      ],
+      "cons": [
+        "Requiere volver a poner el dial a 2 Nm después de cada uso",
+        "No usar para aflojar tornillos bloqueados"
+      ],
+      "analysis": "La pasta de fricción funciona de maravilla, pero solo si la acompañas de una llave dinamométrica fiable. La Pro Bike Tool de 2–20 Nm te garantiza que nunca superarás los 5 Nm máximos marcados en la abrazadera de tu cuadro.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2 20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench 2-20 Nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-baja-tija-y-peligro-grasa",
+      "heading": "Por qué se baja la tija y por qué NUNCA debes usar grasa normal en carbono",
+      "level": 2,
+      "paragraphs": [
+        "Muchos ciclistas aplican grasa de montaje convencional en la tija por costumbre de las antiguas bicicletas de acero o aluminio, donde la grasa evitaba la corrosión galvánica entre metales. En un cuadro o tija de fibra de carbono, esa costumbre es desastrosa: la grasa reduce drásticamente el coeficiente de rozamiento y convierte el tubo vertical en un tobogán.",
+        "Al notar que el sillín pierde altura en los baches, el usuario suele apretar el tornillo de la abrazadera por encima del límite seguro de 5 Nm hasta que la resina del carbono cruje o se fisura."
+      ],
+      "table": {
+        "caption": "Qué producto aplicar según la combinación de materiales de cuadro y tija",
+        "headers": [
+          "Material Cuadro",
+          "Material Tija",
+          "Producto correcto",
+          "Par típico"
+        ],
+        "rows": [
+          [
+            "Carbono",
+            "Carbono",
+            "Pasta de fricción granulada para carbono",
+            "4 – 5 Nm"
+          ],
+          [
+            "Carbono",
+            "Aluminio",
+            "Pasta de fricción granulada para carbono",
+            "4 – 5 Nm"
+          ],
+          [
+            "Aluminio",
+            "Carbono",
+            "Pasta de fricción granulada para carbono",
+            "4 – 5,5 Nm"
+          ],
+          [
+            "Aluminio / Acero",
+            "Aluminio / Acero",
+            "Grasa de montaje normal (o pasta antigripaje)",
+            "5 – 7 Nm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-aplicar-pasta-carbono",
+      "heading": "Cómo limpiar y aplicar la pasta de montaje paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "1) Marca primero la altura exacta actual de tu sillín con un trozo de cinta aislante alrededor de la tija justo encima del cierre. 2) Afloja la abrazadera y extrae la tija por completo. 3) Limpia la zona de inserción de la tija y el interior del cuadro (con un trapo enrollado en un palo o desmontable largo) empapado en alcohol isopropílico para eliminar cualquier resto de aceite o polvo fino.",
+        "4) Deja secar un minuto y extiende una capa fina y uniforme de pasta granulada para carbono sobre los últimos 10 cm de la tija que entran en el cuadro (no hace falta embadurnar todo el tubo). 5) Introduce la tija hasta la cinta de referencia y aprieta con llave dinamométrica a 4–4,5 Nm."
+      ],
+      "callout": {
+        "label": "Cuidado con tijas telescópicas",
+        "text": "Si llevas tija telescópica en MTB, aplica la pasta únicamente en el tubo exterior inferior fijo que entra en el cuadro; jamás sobre el vástago superior móvil."
+      }
+    },
+    {
+      "id": "otros-usos-y-trucos-si-sigue-bajando",
+      "heading": "Otros usos de la pasta de carbono y qué revisar si la tija sigue bajando",
+      "level": 2,
+      "paragraphs": [
+        "Además de la tija del sillín, la pasta de montaje granulada es igual de útil para sujetar manillares de carbono dentro de la potencia de aluminio o carbono (con 4 Nm basta), evitando que el manillar gire en un bache fuerte sin aplastar sus fibras.",
+        "Si tras limpiar con alcohol y aplicar pasta de fricción la tija sigue bajando ligeramente, revisa el estado de la abrazadera externa o cuña interna: desmonta la abrazadera, límpiala y pon una gota mínima de grasa normal únicamente en la rosca del propio tornillo (nunca en la tija) para que toda la fuerza de la dinamométrica se convierta en apriete real y no se pierda en rozamiento de rosca."
+      ],
+      "bullets": [
+        "Limpia el exceso de pasta que sobresale por el borde del cierre con un trapo seco.",
+        "Si la abrazadera del cuadro tiene ranura de apriete, gira el cierre externo 180° respecto a la ranura del cuadro para repartir mejor la presión."
+      ]
+    },
+    {
+      "id": "proteccion-contra-agua-y-arena",
+      "heading": "Cómo evitar crujidos por entrada de agua y arena en invierno",
+      "level": 2,
+      "paragraphs": [
+        "Las salpicaduras de la rueda trasera lanzan agua sucia y arenilla directamente hacia la unión entre la tija y el cuadro, generando molestos chasquidos rítmicos cada vez que pedaleas sentado. Una goma guardapolvo de silicona (cuesta 3 €) colocada alrededor de la tija justo encima del cierre sella esa entrada y mantiene intacta la pasta de fricción durante todo el invierno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La pasta de montaje para carbono raya la tija del sillín?",
+      "answer": "Al contener microgránulos de sílice, puede dejar ligeras marcas superficiales en el barniz transparente de la tija si la subes y bajas repetidamente sin limpiarla, pero no afecta en absoluto a la integridad estructural del carbono."
+    },
+    {
+      "question": "¿Puedo usar laca del pelo o pasta de dientes como remedio casero?",
+      "answer": "No es recomendable. La laca y otros remedios caseros pierden adherencia con la humedad de la lluvia o el sudor y pueden contener aditivos que atacan las resinas. Un tubo de pasta específica cuesta unos 12 € y dura años."
+    },
+    {
+      "question": "¿Dónde más puedo aplicar pasta de carbono en la bicicleta?",
+      "answer": "En cualquier unión fija de carbono que sufra torsión: unión entre manillar de carbono y potencia, y entre potencia y tubo de dirección de carbono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "mejores-pedales-automaticos-mixtos-mtb-carretera"
+  ],
+  "wordCount": 1140,
+  "readTime": "6 min de lectura"
+}

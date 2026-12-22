@@ -1,0 +1,186 @@
+{
+  "id": 90,
+  "slug": "diferencia-rueda-26-27-5-29-pulgadas-mtb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Rueda 26\", 27,5\" o 29\" en MTB: Cómo Afecta a tu Estatura y Manejo",
+  "metaDescription": "Ventajas reales de inercia, ángulo de ataque y agilidad entre ruedas de 27,5 y 29 pulgadas según tu estatura y tipo de senderos.",
+  "primaryKeyword": "diferencia rueda 26 27 5 29 pulgadas mtb",
+  "secondaryKeywords": [
+    "diferencia rueda 26 27 5 29 pulgadas mtb espana",
+    "diferencia rueda 26 27 5 29 pulgadas mtb latinoamerica",
+    "guia practica diferencia rueda 26 27 5 29 pulgadas mtb"
+  ],
+  "amazonBrandsModels": [
+    "Moma Bikes GTT 29",
+    "Maxxis Minion DHF"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB XC / Trail / Enduro / Dirt Jump",
+    "sizingStandard": "Diámetro ETRTO: 559 mm (26\") / 584 mm (27,5\") / 622 mm (29\")",
+    "compatibility": "Relación directa con talla XS/S (27,5\" o mullet) y M/L/XL (29\")",
+    "keyAlert": "Si mides menos de 1,62 m, una 29\" mal diseñada puede provocar roce de la zapatilla con la rueda delantera (toe overlap) o manillar demasiado alto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En MTB actual, las ruedas de 29 pulgadas dominan en XC, maratón y trail por su mejor ángulo de ataque sobre obstáculos, mayor tracción y superior conservación de la inercia en llano. Las de 27,5 pulgadas ofrecen mayor agilidad en giros cerrados, aceleración más rápida y mejor ajuste geométrico para ciclistas por debajo de 1,65 m (o en montajes Mullet: 29\" delante y 27,5\" detrás). Las de 26\" han quedado relegadas a bicis infantiles, dirt jump o modelos antiguos económicos.",
+  "products": [
+    {
+      "name": "Moma Bikes GTT 29",
+      "badge": "MTB de 29\" económica",
+      "bestFor": "Iniciación en pistas forestales y senderos fáciles aprovechando la inercia de 29\"",
+      "priceRange": "320 – 420 € / $",
+      "keySpecs": [
+        "Cuadro de aluminio 7005 con ruedas de 29 pulgadas",
+        "Frenos de disco hidráulicos Shimano y cambio Shimano de 24 velocidades",
+        "Horquilla delantera con suspensión Suntour XCT con bloqueo",
+        "Disponible en tallas M/L y L/XL para estaturas medias y altas"
+      ],
+      "pros": [
+        "Permite experimentar el rodamiento estable de las 29\" a un precio de entrada",
+        "Frenos hidráulicos reales en lugar de discos mecánicos básicos"
+      ],
+      "cons": [
+        "Peso elevado (~14,8 kg) que penaliza las aceleraciones bruscas en 29\"",
+        "Transmisión 3x8 menos moderna que los grupos monoplato"
+      ],
+      "analysis": "Para quienes quieren pasar de una bicicleta antigua de 26 pulgadas a una de 29 pulgadas sin gastar más de cuatrocientos euros, la Moma Bikes GTT 29 ilustra bien el cambio de comportamiento: la rueda grande pasa por encima de baches y grava suelta con mucha más suavidad que una 26\". Eso sí, conviene elegirla solo si mides al menos 1,68–1,70 m para que la altura delantera de la rueda de 29\" no te obligue a llevar el manillar demasiado alto respecto al sillín.",
+      "queryES": "Moma Bikes GTT 29 bicicleta montana",
+      "queryUS": "Moma Bikes GTT 29 mountain bike"
+    },
+    {
+      "name": "Maxxis Minion DHF",
+      "badge": "Cubierta referente 27,5\" y 29\"",
+      "bestFor": "Mejorar agarre lateral y frenada en cualquier diámetro de rueda MTB",
+      "priceRange": "42 – 58 € / $",
+      "keySpecs": [
+        "Disponible en 26\", 27,5\" y 29\" (anchos 2,30\" a 2,60\" WT)",
+        "Tacos laterales acanalados de gran mordida en curva",
+        "Carcasa EXO Protection reforzada contra cortes laterales",
+        "Compatible con sistema Tubeless Ready (TR)"
+      ],
+      "pros": [
+        "Aporta seguridad inmediata en terreno suelto, raíces y roca",
+        "Fácil de encontrar en el diámetro exacto de tu bicicleta"
+      ],
+      "cons": [
+        "Mayor resistencia a la rodadura en asfalto que cubiertas de XC puro"
+      ],
+      "analysis": "El diámetro de la llanta solo cuenta la mitad de la historia; el balón de la cubierta altera la circunferencia real y el comportamiento. Montar una Maxxis Minion DHF de 27,5 x 2,50\" ofrece una huella de contacto casi comparable a una 29\" estrecha de XC, aportando un extra de amortiguación y agarre en curva sin perder la agilidad de giro de la llanta mediana.",
+      "queryES": "Maxxis Minion DHF cubierta mtb 29 27.5",
+      "queryUS": "Maxxis Minion DHF mountain bike tire"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-diametro-angulo-ataque-e-inercia",
+      "heading": "Física real del diámetro: ángulo de ataque, huella de contacto e inercia",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja técnica más importante de una rueda de 29 pulgadas (diámetro de llanta ETRTO 622 mm) frente a una de 27,5\" (584 mm) o 26\" (559 mm) es el ángulo de ataque. Cuando una rueda más grande choca contra una raíz o una piedra de 8 centímetros, el punto de contacto queda más abajo respecto al eje de la rueda, por lo que supera el obstáculo con menos pérdida de velocidad y menos impacto seco en el manillar.",
+        "Además, la rueda de 29\" genera una huella de contacto más alargada longitudinalmente sobre el terreno, mejorando la tracción al subir rampas rotas y manteniendo mejor la inercia una vez lanzada. Como contrapartida, requiere algo más de energía inicial para acelerar desde parado y exige radios más largos, lo que a igualdad de gama la hace ligeramente menos rígida lateralmente que una 27,5\"."
+      ],
+      "bullets": [
+        "29 pulgadas: supera obstáculos mejor, mantiene velocidad en llano y da más estabilidad en bajadas.",
+        "27,5 pulgadas: acelera más rápido en arrancadas, gira más ágil en curvas cerradas y pesa menos.",
+        "26 pulgadas: máxima maniobrabilidad en saltos/dirt jump y bicis infantiles, pero se atasca más en terreno roto."
+      ]
+    },
+    {
+      "id": "relacion-entre-tu-estatura-y-tamano-de-rueda",
+      "heading": "Cómo influye tu estatura y talla de cuadro en la elección de rueda",
+      "level": 2,
+      "paragraphs": [
+        "El diámetro de la rueda condiciona directamente la altura mínima de la parte delantera del cuadro (el Stack). Una rueda de 29\" con horquilla de 100–140 mm de recorrido eleva el tubo de dirección varios centímetros respecto a una de 27,5\". Para ciclistas de más de 1,70 m esto no supone ningún problema y la bici queda perfectamente proporcionada.",
+        "Sin embargo, en estaturas bajas (por debajo de 1,62–1,65 m, tallas XS o S), meter dos ruedas de 29\" dentro de un triángulo corto obliga a comprometer la geometría: o el manillar queda más alto que el sillín impidiendo cargar peso delante, o al girar cerrado en subidas lentas la puntera de la zapatilla toca el neumático delantero (toe overlap). Por eso muchas marcas montan 27,5\" de serie en sus tallas XS y S."
+      ],
+      "table": {
+        "caption": "Recomendación de diámetro de rueda MTB según estatura y disciplina",
+        "headers": [
+          "Estatura / Talla",
+          "XC / Maratón / Pistas",
+          "Trail / Enduro Técnico",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "< 1,55 m (2XS / Infantil)",
+            "26\" o 27,5\" (cuadro XS)",
+            "26\" / 27,5\"",
+            "Evita 29\" para no perder control"
+          ],
+          [
+            "1,55 – 1,65 m (XS – S)",
+            "27,5\" o 29\" específica XS",
+            "27,5\" o Mullet (29\"/27,5\")",
+            "Comprueba altura de manillar y rozamiento"
+          ],
+          [
+            "1,66 – 1,82 m (M – L)",
+            "29\"",
+            "29\" o Mullet",
+            "Rango ideal para aprovechar las 29\""
+          ],
+          [
+            "> 1,83 m (XL)",
+            "29\"",
+            "29\"",
+            "La 29\" mantiene proporciones armónicas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-es-configuracion-mullet-29-275",
+      "heading": "La solución híbrida moderna: qué es una MTB «Mullet» (29\" delante / 27,5\" detrás)",
+      "level": 2,
+      "paragraphs": [
+        "En los últimos años ha ganado enorme popularidad en trail, enduro y e-MTB el montaje mixto conocido como Mullet: rueda de 29 pulgadas delante para atacar piedras, raíces y frenar con aplomo, combinada con una rueda de 27,5 pulgadas detrás.",
+        "Al reducir el diámetro trasero ganas espacio libre entre el sillín y el neumático cuando bajas por pendientes muy inclinadas sacando el cuerpo hacia atrás (evitando rozar el culotte con la cubierta trasera, algo muy molesto en ciclistas de estatura media-baja), y además acortas las vainas para entrar en curvas cerradas con mucha más soltura."
+      ],
+      "callout": {
+        "label": "Advertencia mecánica",
+        "text": "No conviertas una bicicleta de 29\" convencional en Mullet simplemente poniéndole una rueda trasera de 27,5\" si el cuadro no está diseñado para ello o no tiene flip-chip: bajarás el eje de pedalier unos 18 mm y golpearás con las bielas en las piedras."
+      }
+    },
+    {
+      "id": "disponibilidad-repuestos-y-futuro-26-vs-275-vs-29",
+      "heading": "Disponibilidad de recambios hoy: por qué evitar 26\" en bicis nuevas",
+      "level": 2,
+      "paragraphs": [
+        "Si estás comprando una bicicleta de montaña nueva hoy en Amazon o en tienda especializada, debes saber que el estándar de 26 pulgadas ha desaparecido prácticamente de la gama media y alta de adultos. Encontrar horquillas de aire modernas, llantas tubeless ligeras o cubiertas de gama alta en 26\" es cada vez más difícil.",
+        "La elección real para un adulto hoy se reduce a 29\" o 27,5\". Elige 29\" si haces rutas largas por pistas, senderos fluidos o buscas eficiencia en kilómetros; elige 27,5\" si eres de estatura baja, priorizas la diversión saltando en senderos estrechos o buscas máxima aceleración en subidas cortas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner una rueda de 29 pulgadas en un cuadro diseñado para 27,5\"?",
+      "answer": "Casi nunca. El diámetro exterior de una rueda de 29\" con cubierta estándar es unos 38 mm mayor que el de una 27,5\", por lo que el neumático rozará contra el puente de la horquilla delantera y contra el puente de los tirantes traseros, además de elevar demasiado el centro de gravedad."
+    },
+    {
+      "question": "¿Son mucho más lentas las ruedas de 27,5\" en carretera o pistas llanas?",
+      "answer": "A igualdad de cubiertas y presión, la diferencia en llano es menor de lo que suele pensarse (en torno a un 2–3 % de eficiencia a favor de la 29\" una vez lanzada). Sin embargo, en terreno roto o empedrado la ventaja de rodadura de la 29\" sí se nota claramente."
+    },
+    {
+      "question": "¿Qué tamaño de rueda es mejor para principiantes en MTB?",
+      "answer": "Para estaturas superiores a 1,68 m, una bicicleta de 29 pulgadas da mucha más confianza al principiante porque absorbe mejor los baches inesperados y transmite mayor estabilidad direccional. Por debajo de 1,63 m, una 27,5\" resulta más fácil de manejar y controlar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "como-calcular-altura-sillin-bicicleta-formula-0885"
+  ],
+  "wordCount": 1322,
+  "readTime": "7 min de lectura"
+}

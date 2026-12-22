@@ -1,0 +1,189 @@
+{
+  "id": 150,
+  "slug": "como-tubelizar-ruedas-bicicleta-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Cómo Tubelizar Ruedas de MTB, Gravel o Carretera Paso a Paso en Casa",
+  "metaDescription": "Lista de materiales (cinta, válvulas, líquido sellante), cómo talonar el neumático fácilmente y errores habituales que provocan pérdidas de aire.",
+  "primaryKeyword": "como tubelizar ruedas bicicleta paso a paso",
+  "secondaryKeywords": [
+    "como tubelizar ruedas bicicleta paso a paso espana",
+    "como tubelizar ruedas bicicleta paso a paso latinoamerica",
+    "guia practica como tubelizar ruedas bicicleta paso a paso"
+  ],
+  "amazonBrandsModels": [
+    "Topeak JoeBlow Sport III",
+    "Continental GP5000 S TR"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Gravel / Carretera Tubeless Ready",
+    "sizingStandard": "Cinta = ancho interno llanta + 2–3 mm · Sellante 40–120 ml",
+    "compatibility": "Llantas y cubiertas Tubeless Ready (TR / TLR / UST)",
+    "keyAlert": "Nunca intentes tubelizar cubiertas de aro rígido o no homologadas para Tubeless en carretera: podrían destalonar a alta presión."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tubelizar unas ruedas en casa, limpia la garganta de la llanta Tubeless Ready con alcohol isopropílico, coloca la cinta sellante 2–3 mm más ancha que el canal interno, instala la válvula Presta apretando la junta cónica, monta la cubierta dejando un lateral abierto para verter entre 40 y 100 ml de líquido sellante y talona con un golpe de aire rápido de bomba de pie o compresor hasta oír los chasquidos del flanco.",
+  "products": [
+    {
+      "name": "Topeak JoeBlow Sport III",
+      "badge": "Bomba de pie con gran caudal",
+      "bestFor": "Inflar cubiertas Tubeless y mantener la presión exacta antes de cada ruta",
+      "priceRange": "42 – 55 € / $",
+      "keySpecs": [
+        "Cabezal TwinHead DX5 compatible con válvula Presta y Schrader",
+        "Manómetro analógico superior de 3 pulgadas hasta 11 bares (160 PSI)",
+        "Cuerpo de acero con base ancha estable y latiguillo largo",
+        "Incluye adaptadores para balones y colchonetas"
+      ],
+      "pros": [
+        "Caudal de aire generoso que facilita talonar muchas cubiertas MTB y gravel",
+        "Manómetro de lectura rápida y fiable para ajustar presiones bajas",
+        "Durabilidad contrastada con recambios de gomas disponibles"
+      ],
+      "cons": [
+        "Sin depósito de aire comprimido (booster) para cubiertas muy rebeldes",
+        "No incluye purgado de aire en el cabezal"
+      ],
+      "analysis": "Para tubelizar en casa necesitas una bomba de pie con suficiente volumen por bombeo y un cabezal que no pierda aire al engancharse a la válvula Presta. La Topeak JoeBlow Sport III es un clásico de taller doméstico porque su cilindro de acero mueve bastante caudal de golpe y su manómetro grande te permite vigilar en todo momento que no superas la presión máxima grabada en el flanco de la cubierta mientras intentas talonar los talones en la llanta.",
+      "queryES": "Topeak JoeBlow Sport III bomba bicicleta",
+      "queryUS": "Topeak JoeBlow Sport III floor pump"
+    },
+    {
+      "name": "Continental GP5000 S TR",
+      "badge": "Cubierta Tubeless Ready de referencia",
+      "bestFor": "Carretera y all-road que buscan rodar sin cámaras con máxima eficiencia",
+      "priceRange": "55 – 70 € / $ (unidad)",
+      "keySpecs": [
+        "Carcasa Tubeless Ready (TR) compatible con llantas hookless y con gancho",
+        "Compuesto BlackChili con protección antipinchazos Vectran Breaker",
+        "Medidas disponibles en 25, 28, 30 y 32 mm",
+        "Peso ligero de ~280 g en medida 700×28c"
+      ],
+      "pros": [
+        "Talona con notable facilidad frente a generaciones Tubeless anteriores",
+        "Permite rodar a 4,5–5,5 bares en 28–30 mm con agarre y confort superiores",
+        "Sellado excelente de los flancos sin porosidades"
+      ],
+      "cons": [
+        "Precio elevado por unidad frente a cubiertas con cámara",
+        "En llantas hookless debes respetar estrictamente el límite máximo de 5 bares (73 PSI)"
+      ],
+      "analysis": "Durante años tubelizar ruedas de carretera era sinónimo de frustración y desmontables rotos. Las Continental GP5000 S TR han simplificado el proceso gracias a un talón más preciso que sella fácilmente incluso con una buena bomba de pie. Al combinar una cubierta TR moderna de 28 o 30 mm con líquido sellante específico de carretera, los pequeños pinchazos de cristales o alambres se taponan al instante sin que tengas que detenerte en el arcén.",
+      "queryES": "Continental Grand Prix 5000 S TR 700x28",
+      "queryUS": "Continental Grand Prix 5000 S TR tire"
+    }
+  ],
+  "sections": [
+    {
+      "id": "materiales-necesarios-para-tubelizar",
+      "heading": "Materiales necesarios y cómo elegir el ancho exacto de cinta",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, confirma que tanto tus llantas como tus cubiertas/llantas son compatibles con el sistema sin cámara (etiquetadas como Tubeless Ready, TLR, TR o UST). Si tus ruedas ya venían preparadas de fábrica con cinta azul o negra sellada, solo necesitarás válvulas y líquido; si traen un simple fondo de llanta de goma móvil, deberás retirarlo y encintar de cero.",
+        "La regla de oro para elegir el rollo de cinta adhesiva Tubeless es medir el ancho interno de la llanta con un calibre y sumar entre 2 y 3 milímetros (por ejemplo, si tu llanta MTB mide 25 mm internos, compra cinta de 27 o 28 mm). Ese margen permite que la cinta se adapte a la curvatura profunda del canal central sin dejar rendijas hacia los agujeros de los radios."
+      ],
+      "table": {
+        "caption": "Cantidad de líquido sellante y ancho de cinta orientativos por disciplina",
+        "headers": [
+          "Modalidad",
+          "Ancho interno llanta típico",
+          "Ancho de cinta recomendado",
+          "Líquido sellante inicial por rueda"
+        ],
+        "rows": [
+          [
+            "Carretera (28–32 mm)",
+            "19 – 23 mm",
+            "21 – 25 mm",
+            "35 – 50 ml"
+          ],
+          [
+            "Gravel (38–45 mm)",
+            "21 – 25 mm",
+            "24 – 28 mm",
+            "50 – 70 ml"
+          ],
+          [
+            "MTB XC (29\" × 2.25\")",
+            "25 – 30 mm",
+            "27 – 32 mm",
+            "80 – 100 ml"
+          ],
+          [
+            "MTB Trail / Enduro (2.4\"–2.6\")",
+            "30 – 35 mm",
+            "32 – 37 mm",
+            "100 – 120 ml"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-cinta-valvula-talonado",
+      "heading": "Proceso paso a paso: del encintado al talonado perfecto",
+      "level": 2,
+      "paragraphs": [
+        "1. Limpieza y encintado: Desmonta cubierta y cámara, limpia el interior del aro con alcohol isopropílico y un trapo que no deje pelusa. Empieza a pegar la cinta unos 5 cm antes del agujero de la válvula, estirando con firmeza mientras presionas con el pulgar hacia el canal central para no dejar burbujas de aire. Da una vuelta completa y solapa unos 10 cm pasando de nuevo sobre el agujero de la válvula.",
+        "2. Válvula y montaje: Pincha el agujero de la válvula con un punzón fino o la punta de un destornillador pequeño (no hagas cortes grandes con cúter para evitar desgarros). Introduce la válvula Tubeless y aprieta la tuerca exterior únicamente con los dedos mientras presionas la base de goma por dentro. Monta un flanco completo de la cubierta y el segundo hasta dejar unos 20 cm abiertos, vierte el líquido sellante agitado previamente y termina de meter la cubierta con las manos."
+      ],
+      "bullets": [
+        "Si el último tramo cuesta, lleva ambos talones al canal central profundo de la llanta para ganar holgura.",
+        "Desmonta el obús de la válvula si usas jeringa para inyectar el líquido tras talonar en seco.",
+        "Gira la rueda en todas direcciones y déjala tumbada 10 minutos por cada lado tras inflar para sellar los poros."
+      ],
+      "callout": {
+        "label": "Truco para cubiertas rebeldes",
+        "text": "Moja ligeramente ambos flancos con agua y jabón neutro (sin grasa) y quita el obús de la válvula al dar el primer golpe de aire para que entre el máximo caudal posible."
+      }
+    },
+    {
+      "id": "como-talonar-sin-compresor-en-casa",
+      "heading": "Cómo talonar el neumático en casa si no tienes compresor de aire",
+      "level": 2,
+      "paragraphs": [
+        "El momento crítico del proceso es lograr que los dos bordes de la cubierta suban desde el canal central hasta los hombros de la llanta antes de que el aire se escape por los lados. Si tu bomba de pie no logra talonar de primeras, existen tres soluciones muy eficaces sin gastar en un compresor eléctrico.",
+        "La primera es usar una cámara de aire convencional para talonar primero un lado: montas la cubierta con cámara, inflas hasta oír los chasquidos de ambos flancos, desinflas y destalonas únicamente un lateral para sacar la cámara y poner la válvula Tubeless. Así solo tendrás que talonar un lado con tu bomba de pie. También puedes recurrir a un depósito booster manual o acudir un minuto a la gasolinera más cercana."
+      ]
+    },
+    {
+      "id": "errores-habituales-perdidas-de-aire",
+      "heading": "Errores habituales que provocan pérdidas de aire al día siguiente",
+      "level": 2,
+      "paragraphs": [
+        "Si al despertar encuentras la rueda en el suelo, el culpable en el 80 % de los casos no es la cubierta sino una cinta mal sellada que permite que el aire escape por las cabecillas de los radios, o una tuerca de válvula mal asentada. Puedes detectarlo fácilmente pasando agua jabonosa con una esponja por los flancos, la base de la válvula y los agujeros de los radios para ver dónde salen burbujas.",
+        "Otro fallo clásico es olvidarse de rellenar el líquido sellante cada 3 o 4 meses en climas cálidos. El látex se seca formando una película interna y deja de taponar pinchazos. Lleva siempre en tus rutas un kit de mechas Tubeless y una bombona de CO2 o minibomba por si sufres un corte mayor de 4 mm que el líquido no logre cerrar solo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede tubelizar cualquier llanta aunque no sea Tubeless Ready?",
+      "answer": "En MTB de baja presión existen kits antiguos con fondo de goma, pero no es recomendable ni seguro en bicicletas modernas y está totalmente desaconsejado en carretera o gravel de alta presión, donde el talón podría salirse de la llanta."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que reponer el líquido sellante?",
+      "answer": "Cada 3 a 5 meses dependiendo del calor ambiental y de si guardas la bici en un sitio seco. En verano conviene revisar el nivel cada 8–10 semanas desenroscando el obús y comprobando con una varilla o brida fina."
+    },
+    {
+      "question": "¿Puedo usar bombonas de CO2 con líquido sellante Tubeless?",
+      "answer": "Sí en caso de emergencia en ruta, pero el frío extremo del CO2 puede coagular ciertos líquidos basados en látex amoniacal. Cuando llegues a casa, desinfla la rueda y vuelve a inflar con aire normal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+    "normativa-bicicleta-electrica-espana-epac-vs-america"
+  ],
+  "wordCount": 1365,
+  "readTime": "7 min de lectura"
+}

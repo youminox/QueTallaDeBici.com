@@ -1,0 +1,267 @@
+{
+  "id": 106,
+  "slug": "mejores-potenciometros-bicicleta-pedales-biela",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Mejores Potenciómetros de Ciclismo (Pedales y Araña) en Amazon",
+  "metaDescription": "Analizamos los medidores de potencia con mejor precisión y facilidad de cambio entre bicis en Amazon: Favero Assioma Uno/Duo, Garmin Rally y Magene PES P505.",
+  "primaryKeyword": "mejores potenciometros bicicleta pedales biela",
+  "secondaryKeywords": [
+    "mejores potenciometros bicicleta pedales biela espana",
+    "mejores potenciometros bicicleta pedales biela latinoamerica",
+    "comparativa mejores potenciometros bicicleta pedales biela amazon"
+  ],
+  "amazonBrandsModels": [
+    "Favero Assioma Uno",
+    "Favero Assioma Duo",
+    "Garmin Rally RS200",
+    "Magene PES P505"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB XC / Triatlón",
+    "sizingStandard": "Rosca pedal 9/16\" (pedales) · Eje 24 mm Shimano (araña P505)",
+    "compatibility": "ANT+ & Bluetooth Smart (BLE) · Precisión ±1 % a ±1,5 %",
+    "keyAlert": "Si tienes varias bicicletas o viajas con bici de alquiler, un potenciómetro en los pedales se cambia en 2 minutos con una llave Allen de 8 mm."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Favero Assioma Uno es el potenciómetro con mejor relación calidad-precio en Amazon para entrenar por vatios en carretera gracias a su precisión de ±1 %, batería recargable de 50 horas y facilidad para pasarlo de una bicicleta a otra. Si necesitas medición real de ambas piernas sin estimaciones, el Favero Assioma Duo es la referencia absoluta, mientras que el Magene PES P505 ofrece la entrada más económica en potenciómetro de araña.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores potenciómetros de ciclismo en Amazon",
+    "headers": [
+      "Modelo",
+      "Ubicación",
+      "Medición",
+      "Precisión",
+      "Cala / Eje",
+      "Batería"
+    ],
+    "rows": [
+      [
+        "Favero Assioma Uno",
+        "Pedal izquierdo",
+        "Unilateral (×2)",
+        "±1 %",
+        "Look Keo",
+        "Recargable USB (50 h)"
+      ],
+      [
+        "Favero Assioma Duo",
+        "Ambos pedales",
+        "Bilateral real (I/D)",
+        "±1 %",
+        "Look Keo",
+        "Recargable USB (50 h)"
+      ],
+      [
+        "Garmin Rally RS200",
+        "Ambos pedales",
+        "Bilateral + Dinámica",
+        "±1 %",
+        "Shimano SPD-SL",
+        "Pila LR44/CR1/3N (120 h)"
+      ],
+      [
+        "Magene PES P505",
+        "Araña de bielas",
+        "Total ambas piernas",
+        "±1,5 %",
+        "Eje 24 mm / BCD 110",
+        "Recargable (200 h)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Favero Assioma Uno",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Ciclistas que quieren entrenar por zonas FTP con precisión profesional al menor coste",
+      "priceRange": "410 – 460 € / $",
+      "keySpecs": [
+        "Medición de potencia en el pedal izquierdo (multiplica ×2 para total)",
+        "Precisión de ±1 % con compensación automática de temperatura",
+        "Compatible con calas Look Keo (incluye calas rojas de 6°)",
+        "Batería interna recargable por cable magnético (~50 horas de uso)"
+      ],
+      "pros": [
+        "Instalación en cualquier bicicleta en 2 minutos con llave Allen de 8 mm",
+        "Fiabilidad y estabilidad de datos referencia en el sector",
+        "Ampliable en el futuro comprando el pedal derecho suelto (kit Duo)"
+      ],
+      "cons": [
+        "Si tienes una asimetría grave entre piernas (>54/46 %), la estimación ×2 pierde exactitud",
+        "Usa estándar de cala Look Keo (no Shimano SPD-SL nativo)"
+      ],
+      "analysis": "El Favero Assioma Uno ha democratizado el entrenamiento por potencia manteniendo la misma electrónica de laboratorio que usan muchos equipos profesionales. Al medir la fuerza directamente en el eje del pedal izquierdo mediante galgas extensiométricas y un giroscopio interno (sistema IAV Power), calcula incluso la velocidad angular real de cada pedalada, evitando errores de lectura si usas platos ovalados. Su gran ventaja práctica frente a los potenciómetros de biela es la portabilidad: puedes usarlo hoy en tu bici de carretera, mañana en la bicicleta del rodillo y llevártelo en la maleta cuando alquilas bici en vacaciones. Además, si algún día quieres medición bilateral real, Favero vende el pedal derecho de actualización por separado.",
+      "queryES": "Favero Assioma Uno potenciometro pedales",
+      "queryUS": "Favero Assioma Uno power meter pedals"
+    },
+    {
+      "name": "Favero Assioma Duo",
+      "badge": "Referencia bilateral",
+      "bestFor": "Ciclistas exigentes, triatletas y usuarios tras lesiones que buscan balance I/D real",
+      "priceRange": "640 – 710 € / $",
+      "keySpecs": [
+        "Sensores independientes en pedal izquierdo y derecho",
+        "Métricas avanzadas IAV: balance I/D, eficiencia de par y fluidez de pedalada",
+        "Peso contenido de 151,5 g por pedal (con batería)",
+        "Conectividad simultánea ANT+ y 3 canales Bluetooth"
+      ],
+      "pros": [
+        "Mide la potencia real total sin suponer simetría entre piernas",
+        "Batería recargable integrada que evita fugas o tapas de pila frágiles",
+        "Detección de asimetrías musculares o recuperación post-lesión"
+      ],
+      "cons": [
+        "Precio unos 230 € superior al modelo Uno",
+        "Sobresale un pequeño pod electrónico en la base del eje (vigilar factor Q en zapatillas muy anchas)"
+      ],
+      "analysis": "El Favero Assioma Duo es el estándar de oro cuando buscas datos sin estimaciones. En lugar de duplicar la fuerza de la pierna izquierda, mide exactamente qué porcentaje de vatios aporta cada pierna en tiempo real. Esto resulta especialmente útil si has sufrido una lesión de rodilla, si notas que tu pierna dominante varía al aumentar la fatiga en puertos largos o si compites en contrarreloj y triatlón. Mantiene el cuerpo de pedal compatible con calas Look Keo y una autonomía real cercana a las 50 horas por carga mediante su cargador magnético doble que recarga ambos pedales a la vez.",
+      "queryES": "Favero Assioma Duo potenciometro",
+      "queryUS": "Favero Assioma Duo power meter pedals"
+    },
+    {
+      "name": "Garmin Rally RS200",
+      "badge": "Nativo Shimano SPD-SL",
+      "bestFor": "Usuarios fieles a calas Shimano SPD-SL y ecosistema Garmin Edge completo",
+      "priceRange": "890 – 1.050 € / $",
+      "keySpecs": [
+        "Medición bilateral integrada dentro del eje (sin pod externo)",
+        "Cuerpo de pedal nativo compatible con calas Shimano SPD-SL",
+        "Dinámica de ciclismo avanzada: PCO (desplazamiento centro plataforma) y fase de potencia",
+        "Autonomía de hasta 120 horas con pilas estándar LR44 o CR1/3N"
+      ],
+      "pros": [
+        "Estética limpia idéntica a un pedal convencional sin cápsula externa",
+        "Cuerpos intercambiables con kits de conversión a MTB (XC) o Look Keo (RK)",
+        "Integración nativa de alertas de batería y calibración en Garmin Edge"
+      ],
+      "cons": [
+        "Precio notablemente más alto que los Favero Assioma Duo",
+        "Las tapas de pila requieren cuidado al apretar para no dañar las juntas tóricas"
+      ],
+      "analysis": "El Garmin Rally RS200 resuelve las dos peticiones más habituales de los usuarios de Shimano carretera: conservar sus calas SPD-SL sin cambiar zapatillas y eliminar el pod externo del eje. Toda la electrónica va sellada en el interior del eje de acero inoxidable, permitiendo incluso comprar un kit de cuerpo de pedal MTB (Rally XC) para aprovechar el mismo potenciómetro en montaña en invierno. Sus métricas de Dinámica de Ciclismo muestran sobre qué punto exacto del pedal aplicas fuerza (PCO), un dato muy útil en estudios biomecánicos para ajustar el retroceso de calas o añadir cuñas de varo/valgo.",
+      "queryES": "Garmin Rally RS200 potenciometro",
+      "queryUS": "Garmin Rally RS200 power meter pedals"
+    },
+    {
+      "name": "Magene PES P505",
+      "badge": "Araña más económica",
+      "bestFor": "Ciclistas de carretera que quieren medición total bilateral en el plato por menos de 330 €",
+      "priceRange": "290 – 350 € / $",
+      "keySpecs": [
+        "Potenciómetro de araña con bielas incluidas (165, 167.5, 170, 172.5 o 175 mm)",
+        "Eje de 24 mm compatible directamente con pedalieres Shimano Hollowtech II",
+        "Patrón de 4 tornillos 110 BCD compatible con platos Shimano",
+        "Batería recargable de hasta 200 horas de autonomía"
+      ],
+      "pros": [
+        "Mide la potencia combinada real de ambas piernas por menos que un pedal unilateral",
+        "Permite usar tus pedales actuales (SPD-SL, Speedplay, SPD o Look)",
+        "Disponible en longitudes cortas modernas de 165 mm"
+      ],
+      "cons": [
+        "Requiere desmontar bielas para instalarlo (menos portátil entre bicis)",
+        "No incluye platos de serie en la mayoría de packs básicos de Amazon"
+      ],
+      "analysis": "El Magene PES P505 ha revolucionado la gama de entrada al ofrecer un potenciómetro de araña completo (bielas + medidor) a precio de derribo. Al medir en la araña situada entre el eje y los platos, registra el par real generado por ambas piernas sumadas con una precisión contrastada de ±1,5 %, evitando el sesgo de los medidores de una sola biela izquierda. Al utilizar eje de 24 mm y anclaje de 4 brazos 110 BCD, puedes aprovechar tu propio pedalier Shimano y tus platos actuales sin gastar en adaptadores. Es la opción ideal si solo tienes una bicicleta principal y quieres libertad total de pedales.",
+      "queryES": "Magene PES P505 potenciometro",
+      "queryUS": "Magene PES P505 power meter crankset"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pedales-vs-biela-vs-arana",
+      "heading": "Potenciómetro de pedales, de biela o de araña: qué sistema te conviene",
+      "level": 2,
+      "paragraphs": [
+        "La primera decisión técnica al buscar un medidor de potencia en Amazon es elegir dónde se alojan las galgas extensiométricas. Los potenciómetros de pedales (Favero Assioma, Garmin Rally) miden la fuerza justo donde el pie empuja, permiten pasarlos de una bici a otra en dos minutos y te dejan cambiar de longitud de biela sin perder el potenciómetro.",
+        "Los potenciómetros de araña (como el Magene PES P505 o Quarq) miden la suma real de ambas piernas en la unión con los platos, quedan muy protegidos frente a golpes en curvas y te permiten usar cualquier tipo de pedal (incluso Speedplay o MTB SPD). Por último, los de biela izquierda suelta son económicos pero estiman la pierna derecha duplicando la izquierda."
+      ],
+      "callout": {
+        "label": "Consejo de compatibilidad",
+        "text": "Si eliges el Magene PES P505 o bielas nuevas, aprovecha para revisar tu longitud de biela ideal: la tendencia biomecánica actual favorece bielas más cortas (165 o 170 mm) para abrir el ángulo de cadera."
+      }
+    },
+    {
+      "id": "medicion-unilateral-vs-bilateral",
+      "heading": "Medición unilateral (×2) frente a bilateral real: ¿cuándo importa?",
+      "level": 2,
+      "paragraphs": [
+        "Un potenciómetro unilateral como el Favero Assioma Uno mide los vatios de la pierna izquierda y los multiplica por dos. Si tu equilibrio natural ronda el 50/50 % o 49/51 %, la diferencia frente a un medidor bilateral será de apenas 2 o 4 vatios, totalmente irrelevante para entrenar tus zonas de potencia (Z2, Umbral FTP, VO2max).",
+        "La medición bilateral real (Assioma Duo, Rally RS200) o total en araña (Magene P505) sí marca diferencia si tienes una asimetría acusada (por ejemplo 54/46 %) que además cambia según la intensidad: muchos ciclistas pedalean más simétricos en umbral pero cargan más una pierna en esfuerzos suaves de recuperación."
+      ],
+      "table": {
+        "caption": "Cuándo elegir potenciómetro unilateral, bilateral o de araña",
+        "headers": [
+          "Perfil de ciclista",
+          "Sistema recomendado",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Primer potenciómetro + varias bicis",
+            "Pedal unilateral (Assioma Uno)",
+            "Menor precio, ±1 % preciso y ampliable a Duo"
+          ],
+          [
+            "Asimetría previa, lesión o triatlón",
+            "Pedal bilateral (Assioma Duo / Rally)",
+            "Balance I/D real sin suposiciones"
+          ],
+          [
+            "Una sola bici + fidelidad a tus pedales",
+            "Araña (Magene PES P505)",
+            "Mide suma real de ambas piernas a bajo coste"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calibracion-cero-offset-y-temperatura",
+      "heading": "Calibración (Zero Offset) y longitud de biela en el ciclocomputador",
+      "level": 2,
+      "paragraphs": [
+        "Todo potenciómetro necesita dos ajustes básicos el primer día para no arrojar vatios irreales. En los potenciómetros de pedales, debes introducir la longitud exacta de tus bielas (170 mm, 172,5 mm, 175 mm) dentro de tu Garmin, Wahoo o app móvil, porque el potenciómetro mide fuerza y necesita saber el radio de palanca para calcular el par en vatios.",
+        "Además, realiza una calibración manual (Zero Offset) desde tu GPS antes de salir cuando haya cambios bruscos de temperatura (por ejemplo, al sacar la bici de una casa a 21 °C hacia una carretera a 4 °C). Coloca las bielas en vertical sin apoyar peso en los pedales y pulsa 'Calibrar' en 3 segundos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido para acertar con tu potenciómetro en Amazon",
+    "paragraphs": [
+      "Si buscas la compra más inteligente y versátil, el Favero Assioma Uno gana por goleada: cuesta menos de 450 €, ofrece precisión de ±1 %, se recarga por USB y puedes moverlo entre bicicletas en dos minutos. Si ya sabes que quieres métricas bilaterales completas con la misma fiabilidad, ve directo al Favero Assioma Duo.",
+      "Por otro lado, si no quieres abandonar tus calas Shimano SPD-SL y usas ciclocomputador Garmin, el Garmin Rally RS200 ofrece integración total; y si prefieres gastar lo mínimo posible obteniendo potencia real de ambas piernas en una sola bici de carretera, el Magene PES P505 es la sorpresa calidad-precio del mercado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los potenciómetros de pedales se rompen fácilmente en caídas o golpes?",
+      "answer": "Los ejes de acero inoxidable de Favero Assioma y Garmin Rally soportan cargas altísimas, y en caso de caída lateral suele dañarse solo el cuerpo exterior plástico del pedal, que se vende como repuesto económico sin necesidad de sustituir el eje con los sensores."
+    },
+    {
+      "question": "¿Qué pasa si uso calas Shimano SPD-SL y compro unos Favero Assioma?",
+      "answer": "Los Favero Assioma estándar utilizan cuerpo de pedal Look Keo, por lo que deberás cambiar las calas de tus zapatillas por las Look Keo incluidas en la caja (los 3 tornillos de la suela son idénticos). Si quieres conservar SPD-SL en Favero, existe el modelo Assioma PRO RS o los cuerpos Duo-Shi."
+    },
+    {
+      "question": "¿Sirve el mismo potenciómetro para el rodillo inteligente en casa?",
+      "answer": "Sí, de hecho es muy recomendable usar tu potenciómetro como fuente de potencia principal (PowerMatch) en Zwift o MyWhoosh. Así entrenas siempre con los mismos vatios exactos tanto en casa como en carretera abierta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "que-es-normativa-stvzo-luces-bicicleta"
+  ],
+  "wordCount": 1790,
+  "readTime": "9 min de lectura"
+}

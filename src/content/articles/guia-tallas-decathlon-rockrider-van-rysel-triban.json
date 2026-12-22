@@ -1,0 +1,200 @@
+{
+  "id": 201,
+  "slug": "guia-tallas-decathlon-rockrider-van-rysel-triban",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tallas Bicicletas Decathlon: Rockrider, Van Rysel, Triban y Riverside",
+  "metaDescription": "Tablas claras de tallas XS a XL en las gamas de Decathlon para MTB, carretera, gravel y paseo, más mejoras recomendadas en Amazon.",
+  "primaryKeyword": "guia tallas decathlon rockrider van rysel triban",
+  "secondaryKeywords": [
+    "guia tallas decathlon rockrider van rysel triban espana",
+    "guia tallas decathlon rockrider van rysel triban latinoamerica",
+    "guia practica guia tallas decathlon rockrider van rysel triban"
+  ],
+  "amazonBrandsModels": [
+    "Shimano PD-EH500",
+    "Selle Italia SLR Boost Superflow"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB (Rockrider) / Carretera (Van Rysel) / Gravel (Triban) / Híbrida",
+    "sizingStandard": "Tallas XS a XL basadas en estatura (1,45 m – 2,00 m) con solapamiento",
+    "compatibility": "Tijas 27,2 o 31,6 mm · Pedales 9/16\" · Potencias 31,8 mm",
+    "keyAlert": "Los rangos de talla de Decathlon varían ligeramente entre Rockrider (MTB), Triban (gravel relajado) y Van Rysel (carretera deportiva)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Decathlon utiliza tallas alfabéticas (XS, S, M, L, XL), pero los cortes de estatura cambian según la familia: en MTB Rockrider la talla M suele cubrir de 1,65 m a 1,74 m y la L de 1,75 m a 1,84 m; en carretera y gravel (Triban y Van Rysel), la M llega hasta 1,80–1,81 m. Si dudas entre dos tallas en Van Rysel o Rockrider XC, elige la menor para mayor agilidad; en Triban o Riverside, elige la mayor si priorizas comodidad erguida.",
+  "products": [
+    {
+      "name": "Shimano PD-EH500",
+      "badge": "Primera mejora recomendada",
+      "bestFor": "Sustituir los pedales básicos de plástico o rastrales en Rockrider, Triban y Riverside",
+      "priceRange": "55 – 70 € / $",
+      "keySpecs": [
+        "Doble cara: automático Shimano SPD por un lado y plataforma con pines por el otro",
+        "Incluye calas Shimano SM-SH56 de liberación multidireccional",
+        "Cuerpo de aluminio anodizado con eje sellado de bajo mantenimiento",
+        "Peso contenido de 383 g el par"
+      ],
+      "pros": [
+        "Permite usar zapatillas normales entre semana y calas SPD el fin de semana",
+        "Pines desmontables en la cara plana que mejoran mucho el agarre en lluvia",
+        "Calidad y durabilidad Shimano para miles de kilómetros"
+      ],
+      "cons": [
+        "En bajadas técnicas rápidas de MTB hay que buscar la cara deseada al encalar",
+        "Algo más pesados que unos pedales SPD puros de doble cara"
+      ],
+      "analysis": "La mayoría de bicicletas Decathlon (especialmente las gamas Rockrider Explore/ST, Triban RC120/RC500 y Riverside) salen de tienda con pedales planos de resina básica pensados solo para probar la bici. Montar unos Shimano PD-EH500 es la mejora más rentable desde el primer mes: conservas una cara plana con pines antideslizantes para ir al trabajo o pasear con zapatillas normales, y ganas la cara automática SPD para aprovechar toda tu fuerza en rutas de fin de semana.",
+      "queryES": "Shimano PD-EH500 pedales mixtos",
+      "queryUS": "Shimano PD-EH500 pedals"
+    },
+    {
+      "name": "Selle Italia SLR Boost Superflow",
+      "badge": "Mejora de confort en ruta",
+      "bestFor": "Ciclistas de Van Rysel y Triban que hacen salidas de más de 2 horas",
+      "priceRange": "95 – 130 € / $",
+      "keySpecs": [
+        "Abertura central Superflow que elimina la presión perineal",
+        "Punta corta de 248 mm para rodar cómodo acoplado al manillar",
+        "Disponible en S3 (130 mm) y L3 (145 mm) según ancho de isquiones",
+        "Raíles de manganeso de 7×7 mm compatibles con tijas Decathlon"
+      ],
+      "pros": [
+        "Ahorra unos 100 g frente a los sillines de serie de gama media",
+        "Alivio real del adormecimiento en tiradas largas de carretera y gravel",
+        "Dos anchos reales para adaptarse a tu anatomía"
+      ],
+      "cons": [
+        "Requiere usar culote con buena badana",
+        "Precio elevado frente a sillines urbanos blandos"
+      ],
+      "analysis": "Las bicicletas Triban y Van Rysel ofrecen cuadros excelentes por su precio, pero suelen montar sillines genéricos de talla única que resultan estrechos o demasiado cerrados para rutas de más de 60 km. Cambiar al Selle Italia SLR Boost Superflow en tu ancho correcto (130 mm o 145 mm) transforma la comodidad sobre la bicicleta.",
+      "queryES": "Selle Italia SLR Boost Superflow TM",
+      "queryUS": "Selle Italia SLR Boost Superflow saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-tallas-decathlon",
+      "heading": "Tabla comparativa de tallas Decathlon: Rockrider vs Van Rysel vs Triban vs Riverside",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más comunes al comprar una bicicleta Decathlon nueva o de segunda mano es asumir que una talla M significa exactamente lo mismo en todas sus marcas. En realidad, la geometría de un cuadro de montaña Rockrider cambia frente a un cuadro de carretera deportiva Van Rysel o una híbrida urbana Riverside.",
+        "Consulta esta tabla cruzando tu estatura exacta descalzo con la familia de bicicletas que estás valorando:"
+      ],
+      "table": {
+        "caption": "Equivalencia oficial orientativa de tallas Decathlon por gama (en centímetros)",
+        "headers": [
+          "Talla",
+          "Rockrider (MTB)",
+          "Van Rysel (Carretera)",
+          "Triban (Cicloturismo / Gravel)",
+          "Riverside (Híbrida / Paseo)"
+        ],
+        "rows": [
+          [
+            "XS",
+            "— (usa 24\"/26\" junior)",
+            "155 – 165 cm",
+            "154 – 165 cm",
+            "—"
+          ],
+          [
+            "S",
+            "150 – 164 cm",
+            "165 – 173 cm",
+            "165 – 173 cm",
+            "150 – 165 cm"
+          ],
+          [
+            "M",
+            "165 – 174 cm",
+            "173 – 181 cm",
+            "173 – 182 cm",
+            "166 – 177 cm"
+          ],
+          [
+            "L",
+            "175 – 184 cm",
+            "181 – 189 cm",
+            "182 – 190 cm",
+            "178 – 189 cm"
+          ],
+          [
+            "XL",
+            "185 – 200 cm",
+            "189 – 198 cm",
+            "190 – 200 cm",
+            "190 – 201 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-triban-vs-van-rysel",
+      "heading": "Por qué una M de Triban se siente distinta a una M de Van Rysel",
+      "level": 2,
+      "paragraphs": [
+        "Aunque sobre el papel los rangos de estatura de Triban (como la RC120, RC500 o RC520) y Van Rysel (NCR, EDR, RCR) parecen casi idénticos, su postura en marcha es muy distinta. Triban utiliza una geometría 'Endurance' con pipa de dirección más alta (mayor Stack) y tubo horizontal más corto (menor Reach), lo que te coloca con la espalda más erguida.",
+        "Van Rysel apunta a un ciclismo deportivo más aerodinámico: el manillar queda más bajo y ligeramente más lejos del sillín. Por eso, si mides 1,73 m y compras una Van Rysel, una talla S con potencia de 90–100 mm te dará mejor control que una M demasiado estirada."
+      ],
+      "callout": {
+        "label": "Regla si estás entre dos tallas",
+        "text": "Mide tu entrepierna y envergadura de brazos: si tienes piernas largas y torso corto, elige la talla inferior en Van Rysel o Triban para no ir demasiado estirado hacia el manillar."
+      }
+    },
+    {
+      "id": "particularidades-rockrider-mtb",
+      "heading": "Particularidades de las tallas en Rockrider (ST, Explore y Race)",
+      "level": 2,
+      "paragraphs": [
+        "En montaña, Rockrider corta las tallas un poco más abajo que en carretera: la talla M termina en 1,74 m y la L empieza en 1,75 m (mientras que en Triban la M llega hasta 1,82 m). Si mides 1,76 m y vienes de carretera, cuidado con pedir una M por costumbre porque la tija puede quedar cerca de su límite máximo.",
+        "Además, en las gamas de iniciación (ST 100, ST 530, Explore 500) la talla S suele montar ruedas de 27,5 pulgadas mientras que de la M en adelante pasan a 29 pulgadas en los modelos recientes, lo que hace aún más importante revisar la ficha técnica de cada versión."
+      ],
+      "bullets": [
+        "1,73–1,75 m en Rockrider: elige M para senderos revirados y L si buscas estabilidad en pistas.",
+        "Revisa siempre la longitud de potencia de serie: cambiar una potencia de 80 mm por una de 60 mm corrige 2 cm de alcance."
+      ]
+    },
+    {
+      "id": "mejoras-clave-bicis-decathlon",
+      "heading": "Las 3 mejoras con mejor retorno en una bicicleta Decathlon",
+      "level": 2,
+      "paragraphs": [
+        "Decathlon logra precios imbatibles en cuadros y grupos Shimano/SRAM, pero suele recortar en tres periféricos que el usuario puede mejorar poco a poco en Amazon: los pedales básicos de plástico, el sillín genérico y las cubiertas de alambre pesadas en las gamas de entrada.",
+        "Sustituir los pedales por unos mixtos Shimano PD-EH500 o plataformas con pines metálicos, montar un sillín antiprostático adaptado a tu ancho de isquiones (como el Selle Italia SLR Boost o Ergon SM) y bajar presión con cubiertas plegables de calidad transforma por completo el tacto de la bici."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si mido 1,75 m qué talla compro en una Rockrider MTB, M o L?",
+      "answer": "Estás justo en la frontera oficial (M hasta 1,74 m, L desde 1,75 m). Si tienes piernas largas (> 82 cm de entrepierna) o buscas pistas estables, elige la L. Si tienes entrepierna media/corta (< 80 cm) o prefieres mayor agilidad en senderos estrechos, la M te resultará más manejable."
+    },
+    {
+      "question": "¿La Triban RC500 / RC520 en talla M sirve para 1,80 m?",
+      "answer": "Sí, la talla M de Triban cubre de 1,73 a 1,82 m gracias a su pipa de dirección alta. Si mides 1,80 m y prefieres una postura más deportiva y baja, la M te encajará muy bien; si buscas ir muy erguido, prueba también la L en tienda."
+    },
+    {
+      "question": "¿Puedo poner componentes comprados en Amazon en una bici Decathlon?",
+      "answer": "Totalmente. Las bicicletas Rockrider, Triban, Van Rysel y Riverside utilizan estándares universales de la industria: rosca de pedales 9/16\", raíles de sillín 7×7 mm, potencias de 31,8 mm y tijas de 27,2 o 31,6 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "normativa-bicicleta-electrica-espana-epac-vs-america"
+  ],
+  "wordCount": 1237,
+  "readTime": "6 min de lectura"
+}

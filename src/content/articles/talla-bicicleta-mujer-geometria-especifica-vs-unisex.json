@@ -1,0 +1,186 @@
+{
+  "id": 94,
+  "slug": "talla-bicicleta-mujer-geometria-especifica-vs-unisex",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Bicicleta de Mujer vs Unisex: Qué Cambia Realmente en Talla y Componentes",
+  "metaDescription": "Analizamos diferencias reales en ancho de sillín, manillar, alcance de manetas y tallas XS/2XS para mujeres ciclistas.",
+  "primaryKeyword": "talla bicicleta mujer geometria especifica vs unisex",
+  "secondaryKeywords": [
+    "talla bicicleta mujer geometria especifica vs unisex espana",
+    "talla bicicleta mujer geometria especifica vs unisex latinoamerica",
+    "guia practica talla bicicleta mujer geometria especifica vs unisex"
+  ],
+  "amazonBrandsModels": [
+    "Selle Italia SLR Boost Superflow",
+    "Ergon SM Comp"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana",
+    "sizingStandard": "Tallas 2XS/XS (1,48–1,64 m) + Manillar 36–38 cm + Sillín 145–155 mm",
+    "compatibility": "Cuadros específicos (Liv, Canyon WMN) vs cuadros unisex adaptados",
+    "keyAlert": "Estadísticamente las proporciones de torso y pierna entre hombres y mujeres se solapan mucho; la diferencia clave está casi siempre en los puntos de contacto y tallas pequeñas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los estudios antropométricos modernos demuestran que el cuadro de una bicicleta unisex funciona perfectamente para la gran mayoría de mujeres si se elige la talla correcta según Stack, Reach y entrepierna. Donde sí existen diferencias reales y decisivas es en los componentes de contacto: sillines más anchos (145–155 mm) y con canal abierto adaptados a la pelvis femenina, manillares de carretera más estrechos (36–38 cm), bielas más cortas (165 mm) y manetas de freno reguladas para manos más pequeñas.",
+  "products": [
+    {
+      "name": "Selle Italia SLR Boost Superflow",
+      "badge": "Sillín carretera/gravel ancho L3",
+      "bestFor": "Mujeres ciclistas de carretera y gravel que necesitan apoyo de 145 mm con alivio central",
+      "priceRange": "110 – 145 € / $",
+      "keySpecs": [
+        "Versión L3 de 145 mm de ancho ideal para pelvis más anchas",
+        "Canal central Superflow amplio que elimina presión en tejidos blandos",
+        "Longitud compacta Boost de 248 mm",
+        "Raíles de manganeso de 7 mm compatibles con cualquier tija estándar"
+      ],
+      "pros": [
+        "Soluciona de raíz el dolor de isquiones al comprar una bici unisex con sillín estrecho de serie",
+        "Muy ligero y con gran libertad de movimiento en los muslos"
+      ],
+      "cons": [
+        "Estética deportiva firme; conviene usar un buen culotte"
+      ],
+      "analysis": "La mayoría de bicicletas unisex de serie montan sillines de 135–140 mm que resultan demasiado estrechos para la distancia media de isquiones femenina. Cambiar el sillín de fábrica por la talla L3 (145 mm) del Selle Italia SLR Boost Superflow transforma por completo la comodidad de cualquier bicicleta unisex de carretera o gravel gracias a su amplio recorte anatómico Superflow.",
+      "queryES": "Selle Italia SLR Boost Superflow L3 sillin",
+      "queryUS": "Selle Italia SLR Boost Superflow L3 saddle"
+    },
+    {
+      "name": "Ergon SM Comp",
+      "badge": "Referencia MTB para mujer",
+      "bestFor": "Rutas de montaña MTB y e-MTB donde la comodidad pélvica es prioritaria",
+      "priceRange": "70 – 85 € / $",
+      "keySpecs": [
+        "Disponible en versión Women específica con canal de alivio adelantado",
+        "Tallas S/M (9–12 cm isquiones) y M/L (12–16 cm isquiones)",
+        "Espuma ortopédica AirCell con inserciones de gel en modelos Pro",
+        "Forma en V con parte trasera plana para moverse en senderos"
+      ],
+      "pros": [
+        "Diseñado mediante mapeo de presiones específico sobre anatomía femenina",
+        "Evita rozaduras en la parte interna del muslo y presión púbica al subir sentado"
+      ],
+      "cons": [
+        "Algo más pesado (~260 g) que sillines minimalistas de XC competición"
+      ],
+      "analysis": "En MTB la postura es más erguida que en carretera y se apoya más peso en el centro-trasero del sillín. El Ergon SM Comp Women adapta la posición del canal de alivio exactamente hacia la zona donde apoya la pelvis femenina, eliminando la compresión molesta en subidas largas sentado. Es una mejora directa y económica para cualquier MTB unisex.",
+      "queryES": "Ergon SM Women sillin mtb",
+      "queryUS": "Ergon SM Women mountain bike saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-vs-realidad-en-geometria-de-cuadro",
+      "heading": "Mito vs. realidad: ¿necesitan las mujeres un cuadro más corto?",
+      "level": 2,
+      "paragraphs": [
+        "Durante muchos años la industria ciclista vendió la idea de que las mujeres tenían siempre las piernas más largas y el torso más corto que los hombres de su misma estatura, fabricando bicicletas específicas con cuadros muy cortos (menos Reach) y tubos horizontales bajos. Sin embargo, los estudios biomecánicos masivos de marcas como Specialized, Trek o Canyon demostraron que la variabilidad dentro de un mismo sexo es mucho mayor que la diferencia media entre sexos.",
+        "Por eso hoy la mayoría de grandes fabricantes (salvo excepciones exitosas como Liv, la marca femenina de Giant, o líneas específicas en tallas pequeñas) han unificado sus cuadros bajo geometría unisex, ofreciendo tallas desde la 2XS o 3XS (44–47 cm en carretera) para cubrir con precisión estaturas desde 1,48 m."
+      ]
+    },
+    {
+      "id": "los-cuatro-puntos-de-contacto-que-si-cambian",
+      "heading": "Los 4 componentes que SÍ marcan la diferencia en una bicicleta para mujer",
+      "level": 2,
+      "paragraphs": [
+        "Si compras una bicicleta unisex en tu talla correcta, el cuadro funcionará de maravilla, pero es muy probable que tengas que ajustar o cambiar cuatro puntos de contacto que suelen venir dimensionados para un varón de 1,78 m:",
+        "1. Ancho y diseño del sillín: la pelvis femenina suele tener isquiones más separados y un arco púbico más abierto, por lo que requiere sillines de 145 a 155 mm con un canal de alivio anatómico adecuado. 2. Ancho de manillar: en carretera, muchas bicis unisex talla S o M traen manillares de 40 o 42 cm que sobrecargan trapecios y hombros en mujeres de espalda estrecha, quienes van mucho más cómodas con 36 o 38 cm. 3. Longitud de bielas: por debajo de 1,65 m, pasar de bielas de 170–172,5 mm a 165 mm evita cerrar en exceso el ángulo de la cadera. 4. Alcance de manetas (Reach): ajustar el tornillo de acercamiento de las manetas de freno permite frenar con seguridad desde las escaladoras o abajo con manos pequeñas."
+      ],
+      "table": {
+        "caption": "Comparativa práctica: equipamiento estándar Unisex vs. ajuste óptimo Mujer",
+        "headers": [
+          "Componente",
+          "Estándar bici Unisex (S/M)",
+          "Ajuste habitual recomendado Mujer",
+          "Impacto en comodidad"
+        ],
+        "rows": [
+          [
+            "Sillín",
+            "135 – 142 mm ancho",
+            "145 – 155 mm + canal abierto",
+            "Muy alto (evita dolor y adormecimiento)"
+          ],
+          [
+            "Manillar carretera",
+            "400 – 420 mm",
+            "360 – 380 mm (según hombros)",
+            "Alto (relaja cuello y trapecios)"
+          ],
+          [
+            "Bielas",
+            "170 – 175 mm",
+            "160 – 165 mm (en tallas < 1,65 m)",
+            "Medio-alto (mejora cadencia y rodilla)"
+          ],
+          [
+            "Potencia",
+            "90 – 100 mm",
+            "70 – 90 mm",
+            "Medio (evita ir demasiado estirada)"
+          ],
+          [
+            "Suspensiones MTB",
+            "Tarado estándar (~75 kg)",
+            "Ajuste de presión (SAG) para 50–65 kg",
+            "Muy alto (aprovecha el recorrido)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-papel-clave-de-las-tallas-2xs-y-xs",
+      "heading": "El verdadero problema de las tallas pequeñas (menos de 1,60 m)",
+      "level": 2,
+      "paragraphs": [
+        "Donde una bicicleta específica de mujer o una marca con tallaje extendido sigue siendo insustituible es para estaturas por debajo de 1,60 metros. Muchas marcas unisex empiezan en talla S (para 1,62 m en adelante) y dejan sin opciones reales a ciclistas de 1,50 a 1,58 m.",
+        "Al elegir cuadros muy pequeños en carretera o MTB, fíjate en el tamaño de rueda: algunas marcas montan ruedas de 650b en carretera o 27,5\" en MTB en sus tallas 2XS y XS para evitar que el manillar quede altísimo o que la zapatilla choque con la rueda delantera al girar."
+      ],
+      "callout": {
+        "label": "Ajuste gratuito en MTB",
+        "text": "Si compras una bicicleta de montaña unisex con horquilla de aire, asegúrate de regular la presión de aire (SAG) con bomba de suspensiones según tu peso real: de fábrica suelen venir infladas para 75–80 kg y resultan durísimas para una ciclista de 55 kg."
+      }
+    },
+    {
+      "id": "como-elegir-entre-modelo-especifico-o-unisex",
+      "heading": "Cómo decidir entre comprar una bici específica de mujer o una unisex",
+      "level": 2,
+      "paragraphs": [
+        "No te limites por la etiqueta comercial o los colores: compara siempre el Stack, el Reach y la altura de paso (standover) del cuadro. Si encuentras una bicicleta unisex que encaja en tus medidas y tiene mejor montaje o precio en oferta, cómprala sin dudar y reserva unos 80–120 euros para poner un sillín de tu ancho y ajustar el alcance de las manetas.",
+        "Por el contrario, si mides menos de 1,60 m o valoras que la bicicleta ya venga lista de serie con manillar estrecho, bielas cortas y sillín femenino sin tener que gastar dinero extra en cambiar piezas el primer día, marcas con gamas específicas como Liv o Canyon WMN te ahorrarán tiempo y dinero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es cierto que las bicicletas de mujer tienen el cuadro de barra baja?",
+      "answer": "Eso ocurre solo en bicicletas urbanas o de paseo antiguas. Las bicicletas deportivas modernas específicas de mujer (carretera, gravel y MTB) tienen cuadros de triángulo completo exactamente igual de rígidos y ligeros que los modelos unisex, con una ligera inclinación del tubo superior para mejorar la altura de paso."
+    },
+    {
+      "question": "¿Cómo sé qué ancho de manillar de carretera necesito realmente?",
+      "answer": "Mide con ayuda de otra persona la distancia en centímetros entre los dos huesos salientes de la parte superior de tus hombros (acromion a acromion). Si mide 37 cm, busca un manillar de 36 o 38 cm; llevar uno de 42 cm te obligará a abrir los brazos en exceso."
+    },
+    {
+      "question": "¿Puedo usar una bicicleta de mujer si soy un hombre de estatura baja?",
+      "answer": "Sí, completamente. Muchas bicicletas etiquetadas como de mujer en talla XS o S tienen geometrías excelentes para hombres de 1,55–1,65 m; el único componente que quizá quieras cambiar en ese caso es el sillín si no coincide con tu distancia de isquiones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "ant-plus-vs-bluetooth-sensores-ciclismo"
+  ],
+  "wordCount": 1291,
+  "readTime": "7 min de lectura"
+}

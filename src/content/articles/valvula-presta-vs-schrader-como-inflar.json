@@ -1,0 +1,188 @@
+{
+  "id": 140,
+  "slug": "valvula-presta-vs-schrader-como-inflar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Válvula Presta (Fina) vs Schrader (Gorda): Diferencias y Cómo Inflar Sin Doblarla",
+  "metaDescription": "Paso a paso para abrir el obús de una válvula Presta, evitar romper la punta al inflar y cuándo usar un adaptador metálico en gasolineras.",
+  "primaryKeyword": "valvula presta vs schrader como inflar",
+  "secondaryKeywords": [
+    "valvula presta vs schrader como inflar espana",
+    "valvula presta vs schrader como inflar latinoamerica",
+    "guia practica valvula presta vs schrader como inflar"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Portable Electric Air Compressor 2",
+    "Topeak JoeBlow Sport III"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana",
+    "sizingStandard": "Presta: Ø 6 mm (orificio 6,5 mm) | Schrader: Ø 8 mm (orificio 8,5 mm)",
+    "compatibility": "Cabezal dual o adaptador de latón Presta → Schrader",
+    "keyAlert": "Desenrosca siempre la tuerca superior de la válvula Presta antes de acoplar la bomba o el aire no entrará en la cámara."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La válvula Presta (fina, de 6 mm) requiere desenroscar manualmente una pequeña tuerca superior antes de inflar y se utiliza en bicicletas de carretera, gravel y MTB medias-altas porque debilita menos la llanta estrecha y soporta hasta 10–11 bar. La válvula Schrader (gorda, de 8 mm, igual a la de los coches) lleva un muelle interno, es más robusta frente a golpes y puede inflarse directamente en cualquier gasolinera sin adaptadores.",
+  "products": [
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Inflador eléctrico portátil",
+      "bestFor": "Ciclistas urbanos, de carretera o MTB que quieren inflar a presión digital exacta sin doblar válvulas",
+      "priceRange": "38 – 49 € / $",
+      "keySpecs": [
+        "Presión máxima hasta 150 PSI (10,3 bar) con parada automática",
+        "Manguera flexible con boquilla Schrader y adaptador Presta incluido",
+        "Batería recargable USB-C (infla ~8 ruedas de bici por carga)",
+        "Manómetro digital integrado en PSI y Bar"
+      ],
+      "pros": [
+        "El latiguillo flexible evita hacer palanca y doblar el vástago Presta",
+        "Se detiene automáticamente al llegar a la presión exacta elegida",
+        "Sirve también para patinete eléctrico, moto y coche"
+      ],
+      "cons": [
+        "Pesa unos 490 g (mejor para casa o mochila que para bolsillo de maillot)",
+        "Algo ruidoso durante los 40–60 segundos de inflado"
+      ],
+      "analysis": "El Xiaomi Portable Electric Air Compressor 2 resuelve de raíz el problema de doblar la punta de la válvula Presta al bombear con fuerza. Al contar con un latiguillo flexible independiente en lugar de un cabezal rígido directo, la mano no ejerce fuerza lateral sobre el obús mientras infla, alcanzando hasta 150 PSI con corte automático exacto.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    },
+    {
+      "name": "Topeak JoeBlow Sport III",
+      "badge": "Mejor bomba de pie",
+      "bestFor": "Garaje o casa para inflar rápido cualquier rueda Presta o Schrader con mínimo esfuerzo",
+      "priceRange": "45 – 59 € / $",
+      "keySpecs": [
+        "Cabezal TwinHead DX5 compatible con Presta, Schrader y Dunlop sin cambiar piezas",
+        "Manómetro analógico grande de 3\" arriba (hasta 160 PSI / 11 bar)",
+        "Cilindro de acero pintado y base ancha estable",
+        "Manguera extralarga giratoria 360°"
+      ],
+      "pros": [
+        "Cabezal inteligente: un lado para Presta y el otro para Schrader",
+        "Infla una cubierta de carretera a 7 bar en menos de 15 bombeos",
+        "Recambios de juntas disponibles para durar más de 10 años"
+      ],
+      "cons": [
+        "Tamaño grande pensado para uso doméstico, no portátil",
+        "El manómetro marca de 5 en 5 PSI (menos exacto en MTB baja presión)"
+      ],
+      "analysis": "La Topeak JoeBlow Sport III es el estándar de taller doméstico para olvidarse de adaptadores perdidos. Su doble boquilla TwinHead DX5 sujeta con firmeza tanto válvulas finas Presta como válvulas gruesas Schrader mediante una palanca de bloqueo ergonómica que no daña la rosca.",
+      "queryES": "Topeak JoeBlow Sport III bomba pie",
+      "queryUS": "Topeak JoeBlow Sport III floor pump"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tecnicas-presta-schrader",
+      "heading": "Diferencias estructurales entre válvula Presta y Schrader",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas cumplen la misma función de retener aire a presión dentro de la cámara o cubierta tubeless, su diseño mecánico es opuesto. La válvula Schrader (inventada en 1891 para automóviles) mide 8 mm de diámetro exterior y contiene un pasador central empujado por un muelle helicoidal: el aire solo entra o sale cuando un cabezal empuja ese pin hacia abajo.",
+        "La válvula Presta (de origen francés) mide solo 6 mm de diámetro, no lleva muelle interno —se sella por la propia presión del aire interior— y cuenta con una pequeña tuerca moleteada en la punta. Su menor diámetro permite perforar agujeros más pequeños en llantas estrechas de carretera sin debilitar la estructura de aluminio o carbono."
+      ],
+      "table": {
+        "caption": "Comparativa técnica rápida: Válvula Presta vs Válvula Schrader",
+        "headers": [
+          "Característica",
+          "Válvula Presta (Fina / Francesa)",
+          "Válvula Schrader (Gorda / Americana)"
+        ],
+        "rows": [
+          [
+            "Diámetro del vástago",
+            "6 mm (orificio llanta 6,5 mm)",
+            "8 mm (orificio llanta 8,5 mm)"
+          ],
+          [
+            "Mecanismo de cierre",
+            "Tuerca roscada manual + presión interna",
+            "Pasador central con muelle interno"
+          ],
+          [
+            "Presión máxima habitual",
+            "Hasta 11 bar (160 PSI) sin fugas",
+            "Ideal hasta 4,5–5 bar (65 PSI)"
+          ],
+          [
+            "Compatibilidad tubeless",
+            "Estándar universal (obús desmontable)",
+            "Poco común en tubeless moderno"
+          ],
+          [
+            "Inflado en gasolinera",
+            "Requiere adaptador metálico de rosca",
+            "Directo sin adaptadores"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-inflar-valvula-presta-sin-doblarla",
+      "heading": "Cómo inflar una válvula Presta paso a paso sin doblar la punta",
+      "level": 2,
+      "paragraphs": [
+        "La avería más frecuente en ciclistas que estrenan bicicleta de carretera o MTB de gama media es doblar o partir el fino vástago roscado de latón de la válvula Presta. Para evitarlo, sigue un orden estricto antes y después de conectar la bomba.",
+        "Primero, retira el tapón de plástico y desenrosca completamente la tuerquita metálica superior girándola en sentido antihorario hasta el tope. Segundo, da un toque breve con el dedo sobre la punta para escuchar un pequeño 'psst' de aire; eso libera la junta de goma interna que suele quedarse pegada por el látex tubeless o el reposo. Tercero, introduce el cabezal de la bomba recto (perpendicular al aro), levanta la palanca de bloqueo e infla sujetando el cabezal con una mano si usas minibomba manual para no hacer palanca lateral."
+      ],
+      "bullets": [
+        "Al terminar de inflar, tira del cabezal hacia afuera en línea recta, nunca doblándolo hacia un lado.",
+        "Vuelve a enroscar la tuerca superior suavemente con los dedos (sin alicates) para evitar que un golpe accidental la abra.",
+        "Si montas llantas de perfil alto (40–60 mm), necesitas cámaras con válvula Presta larga de 60 u 80 mm."
+      ],
+      "callout": {
+        "label": "Truco para minibombas de mano",
+        "text": "Cuando uses una minibomba de cuadro sin latiguillo en carretera, apoya la rueda contra tu muslo o el suelo y sujeta el cuello de la bomba contra la llanta con el pulgar para absorber las sacudidas de cada bombeo; evitarás partir el obús a 40 km de casa."
+      }
+    },
+    {
+      "id": "adaptador-gasolinera-y-llantas",
+      "heading": "Cómo usar un adaptador Presta-Schrader en gasolineras y si puedes cambiar de válvula",
+      "level": 2,
+      "paragraphs": [
+        "Si pinchas cerca de una estación de servicio o solo tienes a mano un compresor de coche, necesitas un pequeño adaptador de latón que convierte la rosca Presta en boca Schrader (cuesta menos de 3 euros y puedes llevarlo enroscado en una de las válvulas o dentro de la bolsa de herramientas). Recuerda desenroscar la tuerca de la Presta ANTES de enroscar el adaptador encima, y ten mucho cuidado con los compresores de gasolinera: su caudal es enorme y pueden reventar una cubierta de bicicleta en dos segundos si no das toques muy cortos.",
+        "Por último, ¿puedes cambiar de Presta a Schrader? No sin modificar la llanta: una cámara Schrader de 8 mm no cabe por el orificio de 6,5 mm de una llanta Presta (y taladrar la llanta anula la garantía y debilita el aro). A la inversa sí es posible: puedes poner una cámara Presta en una llanta Schrader añadiendo un casquillo reductor de plástico o goma en el orificio para que la válvula fina no baile ni corte la base."
+      ]
+    },
+    {
+      "id": "obus-desmontable-tubeless",
+      "heading": "El detalle del obús desmontable en sistemas Tubeless",
+      "level": 2,
+      "paragraphs": [
+        "Muchas válvulas Presta actuales permiten desenroscar todo el núcleo interno (obús) usando una pequeña llave plana o alicates finos. Esta característica resulta fundamental en bicicletas tubeless para inyectar líquido sellante con jeringa sin destalonar la cubierta, y también permite sustituir el obús por uno nuevo de 2 euros si se dobla la punta o se obstruye con látex seco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no entra el aire cuando conecto la bomba a mi válvula Presta?",
+      "answer": "En el 95% de los casos ocurre por dos motivos: o te has olvidado de desenroscar la tuerquita superior antes de conectar la bomba, o la junta interna está ligeramente pegada tras meses sin inflarse. Desenrosca la tuerca hasta arriba y púlsala un segundo con el dedo hasta oír salir un poco de aire antes de conectar la bomba."
+    },
+    {
+      "question": "¿Qué hago si se ha doblado la punta roscada de la válvula Presta?",
+      "answer": "Si solo está ligeramente inclinada y permite enroscar la tuerca, sigue usándola con cuidado hasta llegar a casa. Si se ha partido la punta o pierde aire, tendrás que cambiar la cámara (o sustituir solo el obús si es una válvula de núcleo desmontable)."
+    },
+    {
+      "question": "¿Es obligatorio poner el tapón de plástico en la válvula?",
+      "answer": "No es obligatorio para retener el aire (eso lo hace el obús interno), pero en MTB y gravel conviene llevarlo para que el barro seco no bloquee la rosca Presta o el muelle Schrader."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+    "garmin-edge-540-vs-garmin-edge-840"
+  ],
+  "wordCount": 1309,
+  "readTime": "7 min de lectura"
+}

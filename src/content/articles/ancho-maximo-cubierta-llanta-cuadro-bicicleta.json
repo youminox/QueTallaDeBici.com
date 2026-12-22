@@ -1,0 +1,201 @@
+{
+  "id": 180,
+  "slug": "ancho-maximo-cubierta-llanta-cuadro-bicicleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Qué Ancho Máximo de Cubierta Admite tu Llanta y Cuadro (Tabla ETRTO)",
+  "metaDescription": "Relación entre ancho interno de llanta (17 a 30 mm) y neumático compatible, más margen mínimo de seguridad en tirantes y horquilla.",
+  "primaryKeyword": "ancho maximo cubierta llanta cuadro bicicleta",
+  "secondaryKeywords": [
+    "ancho maximo cubierta llanta cuadro bicicleta espana",
+    "ancho maximo cubierta llanta cuadro bicicleta latinoamerica",
+    "guia practica ancho maximo cubierta llanta cuadro bicicleta"
+  ],
+  "amazonBrandsModels": [
+    "Continental Grand Prix 5000",
+    "Maxxis Minion DHF"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB",
+    "sizingStandard": "Ancho interno de llanta (17–30 mm) vs ETRTO",
+    "compatibility": "Margen mínimo en cuadro: 4 mm (ruta) / 6 mm (tierra)",
+    "keyAlert": "Una cubierta de 28 mm sobre llanta moderna de 23 mm internos puede medir realmente 30–31 mm reales al hincharse."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ancho máximo de cubierta que puedes montar depende de dos límites independientes: la compatibilidad entre el ancho interno de tu llanta (norma ETRTO, por ejemplo una llanta de 19 mm admite cubiertas de 25 a 50 mm) y el paso de rueda físico de tu cuadro y horquilla. Deja siempre al menos 4 mm libres por cada lado en carretera y 6 mm en gravel o MTB para barro y flexión.",
+  "products": [
+    {
+      "name": "Continental Grand Prix 5000",
+      "badge": "Referencia carretera en 25, 28, 30 y 32 mm",
+      "bestFor": "Ciclistas de carretera que buscan el máximo equilibrio entre agarre, baja resistencia y comodidad",
+      "priceRange": "48 – 62 € / $ (unidad)",
+      "keySpecs": [
+        "Compuesto BlackChili de alto agarre en seco y mojado",
+        "Disponible en 700x25c, 28c, 30c y 32c (y versión Tubeless S TR)",
+        "Protección antipinchazos Vectran Breaker bajo la banda",
+        "Peso aproximado: 240 g en medida 700x28c"
+      ],
+      "pros": [
+        "Menor resistencia a la rodadura de su categoría",
+        "Medidas reales muy fieles en llantas modernas de 19–21 mm internos",
+        "Excelente comportamiento en curvas rápidas con asfalto húmedo"
+      ],
+      "cons": [
+        "Los flancos ligeros son sensibles a cortes laterales con piedras afiladas",
+        "La versión S TR tubeless cuesta bastante de talonar en algunas llantas"
+      ],
+      "analysis": "La Continental Grand Prix 5000 es la cubierta más utilizada para comprobar cómo el ancho de llanta altera la medida real del neumático. Mientras que sobre una llanta antigua de 15 mm internos una GP5000 de 28 mm da unos 27,5 mm reales, sobre una llanta moderna de freno de disco de 21 mm internos se expande hasta casi 30 mm. Por ello, si tienes una bicicleta de carretera de zapata o disco antiguo con paso justo, conviene medir con un calibre el ancho libre antes de pasar de 25 a 28 o 30 mm.",
+      "queryES": "Continental Grand Prix 5000 700x28c",
+      "queryUS": "Continental Grand Prix 5000 road tire"
+    },
+    {
+      "name": "Maxxis Minion DHF",
+      "badge": "Estándar MTB Trail y Enduro (WT)",
+      "bestFor": "Ciclistas de montaña con llantas de 25 a 35 mm internos que buscan máximo agarre delantero",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Disponible en 27,5\" y 29\" con anchos de 2.30\", 2.40\" WT, 2.50\" WT y 2.60\"",
+        "Carcasa Wide Trail (WT) optimizada para llantas internas de 30–35 mm",
+        "Compuestos 3C MaxxTerra / Dual Compound según uso",
+        "Versiones EXO y EXO+ reforzadas contra rajaduras"
+      ],
+      "pros": [
+        "Los tacos laterales proporcionan agarre predecible en terreno suelto",
+        "La versión Wide Trail evita que el neumático quede 'cuadrado' en llantas anchas",
+        "Gran variedad de carcasas según el terreno"
+      ],
+      "cons": [
+        "Lastre elevado si la montas atrás para rutas rodadoras de XC",
+        "Los tacos laterales sobresalen mucho: exige revisar bien el paso en el puente de la horquilla"
+      ],
+      "analysis": "La Maxxis Minion DHF ilustra perfectamente por qué las marcas modernas especifican 'WT' (Wide Trail) en sus neumáticos anchos de MTB. Una cubierta de 2.50 pulgadas montada sobre una llanta estrecha de 21 mm adopta forma de bombilla y flanea en las curvas rápidas, mientras que diseñada para llantas de 30 mm internos mantiene el perfil redondeado exacto para que los tacos laterales muerdan el terreno al inclinar la bicicleta.",
+      "queryES": "Maxxis Minion DHF 29 tubeless",
+      "queryUS": "Maxxis Minion DHF 29 tire"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-ancho-interno-llanta",
+      "heading": "1. El dato que importa: el ancho interno de tu llanta (en milímetros)",
+      "level": 2,
+      "paragraphs": [
+        "Para saber qué cubiertas acepta tu rueda nunca debes fijarte en el ancho exterior de la llanta (que varía según el perfil aerodinámico), sino en el ancho interno de la garganta donde encajan los talones del neumático. Este valor suele venir impreso en una pegatina del aro con formato ETRTO (por ejemplo, '622x19c' significa rueda de 700c/29\" con 19 mm de ancho interno).",
+        "Si tu llanta no tiene pegatina, desinfla la cubierta, desmóntala de un lado y mide con un calibre o regla milimetrada la distancia interior entre las dos pestañas metálicas o de carbono. Una llanta estrecha con una cubierta demasiado ancha provoca efecto bombilla y riesgo de destalonar en curva; una llanta demasiado ancha con una cubierta fina aplana la banda de rodadura y deja expuestos los flancos."
+      ],
+      "bullets": [
+        "Carretera clásica (zapata): 15 mm a 17 mm internos.",
+        "Carretera moderna (disco) y Gravel ligero: 19 mm a 23 mm internos.",
+        "Gravel aventura y MTB XC: 23 mm a 27 mm internos.",
+        "MTB Trail / Enduro: 28 mm a 35 mm internos."
+      ]
+    },
+    {
+      "id": "tabla-etrto-llanta-cubierta",
+      "heading": "2. Tabla ETRTO actualizada: ancho interno de llanta vs cubierta compatible",
+      "level": 2,
+      "paragraphs": [
+        "Las normas ETRTO se actualizaron recientemente para reflejar las llantas anchas actuales de carretera, gravel y MTB. Esta tabla muestra los rangos recomendados y óptimos para cada ancho de garganta."
+      ],
+      "table": {
+        "caption": "Compatibilidad oficial aproximada entre ancho interno de llanta y ancho de cubierta",
+        "headers": [
+          "Ancho interno llanta",
+          "Cubierta mínima segura",
+          "Rango óptimo ideal",
+          "Cubierta máxima segura"
+        ],
+        "rows": [
+          [
+            "15 mm (Clásica)",
+            "23 mm",
+            "23 – 28 mm",
+            "32 mm"
+          ],
+          [
+            "17 mm",
+            "23 mm",
+            "25 – 32 mm",
+            "40 mm"
+          ],
+          [
+            "19 mm",
+            "25 mm",
+            "28 – 38 mm",
+            "50 mm (2.0\")"
+          ],
+          [
+            "21 mm (Disco moderno)",
+            "25 mm",
+            "28 – 45 mm",
+            "57 mm (2.25\")"
+          ],
+          [
+            "23 – 25 mm (Gravel / XC)",
+            "30 mm",
+            "38 – 57 mm (2.25\")",
+            "62 mm (2.45\")"
+          ],
+          [
+            "28 – 30 mm (Trail / Enduro)",
+            "45 mm (1.75\")",
+            "55 – 66 mm (2.2\"–2.6\")",
+            "71 mm (2.8\")"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-de-rueda-cuadro-y-horquilla",
+      "heading": "3. El segundo filtro obligatorio: el paso de rueda de tu cuadro y puente de freno",
+      "level": 2,
+      "paragraphs": [
+        "Que tu llanta de 19 mm admita teóricamente una cubierta de 45 mm no significa que esa cubierta quepa dentro de tu bicicleta. El límite físico real lo marcan cuatro puntos críticos: el puente de la horquilla delantera, el espacio entre las vainas traseras detrás del eje de pedalier, los tirantes traseros y, en bicicletas antiguas, los puentes de freno de zapata o el desviador delantero.",
+        "Al instalar un neumático más ancho, la rueda no solo crece hacia los lados, sino también en altura (radio externo). Como norma estricta de seguridad, debes conservar al menos 4 milímetros de aire libre en todo el contorno en bicicletas de carretera puras (asfalto limpio) y al menos 6 milímetros en gravel o MTB para que la flexión lateral de la rueda en esprints y el barro adherido a los tacos no lijen la pintura ni el carbono del cuadro."
+      ],
+      "callout": {
+        "label": "Prueba casera de la llave Allen",
+        "text": "Para comprobar rápidamente tu margen libre actual, pasa una llave Allen de 4 mm (carretera) o 6 mm (MTB/gravel) alrededor de toda la cubierta entre los tirantes y la horquilla; si entra holgada, tienes espacio seguro."
+      }
+    },
+    {
+      "id": "efecto-ancho-llanta-en-medida-real",
+      "heading": "4. La regla del 0,4: por qué una cubierta de 28 mm puede medir 30 mm reales",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes miden el ancho nominal de una cubierta sobre una llanta de prueba estándar. Como regla práctica aproximada, cada 1 milímetro adicional de ancho interno en tu llanta ensancha el balón de la cubierta instalada unos 0,4 milímetros.",
+        "Además, las cubiertas nuevas suelen estirarse alrededor de 1 mm extra durante las primeras 24 horas hinchadas a presión de uso. Ten siempre en cuenta este ensanchamiento real antes de comprar una cubierta en el límite máximo declarado por el fabricante de tu cuadro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner cubiertas de 28 mm en una bici de carretera antigua con frenos de zapata?",
+      "answer": "Depende de la generación del cuadro y de los puentes de freno. Muchos puentes antiguos Shimano o Campagnolo anteriores a 2015 admiten máximo 25 mm (o 28 mm reales muy justos). Comprueba si quedan al menos 4 mm libres debajo del arco del puente de freno y en la base de las vainas."
+    },
+    {
+      "question": "¿Es seguro montar una cubierta gravel de 40 mm en una llanta de carretera de 17 mm?",
+      "answer": "Técnicamente entra en el límite superior de ETRTO, pero a bajas presiones de tierra (2,5 bar) la cubierta flaneará lateralmente en curvas rápidas y perderás precisión. Para cubiertas de 40 mm o más lo ideal es usar llantas de al menos 21–23 mm de ancho interno."
+    },
+    {
+      "question": "¿Puedo llevar una cubierta más ancha delante que detrás?",
+      "answer": "Sí, es una práctica muy habitual en MTB y gravel (por ejemplo 2.4\" delante y 2.25\" atrás). Aporta mayor agarre y absorción en la rueda delantera, manteniendo un paso de rueda seguro y menor lastre en la rueda trasera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+    "suntour-sp12-ncx-tija-suspension-analisis"
+  ],
+  "wordCount": 1292,
+  "readTime": "7 min de lectura"
+}

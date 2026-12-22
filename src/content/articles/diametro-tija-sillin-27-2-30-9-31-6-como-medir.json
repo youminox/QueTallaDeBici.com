@@ -1,0 +1,190 @@
+{
+  "id": 133,
+  "slug": "diametro-tija-sillin-27-2-30-9-31-6-como-medir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Cómo Saber el Diámetro de tu Tija de Sillín (27,2 / 30,9 / 31,6 mm)",
+  "metaDescription": "Dónde viene grabado el diámetro exacto en tu tija actual, cómo medir con calibre y cómo usar adaptadores reductores de aluminio de forma segura.",
+  "primaryKeyword": "diametro tija sillin 27 2 30 9 31 6 como medir",
+  "secondaryKeywords": [
+    "diametro tija sillin 27 2 30 9 31 6 como medir espana",
+    "diametro tija sillin 27 2 30 9 31 6 como medir latinoamerica",
+    "guia practica diametro tija sillin 27 2 30 9 31 6 como medir"
+  ],
+  "amazonBrandsModels": [
+    "SR Suntour SP12 NCX",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana / E-Bike",
+    "sizingStandard": "Estándares actuales: 27,2 mm | 30,9 mm | 31,6 mm",
+    "compatibility": "Tolerancia de ±0,1 mm; nunca fuerces una tija en un cuadro más estrecho",
+    "keyAlert": "Una diferencia de apenas 0,7 mm (30,9 vs 31,6 mm) es invisible a simple vista con una regla escolar; compruébalo siempre grabado o con pie de rey."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber el diámetro exacto de tu tija de sillín, sácala del cuadro y busca el número grabado con láser en la parte inferior junto a la línea de inserción mínima (habitualmente 27.2, 30.9 o 31.6 mm). Si está borrado, mídelo con un calibre o pie de rey con precisión de décimas de milímetro, nunca con una cinta métrica de costura. Si tu tija nueva es más estrecha, puedes usar un casquillo reductor de aluminio.",
+  "products": [
+    {
+      "name": "SR Suntour SP12 NCX Tija con Suspensión",
+      "badge": "Disponible en 27,2 / 30,9 / 31,6 mm",
+      "bestFor": "Ciclistas urbanos, de trekking y e-bikes que quieren añadir 50 mm de amortiguación al sillín.",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Fabricada en los tres diámetros estándar: 27,2 mm, 30,9 mm y 31,6 mm",
+        "Mecanismo de paralelogramo con 50 mm de recorrido suave",
+        "Muelle interno con precarga regulable según el peso del ciclista",
+        "Longitud de 350 mm o 400 mm según versión"
+      ],
+      "pros": [
+        "Mejora drásticamente la comodidad lumbar en bicis rígidas y e-bikes",
+        "Compatible con reductores de aluminio si cambias de bicicleta en el futuro"
+      ],
+      "cons": [
+        "Exige al menos 11 cm de tija fuera del cuadro para alojar el paralelogramo"
+      ],
+      "analysis": "La SR Suntour SP12 NCX es el motivo más frecuente por el que muchos ciclistas buscan medir su tija actual antes de pedir en Amazon. Aunque suele venderse mayoritariamente en versión de 27,2 mm (que luego puede adaptarse a 30,9 o 31,6 mm mediante un casquillo reductor), también existe en versiones directas de 30,9 y 31,6 mm para evitar adaptadores.",
+      "queryES": "SR Suntour SP12 NCX tija suspension",
+      "queryUS": "SR Suntour SP12 NCX suspension seatpost"
+    },
+    {
+      "name": "Pro Bike Tool Llave Dinamométrica 2-20 Nm",
+      "badge": "Apriete exacto tras cambiar tija",
+      "bestFor": "Fijar la nueva tija o casquillo reductor al par exacto (5-6 Nm) sin dañar el cuadro.",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Rango de 2 a 20 Nm válido para abrazaderas de sillín de aluminio y carbono",
+        "Incluye puntas Allen de 4 mm y 5 mm de precisión",
+        "Clic sonoro inequívoco al alcanzar el par seleccionado",
+        "Estuche rígido con certificado de calibración"
+      ],
+      "pros": [
+        "Evita que la tija nueva se baje en los baches o se marque el carbono",
+        "Imprescindible cuando usas casquillos adaptadores de aluminio"
+      ],
+      "cons": [
+        "No incluye pasta de montaje granulada para carbono"
+      ],
+      "analysis": "Cambiar el diámetro o material de la tija del sillín sin usar llave dinamométrica es arriesgado: si aprietas poco la abrazadera, el sillín irá bajando milímetro a milímetro en cada bache; si aprietas demasiado intentando compensarlo, puedes deformar una tija ligera o fisurar el tubo vertical.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench set 2-20 Nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-viene-grabado-diametro",
+      "heading": "Paso 1: Dónde viene grabado el diámetro en tu tija actual",
+      "level": 2,
+      "paragraphs": [
+        "Antes de buscar herramientas de medición, saca tu tija actual aflojando el cierre del sillín (marca antes la altura exacta con un trozo de cinta aislante alrededor del tubo para no perder tu ajuste biomecánico). En el 90 % de las bicicletas fabricadas en los últimos veinte años, el diámetro exacto viene grabado con láser o estampado en el metal en los últimos 5 centímetros inferiores de la tija.",
+        "Busca junto a la línea de puntos o rayas marcada como «MIN INSERT» o «STOP». Verás una cifra grabada como Ø27.2, 30.9 o 31.6 (a veces acompañada de la longitud, por ejemplo 31.6 × 350 mm). Ese número es el dato exacto que debes comprar."
+      ]
+    },
+    {
+      "id": "como-medir-con-calibre-sin-errores",
+      "heading": "Paso 2: Cómo medir si la inscripción se ha borrado (pie de rey vs regla)",
+      "level": 2,
+      "paragraphs": [
+        "Si el grabado se ha borrado por el roce dentro del cuadro o compraste un cuadro suelto sin tija, no intentes medir el diámetro con una regla escolar o un metro de costura: la diferencia entre 30,9 mm y 31,6 mm es de apenas siete décimas de milímetro, imposible de distinguir a ojo.",
+        "Necesitas utilizar un calibre o pie de rey (analógico o digital, cuestan unos 10-15 €). Limpia bien la parte media de la tija o el interior limpio del tubo vertical del cuadro, cierra las mordazas del calibre perpendicularmente al tubo sin inclinarlo y realiza tres mediciones girando ligeramente el tubo. En bicicletas antiguas de acero o aluminio de los años 90 pueden aparecer medidas raras como 25,4 mm, 26,8 mm o 28,6 mm."
+      ],
+      "bullets": [
+        "Mide siempre en la zona sin pintura o en el diámetro interior del tubo del cuadro si no tienes tija.",
+        "Si no tienes calibre, rodea la tija con una tira de papel fino, marca el cruce y divide el perímetro entre Pi (3,1416), aunque es menos preciso.",
+        "Nunca lijes una tija ni fuerces una de 31,6 mm dentro de un cuadro de 30,9 mm."
+      ]
+    },
+    {
+      "id": "tabla-diametros-tija-disciplina",
+      "heading": "Tabla de estándares habituales de tija según tipo de bicicleta",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla orientativa te muestra qué diámetro suele montar cada disciplina actual y qué margen de compatibilidad ofrece si decides usar un adaptador."
+      ],
+      "table": {
+        "caption": "Estándares de diámetro de tija de sillín más frecuentes por disciplina",
+        "headers": [
+          "Diámetro exacto",
+          "Bicicletas donde es habitual",
+          "Ventaja principal",
+          "¿Admite adaptador a medida mayor?"
+        ],
+        "rows": [
+          [
+            "27,2 mm",
+            "Carretera, Gravel, Urbana, Acero clásico",
+            "Mayor flexión vertical y absorción natural",
+            "Sí, mediante casquillo a 30,9 o 31,6 mm"
+          ],
+          [
+            "30,9 mm",
+            "MTB XC/Trail (Specialized, Giant, Trek antiguas)",
+            "Equilibrio rigidez y espacio para tija telescópica",
+            "Puede recibir tija de 27,2 mm con casquillo"
+          ],
+          [
+            "31,6 mm",
+            "MTB moderno, E-MTB, Enduro y cuadros aero",
+            "Máxima rigidez y compatibilidad telescópicas",
+            "Puede recibir tija de 27,2 mm con casquillo"
+          ],
+          [
+            "34,9 mm",
+            "MTB Enduro/E-Bike de gran diámetro (Scott, Liteville)",
+            "Tijas telescópicas robustas de gran recorrido",
+            "Admite 31,6 mm o 30,9 mm con casquillo"
+          ],
+          [
+            "25,4 / 26,8 / 28,6 mm",
+            "Bicis plegables, BMX, acero retro años 80-90",
+            "Estándares antiguos o específicos de plegables",
+            "Comprobar medida exacta con calibre"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "casquillos-reductores-seguridad",
+      "heading": "Cuándo y cómo usar un casquillo reductor de aluminio con seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Si tu cuadro tiene tubo para tija de 31,6 mm o 30,9 mm y quieres montar una tija de 27,2 mm (por ejemplo, porque ya tienes una tija con suspensión SR Suntour de 27,2 mm o una tija de carbono cómoda), puedes utilizar un casquillo adaptador o reductor de aluminio (unos 8-12 € en Amazon).",
+        "Para instalarlo de forma segura en cuadros de carbono o aluminio, asegúrate de que el casquillo tenga al menos 80 a 100 mm de longitud (nunca uses adaptadores cortos de 4 cm que concentran todo el esfuerzo en la boca del cuadro) y alinea la ranura del casquillo con la ranura trasera del tubo vertical del cuadro para que la abrazadera cierre uniformemente."
+      ],
+      "callout": {
+        "label": "Diámetro de la abrazadera vs diámetro de la tija",
+        "text": "No confundas ambos números: una tija de 27,2 mm suele llevar una abrazadera exterior de 31,8 mm, y una tija de 31,6 mm lleva una abrazadera de 34,9 mm."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una tija de 30,9 mm en un cuadro de 31,6 mm apretando fuerte el cierre?",
+      "answer": "No, jamás lo hagas. Aunque 0,7 mm parezca poco, al apretar la abrazadera deformarás y podrás fisurar el cuello del tubo vertical del cuadro, mientras la tija seguirá teniendo holgura abajo y se moverá lateralmente."
+    },
+    {
+      "question": "¿Es mejor una tija de 27,2 mm o de 31,6 mm en términos de comodidad?",
+      "answer": "A igualdad de material (por ejemplo ambas de carbono o aluminio), una tija de 27,2 mm flexa sensiblemente más hacia atrás al pasar por baches, filtrando mejor las vibraciones en carretera y gravel. En MTB con tija telescópica, 30,9 y 31,6 mm son mejores porque alojan mecanismos internos más fiables."
+    },
+    {
+      "question": "¿Hay que echar grasa en la tija al montarla?",
+      "answer": "Si tanto el cuadro como la tija son de aluminio o acero, sí conviene aplicar una fina capa de grasa de montaje para evitar que se suelden por corrosión galvánica. Si el cuadro o la tija son de fibra de carbono, nunca uses grasa normal: utiliza pasta de fricción granulada específica para carbono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "moma-bikes-gtt-29-analisis-opiniones"
+  ],
+  "wordCount": 1247,
+  "readTime": "6 min de lectura"
+}

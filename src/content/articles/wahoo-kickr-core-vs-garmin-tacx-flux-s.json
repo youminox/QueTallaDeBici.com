@@ -1,0 +1,201 @@
+{
+  "id": 237,
+  "slug": "wahoo-kickr-core-vs-garmin-tacx-flux-s",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Wahoo KICKR Core vs Garmin Tacx Flux S: Comparativa de Rodillos Smart",
+  "metaDescription": "Comparamos pendiente máxima (16 % vs 10 %), potencia (1.800 W vs 1.500 W), compatibilidad con cambios 12v y estabilidad en sprints.",
+  "primaryKeyword": "wahoo kickr core vs garmin tacx flux s",
+  "secondaryKeywords": [
+    "wahoo kickr core vs garmin tacx flux s espana",
+    "wahoo kickr core vs garmin tacx flux s latinoamerica",
+    "comparativa wahoo kickr core vs garmin tacx flux s amazon"
+  ],
+  "amazonBrandsModels": [
+    "Wahoo KICKR Core",
+    "Garmin Tacx Flux S Smart"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Entrenamiento Indoor (Zwift, Rouvy, MyWhoosh, TrainerRoad)",
+    "sizingStandard": "1.800 W / 16 % (KICKR Core) vs 1.500 W / 10 % (Tacx Flux S)",
+    "compatibility": "QR 130/135 mm & Eje pasante 12×142 / 12×148 mm",
+    "keyAlert": "Si usas cambio trasero de pata larga (12v MTB o cassette 11-34/36), el Tacx Flux S exige comprobar holgura de carcasa; el KICKR Core admite casi todo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En el duelo entre el Wahoo KICKR Core y el Garmin Tacx Flux S, el Wahoo KICKR Core es superior para la mayoría de ciclistas: simula pendientes de hasta el 16 % (frente al 10 % del Flux S), soporta 1.800 W, admite cambios de pata larga sin roces, es más silencioso y es compatible con Zwift Cog & Click. El Garmin Tacx Flux S sigue siendo una opción sólida si encuentras una gran oferta o buscas un volante algo más pesado (7 kg) para rodar en llano.",
+  "comparisonTable": {
+    "caption": "Tabla comparativa directa: Wahoo KICKR Core frente a Garmin Tacx Flux S Smart",
+    "headers": [
+      "Especificación",
+      "Wahoo KICKR Core",
+      "Garmin Tacx Flux S Smart"
+    ],
+    "rows": [
+      [
+        "Potencia máxima",
+        "1.800 W",
+        "1.500 W"
+      ],
+      [
+        "Pendiente máxima simulada",
+        "16 %",
+        "10 %"
+      ],
+      [
+        "Precisión de potencia",
+        "±2 % (autocalibrado por firmware)",
+        "±3 %"
+      ],
+      [
+        "Peso del volante de inercia",
+        "5,4 kg",
+        "7,0 kg"
+      ],
+      [
+        "Compatibilidad cambio pata larga",
+        "Total (sin restricciones)",
+        "Limitada en algunos cuadros/cassettes"
+      ],
+      [
+        "Conectividad",
+        "ANT+, ANT+ FE-C, 3 canales Bluetooth",
+        "ANT+, ANT+ FE-C, Bluetooth Smart"
+      ],
+      [
+        "Peso total y patas",
+        "18 kg · Patas plegables planas",
+        "22,8 kg · Patas fijas rígidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wahoo KICKR Core",
+      "badge": "Ganador en polivalencia y futuro",
+      "bestFor": "Ciclistas de Zwift/Rouvy que suben puertos duros y quieren compatibilidad total",
+      "priceRange": "499 – 599 € / $",
+      "keySpecs": [
+        "Potencia máxima de 1.800 W y simulación de rampas de hasta el 16 %",
+        "Precisión de ±2 % con calibración automática continua sin spindown",
+        "Tres conexiones Bluetooth simultáneas además de ANT+ FE-C",
+        "Compatible con accesorios Zwift Cog & Click y simulador de pendiente KICKR Climb"
+      ],
+      "pros": [
+        "Margen amplio de pendiente (16 %) para puertos virtuales exigentes",
+        "Silencioso (~57 dB) y con excelente estabilidad lateral",
+        "Admite cambios de pata larga de gravel y MTB de 12v sin rozar la carcasa"
+      ],
+      "cons": [
+        "No incluye cassette de serie (salvo ediciones con Zwift Cog)",
+        "Sin asa de transporte integrada en el chasis"
+      ],
+      "analysis": "El Wahoo KICKR Core ha madurado hasta convertirse en el estándar de referencia de la gama media de transmisión directa. Frente al Tacx Flux S, su ventaja no está solo en los números puros de potencia (1.800 W frente a 1.500 W) y pendiente (16 % frente a 10 %), sino en la arquitectura de su chasis: al situar el volante en una carcasa más estrecha y despejada en la zona inferior, permite montar bicicletas de carretera con pata larga (cassettes 11-34), gravel o MTB de 12 velocidades sin que la roldana inferior golpee el plástico del rodillo. Además, Wahoo ha actualizado el firmware para ofrecer autocalibración automática sin tener que hacer el test de desaceleración (spindown) cada semana, y ofrece hasta tres canales Bluetooth simultáneos para conectar a la vez ordenador, reloj o Apple TV.",
+      "queryES": "Wahoo KICKR Core rodillo transmision directa",
+      "queryUS": "Wahoo KICKR Core smart bike trainer"
+    },
+    {
+      "name": "Garmin Tacx Flux S Smart",
+      "badge": "Alternativa robusta para llano y ERG",
+      "bestFor": "Quienes entrenan principalmente en modo ERG o encuentran una oferta por debajo de 480 €/$",
+      "priceRange": "460 – 570 € / $",
+      "keySpecs": [
+        "Potencia máxima de 1.500 W y simulación de pendientes hasta el 10 %",
+        "Volante de inercia pesado de 7,0 kg para sensación fluida en llano",
+        "Precisión declarada de ±3 % con calibración mediante app Tacx Training",
+        "Estructura ancha de 22,8 kg con patas fijas de alta rigidez"
+      ],
+      "pros": [
+        "Volante de 7 kg que aporta gran inercia al rodar constante en llano",
+        "Base muy pesada y estable al ponerse de pie",
+        "Integración directa dentro del ecosistema Garmin Connect"
+      ],
+      "cons": [
+        "Limitado al 10 % de pendiente máxima (se nota en puertos de Zwift)",
+        "Carcasa inferior ancha que puede rozar con desviadores de pata larga en piñón grande"
+      ],
+      "analysis": "El Garmin Tacx Flux S Smart es un rodillo sólido y fiable, respaldado por el servicio posventa de Garmin, que destaca por un volante de inercia de 7 kg capaz de ofrecer una sensación de pedaleo muy redonda en sesiones constantes de Zona 2 o entrenamientos estructurados en modo ERG. Sin embargo, su diseño lleva más años en el mercado y acusa dos limitaciones frente al KICKR Core: su tope de simulación de pendiente se queda en el 10 % (por lo que en rampas del 14–16 % de Alpe du Zwift o puertos reales de Rouvy no endurecerá más allá del 10 %), y su chasis inferior es más voluminoso, generando incompatibilidades puntuales con cambios traseros de caja larga o frenos de disco con pinzas muy salidas.",
+      "queryES": "Garmin Tacx Flux S Smart rodillo",
+      "queryUS": "Garmin Tacx Flux S Smart trainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pendiente-maxima-16-vs-10-por-ciento",
+      "heading": "Pendiente máxima (16 % vs 10 %): dónde se nota en Zwift y Rouvy",
+      "level": 2,
+      "paragraphs": [
+        "Muchos ciclistas piensan que una pendiente del 10 % es más que suficiente porque rara vez buscan rampas del 16 % en la calle. No obstante, en plataformas virtuales como Zwift o Rouvy (con la dificultad del rodillo al 100 %), puertos emblemáticos como el Mont Ventoux, Alpe d'Huez o el Tourmalet tienen tramos sostenidos entre el 11 % y el 15 %.",
+        "Con el Tacx Flux S, al llegar a una rampa del 14 %, el rodillo alcanza su techo magnético en el 10 % y deja de aumentar la resistencia; podrás seguir subiendo más rápido si aplicas más vatios, pero perderás el realismo de sentir la dureza exacta de la pared. El Wahoo KICKR Core sube hasta el 16 %, cubriendo prácticamente cualquier puerto virtual del catálogo."
+      ]
+    },
+    {
+      "id": "compatibilidad-cambios-12v-y-espacio-carcasa",
+      "heading": "Compatibilidad con cambios de 12 velocidades, pata larga y frenos de disco",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un rodillo de transmisión directa, el tamaño del desviador trasero de tu bicicleta importa tanto como la potencia. La tendencia actual en carretera y gravel es montar cassettes 11-34 o 11-36 con cambios de pata larga (GS), y en MTB se imponen los cassettes 10-50 o 10-52.",
+        "El Garmin Tacx Flux S tiene una carcasa protectora de plástico que sobresale por debajo del eje del cassette, lo que en ciertos cuadros hace que la patilla o la roldana inferior toque la carcasa al engranar el piñón más grande. El Wahoo KICKR Core deja esa zona completamente despejada y es compatible incluso con cambio virtual Zwift Cog."
+      ],
+      "callout": {
+        "label": "Nota sobre el volante de inercia",
+        "text": "Aunque el Flux S tiene un volante más pesado (7 kg frente a 5,4 kg), el algoritmo de freno electromagnético del KICKR Core compensa con creces la inercia en aceleraciones."
+      }
+    },
+    {
+      "id": "precision-potencia-y-ruido-en-pisos",
+      "heading": "Precisión de vatios, calibración automática y nivel de ruido",
+      "level": 2,
+      "paragraphs": [
+        "En precisión pura, el Wahoo KICKR Core declara ±2 % frente al ±3 % del Garmin Tacx Flux S. Para un ciclista de 250 W de FTP, esa diferencia de un 1 % adicional puede suponer unos vatios arriba o abajo, pero la gran diferencia práctica está en la comodidad: el KICKR Core se autocalibra solo mientras pedaleas y dejas de dar pedales unos segundos, mientras que el Flux S requiere ejecutar una calibración manual periódica.",
+        "En acústica ambos son aptos para entrenar en un piso con vecinos, situándose en torno a 57–59 dB a cadencia normal, aunque el KICKR Core presenta un zumbido algo más grave y uniforme que se disimula mejor."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-entre-ambos",
+      "heading": "Veredicto final: cuál elegir según tu bicicleta y precio en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "A igualdad de precio (en torno a 500–580 €/$), el Wahoo KICKR Core es claramente la compra más recomendable: ofrece mayor pendiente (16 %), más potencia máxima (1.800 W), mejor precisión (±2 %), autocalibración y cero problemas con desviadores de pata larga o plataformas como Zwift Cog.",
+        "Solo tendría sentido optar por el Garmin Tacx Flux S si lo encuentras en una oferta puntual por debajo de 430 €/$, usas una bicicleta de carretera clásica con cambio corto (hasta 11-28) y entrenas casi siempre en modo ERG sin importarte el techo del 10 % de pendiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de pedir tu rodillo en Amazon",
+    "paragraphs": [
+      "Verifica si tu bicicleta lleva eje pasante de 12×142 mm (carretera disco / gravel) o 12×148 mm Boost (MTB); ambos rodillos incluyen los adaptadores estándar en la caja, pero necesitarás comprar aparte el cassette correspondiente (o el kit Zwift Cog para el KICKR Core).",
+      "Si entrenas en suelo de madera o cerámica en un edificio residencial, añade una alfombrilla de goma de 6–10 mm para aislar las vibraciones y proteger el suelo del sudor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es más silencioso en un piso: el Wahoo KICKR Core o el Tacx Flux S?",
+      "answer": "Ambos están muy parejos alrededor de 57–59 dB, aunque el Wahoo KICKR Core produce un sonido ligeramente más suave y, si lo combinas con Zwift Cog, eliminas también el ruido metálico de los cambios de marcha."
+    },
+    {
+      "question": "¿Incluyen cassette el KICKR Core o el Tacx Flux S?",
+      "answer": "Por norma general ninguno de los dos incluye cassette en su caja estándar, salvo packs promocionales específicos (como el KICKR Core Zwift One que incluye el piñón único Zwift Cog)."
+    },
+    {
+      "question": "¿Sirve una bicicleta de 12 velocidades en estos rodillos?",
+      "answer": "Sí. En ambos puedes montar cassettes Shimano de 12v directamente en el núcleo HG incluido. Si usas SRAM AXS de 12v con núcleo XDR, necesitarás adquirir el núcleo adaptador XDR específico de Wahoo o Tacx."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "mejores-sillines-bicicleta-antiprostaticos-comodos"
+  ],
+  "wordCount": 1447,
+  "readTime": "7 min de lectura"
+}

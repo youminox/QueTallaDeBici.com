@@ -1,0 +1,193 @@
+{
+  "id": 42,
+  "slug": "dolor-rodilla-bicicleta-causas-ajuste-sillin-calas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Dolor de Rodilla en Bicicleta (Anterior, Posterior y Lateral): Causas y Solución",
+  "metaDescription": "Mapa biomecánico de dolores de rodilla al pedalear: cuándo subir o bajar el sillín, corregir el retroceso o alinear el ángulo de las calas.",
+  "primaryKeyword": "dolor rodilla bicicleta causas ajuste sillin calas",
+  "secondaryKeywords": [
+    "dolor rodilla bicicleta causas ajuste sillin calas espana",
+    "dolor rodilla bicicleta causas ajuste sillin calas latinoamerica",
+    "guia practica dolor rodilla bicicleta causas ajuste sillin calas"
+  ],
+  "amazonBrandsModels": [
+    "Shimano PD-EH500",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Spinning",
+    "sizingStandard": "Flexión rodilla abajo: 25°–35° | Flotación calas: 4°–6°",
+    "compatibility": "Ajustes de altura, retroceso KOPS y ángulo de cala",
+    "keyAlert": "Nunca pedalees con dolor agudo de rodilla; el 80 % de molestias por sobrecarga se resuelven corrigiendo entre 3 y 8 mm de ajuste."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El punto exacto donde duele la rodilla al pedalear revela el error biomecánico: el dolor frontal (rótula) suele deberse a un sillín demasiado bajo o adelantado; el dolor posterior (detrás de la rodilla) indica un sillín demasiado alto o retrasado; y el dolor lateral (interno o externo) apunta casi siempre a calas mal alineadas en ángulo o factor Q, obligando a la rodilla a girar forzada en cada pedalada.",
+  "products": [
+    {
+      "name": "Shimano PD-EH500 Pedales Mixtos + Calas SH56",
+      "badge": "Amigables con rodillas sensibles",
+      "bestFor": "Ciclistas que empiezan con automáticos o alternan plataforma plana para descansar articulaciones.",
+      "priceRange": "55 – 70 € / $",
+      "keySpecs": [
+        "Sistema SPD con muelle de tensión ligera ajustable con Allen 3 mm",
+        "Incluye calas SM-SH56 de liberación multidireccional suave",
+        "Flotación lateral natural de unos 4° para no bloquear la tibia",
+        "Cara plana con 8 pines para pedalear sin calas cuando prefieras"
+      ],
+      "pros": [
+        "Desenganche sin tirones bruscos que protegen ligamentos laterales",
+        "Permiten probar la posición natural del pie sobre la cara plana antes de fijar calas"
+      ],
+      "cons": [
+        "Si necesitas más de 6° de flotación libre, valora pedales Crankbrothers o Speedplay"
+      ],
+      "analysis": "Muchos dolores laterales de rodilla aparecen al pasar a pedales automáticos con muelle demasiado duro o calas sin flotación angular. Los Shimano PD-EH500 incluyen calas SM-SH56 de liberación suave y muelle de acción ligera, lo que reduce el estrés articular al descalar y ofrece margen lateral suficiente para que la rodilla siga su trayectoria natural.",
+      "queryES": "Shimano PD-EH500 pedales mixtos",
+      "queryUS": "Shimano PD-EH500 SPD pedals"
+    },
+    {
+      "name": "Pro Bike Tool Llave Dinamométrica 2-20 Nm",
+      "badge": "Precisión en calas y tija",
+      "bestFor": "Fijar los tornillos de las calas en la suela (5-6 Nm) y la tija tras cada corrección.",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Rango exacto de 2 a 20 Nm válido para calas SPD/SPD-SL y tijas",
+        "Puntas Allen de 4 mm y 5 mm de acero S2 endurecido",
+        "Aviso sonoro de clic al alcanzar el par recomendado",
+        "Estuche compacto para guardar junto a tus herramientas"
+      ],
+      "pros": [
+        "Evita que las calas se giren en plena subida provocando dolor lateral repentino",
+        "Protege las roscas internas de zapatillas con suela de carbono"
+      ],
+      "cons": [
+        "No sirve para apretar los pedales en las bielas (requiere 35 Nm)"
+      ],
+      "analysis": "Una cala que se afloja medio milímetro en ruta rota hacia un lado y desencadena una tendinitis en la rodilla en cuestión de kilómetros. Apretar los dos o tres tornillos de la cala a exactamente 5-6 Nm con la llave dinamométrica Pro Bike Tool garantiza que el ángulo que hayas ajustado permanezca inalterable sin dañar la placa de la zapatilla.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench set 2-20 Nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dolor-anterior-rotula-causas",
+      "heading": "Dolor en la cara anterior (delante de la rodilla y rótula)",
+      "level": 2,
+      "paragraphs": [
+        "Es la molestia más frecuente en ciclismo y se siente justo alrededor o debajo de la rótula, especialmente al subir puertos o al levantarse de una silla después de entrenar. Desde el punto de vista mecánico, ocurre cuando el ángulo de flexión de la rodilla en el punto más alto de la pedalada es demasiado cerrado, aumentando la compresión de la rótula contra el fémur.",
+        "Las tres causas principales son llevar el sillín demasiado bajo, llevarlo demasiado adelantado o abusar de desarrollos muy duros con cadencias bajas (por debajo de 65 rpm). Subir la tija en incrementos de 3 a 5 mm —hasta aproximarte a tu fórmula de entrepierna × 0,885— y retrasar ligeramente el sillín suele liberar la tensión del tendón rotuliano en pocas salidas."
+      ],
+      "bullets": [
+        "Comprueba la altura de tu sillín: si es inferior a entrepierna × 0,88, súbelo progresivamente.",
+        "Revisa el retroceso KOPS: si la rodilla cae por delante del eje del pedal, retrasa el sillín 5 mm.",
+        "Aumenta tu cadencia de pedaleo a 80-90 rpm usando un piñón más grande en subidas."
+      ]
+    },
+    {
+      "id": "dolor-posterior-detras-rodilla",
+      "heading": "Dolor en la cara posterior (detrás de la rodilla / corva)",
+      "level": 2,
+      "paragraphs": [
+        "Si sientes pinchazos o tirantez en los tendones de la parte trasera de la rodilla (bíceps femoral e isquiotibiales), el diagnóstico suele ser exactamente el opuesto al caso anterior: estás estirando en exceso la pierna al llegar al punto muerto inferior de la biela.",
+        "Ocurre casi siempre por llevar el sillín demasiado alto o demasiado retrasado respecto al pedalier. También puede aparecer si colocas las calas muy adelantadas hacia la puntera de la zapatilla, obligando al gemelo y al tendón posterior a estabilizar el tobillo bajo carga excesiva. Baja el sillín entre 4 y 6 milímetros y comprueba que tu pelvis no balancea de lado a lado al pedalear."
+      ]
+    },
+    {
+      "id": "dolor-lateral-interno-externo-calas",
+      "heading": "Dolor lateral (interno o externo): el papel crítico de las calas",
+      "level": 2,
+      "paragraphs": [
+        "La rodilla es una articulación bisagra diseñada para flexionarse en un plano vertical, con muy poca tolerancia a la rotación. Cuando el dolor aparece en el lateral externo (cintilla iliotibial) o en el lateral interno (pata de ganso / ligamento colateral), el culpable casi siempre está en la alineación de las calas de tus zapatillas.",
+        "Observa cómo apuntan tus pies cuando caminas de forma natural o cuando te sientas en el borde de una mesa dejando colgar las piernas: si tus talones apuntan ligeramente hacia dentro y las punteras hacia fuera (lo más habitual), nunca coloques las calas totalmente rectas obligando al pie a ir paralelo a la biela. Respeta tu ángulo natural o utiliza calas con al menos 4° a 6° de flotación libre."
+      ],
+      "callout": {
+        "label": "Regla inversa al ajustar calas",
+        "text": "Si quieres que el talón se acerque al cuadro (puntera hacia fuera), gira la punta de la cala hacia el interior. Si necesitas alejar el talón del cuadro, gira la punta de la cala hacia fuera."
+      }
+    },
+    {
+      "id": "tabla-mapa-dolor-rodilla-solucion",
+      "heading": "Mapa biomecánico: diagnóstico rápido según zona del dolor",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza este cuadro resumen para identificar la causa mecánica más probable según la ubicación exacta de tu molestia y aplicar la corrección adecuada en pasos pequeños."
+      ],
+      "table": {
+        "caption": "Relación entre zona de dolor de rodilla y ajustes de sillín o calas",
+        "headers": [
+          "Zona del dolor",
+          "Causa biomecánica más probable",
+          "Ajuste de sillín recomendado",
+          "Ajuste de calas / pedaleo"
+        ],
+        "rows": [
+          [
+            "Anterior (sobre/bajo rótula)",
+            "Exceso de compresión rotuliana",
+            "Subir sillín (+3 a 5 mm) o retrasar",
+            "Subir cadencia (>80 rpm); revisar cala no muy atrás"
+          ],
+          [
+            "Posterior (detrás de la rodilla)",
+            "Hiperextensión de isquiotibiales",
+            "Bajar sillín (-4 a 6 mm) o adelantar",
+            "Evitar calas adelantadas en exceso hacia la punta"
+          ],
+          [
+            "Lateral externo (cintilla iliotibial)",
+            "Puntera forzada hacia dentro o pie muy cerca de biela",
+            "Verificar que no vayas demasiado alto",
+            "Mover cala hacia el interior (alejar pie de biela) o rotar puntera fuera"
+          ],
+          [
+            "Lateral interno (cara interior)",
+            "Puntera forzada hacia fuera o pie muy separado",
+            "Revisar anchura estable del sillín",
+            "Mover cala hacia el exterior (acercar pie a biela) o usar más flotación"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-parar-y-consultar",
+      "heading": "Cuándo parar y cuándo acudir a un estudio biomecánico o fisioterapeuta",
+      "level": 2,
+      "paragraphs": [
+        "Un reajuste de 3 a 5 milímetros en el sillín o en las calas suele ofrecer alivio evidente en dos o tres salidas suaves. Sin embargo, si el dolor ya ha generado inflamación visible, chasquidos dolorosos al subir escaleras fuera de la bici o persiste tras corregir altura, retroceso y calas, detén el entrenamiento intenso durante unos días.",
+        "Factores anatómicos como una dismetría real de piernas (una pierna más larga que la otra) o un arco plantar muy pronunciado requieren plantillas específicas o alzas bajo la cala pautadas por un biomecánico titulado y un fisioterapeuta deportivo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor usar calas con 0° de flotación o con 4°-6° de flotación para evitar dolor?",
+      "answer": "Salvo en profesionales muy concretos con estudio biomecánico milimétrico, las calas con 4° a 6° de flotación (como las Shimano amarillas SM-SH11 en carretera o las SPD estándar en MTB) son mucho más seguras para las rodillas porque permiten microajustes naturales del pie en cada fase de la pedalada."
+    },
+    {
+      "question": "¿Por qué me duele una sola rodilla y la otra no?",
+      "answer": "Es muy habitual. Puede deberse a que una de las dos calas está girada respecto a la otra, a un sillín ligeramente torcido respecto al tubo horizontal, a una cadera que bascula hacia un lado por ir alto de sillín o a una ligera diferencia de longitud entre ambas piernas."
+    },
+    {
+      "question": "¿La longitud de las bielas influye en el dolor de rodilla?",
+      "answer": "Sí. Unas bielas demasiado largas (por ejemplo 175 mm en un ciclista de 1,68 m) cierran en exceso el ángulo de la rodilla y la cadera en el punto muerto superior. Pasar a bielas más cortas (165 o 170 mm) reduce la flexión máxima y alivia notablemente el dolor anterior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma"
+  ],
+  "wordCount": 1355,
+  "readTime": "7 min de lectura"
+}

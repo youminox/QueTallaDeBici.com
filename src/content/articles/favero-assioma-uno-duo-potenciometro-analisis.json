@@ -1,0 +1,251 @@
+{
+  "id": 254,
+  "slug": "favero-assioma-uno-duo-potenciometro-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Favero Assioma Uno y Duo: Análisis del Potenciómetro de Pedal Referente",
+  "metaDescription": "Análisis técnico de los pedales con potenciómetro Favero Assioma (Look Keo y PRO MX SPD): precisión ±1 %, calibración automática y comparativa.",
+  "primaryKeyword": "favero assioma uno duo potenciometro analisis",
+  "secondaryKeywords": [
+    "favero assioma uno duo potenciometro analisis espana",
+    "favero assioma uno duo potenciometro analisis latinoamerica",
+    "comparativa favero assioma uno duo potenciometro analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Favero Assioma Duo",
+    "Favero Assioma Uno",
+    "Garmin Rally RS200"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB XC (versión PRO MX)",
+    "sizingStandard": "Rosca estándar 9/16\" / Calas Look Keo (Uno/Duo) o SPD (PRO MX)",
+    "compatibility": "ANT+ & Bluetooth Smart / Q-Factor +64 mm (Shimano Shi +65 mm)",
+    "keyAlert": "Los Assioma Uno y Duo usan calas Look Keo (compatibles con las rojas incluidas); para MTB/Gravel SPD existe la serie Assioma PRO MX."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Favero Assioma Uno (medición izquierda, ~430 €) y Assioma Duo (medición dual real, ~680 €) son la referencia en potenciómetros de pedal por su precisión real de ±1 %, compensación automática de temperatura, batería recargable de 50 horas y facilidad de montaje en 5 minutos con una llave Allen de 8 mm. Frente al Garmin Rally RS200, ofrecen igual exactitud a un precio muy inferior y sin depender de pilas de botón.",
+  "comparisonTable": {
+    "caption": "Favero Assioma Duo / Uno frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Medición",
+      "Sistema calas",
+      "Precisión",
+      "Alimentación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Favero Assioma Duo",
+        "Dual (Izq + Der real)",
+        "Look Keo (o PRO MX SPD)",
+        "±1,0 % (IAV Power)",
+        "Batería Li-Ion recargable (50 h)",
+        "650 – 720 € / $"
+      ],
+      [
+        "Favero Assioma Uno",
+        "Unilateral (Izq × 2)",
+        "Look Keo",
+        "±1,0 % (IAV Power)",
+        "Batería Li-Ion recargable (50 h)",
+        "410 – 465 € / $"
+      ],
+      [
+        "Garmin Rally RS200",
+        "Dual (Izq + Der real)",
+        "Shimano SPD-SL",
+        "±1,0 %",
+        "Pilas botón LR44 / CR1/3N (120 h)",
+        "950 – 1.080 € / $"
+      ],
+      [
+        "Magene PES P505",
+        "Araña total (Izq + Der)",
+        "Cualquier pedal",
+        "±1,5 %",
+        "Batería recargable (200 h)",
+        "280 – 340 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Favero Assioma Duo",
+      "badge": "Protagonista analizado (Dual)",
+      "bestFor": "Ciclistas de carretera exigentes que quieren equilibrio real izquierda/derecha y métricas Cycling Dynamics.",
+      "priceRange": "650 – 720 € / $",
+      "keySpecs": [
+        "Sensores independientes en ambos ejes de pedal con precisión certificada ±1 %",
+        "Giroscopio interno IAV Power (mide velocidad angular real, apto platos ovalados)",
+        "Baterías recargables integradas de 50 h con conectores magnéticos USB",
+        "Peso contenido de 151,5 g por pedal (303 g el par)"
+      ],
+      "pros": [
+        "Fácil de cambiar entre bicicletas en minutos con llave Allen de 8 mm",
+        "Sin tapas de pilas que cojan humedad ni falsos picos en días fríos",
+        "Calibración cero rápida desde Garmin, Wahoo o app Favero"
+      ],
+      "cons": [
+        "El pod electrónico junto a la biela aumenta el Q-Factor a 54 mm (65 mm en versión Duo-Shi)",
+        "Requiere usar calas Look Keo (las Shimano SPD-SL no encajan en el modelo estándar)"
+      ],
+      "analysis": "Los Favero Assioma Duo se han ganado la reputación de estándar de oro en potenciómetros de ciclismo por una razón sencilla: funcionan exactamente igual en laboratorio que bajo lluvia torrencial en un puerto de montaña. A diferencia de otros sistemas que asumen una velocidad angular constante durante la pedalada —y fallan si montas platos ovalados o haces arrancadas irregulares—, los Assioma integran un giroscopio interno (tecnología IAV Power) que mide la velocidad instantánea real en cada grado del giro. Su batería recargable mediante dos pinzas magnéticas dura 50 horas reales y sella por completo la electrónica dentro de resina epoxi impermeable, evitando los fallos de corrosión típicos de las tapas de pilas de botón. En la versión Duo obtienes además el balance real entre pierna izquierda y derecha y métricas avanzadas como efectividad del par y fluidez de pedaleo.",
+      "queryES": "Favero Assioma Duo potenciometro",
+      "queryUS": "Favero Assioma Duo power meter pedals"
+    },
+    {
+      "name": "Favero Assioma Uno",
+      "badge": "Misma precisión a mitad de precio",
+      "bestFor": "La mayoría de ciclistas amateur que buscan entrenar por vatios fiables por ~430 €.",
+      "priceRange": "410 – 465 € / $",
+      "keySpecs": [
+        "Sensor activo en el pedal izquierdo (multiplica × 2) + pedal derecho pasivo idéntico",
+        "Exactamente la misma electrónica, precisión ±1 % y batería de 50 h que el Duo",
+        "Ampliable en el futuro a Duo comprando el kit de pedal derecho suelto",
+        "Peso total del par de 300 g (incluye calas Look Keo rojas de 6°)"
+      ],
+      "pros": [
+        "Ahorras unos 240 € respecto al Duo manteniendo idéntica fiabilidad",
+        "Actualizable a medición dual cuando quieras sin perder tu inversión"
+      ],
+      "cons": [
+        "Si tienes una disimetría severa (ej. 55/45 % tras lesión), sobreestimará o subestimará"
+      ],
+      "analysis": "El Favero Assioma Uno es probablemente la compra más inteligente para el 90 % de los ciclistas que desean entrenar por potencia. Comparte exactamente el mismo eje, giroscopio, batería y precisión ±1 % en el pedal izquierdo que su hermano mayor Duo, duplicando la lectura para ofrecer la potencia total. Salvo que hayas sufrido una lesión reciente en una pierna que altere tu reparto izquierda/derecha, la consistencia día a día del Uno es perfecta para fijar zonas FTP y dosificar puertos. Además, si en un futuro te pica la curiosidad por el balance dual, Favero vende el pedal derecho sensorizado por separado para convertirlo en Duo.",
+      "queryES": "Favero Assioma Uno potenciometro",
+      "queryUS": "Favero Assioma Uno power meter"
+    },
+    {
+      "name": "Garmin Rally RS200",
+      "badge": "Alternativa nativa Shimano SPD-SL",
+      "bestFor": "Ciclistas que no quieren abandonar sus calas Shimano SPD-SL ni añadir pods externos.",
+      "priceRange": "950 – 1.080 € / $",
+      "keySpecs": [
+        "Cuerpo nativo compatible con calas Shimano SPD-SL (amarillas, azules, rojas)",
+        "Toda la electrónica integrada dentro del propio eje (sin pod abultado junto a biela)",
+        "Autonomía de 120 horas con pilas de botón reemplazables",
+        "Cuerpos intercambiables entre carretera (RS/RK) y MTB (XC)"
+      ],
+      "pros": [
+        "Estética limpísima idéntica a un pedal Shimano Ultegra sin bulto lateral",
+        "Compatible nativamente con calas Shimano SPD-SL sin cambiar Q-Factor"
+      ],
+      "cons": [
+        "Cuesta alrededor de 300 € más que el Favero Assioma Duo",
+        "Las tapas de pilas requieren cuidado al apretar para no pasar la rosca"
+      ],
+      "analysis": "El Garmin Rally RS200 es el gran competidor directo del Assioma Duo gracias a dos bazas claras: integra los sensores dentro del propio eje eliminando el pequeño cilindro negro junto a la biela, y es nativamente compatible con calas Shimano SPD-SL sin alterar el Q-Factor. No obstante, a igualdad de precisión (±1 %), su precio cercano a los 1.000 euros lo hace menos competitivo frente al Assioma Duo salvo que tengas absoluta prioridad por el estándar Shimano.",
+      "queryES": "Garmin Rally RS200 potenciometro",
+      "queryUS": "Garmin Rally RS200 power meter pedals"
+    },
+    {
+      "name": "Magene PES P505",
+      "badge": "Alternativa económica en araña",
+      "bestFor": "Ciclistas con bielas Shimano que quieren medición total de ambas piernas por ~310 €.",
+      "priceRange": "280 – 340 € / $",
+      "keySpecs": [
+        "Potenciómetro de araña con bielas incluidas para eje de 24 mm",
+        "Mide la suma real de fuerza de ambas piernas (±1,5 %)",
+        "Batería recargable magnética de 200 horas",
+        "Permite usar tus pedales actuales (SPD, SPD-SL o Speedplay)"
+      ],
+      "pros": [
+        "Cuesta menos que el Assioma Uno midiendo ambas piernas combinadas",
+        "No te obliga a cambiar tus pedales ni tus calas actuales"
+      ],
+      "cons": [
+        "No se cambia de bicicleta en 2 minutos como unos pedales",
+        "Exige comprar platos de 4 tornillos BCD 110 si no reutilizas los tuyos"
+      ],
+      "analysis": "Si tienes una sola bicicleta con eje Shimano de 24 mm y usas pedales Speedplay o Shimano SPD-SL que no quieres abandonar, el Magene PES P505 ofrece medición total izquierda+derecha por poco más de 300 euros. Pierde la portabilidad instantánea de los pedales Favero, pero resulta imbatible en precio.",
+      "queryES": "Magene PES P505 potenciometro",
+      "queryUS": "Magene PES P505 power meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-pod-y-q-factor",
+      "heading": "Construcción, el pod junto a la biela y el detalle del Q-Factor",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar los Favero Assioma de la caja llama la atención el pequeño cilindro negro (pod) situado en el extremo del eje junto a la rosca de la biela. Ese cilindro aloja la batería de litio y los transmisores ANT+/Bluetooth protegidos dentro de resina maciza para resistir agua y golpes. Antes de instalarlos, comprueba únicamente que tus zapatillas no rocen ese pod: Favero ofrece un Q-Factor de 54 mm (muy cercano a los 53 mm estándar de Shimano), aunque algunos pies anchos con talón muy metido hacia dentro requieren añadir las arandelas separadoras incluidas.",
+        "Si necesitas exactamente tus pedales Shimano SPD-SL (Ultegra o 105), Favero comercializa también la versión Assioma Duo-Shi (solo los ejes electrónicos para montar dentro de cuerpos Shimano), aunque ten en cuenta que esa variante ensancha el Q-Factor hasta 65 mm (+11 mm por lado)."
+      ],
+      "bullets": [
+        "Peso comprobado: ~303 g el par en Assioma Duo (unos 50 g más que unos pedales Look Keo Carbon).",
+        "Altura de suela al eje (stack height): 10,5 mm, muy baja y eficiente.",
+        "Si usas MTB o Gravel con calas de 2 tornillos, busca la nueva gama Favero Assioma PRO MX (sin pod externo)."
+      ]
+    },
+    {
+      "id": "precision-iav-power-y-temperatura",
+      "heading": "Precisión real en ruta: tecnología IAV Power y calibración térmica",
+      "level": 2,
+      "paragraphs": [
+        "El gran punto fuerte de Favero frente a potenciómetros económicos es la estabilidad de sus datos cuando cambia la temperatura exterior. Muchos medidores basados en galgas extensiométricas sufren derivas de 15 o 20 vatios si sales de casa a 20 °C y subes un puerto a 4 °C. Los Assioma compensan automáticamente la temperatura interna y cuentan con calibración cero rápida desde cualquier ciclocomputador Garmin, Wahoo o iGPSPORT.",
+        "Además, el giroscopio IAV Power mide la velocidad angular en cada punto de la vuelta de biela, logrando una exactitud real de ±1 % tanto si pedaleas redondo en rodillo como si usas platos ovalados Q-Rings o haces esprints explosivos de pie."
+      ],
+      "callout": {
+        "label": "Configura bien la longitud de biela",
+        "text": "Al instalar los Assioma por primera vez, entra en la app Favero Assioma (o en los ajustes del sensor de tu Garmin Edge) e introduce la longitud exacta de tus bielas (170, 172,5 o 175 mm). Si dejas 172,5 mm usando bielas de 165 mm, los vatios saldrán mal."
+      }
+    },
+    {
+      "id": "instalacion-calas-y-carga-magnetica",
+      "heading": "Montaje en 5 minutos, calas compatibles y carga magnética",
+      "level": 2,
+      "paragraphs": [
+        "Montar los Favero Assioma solo requiere una llave Allen de 8 mm y una pizca de grasa en las roscas (recordando que el pedal izquierdo rosca en sentido contrario al horario). Al no tener caras planas para llave fija de 15 mm, la instalación es limpia y rápida para cambiarlos entre tu bici de verano y la bici fija del rodillo.",
+        "En la caja vienen unas calas compatibles Look Keo de color rojo (6° de flotación); si prefieres 4,5° de flotación y base antideslizante, puedes usar directamente calas originales Look Keo Grip grises. La carga se realiza mediante dos conectores magnéticos USB que se acoplan sin desmontar los pedales, completándose en unas 3 horas para otras 50 horas de uso."
+      ]
+    },
+    {
+      "id": "veredicto-uno-vs-duo",
+      "heading": "Veredicto final: ¿Favero Assioma Uno o Assioma Duo?",
+      "level": 2,
+      "paragraphs": [
+        "Si es tu primer potenciómetro y entrenas para mejorar tu forma física, seguir zonas de potencia o dosificar puertos en marchas cicloturistas, el Favero Assioma Uno es la compra más racional: ofrece exactamente la misma precisión y durabilidad por unos 240 euros menos, y siempre podrás ampliarlo a Duo más adelante.",
+        "Elige el Favero Assioma Duo si te recuperas de una lesión de rodilla/cadera y necesitas vigilar tu simetría izquierda-derecha real, si compites al máximo nivel o si simplemente quieres los datos más completos sin margen de estimación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar los Favero Assioma en Amazon",
+    "paragraphs": [
+      "Antes de confirmar el pedido, verifica que tus zapatillas actuales tengan suela de carretera de 3 tornillos para montar calas tipo Look Keo (si usas zapatillas de MTB o gravel de 2 tornillos SPD, debes buscar el modelo Favero Assioma PRO MX-1 o MX-2). Comprueba también en la caja que incluya las arandelas finas de 1 mm por si tus bielas tienen una forma muy ancha y el cuerpo del pedal necesita un milímetro extra de separación.",
+      "Por último, recuerda activar los pedales conectándolos una sola vez por Bluetooth a la app gratuita Favero Assioma antes de la primera salida: te permitirá actualizar el firmware, ajustar la longitud exacta de tus bielas y dejarlos listos para emparejar por ANT+ con tu ciclocomputador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar calas Shimano SPD-SL amarillas o azules con los Favero Assioma normales?",
+      "answer": "No. Los Favero Assioma Uno y Duo estándar utilizan el sistema Look Keo. Si quieres usar calas Shimano SPD-SL, necesitas comprar específicamente la versión Favero Assioma Duo-Shi (los ejes adaptados a cuerpos de pedal Shimano)."
+    },
+    {
+      "question": "¿Cuánto dura la batería interna con los años y se puede cambiar?",
+      "answer": "Las baterías de ion-litio de Favero están diseñadas para superar los 500 ciclos completos de carga (más de 20.000 horas de pedaleo), lo que en la práctica equivale a muchos años de uso intensivo manteniendo autonomía sobrada."
+    },
+    {
+      "question": "¿Los Favero Assioma sirven para medir vatios en bicicleta de spinning o rodillo?",
+      "answer": "Sí, siempre que la bicicleta de rodillo o spinning tenga bielas con rosca estándar de 9/16 pulgadas (la gran mayoría en gimnasios y bicis domésticas). Son perfectos para tener exactamente la misma referencia de vatios en casa que en la carretera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "fenix-bc26r-luz-bicicleta-1600-lumenes-analisis"
+  ],
+  "wordCount": 1904,
+  "readTime": "10 min de lectura"
+}

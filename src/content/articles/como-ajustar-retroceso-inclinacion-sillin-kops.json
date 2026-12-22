@@ -1,0 +1,210 @@
+{
+  "id": 65,
+  "slug": "como-ajustar-retroceso-inclinacion-sillin-kops",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Cómo Ajustar el Retroceso (Plomada KOPS) y la Inclinación del Sillín",
+  "metaDescription": "Aprende a nivelar el sillín (0° a -2°), situar la rodilla sobre el eje del pedal y eliminar presión excesiva en manos o zona perineal.",
+  "primaryKeyword": "como ajustar retroceso inclinacion sillin kops",
+  "secondaryKeywords": [
+    "como ajustar retroceso inclinacion sillin kops espana",
+    "como ajustar retroceso inclinacion sillin kops latinoamerica",
+    "guia practica como ajustar retroceso inclinacion sillin kops"
+  ],
+  "amazonBrandsModels": [
+    "Selle Italia SLR Boost Superflow",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Triatlón",
+    "sizingStandard": "Inclinación 0° a -2° | Plomada KOPS (±1 cm)",
+    "compatibility": "Raíles estándar 7×7 mm o carbono 7×9 mm",
+    "keyAlert": "Nunca desplaces el sillín hacia delante o atrás para corregir el alcance al manillar; modifica siempre la longitud de la potencia."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar correctamente el sillín, nivela primero su inclinación entre 0° (horizontal) y -2° con la punta ligeramente hacia abajo. Después, sube a la bici con las bielas horizontales (a las 3 en punto) y deja caer una plomada desde la zona justo debajo de la rótula: el hilo debe pasar alineado con el eje del pedal (método KOPS), ajustando los raíles dentro de sus marcas de seguridad.",
+  "products": [
+    {
+      "name": "Selle Italia SLR Boost Superflow",
+      "badge": "Referencia ergonómica antiprostática",
+      "bestFor": "Ciclistas que sufren adormecimiento perineal y buscan un sillín corto fácil de centrar.",
+      "priceRange": "115 – 145 € / $",
+      "keySpecs": [
+        "Diseño corto de 248 mm que facilita el apoyo isquiático estable",
+        "Canal central Superflow ampliado para liberar presión perineal",
+        "Disponible en anchos S3 (130 mm) y L3 (145 mm) según idmatch",
+        "Raíles de manganeso de 7 mm con escala milimetrada visible"
+      ],
+      "pros": [
+        "Su perfil corto permite inclinar ligeramente la punta sin resbalar",
+        "Escala grabada en los raíles para repetir el retroceso exacto"
+      ],
+      "cons": [
+        "Acolchado firme que requiere culotte con buena badana en rutas largas"
+      ],
+      "analysis": "Cuando un sillín convencional obliga a pedalear sentado en la punta por falta de apoyo o exceso de presión perineal, ningún ajuste de retroceso funciona. El Selle Italia SLR Boost Superflow reduce la longitud total a 248 mm y abre un generoso canal central para repartir el peso exclusivamente sobre los huesos isquiones. Su escala milimetrada en los raíles permite calibrar la posición KOPS con precisión de milímetro.",
+      "queryES": "Selle Italia SLR Boost Superflow",
+      "queryUS": "Selle Italia SLR Boost Superflow saddle"
+    },
+    {
+      "name": "Pro Bike Tool Llave Dinamométrica 2-20 Nm",
+      "badge": "Imprescindible para raíles",
+      "bestFor": "Apretar los tornillos de la nuez de la tija al par exacto sin dañar los raíles.",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm con precisión ±4 %",
+        "Puntas Allen de 4, 5 y 6 mm compatibles con toda tija moderna",
+        "Mecanismo de carraca reversible con clic audible",
+        "Compacta y lista para guardar en el maletín de taller"
+      ],
+      "pros": [
+        "Evita que el sillín bascule en un bache por falta de apriete",
+        "Protege raíles ovalados de carbono de ser aplastados por la nuez"
+      ],
+      "cons": [
+        "Requiere volver el muelle a su ajuste mínimo al guardarla"
+      ],
+      "analysis": "Los tornillos de la nuez de la tija soportan todo tu peso corporal en cada bache y suelen requerir entre 5 y 8 Nm (o hasta 10-12 Nm en tijas de un solo tornillo). Quedarse corto provoca que la punta del sillín se levante o caiga de golpe en ruta, mientras que pasarse puede partir los raíles. Esta llave dinamométrica garantiza el apriete exacto tras ajustar retroceso e inclinación.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench set 2-20 Nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orden-correcto-ajuste-biomecanico",
+      "heading": "El orden sagrado del ajuste: altura, inclinación y retroceso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar el retroceso o la inclinación del sillín, asegúrate de haber fijado previamente la altura correcta desde el centro del eje de pedalier hasta la parte superior central del sillín (usando la fórmula orientativa de entrepierna × 0,885). La razón es puramente geométrica: debido a que el tubo del sillín está inclinado hacia atrás unos 73 grados, cada centímetro que subes la tija también aleja el sillín unos 3 milímetros hacia atrás respecto al pedalier.",
+        "Asimismo, recuerda una regla de oro en biomecánica ciclista: el sillín se ajusta exclusivamente respecto a los pedales para proteger tus rodillas y optimizar el pedaleo, nunca para acercarte o alejarte del manillar. Si tras colocar el sillín en su sitio sientes que el manillar queda lejos, la solución correcta es montar una potencia más corta, no adelantar el sillín a la fuerza."
+      ]
+    },
+    {
+      "id": "como-nivelar-inclinacion-sillin",
+      "heading": "Cómo nivelar la inclinación del sillín sin castigar manos ni perineo",
+      "level": 2,
+      "paragraphs": [
+        "La inclinación del sillín controla el reparto de peso entre tus isquiones, la zona perineal y las palmas de las manos sobre el manillar. Apoya un nivel de burbuja rígido (o usa una app de inclinómetro en tu móvil sobre una regla plana) desde la parte trasera más alta hasta la punta delantera del sillín, asegurándote de que la bicicleta esté sobre un suelo completamente horizontal.",
+        "El punto de partida universal es 0 grados (totalmente plano). Si notas presión en los tejidos blandos al acoplarte en la parte baja del manillar o en rutas largas de carretera y gravel, inclina la punta ligeramente hacia abajo entre -1° y -2°. Superar los -3° es un error frecuente: te hará resbalar hacia delante continuamente y sobrecargará tus muñecas, codos y cuello al tener que sujetar tu cuerpo."
+      ],
+      "bullets": [
+        "En sillines planos (ej. Fizik Arione): mide de punta a cola; suele funcionar bien entre 0° y -1°.",
+        "En sillines ondulados con cola elevada (ej. Selle Italia Flite o SMP): nivela solo los dos tercios delanteros.",
+        "En MTB de trail/enduro con subidas muy rotas: -1° o -2° ayudan a mantener la rueda delantera pegada al suelo."
+      ]
+    },
+    {
+      "id": "metodo-plomada-kops-paso-a-paso",
+      "heading": "Cómo aplicar el método de la plomada (KOPS) paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El acrónimo KOPS significa Knee Over Pedal Spindle (rodilla sobre el eje del pedal) y sigue siendo el punto de partida más fiable para ajustar el retroceso longitudinal del sillín. Para medirlo necesitarás una plomada casera (una cuerda fina con una tuerca o peso atado al extremo), tus zapatillas habituales de ciclismo y apoyar la bici en un rodillo o contra una pared con ayuda de alguien.",
+        "Siéntate en tu postura natural de pedaleo con los pies enganchados o apoyados correctamente y gira las bielas hasta dejar la pierna delantera completamente horizontal, apuntando hacia delante (posición de las 3 en punto). Pide a tu acompañante que apoye el hilo de la plomada justo en la pequeña hendidura ósea que hay debajo de la rótula (tuberosidad tibial) y déjalo caer libremente hacia el suelo."
+      ],
+      "bullets": [
+        "Posición neutra estándar: el hilo pasa exactamente por el centro del eje del pedal.",
+        "Si el hilo cae por delante del eje del pedal: retrasa el sillín deslizando los raíles hacia atrás.",
+        "Si el hilo cae por detrás del eje del pedal: adelanta el sillín deslizando los raíles hacia delante."
+      ],
+      "callout": {
+        "label": "Respeta las marcas de los raíles",
+        "text": "Todos los sillines llevan grabada una escala con los límites MAX / STOP en sus raíles. Si necesitas sobrepasar esas líneas para lograr el KOPS, necesitas una tija con retroceso (20-25 mm) o una tija recta (0 mm)."
+      }
+    },
+    {
+      "id": "tabla-inclinacion-retroceso-sintomas",
+      "heading": "Guía rápida de inclinación, retroceso y solución de molestias",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el método KOPS funciona como base sólida para la inmensa mayoría de ciclistas recreativos y deportivos, pequeñas desviaciones de entre 5 y 10 milímetros pueden marcar la diferencia según tu flexibilidad lumbar y disciplina. La siguiente tabla resume los rangos recomendados y cómo diagnosticar un mal ajuste según dónde aparezcan las molestias."
+      ],
+      "table": {
+        "caption": "Parámetros orientativos y diagnóstico de molestias por posición del sillín",
+        "headers": [
+          "Disciplina / Síntoma",
+          "Inclinación sugerida",
+          "Ajuste KOPS orientativo",
+          "Causa habitual y corrección"
+        ],
+        "rows": [
+          [
+            "Carretera Gran Fondo / Gravel",
+            "0° a -1,5°",
+            "0 mm (neutro sobre eje)",
+            "Equilibrio entre reparto de peso y tracción en subida"
+          ],
+          [
+            "MTB Cross-Country / Trail",
+            "-1° a -2°",
+            "0 a +5 mm adelantado",
+            "Facilita pedalear sentado en rampas de gran pendiente"
+          ],
+          [
+            "Triatlón / Contrarreloj",
+            "-1° a -3°",
+            "+10 a +30 mm adelantado",
+            "Abre el ángulo de cadera al acoplarse sobre apoyacodos"
+          ],
+          [
+            "Dolor en cara anterior de rodilla",
+            "Revisar altura",
+            "Sillín demasiado adelantado",
+            "Retrasa el sillín 5 mm y revisa que no vayas bajo de tija"
+          ],
+          [
+            "Adormecimiento en manos / muñecas",
+            "Demasiada caída (-3°+)",
+            "Sillín inclinado hacia abajo",
+            "Sube la punta hacia 0° para frenar el deslizamiento"
+          ],
+          [
+            "Presión perineal / genital",
+            "Punta alta (+1°+)",
+            "Sillín inclinado hacia arriba",
+            "Baja la punta a -1° o valora un sillín con canal antiprostático"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-fino-y-comprobacion",
+      "heading": "Comprobación en carretera: la regla de los 3 milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Después de modificar el retroceso o la inclinación, recuerda que mover el sillín hacia atrás aumenta ligeramente la distancia efectiva al pedal, por lo que podría ser necesario bajar la tija entre 1 y 2 milímetros para mantener idéntica extensión de rodilla. Marca la posición original con un trozo de cinta aislante en la tija y en los raíles antes de empezar para poder volver atrás si no te convence.",
+        "Realiza cambios pequeños de no más de 3 a 5 milímetros por sesión y sal a rodar al menos 45 minutos por terreno variado antes de sacar conclusiones. Una prueba sencilla en llano consiste en soltar brevemente las manos del manillar manteniendo el ritmo de pedaleo: si tu torso se desploma hacia delante, el sillín está demasiado inclinado hacia abajo o demasiado adelantado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El método KOPS es obligatorio o hay ciclistas que pedalean fuera de la plomada?",
+      "answer": "El KOPS es un excelente punto de partida biomecánico, no una ley física rígida. Ciclistas con fémures muy largos, triatletas acoplados o escaladores ligeros suelen situarse entre 1 y 2 cm por delante o detrás del eje del pedal con total comodidad. Úsalo como referencia inicial y ajusta por sensaciones sin dolor."
+    },
+    {
+      "question": "¿Cuándo necesito cambiar a una tija con retroceso o a una tija recta?",
+      "answer": "Si al intentar alinear la rodilla sobre el eje del pedal te topas con la marca límite de los raíles del sillín, debes cambiar la tija. Si necesitas retrasar más el sillín, monta una tija con retroceso (offset de 20-25 mm); si necesitas adelantarlo más, instala una tija recta (0 mm)."
+    },
+    {
+      "question": "¿Puedo usar el nivel de burbuja directamente sobre un sillín curvado?",
+      "answer": "No directamente sobre las curvas, ya que falseará la lectura. Coloca un libro fino o una regla metálica plana apoyada desde la punta hasta la parte trasera más alta del sillín y pon el nivel encima para medir la inclinación global, o apoya la regla solo en los dos tercios delanteros si el sillín tiene la cola muy levantada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio"
+  ],
+  "wordCount": 1563,
+  "readTime": "8 min de lectura"
+}

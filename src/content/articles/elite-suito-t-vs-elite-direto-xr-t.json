@@ -1,0 +1,201 @@
+{
+  "id": 247,
+  "slug": "elite-suito-t-vs-elite-direto-xr-t",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Elite Suito-T vs Elite Direto XR-T: Diferencias Reales en Precisión y Rampas",
+  "metaDescription": "¿Compensa subir al Direto XR-T? Analizamos sensor óptico OTS (±1,5 %), simulación hasta 24 % y volante de inercia frente al Suito-T.",
+  "primaryKeyword": "elite suito t vs elite direto xr t",
+  "secondaryKeywords": [
+    "elite suito t vs elite direto xr t espana",
+    "elite suito t vs elite direto xr t latinoamerica",
+    "comparativa elite suito t vs elite direto xr t amazon"
+  ],
+  "amazonBrandsModels": [
+    "Elite Suito-T",
+    "Elite Direto XR-T"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Entrenamiento Indoor (Zwift, Rouvy, MyWhoosh, Elite My E-Training)",
+    "sizingStandard": "Suito-T (1.900 W / 15 % / ±2,5 %) vs Direto XR-T (2.300 W / 24 % / ±1,5 %)",
+    "compatibility": "QR 130/135 mm & Eje pasante 12×142 mm (Boost con adaptador)",
+    "keyAlert": "La letra '-T' en ambos modelos significa que vienen sin cassette preinstalado para que montes el de tu transmisión (8 a 12v)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entre el Elite Suito-T y el Elite Direto XR-T, la diferencia real radica en la medición de potencia y la sensación de inercia: el Elite Direto XR-T incorpora un potenciómetro óptico real OTS (±1,5 % de precisión), simula rampas de hasta el 24 % y cuenta con un volante de 5,1 kg más realista; mientras que el Elite Suito-T calcula la potencia por algoritmo (±2,5 %), llega al 15 % de pendiente y destaca por su perfil ultradelgado fácil de guardar bajo una cama o armario.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: Elite Suito-T frente a Elite Direto XR-T",
+    "headers": [
+      "Especificación",
+      "Elite Suito-T",
+      "Elite Direto XR-T"
+    ],
+    "rows": [
+      [
+        "Potencia máxima (40 km/h)",
+        "1.900 W",
+        "2.300 W"
+      ],
+      [
+        "Pendiente máxima simulada",
+        "15 %",
+        "24 %"
+      ],
+      [
+        "Medición y precisión",
+        "Algoritmo (±2,5 %)",
+        "Sensor óptico real OTS (±1,5 %)"
+      ],
+      [
+        "Peso del volante de inercia",
+        "3,5 kg",
+        "5,1 kg"
+      ],
+      [
+        "Dimensiones plegado",
+        "560 × 150 × 495 mm (muy fino)",
+        "650 × 300 × 550 mm"
+      ],
+      [
+        "Peso total",
+        "14,5 kg",
+        "16,2 kg"
+      ],
+      [
+        "Soporte rueda delantera",
+        "Incluido en caja",
+        "Incluido (Travel Block)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite Suito-T",
+      "badge": "Más compacto y fácil de guardar",
+      "bestFor": "Ciclistas en pisos pequeños que necesitan plegar y esconder el rodillo tras cada sesión",
+      "priceRange": "460 – 550 € / $",
+      "keySpecs": [
+        "Potencia máxima de 1.900 W y simulación de pendientes de hasta 15 %",
+        "Chasis ultradelgado de acero que se pliega hasta solo 15 cm de grosor",
+        "Precisión de potencia estimada de ±2,5 % mediante algoritmo PME",
+        "Incluye soporte para rueda delantera, asa integrada y 12 meses de My E-Training"
+      ],
+      "pros": [
+        "Es uno de los rodillos de transmisión directa más delgados y ligeros (14,5 kg)",
+        "Llega completamente montado: solo hay que desplegar las patas",
+        "Compatible con cambios de pata larga y cassettes de 9 a 12 velocidades"
+      ],
+      "cons": [
+        "Volante de inercia más ligero (3,5 kg) con menor sensación de inercia que el Direto",
+        "No lleva medidor de potencia físico integrado (estima ±2,5 %)"
+      ],
+      "analysis": "El Elite Suito-T es la solución favorita de quienes entrenan en un dormitorio o salón compartido y no pueden dejar el rodillo montado de forma permanente. Con sus patas plegadas hacia dentro mide apenas 15 centímetros de ancho y pesa 14,5 kg con asa integrada, por lo que deslizarlo detrás de una puerta o dentro de un armario lleva diez segundos. Sus 1.900 W y 15 % de pendiente máxima cubren sobradamente las sesiones de Zwift o Rouvy de la inmensa mayoría de aficionados. Su único compromiso frente al Direto XR-T está en que estima la potencia mediante algoritmo (±2,5 %) y en que su volante de 3,5 kg ofrece una inercia algo más seca en cambios de ritmo rápidos, algo que apenas se nota si usas potenciómetro propio en la bicicleta.",
+      "queryES": "Elite Suito-T rodillo bicicleta",
+      "queryUS": "Elite Suito-T direct drive smart trainer"
+    },
+    {
+      "name": "Elite Direto XR-T",
+      "badge": "Ganador en precisión óptica y realismo",
+      "bestFor": "Quienes no tienen potenciómetro en la bici y buscan ±1,5 % real + rampas del 24 %",
+      "priceRange": "620 – 750 € / $",
+      "keySpecs": [
+        "Medidor de potencia óptico real OTS (Optical Torque Sensor) con precisión ±1,5 %",
+        "Potencia máxima de 2.300 W y simulación de pendientes extremas de hasta 24 %",
+        "Volante de inercia de 5,1 kg para un pedaleo más fluido en llano y subidas",
+        "Análisis de redondez de pedalada (Pedaling Analysis) en app Elite"
+      ],
+      "pros": [
+        "Potenciómetro físico real (±1,5 %) sin derivas cuando se calienta en sesiones largas",
+        "Inercia notablemente más realista que el Suito-T gracias al volante de 5,1 kg",
+        "Simula muros del 24 % y soporta sprints de 2.300 W con total firmeza"
+      ],
+      "cons": [
+        "Cuesta entre 150 y 200 €/$ más que el Suito-T",
+        "Plegado ocupa el doble de grosor (30 cm frente a 15 cm)"
+      ],
+      "analysis": "El Elite Direto XR-T justifica su salto de precio en dos pilares técnicos muy concretos: precisión de laboratorio y sensación de carretera. A diferencia del Suito-T, el Direto XR-T integra un sensor óptico OTS que mide físicamente la torsión del eje en 12 puntos por vuelta, ofreciendo una precisión real de ±1,5 % que no fluctúa cuando el rodillo coge temperatura tras una hora de intervalos. Además, su volante de inercia pasa de 3,5 kg a 5,1 kg, haciendo que rodar a 35 km/h virtuales o levantarse en una rampa del 18 % se sienta mucho más natural y fluido. Si no tienes potenciómetro en tu bicicleta y entrenas por zonas FTP de forma seria o compites en carreras virtuales, el Direto XR-T es la inversión más sólida.",
+      "queryES": "Elite Direto XR-T rodillo",
+      "queryUS": "Elite Direto XR-T smart trainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sensor-optico-ots-vs-algoritmo",
+      "heading": "Sensor óptico OTS (±1,5 %) frente a estimación por algoritmo (±2,5 %)",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la diferencia invisible más importante entre ambos rodillos italianos. El Elite Suito-T calcula tus vatios cruzando la velocidad del volante con la curva de resistencia electromagnética. Es un método válido para rodar en Zwift, pero cuando el imán se calienta tras 45 minutos de esfuerzo o cambias a desarrollos extremos, puede presentar ligeras variaciones.",
+        "El Elite Direto XR-T monta un potenciómetro óptico real (OTS) que mide directamente el par de fuerza que aplicas sobre el eje de transmisión. Si entrenas sin potenciómetro en tu bicicleta de calle y quieres que tus zonas de FTP en casa sean fiables durante todo el invierno, esa precisión de ±1,5 % marca la diferencia."
+      ]
+    },
+    {
+      "id": "volante-inercia-35-vs-51-kg-y-rampas",
+      "heading": "Volante de inercia (3,5 kg vs 5,1 kg) y rampas del 15 % frente al 24 %",
+      "level": 2,
+      "paragraphs": [
+        "El volante de inercia es el disco metálico que sigue girando cuando dejas de hacer fuerza un instante en el punto muerto de la pedalada. Con 5,1 kg, el Direto XR-T mantiene mejor la fluidez del pedaleo en llano y evita esa sensación de 'atasco' al bajar la cadencia en subidas duras.",
+        "En cuanto a pendiente máxima, el 15 % del Suito-T ya cubre la mayoría de puertos convencionales, pero si te gusta escalar muros icónicos en Rouvy o Zwift (como el Angliru, Mortirolo o Zoncolan, con rampas por encima del 18–22 %), solo el Direto XR-T con su 24 % de capacidad reproducirá la dureza real sin tocar techo."
+      ],
+      "callout": {
+        "label": "Si ya tienes potenciómetro en la bici",
+        "text": "Si tu bicicleta ya monta pedales o biela con potenciómetro, puedes usar la función Power Meter Link en ambos rodillos para que lean los vatios directamente de tu bici."
+      }
+    },
+    {
+      "id": "tamano-plegado-y-facilidad-transporte",
+      "heading": "Tamaño plegado, peso y espacio en casa: aquí gana el Suito-T",
+      "level": 2,
+      "paragraphs": [
+        "Si el rodillo va a vivir en un rincón fijo de tu garaje o habitación de entrenamiento, el volumen del Direto XR-T (30 cm de grosor plegado y 16,2 kg) no supone ningún inconveniente. En cambio, si tienes que montar y desmontar el equipo tres veces por semana en un piso pequeño, el Suito-T es imbatible.",
+        "Con solo 15 cm de perfil plegado y 14,5 kg de peso, el Elite Suito-T cabe literalmente debajo de la cama o detrás de una cortina, convirtiéndose en el rodillo directo más práctico para apartamentos urbanos."
+      ]
+    },
+    {
+      "id": "veredicto-compensa-subir-al-direto-xr-t",
+      "heading": "Veredicto final: ¿compensa pagar la diferencia por el Direto XR-T?",
+      "level": 2,
+      "paragraphs": [
+        "Compensa subir al Elite Direto XR-T si no tienes potenciómetro en tu bicicleta, sigues un plan de entrenamiento estructurado por vatios, compites en carreras de Zwift o buscas una sensación de pedaleo más redonda con margen hasta el 24 % de pendiente.",
+        "Quédate con el Elite Suito-T si tu prioridad es ahorrar entre 150 y 200 €/$, necesitas un rodillo ultradelgado para guardarlo tras cada entrenamiento o ya cuentas con un potenciómetro en tu bicicleta para controlar el modo ERG."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Detalles clave de compatibilidad antes de pedir tu Elite",
+    "paragraphs": [
+      "Recuerda que tanto el Suito-T como el Direto XR-T se venden sin cassette montado para que puedas instalar exactamente el de tu bicicleta (núcleo Shimano HG compatible con 9, 10, 11 y 12v Shimano de serie; si usas SRAM AXS 12v necesitarás el núcleo XDR opcional de Elite).",
+      "Si tu bicicleta de montaña utiliza eje trasero Boost de 12×148 mm, verifica en la descripción del vendedor si el pack incluye los adaptadores Boost o añádelos por separado junto con una alfombrilla de goma."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué significa la '-T' en Elite Suito-T y Direto XR-T?",
+      "answer": "La letra '-T' indica que el rodillo se suministra sin cassette preinstalado (a diferencia de las versiones anteriores que venían con cassette 11v de serie). Así no pagas por un cassette que quizá no coincide con tu transmisión."
+    },
+    {
+      "question": "¿Cuál de los dos es más silencioso en un piso?",
+      "answer": "Ambos son bastante silenciosos para ser transmisión directa (~58–59 dB a cadencia normal). El sonido predominante será el de tu cadena y el ventilador; usar el plato pequeño en modo ERG reduce aún más el ruido."
+    },
+    {
+      "question": "¿Sirven ambos para bicicletas con frenos de disco y cambio de 12 velocidades?",
+      "answer": "Sí. Tanto el Suito-T como el Direto XR-T incluyen adaptadores para eje pasante de 12×142 mm y permiten montar desviadores de pata larga con cassettes de hasta 12 velocidades sin rozar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "mejores-llaves-dinamometricas-bicicleta-carbono"
+  ],
+  "wordCount": 1423,
+  "readTime": "7 min de lectura"
+}

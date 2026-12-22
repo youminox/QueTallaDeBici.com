@@ -1,0 +1,221 @@
+{
+  "id": 49,
+  "slug": "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Cómo Elegir tu Talla de Zapatillas de Ciclismo en cm (Horma Estrecha vs Ancha)",
+  "metaDescription": "Mide tu pie al final del día, suma 5 mm de margen y consulta las equivalencias reales de Shimano, Giro, Fizik y Specialized para no fallar.",
+  "primaryKeyword": "como elegir talla zapatillas ciclismo cm horma",
+  "secondaryKeywords": [
+    "como elegir talla zapatillas ciclismo cm horma espana",
+    "como elegir talla zapatillas ciclismo cm horma latinoamerica",
+    "guia practica como elegir talla zapatillas ciclismo cm horma"
+  ],
+  "amazonBrandsModels": [
+    "Shimano SH-RC302",
+    "Giro Ranger"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel",
+    "sizingStandard": "Largo del pie (cm) + 0,5 cm margen",
+    "compatibility": "Horma Estándar (D) vs Ancha (E/Wide)",
+    "keyAlert": "Nunca elijas tu número de calzado urbano; el tallaje EU varía hasta 1,5 números entre marcas ciclistas."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir tu talla de zapatillas de ciclismo sin errores, mide ambos pies descalzos al final del día sobre una pared y toma la longitud máxima en centímetros. Suma 0,5 cm (5 mm) para compensar la dilatación por calor y el grosor del calcetín técnico, y busca ese valor exacto en la columna Mondopoint (cm) del fabricante. Si tu empeine o metatarso supera los 10 cm de ancho, prioriza versiones Wide.",
+  "products": [
+    {
+      "name": "Shimano SH-RC302",
+      "badge": "Referencia en carretera y horma ancha",
+      "bestFor": "Ciclistas de ruta que buscan ajuste envolvente con opción Wide real",
+      "priceRange": "110 – 130 € / $",
+      "keySpecs": [
+        "Dial BOA L6 integrado en empeine",
+        "Suela de nailon reforzado con fibra de vidrio (índice 6)",
+        "Disponible en horma estándar y versión Wide",
+        "Peso aproximado: 252 g (talla 42)"
+      ],
+      "pros": [
+        "Tallaje en centímetros muy consistente y predecible",
+        "La versión Wide añade volumen real en la caja de los dedos",
+        "Excelente ventilación sin puntos de presión en el empeine"
+      ],
+      "cons": [
+        "La suela de nailon flexa ligeramente bajo sprints máximos",
+        "Un solo dial BOA limita el ajuste independiente en la puntera"
+      ],
+      "analysis": "La Shimano SH-RC302 sustituye a la popular RC300 manteniendo una horma Dynalast anatómica que reduce la tensión en la planta del pie durante salidas largas. Su punto fuerte frente a zapatillas europeas más estrechas es la disponibilidad real de versión Wide, pensada para pies con arcos altos o metatarsos anchos que suelen sufrir hormigueo a partir de los 60 kilómetros. En tallaje, Shimano talla ligeramente pequeño en numeración EU respecto al calzado de calle: un pie de 26,5 cm suele corresponder a una talla 42 EU de calle, pero en Shimano equivale a una 43 EU (27,2 cm internos).",
+      "queryES": "Shimano SH-RC302 zapatillas carretera",
+      "queryUS": "Shimano SH-RC302 cycling shoes"
+    },
+    {
+      "name": "Giro Ranger",
+      "badge": "Mejor relación calidad-precio MTB",
+      "bestFor": "Ciclistas de montaña, gravel o spinning con pie estándar a estrecho",
+      "priceRange": "85 – 105 € / $",
+      "keySpecs": [
+        "Cierre triple de velcro clásico sin roscas frágiles",
+        "Suela co-moldeada de nailon y goma taqueada",
+        "Compatible con calas de 2 tornillos (SPD)",
+        "Parte superior en malla Synchwire transpirable"
+      ],
+      "pros": [
+        "Ajuste muy rápido y cero problemas mecánicos con el barro",
+        "Puntera reforzada resistente a golpes contra piedras",
+        "Comodidad inmediata sin periodo largo de adaptación"
+      ],
+      "cons": [
+        "Horma ligeramente estrecha en la zona del antepié",
+        "Los velcros no microajustan en marcha tan fino como un dial"
+      ],
+      "analysis": "La Giro Ranger es una zapatilla de MTB y gravel concebida para quienes priorizan fiabilidad mecánica y una pisada segura al echar pie a tierra. Giro utiliza históricamente una horma algo más estrecha que Shimano o Lake, especialmente en la zona de los dedos pequeños, aunque su tejido Synchwire cede con más facilidad que la microfibra rígida de gama alta. Si tu pie mide exactamente 27,0 cm y tienes el antepié ancho, conviene subir medio número en Giro o considerar directamente una marca con puntera anatómica más generosa para evitar compresión lateral.",
+      "queryES": "Giro Ranger zapatillas mtb",
+      "queryUS": "Giro Ranger mountain bike shoes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-la-talla-eu",
+      "heading": "Por qué nunca debes fiarte de tu talla EU de calle",
+      "level": 2,
+      "paragraphs": [
+        "Cometer el error de pedir en Amazon el mismo número europeo (EU) que usas en zapatillas de running o zapatos urbanos es la causa principal de devoluciones en calzado ciclista. A diferencia de una zapatilla para correr, que cuenta con espuma blanda y puntera flexible, una zapatilla de ciclismo tiene una suela rígida de carbono o nailon que no se estira longitudinalmente ni un milímetro con el uso.",
+        "Además, cada fabricante aplica una conversión distinta entre centímetros reales y numeración europea. Mientras que una talla 43 en Specialized equivale a 27,5 cm de plantilla interna, en Shimano una talla 43 marca 27,2 cm y en Fizik puede rondar los 27,7 cm. Basar tu compra únicamente en el número EU introduce un margen de error de hasta un número completo, suficiente para provocar roces en los dedos o pérdida de eficiencia al pedalear."
+      ],
+      "bullets": [
+        "La suela rígida impide que la puntera ceda hacia delante con los kilómetros.",
+        "El pie se hincha entre 3 y 5 mm tras dos horas de pedaleo intenso o calor.",
+        "Las tallas italianas (Sidi, DMT, Gaerne) suelen tallar más estrecho y corto que las americanas."
+      ]
+    },
+    {
+      "id": "como-medir-pie-en-casa",
+      "heading": "Método exacto para medir tu pie en centímetros y ancho",
+      "level": 2,
+      "paragraphs": [
+        "La única métrica universal que reduce el margen de fallo al mínimo es la longitud del pie en centímetros (sistema Mondopoint o JP), combinada con la medición del ancho del metatarso. Debes realizar esta medición al final de la tarde, cuando el pie acumula su volumen máximo tras haber caminado durante el día.",
+        "Coloca un folio pegado al rodapié de una pared lisa, ponte los calcetines de ciclismo que uses habitualmente y apoya el talón suavemente contra la pared manteniendo el peso repartido en ambos pies. Marca con un lápiz vertical el punto más sobresaliente del dedo más largo (que no siempre es el dedo gordo) y repite la operación con el otro pie. Es muy común tener una diferencia de 3 a 5 mm entre el pie izquierdo y el derecho; siempre debes elegir la talla según el pie más largo."
+      ],
+      "callout": {
+        "label": "Fórmula práctica de tallaje",
+        "text": "Longitud del pie más largo (cm) + 0,5 cm de margen técnico = Medida mínima de plantilla que debes buscar en la tabla del fabricante."
+      }
+    },
+    {
+      "id": "tabla-equivalencias-marcas",
+      "heading": "Tabla comparativa de equivalencias en cm por fabricante",
+      "level": 2,
+      "paragraphs": [
+        "Una vez obtengas tu medida objetivo sumando esos 5 mm de holgura (por ejemplo, si tu pie mide 26,8 cm, buscas una zapatilla de 27,3 cm o el escalón inmediatamente superior de 27,5 cm), consulta la tabla específica de cada marca. La siguiente tabla reúne las correspondencias reales más habituales en carretera y MTB."
+      ],
+      "table": {
+        "caption": "Equivalencia aproximada Talla EU vs Longitud interna (cm) en marcas principales",
+        "headers": [
+          "Largo objetivo (cm)",
+          "Shimano (EU)",
+          "Giro (EU)",
+          "Fizik (EU)",
+          "Specialized (EU)"
+        ],
+        "rows": [
+          [
+            "25,2 – 25,5 cm",
+            "40 EU (25,2 cm)",
+            "40 EU (25,5 cm)",
+            "40 EU (25,7 cm)",
+            "40 EU (25,5 cm)"
+          ],
+          [
+            "25,8 – 26,2 cm",
+            "41 EU (25,8 cm)",
+            "41 EU (26,0 cm)",
+            "41 EU (26,3 cm)",
+            "41 EU (26,0 cm)"
+          ],
+          [
+            "26,5 – 27,0 cm",
+            "42 EU (26,5 cm)",
+            "42 EU (27,0 cm)",
+            "42 EU (27,0 cm)",
+            "42 EU (27,0 cm)"
+          ],
+          [
+            "27,2 – 27,7 cm",
+            "43 EU (27,2 cm)",
+            "43 EU (27,5 cm)",
+            "43 EU (27,7 cm)",
+            "43 EU (27,5 cm)"
+          ],
+          [
+            "27,8 – 28,3 cm",
+            "44 EU (27,8 cm)",
+            "44 EU (28,0 cm)",
+            "44 EU (28,3 cm)",
+            "44 EU (28,3 cm)"
+          ],
+          [
+            "28,5 – 29,0 cm",
+            "45 EU (28,5 cm)",
+            "45 EU (29,0 cm)",
+            "45 EU (29,0 cm)",
+            "45 EU (29,0 cm)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "horma-estrecha-vs-ancha",
+      "heading": "Horma estrecha vs horma ancha: cómo evitar el pie dormido",
+      "level": 2,
+      "paragraphs": [
+        "El segundo factor crítico tras el largo es la anchura de la horma, especialmente en la zona de las cabezas metatarsianas. Muchos ciclistas compran una talla o dos más largas de lo que necesitan simplemente porque sienten los dedos apretados a los lados. Esto provoca que la cala quede mal posicionada respecto al metatarso y que el talón baile dentro de la zapatilla al tirar hacia arriba.",
+        "Para saber si necesitas horma ancha (denominada Wide, Mega o EE según la marca), mide el ancho máximo de tu pie descalzo apoyado en el suelo. Si para un pie de 27 cm de largo el ancho supera los 10,2 cm, una horma estrecha tradicional comprimirá los nervios interdigitales y provocará el clásico ardor o entumecimiento en la planta (metatarsalgia o pie caliente) tras una hora de ruta."
+      ],
+      "bullets": [
+        "Horma estrecha / Racing (Fizik, Sidi estándar, Giro): ideal para pies finos y empeines bajos.",
+        "Horma media / Anatómica (Specialized Body Geometry, Shimano estándar): válida para la mayoría de ciclistas.",
+        "Horma ancha / Wide (Shimano Wide, Lake Wide, Bont): imprescindible si tus dedos tocan los laterales de la plantilla al pisar descalzo sobre ella."
+      ]
+    },
+    {
+      "id": "prueba-plantilla-en-casa",
+      "heading": "La prueba definitiva de la plantilla al recibir tu pedido",
+      "level": 2,
+      "paragraphs": [
+        "Antes de atornillar las calas —lo que anularía la posibilidad de devolución en la mayoría de tiendas—, extrae las plantillas interiores de las zapatillas nuevas, colócalas sobre el suelo y súbete encima descalzo o con tus calcetines de ciclismo. Reparte el peso de forma natural sobre ambos pies y observa dos detalles clave.",
+        "Primero, delante de tu dedo más largo debe sobrar entre 4 y 7 mm de plantilla limpia. Segundo, los bordes laterales de tu pie en la zona más ancha del antepié no deben desbordar por fuera del contorno de la plantilla. Si tu carne sobresale claramente por los costados de la plantilla, aunque el largo sea correcto, necesitas una versión Wide o un modelo con mayor volumen en la puntera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto espacio debe sobrar delante de los dedos en zapatillas de ciclismo?",
+      "answer": "Lo recomendable es dejar entre 5 y 7 milímetros de margen libre por delante del dedo más largo. Un margen inferior hará que los dedos golpeen la puntera en bajadas o días calurosos cuando el pie se dilata, mientras que más de 10 mm desplazará el eje del metatarso respecto a la cala y restará estabilidad al talón."
+    },
+    {
+      "question": "¿Es mejor coger media talla más si tengo el pie ancho?",
+      "answer": "Subir media talla puede aliviar ligeramente la presión lateral si estás entre dos números, pero subir una talla entera para ganar anchura es un error biomecánico. Si tienes el pie ancho, lo correcto es mantener tu talla real en centímetros y elegir un modelo específico en versión Wide o de marcas con puntera ancha como Lake o Shimano Wide."
+    },
+    {
+      "question": "¿Las zapatillas de ciclismo ceden con el uso?",
+      "answer": "La parte superior (upper) de piel natural o microfibra flexible puede ceder ligeramente en anchura tras varias salidas, pero la suela rígida de carbono o nailon no cederá jamás a lo largo. Si al probártelas en casa los dedos tocan el extremo delantero estando de pie, te quedarán pequeñas en ruta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-colocar-calas-spd-spd-sl-sin-lesiones",
+    "cuantos-lumenes-necesito-luz-bicicleta-ciudad-mtb"
+  ],
+  "wordCount": 1579,
+  "readTime": "8 min de lectura"
+}

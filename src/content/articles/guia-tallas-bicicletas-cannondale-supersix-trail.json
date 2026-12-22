@@ -1,0 +1,225 @@
+{
+  "id": 212,
+  "slug": "guia-tallas-bicicletas-cannondale-supersix-trail",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas Cannondale: SuperSix EVO, Synapse, Scalpel y Trail",
+  "metaDescription": "Rangos reales de estatura y entrepierna en Cannondale carretera (48 a 61) y MTB (S a XL), analizando su Reach deportivo.",
+  "primaryKeyword": "guia tallas bicicletas cannondale supersix trail",
+  "secondaryKeywords": [
+    "guia tallas bicicletas cannondale supersix trail espana",
+    "guia tallas bicicletas cannondale supersix trail latinoamerica",
+    "guia practica guia tallas bicicletas cannondale supersix trail"
+  ],
+  "amazonBrandsModels": [
+    "Continental Grand Prix 5000",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera (SuperSix EVO / Synapse) y MTB (Scalpel / Trail)",
+    "sizingStandard": "Carretera: Tallas 44 a 61 | MTB: Tallas XS a XL (Proportional Response)",
+    "compatibility": "Comparativa por estatura, entrepierna, Stack y Reach oficial",
+    "keyAlert": "Cannondale talla ligeramente generoso en carretera (su talla 54 tiene un Reach cercano a una 55/M-L de otras marcas); si estás entre dos tallas, revisa el Reach."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bicicletas Cannondale utilizan numeración en centímetros (44, 48, 51, 54, 56, 58, 61) en carretera y letras (XS, S, M, L, XL) en MTB y gravel Topstone. En carretera, la SuperSix EVO es más baja y deportiva (Stack reducido), mientras que la Synapse ofrece 20–30 mm más de Stack para mayor comodidad. Si dudas entre dos tallas en Cannondale carretera (por ejemplo 51 vs 54 para 1,73 m), la mayoría de ciclistas va mejor en la talla inferior.",
+  "products": [
+    {
+      "name": "Continental Grand Prix 5000",
+      "badge": "Mejora directa en carretera",
+      "bestFor": "Exprimir el rendimiento y agarre de una Cannondale SuperSix EVO o Synapse",
+      "priceRange": "45 – 58 € / $ (unidad)",
+      "keySpecs": [
+        "Compuesto BlackChili de bajísima resistencia a la rodadura",
+        "Disponible en 700×25c, 28c, 30c y 32c (cámara o Tubeless S TR)",
+        "Protección antipinchazos Vectran Breaker",
+        "Peso ligero (~235 g en 28c versión cámara)"
+      ],
+      "pros": [
+        "Aporta comodidad extra en 28–30c sin perder velocidad pura",
+        "Agarre sobresaliente en asfalto húmedo y bajadas rápidas"
+      ],
+      "cons": [
+        "Los flancos ligeros requieren revisar presión antes de cada salida"
+      ],
+      "analysis": "Muchos modelos de acceso o gama media de Cannondale montan cubiertas de entrenamiento básicas algo rígidas. Cambiarlas por unas Continental Grand Prix 5000 en medida 28c o 30c (ambas caben holgadamente en la SuperSix EVO actual y en la Synapse) mejora de golpe la comodidad lumbar, el agarre en curva y la velocidad media.",
+      "queryES": "Continental Grand Prix 5000 cubierta carretera",
+      "queryUS": "Continental Grand Prix 5000 road tire"
+    },
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Esencial para cuadros carbono",
+      "bestFor": "Ajustar la tija D-Shape, potencia integrada y abrazadera de sillín Cannondale sin fisuras",
+      "priceRange": "42 – 55 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm con puntas Allen y Torx incluidas",
+        "Precisión ± 4 % con clic mecánico audible",
+        "Ideal para tornillos ocultos de tijas aero Cannondale (5–6 Nm)"
+      ],
+      "pros": [
+        "Evita dañar la tija de carbono D-Shape de la SuperSix EVO al ajustar tu altura de sillín",
+        "Cubre todos los pares de apriete del cockpit y portabidones"
+      ],
+      "cons": [
+        "Requiere volver a 2 Nm tras su uso para cuidar la calibración"
+      ],
+      "analysis": "Las bicicletas Cannondale de carbono modernas utilizan cuñas internas para sujetar la tija del sillín con pares máximos muy estrictos (normalmente 5–6 Nm). Usar una llave dinamométrica fiable como la Pro Bike Tool 2-20 Nm garantiza que la tija no resbale ni aplaste las fibras de carbono.",
+      "queryES": "Pro Bike Tool llave dinamometrica bicicleta 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench set 2-20 Nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-tallas-cannondale-carretera-supersix-vs-synapse",
+      "heading": "Tabla oficial de tallas Cannondale Carretera: SuperSix EVO vs. Synapse",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la SuperSix EVO (competición aero/escaladora) y la Synapse (gran fondo / endurance) comparten exactamente las mismas etiquetas numéricas (48, 51, 54, 56, 58, 61), su geometría interna es distinta. La SuperSix EVO tiene un Stack más bajo y un Reach algo más largo para ir acoplado; la Synapse eleva el manillar unos 25 mm y acorta ligeramente el Reach para cuidar la espalda en tiradas largas.",
+        "Un detalle clásico de Cannondale es que sus tallas de carretera corren un punto más largas que las de marcas italianas: una talla 54 de Cannondale equivale a una 55 o M/L en otros fabricantes (ideal para 1,73–1,80 m, con Stack ~555 mm y Reach ~389 mm en SuperSix)."
+      ],
+      "table": {
+        "caption": "Guía orientativa de tallas Cannondale Carretera (SuperSix EVO / Synapse / CAAD13)",
+        "headers": [
+          "Talla Cannondale",
+          "Estatura recomendada",
+          "Entrepierna aprox.",
+          "Uso recomendado si dudas"
+        ],
+        "rows": [
+          [
+            "44 / 48",
+            "1,52 – 1,65 m",
+            "69 – 75 cm",
+            "44 para < 1,58 m; 48 para 1,58–1,65 m"
+          ],
+          [
+            "51",
+            "1,65 – 1,75 m",
+            "76 – 81 cm",
+            "Muy popular para 1,70–1,74 m buscando agilidad"
+          ],
+          [
+            "54",
+            "1,73 – 1,81 m",
+            "81 – 85 cm",
+            "Elige 51 si mides 1,73–1,74 m y eres poco flexible en alcance"
+          ],
+          [
+            "56",
+            "1,79 – 1,87 m",
+            "85 – 89 cm",
+            "Estándar L para estaturas medias-altas"
+          ],
+          [
+            "58 / 61",
+            "1,86 – 2,00 m",
+            "89 – 95+ cm",
+            "58 hasta 1,92 m; 61 para > 1,92 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tabla-tallas-cannondale-mtb-scalpel-y-trail",
+      "heading": "Tabla de tallas Cannondale MTB: Scalpel (XC) y gama Trail",
+      "level": 2,
+      "paragraphs": [
+        "En montaña, Cannondale ha adoptado su filosofía Proportional Response: adapta la longitud de las vainas traseras y la cinemática de suspensión a cada talla (XS, S, M, L, XL) para que un ciclista de 1,60 m y uno de 1,92 m tengan el mismo reparto de pesos entre ambas ruedas.",
+        "La Cannondale Scalpel (XC competición) y la gama Trail/Habit emplean ruedas de 29 pulgadas desde la talla S en adelante (y 27,5\" en talla XS en algunos modelos Trail para respetar la altura de paso)."
+      ],
+      "table": {
+        "caption": "Guía de tallas Cannondale MTB (Scalpel / Trail / Habit)",
+        "headers": [
+          "Talla MTB",
+          "Estatura recomendada",
+          "Entrepierna aprox.",
+          "Notas de geometría"
+        ],
+        "rows": [
+          [
+            "XS",
+            "1,47 – 1,60 m",
+            "68 – 74 cm",
+            "Rueda 27,5\" en Trail para menor altura delantera"
+          ],
+          [
+            "S",
+            "1,58 – 1,70 m",
+            "74 – 79 cm",
+            "Rueda 29\" en Scalpel y Trail modernos"
+          ],
+          [
+            "M",
+            "1,68 – 1,78 m",
+            "79 – 84 cm",
+            "Talla más polivalente para estaturas medias"
+          ],
+          [
+            "L",
+            "1,77 – 1,87 m",
+            "84 – 89 cm",
+            "Reach largo en Scalpel nueva (460+ mm) con potencia corta"
+          ],
+          [
+            "XL",
+            "1,86 – 1,98 m",
+            "89 – 95 cm",
+            "Revisar longitud máxima de tija si pasas de 1,95 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-cuando-estas-entre-dos-tallas-cannondale",
+      "heading": "Qué elegir si estás justo entre dos tallas de Cannondale",
+      "level": 2,
+      "paragraphs": [
+        "La regla práctica en Cannondale cambia ligeramente entre carretera y montaña. En la SuperSix EVO o CAAD13 de carretera, como el tubo superior y el Reach son algo largos, si mides 1,74 m o 1,80 m y dudas entre 51/54 o 54/56, suele funcionar mejor bajar a la talla inferior y ajustar con potencia de 100–110 mm.",
+        "En la Synapse de carretera, al tener el manillar más alto y un Reach más contenido, puedes elegir con tranquilidad la talla que mejor encaje con tu longitud de pierna sin miedo a ir demasiado estirado. En MTB (Scalpel/Trail), si buscas agilidad en senderos estrechos baja talla; si priorizas estabilidad en bajadas rápidas de piedra, quédate en la superior."
+      ],
+      "callout": {
+        "label": "Ojo con el tubo de dirección cortado",
+        "text": "Si compras una Cannondale SuperSix EVO de segunda mano, mide cuántos espaciadores quedan bajo la potencia: su horquilla integrada suele cortarse muy justa y no admite elevar el manillar después."
+      }
+    },
+    {
+      "id": "tallas-cannondale-topstone-gravel",
+      "heading": "Breve apunte sobre la Cannondale Topstone (Gravel)",
+      "level": 2,
+      "paragraphs": [
+        "La familia gravel Cannondale Topstone utiliza tallas por letras (XS, S, M, L, XL) con una geometría bastante larga de Reach combinada con potencias cortas de 70–90 mm para dar estabilidad en pistas de grava. La talla M de Topstone equivale aproximadamente a la talla 54 de carretera (1,70–1,83 m)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Mido 1,75 m con 82 cm de entrepierna. ¿Soy talla 51 o 54 en Cannondale SuperSix EVO?",
+      "answer": "Con 1,75 m y 82 cm de entrepierna encajas en el rango clásico de la talla 54 de Cannondale (ideal de 1,73 a 1,81 m). Solo deberías valorar la 51 si tienes brazos cortos, mucha flexibilidad lumbar y prefieres llevar el manillar muy bajo."
+    },
+    {
+      "question": "¿Las tablas de tallas de Cannondale sirven igual para hombres y mujeres?",
+      "answer": "Sí. Cannondale utiliza cuadros unisex en casi toda su gama actual, por lo que las mujeres deben guiarse exactamente por las mismas tablas de estatura, entrepierna y Stack/Reach, adaptando únicamente el ancho del sillín o manillar si es necesario."
+    },
+    {
+      "question": "¿Qué ancho máximo de cubierta cabe en una Cannondale SuperSix EVO y en una Synapse?",
+      "answer": "La generación actual de la SuperSix EVO admite cubiertas de hasta 30–34 mm reales según modelo, mientras que la Synapse moderna acepta hasta 35 mm para rodar cómodamente por asfalto roto o grava ligera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "cuando-cambiar-casco-bicicleta-caducidad"
+  ],
+  "wordCount": 1172,
+  "readTime": "6 min de lectura"
+}

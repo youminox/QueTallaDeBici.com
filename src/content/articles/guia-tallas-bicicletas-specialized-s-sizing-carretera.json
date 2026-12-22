@@ -1,0 +1,242 @@
+{
+  "id": 172,
+  "slug": "guia-tallas-bicicletas-specialized-s-sizing-carretera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tallas Specialized: Cómo Funciona el S-Sizing (S1 a S6) y Tablas de Ruta",
+  "metaDescription": "Desglosamos el sistema S-Sizing por estilo de pilotaje en MTB Specialized (Epic, Chisel, Stumpjumper) y las tallas 49–61 cm de Tarmac y Roubaix.",
+  "primaryKeyword": "guia tallas bicicletas specialized s sizing carretera",
+  "secondaryKeywords": [
+    "guia tallas bicicletas specialized s sizing carretera espana",
+    "guia tallas bicicletas specialized s sizing carretera latinoamerica",
+    "guia practica guia tallas bicicletas specialized s sizing carretera"
+  ],
+  "amazonBrandsModels": [
+    "Selle Italia SLR Boost Superflow",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera (Tarmac/Roubaix) / MTB (Epic/Chisel/Stumpjumper)",
+    "sizingStandard": "MTB S-Sizing (S1–S6 por Reach) / Carretera (44–64 cm)",
+    "compatibility": "Tijas de 27,2 mm (Ruta) y 30,9 mm (MTB) / Par apriete 4–6 Nm",
+    "keyAlert": "En S-Sizing, dos tallas consecutivas (ej. S3 y S4) valen para la misma estatura: elige la menor para agilidad o la mayor para estabilidad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Specialized utiliza dos sistemas de tallaje distintos: en montaña (Epic, Chisel, Stumpjumper, Turbo Levo) emplea S-Sizing de S1 a S6 basado en el Reach y tu estilo de conducción, manteniendo tubos de sillín bajos para que puedas elegir entre una bici más ágil o más estable. En carretera y gravel (Tarmac, Allez, Roubaix, Diverge) mantiene las tallas numéricas clásicas de 44 a 64 cm.",
+  "products": [
+    {
+      "name": "Selle Italia SLR Boost Superflow",
+      "badge": "Ajuste fino de Reach",
+      "bestFor": "Ciclistas de carretera y gravel que ajustan el retroceso en cuadros Tarmac o Roubaix",
+      "priceRange": "125 – 175 € / $",
+      "keySpecs": [
+        "Diseño corto (248 mm) que optimiza el apoyo isquiático en postura aero",
+        "Disponible en anchos S3 (130 mm) y L3 (145 mm) según isquiones",
+        "Canal prostático amplio Superflow para aliviar presión perineal",
+        "Raíles de manganeso o TI 316 compatibles con nueces estándar"
+      ],
+      "pros": [
+        "Aporta margen extra para adelantar o retrasar el sillín según tu talla",
+        "Comodidad excelente en rutas largas de gran fondo",
+        "Peso contenido (~160–208 g según versión)"
+      ],
+      "cons": [
+        "Exige medir previamente la distancia entre isquiones para elegir S3 o L3",
+        "En bicicletas Specialized con tija de carbono, requiere verificar par de apriete"
+      ],
+      "analysis": "Cuando dudas entre dos tallas numéricas de carretera (como 52 y 54 en una Tarmac SL8) o entre S3 y S4 en MTB, afinar la postura con una potencia adecuada y un sillín corto ergonómico como el Selle Italia SLR Boost Superflow marca la diferencia entre ir forzado de lumbares o acoplado con naturalidad.",
+      "queryES": "selle italia slr boost superflow sillin",
+      "queryUS": "selle italia slr boost superflow saddle"
+    },
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Seguridad en cuadros carbono",
+      "bestFor": "Ajustar tijas, potencias y manillares en cuadros Specialized FACT Carbon",
+      "priceRange": "55 – 70 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm con incrementos de 0,1 Nm",
+        "Puntas Allen de 3, 4, 5, 6, 8 mm y Torx T20, T25, T30",
+        "Clic audible y mecánico al alcanzar el par exacto",
+        "Incluye extensión de 100 mm para tornillos de tija embutidos"
+      ],
+      "pros": [
+        "Evita fisurar tijas y potencias de carbono por apretar a ojo",
+        "Precisión certificada para tornillería de 4–6,2 Nm típica de Specialized",
+        "Estuche rígido compacto muy fácil de guardar"
+      ],
+      "cons": [
+        "No sirve para ejes de pedalier o cassettes de 40 Nm",
+        "Requiere volver a poner el muelle al mínimo tras cada uso"
+      ],
+      "analysis": "Casi todos los cuadros modernos de Specialized en carbono FACT emplean cuñas internas de tija con pares máximos estrictos de 5 a 6,2 Nm. Una llave dinamométrica fiable como la Pro Bike Tool 2-20 Nm es indispensable si vas a regular la altura del sillín o cambiar la potencia para adaptar tu talla.",
+      "queryES": "pro bike tool llave dinamometrica 2 20 nm",
+      "queryUS": "pro bike tool torque wrench 2-20 nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-s-sizing-de-specialized",
+      "heading": "Cómo funciona el S-Sizing (S1 a S6) en MTB y e-MTB Specialized",
+      "level": 2,
+      "paragraphs": [
+        "Tradicionalmente, si medías 1,78 m estabas encasillado en una talla M o L según la longitud del tubo vertical del sillín. El problema es que al subir de talla el tubo vertical crecía tanto que limitaba el recorrido de las tijas telescópicas y golpeaba la entrepierna. Specialized resolvió esto con el S-Sizing: mantiene tubos de sillín cortos y muy bajos en toda la gama (S1 a S6) y modifica principalmente el Reach (alcance horizontal) y la distancia entre ejes.",
+        "Gracias a ello, un ciclista de 1,75 m puede elegir una S3 si busca una bicicleta juguetona y rápida en curvas cerradas, o subir a una S4 si prefiere mayor aplomo y estabilidad a alta velocidad en descensos rotos. No existe una única talla rígida por centímetro, sino un solapamiento intencionado."
+      ],
+      "bullets": [
+        "Elegir talla menor dentro de tu rango: más agilidad, paso por curva rápido y postura ligeramente más recogida.",
+        "Elegir talla mayor dentro de tu rango: mayor distancia entre ejes, más estabilidad en bajadas rápidas y más espacio en cabina."
+      ]
+    },
+    {
+      "id": "tabla-tallas-s-sizing-mtb-specialized",
+      "heading": "Tabla oficial de tallas S-Sizing (S1 a S6) para Epic, Chisel, Stumpjumper y Levo",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla recoge los rangos de estatura recomendados por Specialized para sus plataformas de montaña actuales. Como ves, las horquillas se solapan deliberadamente."
+      ],
+      "table": {
+        "caption": "Guía de tallas Specialized S-Sizing (MTB y Turbo Levo)",
+        "headers": [
+          "Talla S-Sizing",
+          "Equivalencia clásica aprox.",
+          "Estatura recomendada",
+          "Perfil recomendado"
+        ],
+        "rows": [
+          [
+            "S1",
+            "XS",
+            "150 – 160 cm",
+            "Ciclistas muy bajos o juveniles"
+          ],
+          [
+            "S2",
+            "S",
+            "157 – 173 cm",
+            "Estatura baja; ágil hasta 173 cm"
+          ],
+          [
+            "S3",
+            "M",
+            "165 – 180 cm",
+            "La talla más polivalente (M estándar)"
+          ],
+          [
+            "S4",
+            "L",
+            "173 – 188 cm",
+            "Ciclistas medios que buscan estabilidad o altos hasta 188 cm"
+          ],
+          [
+            "S5",
+            "XL",
+            "178 – 193 cm",
+            "Estatura alta o descenso rápido"
+          ],
+          [
+            "S6",
+            "XXL",
+            "188 – 203 cm",
+            "Ciclistas muy altos (>1,90 m)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tabla-tallas-carretera-gravel-specialized",
+      "heading": "Tallas de carretera y gravel Specialized: Tarmac, Roubaix, Allez y Diverge",
+      "level": 2,
+      "paragraphs": [
+        "En bicicletas de carretera y gravel, Specialized mantiene la nomenclatura clásica en centímetros (44, 49, 52, 54, 56, 58, 61 y 64). Aunque el número hace referencia a una medida nominal histórica, los cuadros actuales tienen bastante slooping, por lo que debes fijarte en el Stack y Reach reales y en la tabla de estatura oficial.",
+        "Ten en cuenta que modelos como la Roubaix o la Diverge tienen una pipa de dirección más alta (mayor Stack) que una Tarmac SL8 de competición, por lo que en una Roubaix la postura resulta notablemente más cómoda a igualdad de talla."
+      ],
+      "table": {
+        "caption": "Tabla de tallas Specialized Carretera y Gravel (Tarmac, Roubaix, Allez, Diverge)",
+        "headers": [
+          "Talla numérica",
+          "Estatura habitual",
+          "Longitud biela de serie",
+          "Ancho manillar de serie"
+        ],
+        "rows": [
+          [
+            "49",
+            "155 – 163 cm",
+            "165 – 170 mm",
+            "380 – 400 mm"
+          ],
+          [
+            "52",
+            "163 – 170 cm",
+            "170 mm",
+            "400 mm"
+          ],
+          [
+            "54",
+            "170 – 178 cm",
+            "172,5 mm",
+            "420 mm"
+          ],
+          [
+            "56",
+            "175 – 183 cm",
+            "172,5 mm",
+            "420 mm"
+          ],
+          [
+            "58",
+            "180 – 188 cm",
+            "175 mm",
+            "440 mm"
+          ],
+          [
+            "61",
+            "188 – 196 cm",
+            "175 mm",
+            "440 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-entre-dos-tallas-specialized",
+      "heading": "Qué decidir si estás justo entre la 54 y la 56 (o entre S3 y S4)",
+      "level": 2,
+      "paragraphs": [
+        "En carretera, si mides por ejemplo 1,76 m y dudas entre una Tarmac 54 y una 56, la regla biomecánica más segura suele ser bajar a la talla 54. Siempre es más fácil y estético alargar una bicicleta pequeña poniendo una potencia de 110 mm en lugar de 100 mm, que acortar una bici grande que te obliga a ir muy estirado y con la tija casi metida dentro del cuadro.",
+        "Además, en carretera Specialized mide la longitud de la tibia (desde el suelo hasta la parte superior de la rodilla doblada a 90° con el pie descalzo) en su herramienta oficial de tallaje: si tienes piernas largas y torso corto, la talla menor evita exceso de Reach; si tienes torso largo y poca flexibilidad, la pipa más alta de la Roubaix o una talla mayor puede ayudarte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El S-Sizing de Specialized aplica también a las bicicletas eléctricas Turbo Levo?",
+      "answer": "Sí. Toda la gama Turbo Levo y Kenevo utiliza tallas S1 a S6 con la misma filosofía: puedes elegir entre dos tallas válidas para tu estatura según prefieras agilidad en senderos ratoneros o estabilidad a alta velocidad."
+    },
+    {
+      "question": "¿Qué talla Tarmac o Roubaix necesito si mido 1,74 m?",
+      "answer": "Con 1,74 m estás en el corazón de la talla 54 (170–178 cm). Solo tendría sentido mirar una 52 si tienes brazos cortos o buscas una postura muy agresiva con mucha tija fuera."
+    },
+    {
+      "question": "¿Las tijas telescópicas caben en cualquier talla S-Sizing?",
+      "answer": "Al tener tubos verticales muy cortos, el S-Sizing permite montar tijas telescópicas de 150 a 175 mm de recorrido incluso en tallas S3 y S4 sin que el sillín quede demasiado alto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "mejores-bicicletas-electricas-plegables-calidad-precio"
+  ],
+  "wordCount": 1193,
+  "readTime": "6 min de lectura"
+}

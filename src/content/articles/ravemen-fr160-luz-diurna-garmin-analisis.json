@@ -1,0 +1,214 @@
+{
+  "id": 271,
+  "slug": "ravemen-fr160-luz-diurna-garmin-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "luces-visibilidad-seguridad",
+  "title": "Ravemen FR160: Análisis de la Luz Diurna Integrada Bajo el Garmin",
+  "metaDescription": "Probamos la luz ultraligera de 55 g Ravemen FR160: compatibilidad con soportes Garmin/Wahoo/Bryton, visibilidad lateral y comparativa con FR300.",
+  "primaryKeyword": "ravemen fr160 luz diurna garmin analisis",
+  "secondaryKeywords": [
+    "ravemen fr160 luz diurna garmin analisis espana",
+    "ravemen fr160 luz diurna garmin analisis latinoamerica",
+    "comparativa ravemen fr160 luz diurna garmin analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Ravemen FR160",
+    "Ravemen FR300",
+    "Knog Blinder 900"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / Manillares Aero",
+    "sizingStandard": "160 lúmenes diurnos | 55 g | IPX6",
+    "compatibility": "Soporte Garmin de serie (Wahoo/Bryton con adaptador)",
+    "keyAlert": "Es una luz diurna para SER VISTO (160 lm); no sustituye a un foco nocturno de 800+ lm en carreteras sin farolas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Ravemen FR160 es la solución más limpia y aerodinámica del mercado para llevar luz delantera diurna en bicicletas de carretera con manillar aero plano: pesa solo 55 g, se intercala directamente entre tu soporte adelantado y tu ciclocomputador Garmin sin abrazaderas extra, y ofrece hasta 13,5 horas en modo flash diurno con lente gran angular visible lateralmente. Si ruedas también al anochecer, su hermana FR300 aporta el doble de potencia.",
+  "comparisonTable": {
+    "caption": "Ravemen FR160 frente a la FR300 y un foco delantero convencional",
+    "headers": [
+      "Modelo",
+      "Potencia máx.",
+      "Sistema de montaje",
+      "Autonomía máx.",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Ravemen FR160",
+        "160 lúmenes",
+        "Integrada bajo GPS (55 g)",
+        "13,5 h (Flash rápido)",
+        "Luz diurna en carretera y ciudad"
+      ],
+      [
+        "Ravemen FR300",
+        "300 lúmenes",
+        "Integrada bajo GPS (75 g)",
+        "24 h (Flash lento)",
+        "Luz diurna + emergencia nocturna"
+      ],
+      [
+        "Knog Blinder 900",
+        "900 lúmenes",
+        "Abrazadera o GoPro (167 g)",
+        "120 h (Eco Flash) / 2 h (900 lm)",
+        "Conducción nocturna real sin luz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ravemen FR160",
+      "badge": "Protagonista: Integración total 55 g",
+      "bestFor": "Ciclistas de carretera y gravel con manillar aero integrado que buscan visibilidad diurna limpia",
+      "priceRange": "32 – 44 € / $",
+      "keySpecs": [
+        "160 lúmenes en modo Warning Flash diurno con lente COB gran angular",
+        "Peso ultraligero de 55 g (75 × 57 × 21 mm)",
+        "Puerto USB-C con certificación de impermeabilidad IPX6",
+        "6 modos (3 fijos + 3 destellos) con memoria del último modo usado"
+      ],
+      "pros": [
+        "Desaparecen las gomas y abrazaderas feas en el manillar aero",
+        "Muy visible en cruces y rotondas gracias a su lente lateral envolvente",
+        "No sobrecarga los soportes plásticos de Garmin ni los tornillos M4"
+      ],
+      "cons": [
+        "No ilumina la carretera de noche para ver baches a 40 km/h",
+        "Para Wahoo o Bryton hay que añadir la pestaña adaptadora QTM01/QTM02"
+      ],
+      "analysis": "La Ravemen FR160 nació para resolver un problema estético y mecánico real de las bicicletas modernas: los manillares integrados de carbono planos no dejan hueco redondo donde abrazar una luz convencional. Ravemen diseñó un cuerpo plano de apenas 21 mm de grosor que encaja en el cuarto de vuelta de tu soporte adelantado Garmin y ofrece encima otro cuarto de vuelta macho para colocar el ciclocomputador. Con solo 55 gramos, no hace vibrar el soporte ni en carreteras bacheadas. Sus tiras de LED COB crean una firma luminosa ancha muy llamativa de día en rotondas y adelantamientos frontales, mientras que su puerto USB-C sellado con certificación IPX6 aguanta sin problemas salidas bajo lluvia intensa.",
+      "queryES": "Ravemen FR160 luz delantera garmin",
+      "queryUS": "Ravemen FR160 bike light garmin"
+    },
+    {
+      "name": "Ravemen FR300",
+      "badge": "Hermana mayor de 300 lm y USB-C Powerbank",
+      "bestFor": "Quienes entrenan al amanecer o atardecer y necesitan más potencia y autonomía",
+      "priceRange": "46 – 58 € / $",
+      "keySpecs": [
+        "Hasta 300 lúmenes en modo flash diurno",
+        "Batería de 1.200 mAh (hasta 24 horas en modo Eco Flash)",
+        "Encendido/apagado automático por sensor de movimiento",
+        "Peso: 75 g con cuerpo de aluminio inferior"
+      ],
+      "pros": [
+        "El doble de batería y potencia que la FR160 por poca diferencia de precio",
+        "Permite ver el asfalto a ritmo suave si se hace de noche volviendo a casa",
+        "Función de auto-encendido muy cómoda al parar en el café"
+      ],
+      "cons": [
+        "20 gramos más pesada y ligeramente más gruesa",
+        "Sigue sin ser un foco para descensos rápidos en oscuridad total"
+      ],
+      "analysis": "La Ravemen FR300 evoluciona la fórmula de la FR160 doblando la capacidad de batería (1.200 mAh frente a 380 mAh) y la potencia máxima hasta 300 lúmenes. Añade encendido automático al detectar movimiento y una carcasa algo más sólida. Si tus salidas suelen empezar al alba o terminar cerca del crepúsculo, esos lúmenes extra permiten ver baches cercanos a velocidad moderada sin renunciar al montaje limpio bajo el GPS.",
+      "queryES": "Ravemen FR300 luz garmin",
+      "queryUS": "Ravemen FR300 bike light"
+    },
+    {
+      "name": "Knog Blinder 900",
+      "badge": "Foco nocturno real con soporte GoPro",
+      "bestFor": "Ciclistas que ruedan habitualmente de noche por carreteras sin iluminación",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "900 lúmenes reales con óptica focalizada de carretera",
+        "Cuerpo mecanizado CNC en aluminio impermeable IP67",
+        "Incluye abrazadera de silicona y adaptador GoPro inferior",
+        "Autonomía: 2 horas a 900 lm / hasta 120 h en Eco Flash"
+      ],
+      "pros": [
+        "Ilumina con total seguridad puertos y carreteras oscuras a 35–40 km/h",
+        "Puede colgarse invertida debajo de un soporte adelantado con anclaje GoPro",
+        "Construcción metálica premium y batería de larga duración"
+      ],
+      "cons": [
+        "Pesa 167 g (tres veces más que la FR160)",
+        "Requiere soporte adelantado compatible con GoPro si tienes manillar aero"
+      ],
+      "analysis": "Si tu objetivo es entrenar de noche por carreteras secundarias sin farolas, ninguna luz apilable tipo FR160 o FR300 será suficiente. En ese caso necesitas un foco de verdad como el Knog Blinder 900, que entrega un haz potente de 900 lúmenes y permite colgarse boca abajo mediante adaptador GoPro en la parte inferior de tu soporte adelantado de aluminio.",
+      "queryES": "Knog Blinder 900 luz bicicleta",
+      "queryUS": "Knog Blinder 900 bike light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-soportes-y-wahoo",
+      "heading": "Compatibilidad real con Garmin, Wahoo, Bryton y cable de carga",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, la Ravemen FR160 viene lista para soportes adelantados con anclaje estándar de cuarto de vuelta Garmin. Eso significa que encaja directamente en soportes originales Garmin, K-Edge, iGPSPORT, Canyon o Trek Blendr sin comprar nada más.",
+        "Si utilizas un ciclocomputador Wahoo (Bolt o Roam) o Bryton, debes adquirir el pequeño kit adaptador de pestañas de Ravemen (QTM01 para Wahoo) o pedir la versión específica 'FR160 for Wahoo' en Amazon. Otro detalle práctico: como la luz eleva el GPS unos 20 mm, comprueba que tu soporte adelantado no choca con la tapa de la potencia al girar el GPS para extraerlo."
+      ],
+      "callout": {
+        "label": "Nota sobre el peso en soportes",
+        "text": "Si usas un soporte adelantado plástico barato o un GPS muy pesado como el Garmin Edge 1040 (126 g) + FR160 (55 g), asegúrate de que la abrazadera esté bien apretada a 2,5 Nm para evitar vibraciones."
+      }
+    },
+    {
+      "id": "modos-luz-y-autonomia-real",
+      "heading": "Modos de luz, visibilidad lateral y autonomía real en ruta",
+      "level": 2,
+      "paragraphs": [
+        "La Ravemen FR160 cuenta con seis modos repartidos en tres intensidades fijas (50, 25 y 10 lúmenes) y tres modos de destello (Warning Flash a 160 lm, Rapid Flash a 50 lm y Slow Flash a 50 lm). El modo estrella para carretera de día es el Warning Flash: alterna destellos rápidos intensos que llaman la atención de los conductores a más de 400 metros de distancia.",
+        "En pruebas reales usando ese modo diurno de máxima visibilidad, la batería interna de 380 mAh rinde unas 5 horas continuas, mientras que en el modo Rapid Flash estira hasta las 13,5 horas. Si tus salidas de fin de semana superan las 5 horas, te conviene alternar modos o dar el salto a la FR300."
+      ]
+    },
+    {
+      "id": "luz-diurna-vs-foco-nocturno",
+      "heading": "Por qué no debes confundir una luz 'para ser visto' con un foco nocturno",
+      "level": 2,
+      "paragraphs": [
+        "La lente COB de la Ravemen FR160 está diseñada para dispersar la luz en un abanico amplio de casi 270 grados —ideal para que un coche que sale de un cruce lateral te vea antes—, pero precisamente por esa dispersión no proyecta un haz concentrado hacia el asfalto.",
+        "En ciudad iluminada con farolas cumple perfectamente para volver a casa al anochecer, pero en una carretera interurbana sin alumbrado público a 30 km/h no te permitirá distinguir baches ni piedras con antelación suficiente."
+      ]
+    },
+    {
+      "id": "veredicto-compra-fr160",
+      "heading": "Veredicto: ¿FR160, FR300 o foco convencional?",
+      "level": 2,
+      "paragraphs": [
+        "Si sales siempre de día por carretera o gravel y quieres aumentar drásticamente tu seguridad frente a coches de frente sin estropear la estética limpia de tu manillar aero, la Ravemen FR160 es una compra redonda por unos 35 euros.",
+        "Si sueles apurar la luz del atardecer o haces rutas de más de 5 horas seguidas, invierte 12 euros más en la Ravemen FR300 para duplicar autonomía y potencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de pedir la Ravemen FR160 en Amazon",
+    "paragraphs": [
+      "Lo más importante es verificar qué marca de ciclocomputador utilizas. Si llevas Garmin o iGPSPORT, la versión estándar de la FR160 es plug-and-play. Si llevas Wahoo, busca en Amazon la variante que incluye el adaptador QTM01 en la caja para evitar pedidos dobles.",
+      "Por último, recuerda que la luz incorpora una pestaña inferior y superior de plástico de alta resistencia: encaja siempre el GPS con suavidad sin forzar las aletas laterales y utiliza el cordón de seguridad del GPS alrededor del manillar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Ravemen FR160 para cargar el Garmin mientras pedaleo?",
+      "answer": "La Ravemen FR160 tiene un puerto USB-C únicamente para cargar su propia batería interna (no tiene función de carga inversa hacia el GPS). Si necesitas cargar el GPS en ruta o usar sensor automático, mira la versión superior FR300."
+    },
+    {
+      "question": "¿Puedo usar la Ravemen FR160 sin poner ningún ciclocomputador encima?",
+      "answer": "Sí, la luz se sujeta firmemente al soporte adelantado por su base inferior y funciona de manera independiente aunque dejes el anclaje superior vacío."
+    },
+    {
+      "question": "¿Es legal el modo parpadeante diurno de la FR160 en España?",
+      "answer": "En España la DGT permite luces delanteras y traseras destellantes siempre que no produzcan deslumbramiento al resto de usuarios. Con 160 lúmenes dispersos en gran angular, la FR160 alerta eficazmente de día sin cegar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-bicicleta-potentes-recargables-usb",
+    "magicshine-evo-1700-luz-delantera-antideslumbrante-analisis",
+    "cuantos-lumenes-necesito-luz-bicicleta-ciudad-mtb",
+    "dolor-rodilla-bicicleta-causas-ajuste-sillin-calas"
+  ],
+  "wordCount": 1409,
+  "readTime": "7 min de lectura"
+}

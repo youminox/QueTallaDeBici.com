@@ -1,0 +1,308 @@
+{
+  "id": 99,
+  "slug": "mejores-bicicletas-moma-bikes-modelos-amazon",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Mejores Bicicletas Moma Bikes en Amazon: Comparativa de Gamas y Tallas",
+  "metaDescription": "Comparamos todo el catálogo de Moma Bikes en Amazon (GTT 29, Equinox, City Classic, First Class y E-MTB) con su tabla real de tallas M/L y L/XL.",
+  "primaryKeyword": "mejores bicicletas moma bikes modelos amazon",
+  "secondaryKeywords": [
+    "mejores bicicletas moma bikes modelos amazon espana",
+    "mejores bicicletas moma bikes modelos amazon latinoamerica",
+    "comparativa mejores bicicletas moma bikes modelos amazon amazon"
+  ],
+  "amazonBrandsModels": [
+    "Moma Bikes GTT 29",
+    "Moma Bikes Equinox",
+    "Moma Bikes City Classic",
+    "Moma Bikes First Class"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Urbana / Plegable / Eléctrica",
+    "sizingStandard": "Tallas M/L (165–180 cm) y L/XL (180–195 cm) / Plegables talla única",
+    "compatibility": "Cuadros aluminio 7005 / Componentes Shimano Tourney y Altus",
+    "keyAlert": "Moma Bikes talla ligeramente amplio en sus cuadros M/L; si mides menos de 1,65 m, opta por modelos de rueda 26\" o plegables."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Moma Bikes es una de las marcas españolas más vendidas en Amazon gracias a sus cuadros de aluminio 7005 y equipamiento Shimano a precios ajustados. Su modelo estrella en montaña es la GTT 29 con frenos hidráulicos; en ciudad destacan la City Classic de paseo y la plegable First Class; mientras que en gama eléctrica la E-MTB 29 ofrece autonomía real para rutas largas.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores bicicletas Moma Bikes disponibles en Amazon",
+    "headers": [
+      "Modelo Moma Bikes",
+      "Categoría",
+      "Cuadro / Rueda",
+      "Frenos",
+      "Tallas disponibles"
+    ],
+    "rows": [
+      [
+        "Moma Bikes GTT 29",
+        "MTB Rígida",
+        "Aluminio 7005 / 29\"",
+        "Disco hidráulico",
+        "M/L (165–180) y L/XL (180–195)"
+      ],
+      [
+        "Moma Bikes Equinox",
+        "MTB Doble Susp.",
+        "Aluminio 7005 / 26\" o 29\"",
+        "Disco mecánico",
+        "M/L (165–180) y L/XL (180–195)"
+      ],
+      [
+        "Moma Bikes City Classic",
+        "Urbana Paseo",
+        "Aluminio 7005 / 26\" o 28\"",
+        "V-Brake aluminio",
+        "Única (26\": 155–175 / 28\": 170–190)"
+      ],
+      [
+        "Moma Bikes First Class",
+        "Plegable Urbana",
+        "Aluminio / 20\"",
+        "V-Brake aluminio",
+        "Talla única (150–190 cm)"
+      ],
+      [
+        "Moma Bikes E-MTB 29",
+        "Eléctrica MTB",
+        "Aluminio 6061 / 29\"",
+        "Disco hidráulico",
+        "M/L (165–180) y L/XL (180–195)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Moma Bikes GTT 29",
+      "badge": "Mejor MTB calidad-precio",
+      "bestFor": "Ciclistas de iniciación que buscan frenos hidráulicos y rueda 29\" en montaña",
+      "priceRange": "360 – 430 € / $",
+      "keySpecs": [
+        "Cuadro de aluminio 7005 con geometría XC recreativa",
+        "Frenos de disco hidráulicos delanteros y traseros",
+        "Transmisión Shimano 24 velocidades (3x8) con cambio Altus/Tourney",
+        "Horquilla Zoom con bloqueo manual y 100 mm de recorrido"
+      ],
+      "pros": [
+        "Frenada hidráulica progresiva muy superior a bicis de disco mecánico",
+        "Cuadro rígido ligero (~14,5 kg) eficiente en subidas de pista",
+        "Buena relación componentes-precio en ofertas de Amazon"
+      ],
+      "cons": [
+        "Solo dos tallas (M/L y L/XL), algo justa para personas de 1,60 m",
+        "Sillín de serie algo duro para rutas largas sin culote"
+      ],
+      "analysis": "La Moma Bikes GTT 29 es, con diferencia, la compra más equilibrada de toda la gama de montaña de la marca. A diferencia de modelos más económicos con doble muelle o frenos mecánicos, aquí tienes un cuadro rígido de aluminio 7005 que no desperdicia energía al pedalear, 24 velocidades Shimano y unos frenos de disco hidráulicos que aportan seguridad real en bajadas de tierra.",
+      "queryES": "moma bikes gtt 29 bicicleta montana",
+      "queryUS": "moma bikes gtt 29 mountain bike"
+    },
+    {
+      "name": "Moma Bikes Equinox",
+      "badge": "Estética doble suspensión",
+      "bestFor": "Jóvenes y uso recreativo suave que priorizan comodidad visual de doble muelle",
+      "priceRange": "280 – 340 € / $",
+      "keySpecs": [
+        "Cuadro de aluminio 7005 con amortiguador trasero de muelle",
+        "Transmisión Shimano 21 velocidades (3x7)",
+        "Frenos de disco mecánicos Zoom delante y detrás",
+        "Disponible en versión 26\" y 29\" según lote"
+      ],
+      "pros": [
+        "Precio muy contenido para una bicicleta de doble suspensión",
+        "Postura cómoda para paseos cortos por parques y caminos",
+        "Estética llamativa disponible en varios colores"
+      ],
+      "cons": [
+        "Peso elevado (~16–17 kg) por el sistema de basculante y muelles",
+        "El amortiguador trasero contamina el pedaleo en subidas de asfalto"
+      ],
+      "analysis": "La Moma Bikes Equinox atrae muchas miradas por su diseño de doble suspensión a precio de entrada. Conviene saber que en este rango económico la suspensión trasera es de muelle simple sin control de rebote: absorbe baches grandes en paseos tranquilos, pero añade peso extra. Para rutas reales de montaña, la GTT 29 rígida es mucho más rápida y fiable.",
+      "queryES": "moma bikes equinox bicicleta montana",
+      "queryUS": "moma bikes equinox mountain bike"
+    },
+    {
+      "name": "Moma Bikes City Classic",
+      "badge": "Top urbana estilo holandés",
+      "bestFor": "Desplazamientos urbanos relajados con cesta y transportín incluidos",
+      "priceRange": "240 – 295 € / $",
+      "keySpecs": [
+        "Cuadro de barra baja en aluminio 7005 fácil de subir y bajar",
+        "Cambio Shimano TZ-50 de 6 velocidades con mando giratorio",
+        "Incluye cesta delantera, portaequipajes trasero, guardabarros y luces",
+        "Versiones en rueda 26\" (baja estatura) y 28\" (estatura media-alta)"
+      ],
+      "pros": [
+        "Viene equipada al completo para ciudad sin gastar en accesorios",
+        "Posición de espalda totalmente recta a 90 grados",
+        "Cubrecadenas y guardabarros para pedalear con ropa de calle"
+      ],
+      "cons": [
+        "Desarrollo de 6 velocidades limitado en ciudades con cuestas fuertes",
+        "Frenos V-Brake sencillos que pierden mordida bajo lluvia intensa"
+      ],
+      "analysis": "La Moma Bikes City Classic es una de las bicicletas de paseo más populares de Amazon España. Su cuadro de aluminio 7005 evita el peso excesivo de las bicis holandesas de acero tradicionales, y al venir de serie con cesta, timbre, pata de cabra, luces y transportín resulta comodísima para recados diarios por terreno llano.",
+      "queryES": "moma bikes city classic bicicleta paseo",
+      "queryUS": "moma bikes city classic bike"
+    },
+    {
+      "name": "Moma Bikes First Class",
+      "badge": "Plegable ligera y compacta",
+      "bestFor": "Combinar bicicleta con metro, tren o guardar en pisos pequeños",
+      "priceRange": "260 – 320 € / $",
+      "keySpecs": [
+        "Cuadro plegable de aluminio con cierre rápido en potencia y centro",
+        "Ruedas de 20 pulgadas y peso aproximado de 12 kg",
+        "Cambio Shimano de 6 velocidades y frenos V-Brake",
+        "Incluye bolsa de transporte, guardabarros y portaequipajes"
+      ],
+      "pros": [
+        "Se pliega en unos 20 segundos ocupando 80 x 65 x 35 cm",
+        "Peso manejable de 12 kg para subir escaleras o meter en el maletero",
+        "Tija telescópica válida desde 1,50 hasta 1,90 m"
+      ],
+      "cons": [
+        "Ruedas de 20\" transmiten más los baches de adoquines",
+        "Bisagra central requiere revisión periódica de holguras"
+      ],
+      "analysis": "La Moma Bikes First Class es una solución práctica para movilidad multimodal. Con apenas 12 kg de peso y bolsa de transporte incluida, cabe sin problemas en el maletero de cualquier coche utilitario o debajo del escritorio de la oficina, superando en ligereza a las plegables económicas de acero.",
+      "queryES": "moma bikes first class bicicleta plegable",
+      "queryUS": "moma bikes first class folding bike"
+    },
+    {
+      "name": "Moma Bikes E-MTB 29",
+      "badge": "Eléctrica con batería integrada",
+      "bestFor": "Rutas largas de montaña o ir al trabajo sin sudar con asistencia hasta 25 km/h",
+      "priceRange": "950 – 1.150 € / $",
+      "keySpecs": [
+        "Motor trasero Brushless de 250 W y 55 Nm de par (legal 25 km/h)",
+        "Batería de litio extraíble integrada en el cuadro (48V 13Ah / 624 Wh)",
+        "Frenos de disco hidráulicos y cambio Shimano Altus 24v",
+        "Autonomía declarada de hasta 100–120 km en modo Eco"
+      ],
+      "pros": [
+        "Batería de 624 Wh muy generosa frente a e-bikes de entrada de 360 Wh",
+        "Display LCD con 5 niveles de asistencia",
+        "Frenos hidráulicos de serie para controlar sus ~22 kg"
+      ],
+      "cons": [
+        "Motor en buje trasero menos natural en trialeras que un motor central",
+        "Peso elevado si te quedas sin batería en subida"
+      ],
+      "analysis": "En el segmento eléctrico económico de Amazon, la Moma Bikes E-MTB 29 destaca por montar una batería de 624 Wh integrada en el tubo diagonal y frenos de disco hidráulicos. Aunque el motor en rueda trasera no tiene el tacto de un Bosch central de 3.000 euros, empuja con solvencia en pistas y cuestas urbanas.",
+      "queryES": "moma bikes e-mtb 29 bicicleta electrica",
+      "queryUS": "moma bikes e-mtb 29 electric bike"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-tallas-reales-moma-bikes",
+      "heading": "Tabla real de tallas Moma Bikes: cómo elegir entre M/L y L/XL",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los aspectos más particulares de Moma Bikes es que en sus modelos de montaña (GTT, Equinox, E-MTB) y trekking suele trabajar con solo dos tallas de cuadro: M/L y L/XL. Esto simplifica la elección, pero exige prestar atención si tu estatura está en los extremos.",
+        "La talla M/L equivale aproximadamente a un cuadro de 17,5–18 pulgadas y encaja bien entre 1,65 m y 1,80 m. La talla L/XL ronda las 19,5–20 pulgadas y está pensada para ciclistas de 1,80 m a 1,95 m. Si mides menos de 1,65 m, una GTT de 29\" en talla M/L puede quedarte larga de tubo horizontal; en ese caso te resultará mucho más cómoda una versión de 26\" o una City Classic de 26\"."
+      ],
+      "table": {
+        "caption": "Guía de tallaje real del catálogo Moma Bikes",
+        "headers": [
+          "Talla Moma Bikes",
+          "Modelos aplicables",
+          "Estatura ideal",
+          "Entrepierna recomendada"
+        ],
+        "rows": [
+          [
+            "M/L (17,5\"–18\")",
+            "GTT 29, Equinox, E-MTB 29",
+            "165 – 180 cm",
+            "75 – 84 cm"
+          ],
+          [
+            "L/XL (19,5\"–20\")",
+            "GTT 29, Equinox, E-MTB 29",
+            "180 – 195 cm",
+            "84 – 92 cm"
+          ],
+          [
+            "Única 26\"",
+            "City Classic 26\"",
+            "155 – 175 cm",
+            "70 – 81 cm"
+          ],
+          [
+            "Única 28\"",
+            "City Classic 28\"",
+            "170 – 190 cm",
+            "78 – 88 cm"
+          ],
+          [
+            "Única Plegable",
+            "First Class 20\"",
+            "150 – 190 cm",
+            "68 – 90 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calidad-cuadros-aluminio-7005-y-shimano",
+      "heading": "Qué ofrece realmente Moma Bikes frente a otras marcas de Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Moma Bikes diseña y ensambla sus bicicletas en España (Barcelona) apostando casi siempre por aleación de aluminio 7005 en lugar de acero pesado, lo que se nota nada más levantar la bicicleta para subirla a casa o cargarla en un portabicicletas. Además, recurre a grupos Shimano (Tourney y Altus) en cambios y piñones en lugar de desviadores genéricos sin marca.",
+        "¿Dónde recorta costes la marca para mantener precios entre 250 y 430 euros? Principalmente en periféricos secundarios como tijas, sillines, horquillas Zoom básicas y neumáticos de aro rígido, piezas que cumplen perfectamente en uso recreativo pero que cualquier usuario puede mejorar fácilmente con el tiempo si empieza a hacer más kilómetros."
+      ],
+      "callout": {
+        "label": "Revisión obligatoria al recibirla",
+        "text": "Las bicicletas Moma llegan montadas al 85 % en caja de cartón. Antes de salir a rodar, aprieta los tornillos de la potencia, comprueba que la horquilla delantera mire hacia adelante (con el puente de freno delante o detrás según diseño, nunca al revés) y ajusta el cambio trasero."
+      }
+    },
+    {
+      "id": "que-modelo-moma-elegir-segun-uso",
+      "heading": "Resumen rápido: qué Moma Bikes comprar según tu objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a salir por caminos de tierra, pistas forestales y vías verdes, elige la Moma GTT 29 sin dudarlo: sus frenos hidráulicos y cuadro rígido la colocan un peldaño por encima de la Equinox. Si tu entorno es 100 % urbano y llano, la City Classic te ahorra comprar cesta, luces y guardabarros por separado, mientras que la First Class es la aliada perfecta si combinas bici con transporte público."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar una Moma Bikes en Amazon",
+    "paragraphs": [
+      "Comprueba siempre quién es el vendedor y selecciona el tamaño exacto (M/L o L/XL en montaña, 26\" o 28\" en paseo) antes de añadir al carrito. Si mides exactamente 1,80 m, elige M/L para mayor agilidad en ciudad o senderos y L/XL si priorizas llevar la espalda más estirada en rutas llanas.",
+      "Si nunca has ajustado un freno de disco o un desviador Shimano y no te ves seguro montando el manillar y la rueda delantera en casa, considera llevar la bicicleta ya ensamblada a un taller local para una puesta a punto inicial de 15–20 euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las bicicletas Moma Bikes salen buenas para uso diario?",
+      "answer": "Sí, en uso urbano, vías verdes y MTB recreativo ofrecen una durabilidad muy correcta gracias a sus cuadros de aluminio 7005 y cambios Shimano, siempre que se realice un buen ajuste inicial de frenos y tornillería al sacarlas de la caja."
+    },
+    {
+      "question": "¿Qué talla Moma Bikes necesito si mido 1,78 m?",
+      "answer": "Con 1,78 m estás dentro del rango ideal de la talla M/L (165–180 cm). Solo tendría sentido subir a la L/XL si tienes las piernas muy largas (más de 85 cm de entrepierna) y ruedas únicamente por asfalto o pistas anchas."
+    },
+    {
+      "question": "¿Es mejor la Moma GTT 29 o la Moma Equinox?",
+      "answer": "La Moma GTT 29 es claramente superior para montar en bici de verdad: pesa unos 2 kilos menos, aprovecha toda tu fuerza al pedalear sin rebotes y equipa frenos de disco hidráulicos en lugar de mecánicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma"
+  ],
+  "wordCount": 1703,
+  "readTime": "9 min de lectura"
+}

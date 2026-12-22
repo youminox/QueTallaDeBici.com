@@ -1,0 +1,202 @@
+{
+  "id": 62,
+  "slug": "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Tabla de Presión de Ruedas de Bicicleta (PSI y Bar) Según Peso y Ancho",
+  "metaDescription": "Presiones óptimas reales para carretera (25c/28c/30c/32c), gravel y MTB 29\" según tu peso total para rodar más rápido y con menos pinchazos.",
+  "primaryKeyword": "tabla presion ruedas bicicleta carretera mtb psi bar",
+  "secondaryKeywords": [
+    "tabla presion ruedas bicicleta carretera mtb psi bar espana",
+    "tabla presion ruedas bicicleta carretera mtb psi bar latinoamerica",
+    "guia practica tabla presion ruedas bicicleta carretera mtb psi bar"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Portable Electric Air Compressor 2",
+    "Topeak JoeBlow Sport III"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB 29\" / Urbana",
+    "sizingStandard": "1 Bar = 14,50 PSI | Rango típico: Carretera 60–95 PSI | Gravel 30–48 PSI | MTB 18–32 PSI",
+    "compatibility": "Válvulas Presta (fina) y Schrader (ancha); cámaras de butilo/TPU o Tubeless",
+    "keyAlert": "La cifra grabada en el flanco de la cubierta es el límite máximo de seguridad antes de destalonar, nunca la presión óptima recomendada para rodar."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La presión ideal de tus neumáticos depende del ancho real de la cubierta, del peso total (ciclista más bicicleta) y de si usas cámara o sistema tubeless. Como referencia para un ciclista de 75 kg: en carretera con cubiertas de 28 mm se rueda óptimo entre 70 y 78 PSI (4,8–5,4 bar); en gravel de 40 mm entre 32 y 38 PSI (2,2–2,6 bar); y en MTB de 29x2,25\" entre 22 y 26 PSI (1,5–1,8 bar).",
+  "products": [
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Precisión digital exacta",
+      "bestFor": "Ajustar presiones al PSI exacto antes de salir en carretera, gravel o MTB sin esfuerzo",
+      "priceRange": "42 – 55 € / $",
+      "keySpecs": [
+        "Sensor digital con precisión de ±1 PSI hasta 150 PSI (10,3 bar)",
+        "Parada automática al alcanzar la presión programada",
+        "Batería interna recargable por USB-C",
+        "Incluye adaptador rápido para válvula Presta y Schrader"
+      ],
+      "pros": [
+        "Permite clavar presiones bajas de MTB/gravel (ej. 23 PSI) donde los manómetros analógicos fallan",
+        "Compacto para llevar en el coche o mochila antes de una marcha",
+        "Auto-stop cómodo sin vigilar la aguja"
+      ],
+      "cons": [
+        "No tiene depósito de aire suficiente para talonar cubiertas tubeless desde cero",
+        "Hace ruido mecánico notable durante el inflado"
+      ],
+      "analysis": "Rodar con 4 PSI de más o de menos en MTB o gravel cambia por completo el agarre y el riesgo de llantazo. El Xiaomi Portable Electric Air Compressor 2 elimina las adivinanzas gracias a su manómetro digital de lectura precisa y parada automática: seleccionas 24 PSI o 75 PSI, pulsas el botón y en segundos tienes ambas ruedas calibradas con exactitud repetible antes de cada salida.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    },
+    {
+      "name": "Topeak JoeBlow Sport III",
+      "badge": "Bomba de pie de referencia",
+      "bestFor": "Uso diario en casa/garaje para inflar rápido cualquier bici de carretera, MTB o urbana",
+      "priceRange": "38 – 52 € / $",
+      "keySpecs": [
+        "Cabezal doble TwinHead DX compatible con Presta, Schrader y Dunlop sin adaptadores",
+        "Manómetro analógico grande de 3\" con lectura hasta 160 PSI / 11 bar",
+        "Botón de purga de aire para bajar presión con precisión",
+        "Cuerpo de acero estable de gran volumen por embolada"
+      ],
+      "pros": [
+        "Infla una cubierta de carretera o MTB en la mitad de emboladas que una bomba barata",
+        "El botón de purga permite afinar al bar exacto si te pasas inflando",
+        "Repuestos de juntas y latiguillo disponibles durante años"
+      ],
+      "cons": [
+        "Tamaño grande pensada para dejar fija en casa o en el maletero"
+      ],
+      "analysis": "La Topeak JoeBlow Sport III es el estándar de taller doméstico en todo el mundo. Su cabezal TwinHead sujeta válvulas finas Presta sin doblar el obús al soltar la palanca y el manómetro sobredimensionado a media altura se lee sin agacharse. Si buscas una bomba de pie fiable para los próximos diez años, es una compra segura.",
+      "queryES": "Topeak JoeBlow Sport III bomba",
+      "queryUS": "Topeak JoeBlow Sport III floor pump"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-inflar-al-maximo-te-hace-ir-mas-lento",
+      "heading": "Por qué inflar las ruedas al máximo del flanco te hace ir más lento",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas se creyó que hinchar las cubiertas de carretera a 110-120 PSI (8 bar) reducía al mínimo la resistencia a la rodadura. Las pruebas modernas en velódromo y asfalto real demostraron justo lo contrario: fuera de una pista de madera perfectamente lisa, una rueda dura como una piedra rebota sobre cada microimperfección del asfalto, disipando energía cinética hacia arriba en lugar de avanzar hacia delante.",
+        "Al bajar la presión a un punto óptimo para tu peso y ancho de goma, el neumático absorbe esas irregularidades manteniendo el contacto continuo con el suelo, lo que reduce la resistencia real a la rodadura, multiplica el agarre en curva y disminuye drásticamente la fatiga en manos y lumbares. El único límite por abajo es evitar el pellizco de la cámara contra la llanta (mordedura de serpiente) o que el flanco flanee en apoyos fuertes."
+      ]
+    },
+    {
+      "id": "tabla-presion-carretera-gravel-mtb-segun-peso",
+      "heading": "Tabla maestra de presiones (PSI y Bar) según peso total y ancho de cubierta",
+      "level": 2,
+      "paragraphs": [
+        "Las cifras siguientes están calculadas para cubiertas con cámara de aire estándar sobre una anchura interna de llanta moderna. Si utilizas sistema Tubeless (sin cámara), puedes restar entre 4 y 6 PSI en carretera/gravel y entre 2 y 3 PSI en MTB, ya que eliminas el riesgo de pellizcar la cámara contra el aro.",
+        "Recuerda también repartir ligeramente el peso: en cualquier bicicleta convencional recae aproximadamente un 45 % del peso sobre la rueda delantera y un 55 % sobre la trasera, por lo que conviene llevar entre 2 y 4 PSI más en la rueda trasera que en la delantera en carretera, y unos 2 PSI más detrás en MTB."
+      ],
+      "table": {
+        "caption": "Presión recomendada (trasera / delantera en PSI y Bar) según peso del ciclista + bici",
+        "headers": [
+          "Disciplina y ancho",
+          "60 kg total",
+          "75 kg total",
+          "90 kg total",
+          "105+ kg total"
+        ],
+        "rows": [
+          [
+            "Carretera 700x25c",
+            "78 PSI (5,4 bar)",
+            "90 PSI (6,2 bar)",
+            "100 PSI (6,9 bar)",
+            "108 PSI (7,4 bar)"
+          ],
+          [
+            "Carretera 700x28c",
+            "65 PSI (4,5 bar)",
+            "75 PSI (5,2 bar)",
+            "85 PSI (5,9 bar)",
+            "93 PSI (6,4 bar)"
+          ],
+          [
+            "Carretera / Endurance 700x32c",
+            "52 PSI (3,6 bar)",
+            "60 PSI (4,1 bar)",
+            "68 PSI (4,7 bar)",
+            "75 PSI (5,2 bar)"
+          ],
+          [
+            "Gravel 700x40c",
+            "30 PSI (2,1 bar)",
+            "35 PSI (2,4 bar)",
+            "40 PSI (2,8 bar)",
+            "45 PSI (3,1 bar)"
+          ],
+          [
+            "MTB 29x2,25\" (XC)",
+            "20 PSI (1,4 bar)",
+            "24 PSI (1,7 bar)",
+            "28 PSI (1,9 bar)",
+            "32 PSI (2,2 bar)"
+          ],
+          [
+            "MTB 29x2,40\" (Trail)",
+            "18 PSI (1,2 bar)",
+            "21 PSI (1,4 bar)",
+            "24 PSI (1,7 bar)",
+            "28 PSI (1,9 bar)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Alerta llantas Hookless (sin pestaña)",
+        "text": "Si tu bicicleta de carretera o gravel moderna monta llantas Hookless (sin labio interno), la normativa ETRTO/ISO prohíbe estrictamente superar los 72,5 PSI (5,0 bar) independientemente de tu peso para evitar que la cubierta destalone."
+      }
+    },
+    {
+      "id": "como-ajustar-presion-segun-terreno-y-clima",
+      "heading": "Cómo afinar la presión según lluvia, asfalto roto o ancho de llanta",
+      "level": 2,
+      "paragraphs": [
+        "La tabla anterior es el punto de partida perfecto, pero conviene ajustarla en dos escenarios reales. En días de lluvia o asfalto húmedo y resbaladizo, bajar entre 4 y 6 PSI en carretera aumenta la huella de contacto de la goma con el suelo y mejora la tracción al frenar y trazar rotondas.",
+        "También influye el ancho interno de tu llanta: una cubierta de 28 mm montada en una llanta ancha moderna de 21 mm internos mide en realidad cerca de 30 mm reales y contiene mayor volumen de aire, permitiéndote rodar con unos 4-5 PSI menos que en una llanta estrecha antigua de 15 mm."
+      ]
+    },
+    {
+      "id": "cada-cuanto-revisar-presion-y-conversion-bar-psi",
+      "heading": "Cada cuánto revisar la presión y equivalencia rápida Bar / PSI",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna cámara ni montaje tubeless es hermético al 100 %. Las cámaras convencionales de butilo pierden en torno a 3-5 PSI por semana en carretera; las cámaras ultraligeras de TPU o látex pueden perder hasta 10-15 PSI de un día para otro, y las ruedas tubeless con líquido sellante suelen bajar unos 3-6 PSI cada pocos días.",
+        "Por eso el hábito más sano antes de cada salida de fin de semana es conectar la bomba de pie o el compresor digital durante treinta segundos. Para convertir mentalmente sin calculadora, recuerda que 1 Bar equivale a 14,5 PSI (2 bar = 29 PSI, 4 bar = 58 PSI, 5 bar = 72,5 PSI, 6 bar = 87 PSI)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué presión pongo si en el lateral de mi cubierta pone 'MIN 50 - MAX 85 PSI'?",
+      "answer": "Ese rango indica los límites estructurales de seguridad definidos por el fabricante para esa goma. Dentro de ese margen (por ejemplo entre 60 y 80 PSI), elige la presión acorde a tu peso según la tabla; si eres muy ligero puedes acercarte al mínimo sin problema, y nunca superes el máximo indicado."
+    },
+    {
+      "question": "¿Debo poner la misma presión delante que detrás?",
+      "answer": "No es lo ideal. Como la rueda trasera soporta aproximadamente el 55-60 % del peso total del conjunto ciclista-bicicleta, conviene inflar la rueda trasera entre 2 y 4 PSI más que la delantera en carretera y gravel, y entre 1 y 2 PSI más detrás en MTB."
+    },
+    {
+      "question": "¿Cuánto baja la presión recomendada al pasar de cámara a Tubeless?",
+      "answer": "Al eliminar la cámara interior desaparece el riesgo de pinchazo por pellizco contra el aro, lo que permite bajar entre 4 y 6 PSI en carretera o gravel y entre 2 y 3 PSI en MTB respecto a los valores con cámara, ganando tracción y comodidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "medidas-cubiertas-bicicleta-etrto-pulgadas-francesa",
+    "mejores-bicicletas-plegables-urbanas-ligeras"
+  ],
+  "wordCount": 1326,
+  "readTime": "7 min de lectura"
+}

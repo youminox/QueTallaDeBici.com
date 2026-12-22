@@ -1,0 +1,241 @@
+{
+  "id": 142,
+  "slug": "guia-tallas-bicicletas-orbea-alma-oiz-orca-terra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Guía de Tallas Orbea: Tablas Oficiales de Alma, Oiz, Orca y Terra",
+  "metaDescription": "Tabla completa de tallas Orbea por altura y entrepierna en MTB (S a XL) y carretera (47 a 60 cm), con consejos para resolver solapamientos.",
+  "primaryKeyword": "guia tallas bicicletas orbea alma oiz orca terra",
+  "secondaryKeywords": [
+    "guia tallas bicicletas orbea alma oiz orca terra espana",
+    "guia tallas bicicletas orbea alma oiz orca terra latinoamerica",
+    "guia practica guia tallas bicicletas orbea alma oiz orca terra"
+  ],
+  "amazonBrandsModels": [
+    "Pro Bike Tool 2-20 Nm",
+    "Garmin Edge 540"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB XC (Alma/Oiz) / Carretera (Orca) / Gravel (Terra)",
+    "sizingStandard": "MTB: S, M, L, XL | Carretera: 47 a 60 cm | Gravel: XS a XXL",
+    "compatibility": "Ajuste fino por Reach, Stack y longitud de potencia",
+    "keyAlert": "En Orbea, si estás justo entre dos tallas, elige la inferior en carretera/gravel para agilidad o la superior en MTB XC para estabilidad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Orbea utiliza tallaje alfabético (S, M, L, XL) en sus MTB Alma y Oiz, tallas numéricas en centímetros (47, 49, 51, 53, 55, 57, 60) en la Orca de carretera, y tallas XS a XXL en la gravel Terra. Como referencia rápida, una estatura de 1,75 m corresponde habitualmente a una talla M en Alma/Oiz/Terra y a una talla 53 en Orbea Orca.",
+  "products": [
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Esencial al estrenar bici",
+      "bestFor": "Ajustar altura de tija de carbono, potencia y manillar en bicicletas Orbea OMX/OMR sin fisuras",
+      "priceRange": "55 – 69 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm con incrementos de 0,1 Nm",
+        "Puntas Allen H3, H4, H5, H6, H8, H10 y Torx T25",
+        "Certificado de calibración ±4%",
+        "Alargador de 100 mm incluido"
+      ],
+      "pros": [
+        "Imprescindible para apretar cierres de tija (4–5 Nm) en cuadros de carbono",
+        "Clic sonoro muy claro que evita pasarse de par",
+        "Acero S2 que protege la tornillería original Orbea"
+      ],
+      "cons": [
+        "No incluye extractores de pedalier o cassette",
+        "Debe guardarse siempre ajustada al mínimo (2 Nm)"
+      ],
+      "analysis": "Al ajustar la talla fina de una Orbea Alma, Oiz, Orca o Terra (subir o bajar el sillín, invertir la potencia o mover los espaciadores de dirección), apretar a ojo sobre cuadros de carbono OMR u OMX es un riesgo innecesario. La llave dinamométrica Pro Bike Tool de 2–20 Nm garantiza respetar exactamente los 5 Nm grabados en la tija y potencia.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench 2-20 Nm"
+    },
+    {
+      "name": "Garmin Edge 540",
+      "badge": "Compañero ideal XC/Carretera",
+      "bestFor": "Ciclistas de Orbea Oiz, Alma u Orca que quieren navegación multibanda y ClimbPro",
+      "priceRange": "299 – 349 € / $",
+      "keySpecs": [
+        "Pantalla 2,6\" con botones físicos utilizables en senderos",
+        "GPS multibanda de alta precisión bajo bosque cerrado",
+        "Autonomía hasta 26 horas con carga USB-C",
+        "Compatible con soportes integrados OC de Orbea"
+      ],
+      "pros": [
+        "Botones físicos que no fallan con barro o guantes largos en MTB",
+        "Métricas de MTB (Grit y Flow) y ClimbPro libre",
+        "Tamaño compacto ideal para potencias cortas de Oiz y Alma"
+      ],
+      "cons": [
+        "No tiene pantalla táctil (se maneja por botones)",
+        "Los mapas detallados requieren algo más de zoom en ciudad"
+      ],
+      "analysis": "El Garmin Edge 540 encaja a la perfección en el cockpit OC (Orbea Components) de modelos como la Oiz o la Alma, donde los manillares integrados dejan poco espacio frontal. Su GPS multibanda evita pérdidas de señal en senderos cerrados y sus botones físicos responden con precisión bajo barro o lluvia.",
+      "queryES": "Garmin Edge 540 GPS",
+      "queryUS": "Garmin Edge 540 bike computer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-tallas-orbea-alma-oiz-mtb",
+      "heading": "Tabla oficial de tallas Orbea MTB XC: Alma y Oiz (S, M, L, XL)",
+      "level": 2,
+      "paragraphs": [
+        "Las bicicletas de Cross Country de Orbea —tanto la rígida Alma como la doble suspensión Oiz— comparten una geometría moderna con tubo de sillín relativamente vertical y Reach algo más largo que generaciones anteriores, diseñado para combinar con potencias cortas (60 a 75 mm) y manillares anchos de 740–760 mm.",
+        "Todas las tallas de Alma y Oiz montan ruedas de 29 pulgadas de serie. Para acertar a la primera, mide tu estatura descalzo contra la pared y compárala con la tabla oficial de Orbea."
+      ],
+      "table": {
+        "caption": "Guía de tallas oficiales Orbea Alma y Orbea Oiz (MTB 29\")",
+        "headers": [
+          "Talla Orbea",
+          "Altura recomendada",
+          "Entrepierna aprox.",
+          "Longitud tubo sillín"
+        ],
+        "rows": [
+          [
+            "S",
+            "1,55 – 1,70 m",
+            "70 – 78 cm",
+            "394 mm"
+          ],
+          [
+            "M",
+            "1,65 – 1,80 m",
+            "77 – 84 cm",
+            "432 mm"
+          ],
+          [
+            "L",
+            "1,78 – 1,90 m",
+            "83 – 90 cm",
+            "470 mm"
+          ],
+          [
+            "XL",
+            "1,85 – 1,98 m",
+            "88 – 96 cm",
+            "508 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tabla-tallas-orbea-orca-carretera",
+      "heading": "Tabla oficial de tallas Orbea Orca (Carretera: 47 a 60 cm)",
+      "level": 2,
+      "paragraphs": [
+        "En carretera, Orbea mantiene siete tallas numéricas muy escalonadas (47, 49, 51, 53, 55, 57 y 60) para la familia Orca y Orca Aero. A diferencia del MTB, donde el salto entre M y L es de unos 12–15 cm de altura, en carretera cada talla cubre rangos de 5 a 7 cm, lo que permite afinar mucho mejor el Stack (altura frontal) y el Reach (alcance).",
+        "Ten en cuenta que la Orca es una escaladora de geometría deportiva: si buscas una posición más relajada o tienes poca flexibilidad lumbar, no fuerces una talla pequeña con 4 centímetros de espaciadores bajo la potencia."
+      ],
+      "table": {
+        "caption": "Guía de tallas oficiales Orbea Orca (Carretera)",
+        "headers": [
+          "Talla Orbea Orca",
+          "Altura recomendada",
+          "Entrepierna orientativa",
+          "Talla equivalente aprox."
+        ],
+        "rows": [
+          [
+            "47",
+            "1,55 – 1,60 m",
+            "69 – 74 cm",
+            "XXS"
+          ],
+          [
+            "49",
+            "1,60 – 1,66 m",
+            "73 – 77 cm",
+            "XS"
+          ],
+          [
+            "51",
+            "1,67 – 1,72 m",
+            "77 – 81 cm",
+            "S"
+          ],
+          [
+            "53",
+            "1,73 – 1,79 m",
+            "80 – 84 cm",
+            "M"
+          ],
+          [
+            "55",
+            "1,80 – 1,85 m",
+            "83 – 87 cm",
+            "M / L"
+          ],
+          [
+            "57",
+            "1,86 – 1,91 m",
+            "86 – 91 cm",
+            "L"
+          ],
+          [
+            "60",
+            "1,92 – 2,07 m",
+            "90 – 98 cm",
+            "XL"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tabla-tallas-orbea-terra-gravel",
+      "heading": "Tallas de la Orbea Terra (Gravel: XS a XXL)",
+      "level": 2,
+      "paragraphs": [
+        "La Orbea Terra de gravel emplea seis tallas alfabéticas (XS, S, M, L, XL, XXL) porque su geometría mezcla un Reach algo más contenido que una bici de carretera pura con un ángulo de dirección más relajado y paso de rueda hasta 45 mm. Al igual que en carretera, Orbea ofrece en su configurador MyO la posibilidad de elegir la longitud de potencia y ancho de manillar al encargar la bicicleta."
+      ],
+      "bullets": [
+        "XS: 1,55 – 1,66 m | S: 1,67 – 1,72 m | M: 1,73 – 1,79 m.",
+        "L: 1,80 – 1,85 m | XL: 1,86 – 1,91 m | XXL: 1,92 – 2,07 m.",
+        "Recuerda que si compras de segunda mano o en stock de tienda sin MyO, cambiar una potencia OC estándar de 90 mm a 80 mm cuesta menos de 45 €."
+      ]
+    },
+    {
+      "id": "como-resolver-solapamiento-dos-tallas",
+      "heading": "Qué hacer si estás justo en el límite entre dos tallas Orbea",
+      "level": 2,
+      "paragraphs": [
+        "Es muy habitual medir 1,79 m (límite entre M y L en Alma/Oiz, o entre 53 y 55 en Orca) y dudar qué cuadro encargar. Para resolver el empate, utiliza dos criterios objetivos: la proporción de tu entrepierna y tu estilo de conducción.",
+        "En carretera (Orca) y gravel (Terra), si tienes piernas largas y torso corto, la talla inferior (por ejemplo, 53 en lugar de 55) te evitará ir demasiado estirado hacia el manillar, compensando la altura del sillín sacando un poco más la tija. En MTB (Alma y Oiz), si priorizas estabilidad en bajadas rápidas y eres alto de tronco, la talla superior con potencia de 60 mm te dará mayor aplomo; si buscas una bici muy juguetona y ligera para senderos revirados, quédate con la talla inferior."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de comprobación",
+        "text": "Multiplica tu entrepierna en cm × 0,885 para saber a qué altura irá tu sillín desde el centro del pedalier. Si en una talla M de MTB esa medida te obliga a sacar la tija más allá de su límite máximo de seguridad, sube obligatoriamente a la talla L."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tallan grande o pequeño las bicicletas Orbea respecto a Trek o Specialized?",
+      "answer": "En MTB (Alma y Oiz), Orbea talla en línea con los estándares modernos europeos: su talla M cubre perfectamente de 1,68 a 1,79 m. En carretera (Orca), una talla 53 equivale aproximadamente a una 54 de Specialized o Trek debido a su Reach ligeramente más largo."
+    },
+    {
+      "question": "¿Puedo montar una tija telescópica en cualquier talla de Orbea Alma u Oiz?",
+      "answer": "Sí, tanto la Alma como la Oiz utilizan diámetro de tija de 31,6 mm (o 27,2 mm en generaciones antiguas de Alma, verifica tu año) con guiado interno compatible con tijas telescópicas. Solo en talla S con entrepiernas muy bajas conviene elegir recorridos de 100 mm para que quepa toda la inserción en el tubo."
+    },
+    {
+      "question": "¿Qué longitud de biela traen de serie las Orbea según la talla?",
+      "answer": "De forma orientativa, Orbea monta bielas de 170 mm en tallas S (47–51 en carretera), 172,5 mm en tallas M/53–55 de carretera (175 mm en M/L de MTB) y 175 mm en tallas L, XL y 57–60."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "pro-bike-tool-llave-dinamometrica-analisis"
+  ],
+  "wordCount": 1264,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,193 @@
+{
+  "id": 116,
+  "slug": "bicicleta-para-personas-bajas-menos-160-cm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Cómo Elegir Bicicleta si Mides Menos de 1,60 m: Tallas XXS/XS y Ruedas",
+  "metaDescription": "Claves de standover, bielas de 165 mm, ruedas 650b/27,5\" y marcas que realmente fabrican cuadros proporcionados para ciclistas bajos.",
+  "primaryKeyword": "bicicleta para personas bajas menos 160 cm",
+  "secondaryKeywords": [
+    "bicicleta para personas bajas menos 160 cm espana",
+    "bicicleta para personas bajas menos 160 cm latinoamerica",
+    "guia practica bicicleta para personas bajas menos 160 cm"
+  ],
+  "amazonBrandsModels": [
+    "Giro Agilis MIPS",
+    "Ritchey Comp 4-Axis"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana",
+    "sizingStandard": "Tallas XXS / XS (44–49 cm carretera | 13\"–15\" MTB)",
+    "compatibility": "Ruedas 27,5\" / 650b / 26\" | Bielas 165 mm",
+    "keyAlert": "Comprueba siempre la altura libre al suelo (standover) del cuadro y que no haya toque excesivo de la puntera del zapato con la rueda delantera (toe overlap)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si mides menos de 1,60 m, busca cuadros en talla XXS o XS (44–48 cm en carretera y 13–15 pulgadas en MTB) combinados preferiblemente con ruedas de 27,5\" (650b) o 26\" para evitar geometrías forzadas y choque de la zapatilla contra la rueda delantera. Ajusta el cockpit con una potencia de 60–80 mm, manillar estrecho de 36–38 cm en carretera y bielas cortas de 160–165 mm.",
+  "products": [
+    {
+      "name": "Ritchey Comp 4-Axis",
+      "badge": "Ajuste Alcance Corto",
+      "bestFor": "Acortar la distancia al manillar en cuadros XS cuando vas demasiado estirado",
+      "priceRange": "28 – 38 € / $",
+      "keySpecs": [
+        "Disponible en medidas cortas de 60 mm y 70 mm",
+        "Ángulo ±6° o ±17° para tubo de dirección 1-1/8\" y manillar 31,8 mm",
+        "Aluminio 6061 forjado en 3D con tapa de 4 tornillos",
+        "Peso ligero de ~120 g en longitudes cortas"
+      ],
+      "pros": [
+        "Permite adaptar bicicletas talla S o 49 cm que quedan ligeramente largas de tubo superior",
+        "Invertida a +6° o +17° eleva el manillar sin necesitar arandelas extra",
+        "Fijación segura para manillares estrechos de 360 o 380 mm"
+      ],
+      "cons": [
+        "Bajar de 60 mm en carretera puede volver la dirección algo nerviosa",
+        "Requiere llave dinamométrica para respetar el par de 5 Nm"
+      ],
+      "analysis": "Muchas bicicletas de iniciación en Amazon arrancan en talla S o M única pensada para 1,65 m, dejando a ciclistas de 1,52 a 1,59 m con los brazos totalmente bloqueados para llegar a las manetas. Instalar una potencia Ritchey Comp 4-Axis de 60 o 70 mm en posición positiva (+6°) acerca el manillar entre 2 y 4 centímetros de forma segura y transforma por completo la comodidad cervical y lumbar.",
+      "queryES": "Ritchey Comp 4-Axis potencia 60 mm 70 mm",
+      "queryUS": "Ritchey Comp 4-Axis stem 60mm 70mm"
+    },
+    {
+      "name": "Giro Agilis MIPS",
+      "badge": "Casco Talla S Compacto",
+      "bestFor": "Ciclistas con perímetro craneal pequeño (51–55 cm) que buscan ajuste limpio",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Talla S real (51–55 cm) con carcasa compacta sin efecto champiñón",
+        "Sistema de protección rotacional MIPS integrado",
+        "32 aberturas de ventilación Wind Tunnel",
+        "Ajuste trasero Roc Loc 5.5 regulable en altura y diámetro"
+      ],
+      "pros": [
+        "No abulta ni baila en cabezas pequeñas por debajo de 55 cm",
+        "Sirve tanto para carretera y gravel como para uso urbano diario",
+        "Peso ligero con acolchado Coolfit cómodo"
+      ],
+      "cons": [
+        "No incluye visera desmontable de MTB",
+        "El precio varía según el color elegido en Amazon"
+      ],
+      "analysis": "Un problema paralelo al buscar equipamiento por debajo de 1,60 m es evitar cascos de talla única (54–61 cm) que quedan enormes y sueltos. El Giro Agilis MIPS ofrece una talla S real desde 51 cm con una calota moldeada proporcionalmente más pequeña, garantizando sujeción estable y estética limpia.",
+      "queryES": "Giro Agilis MIPS casco bicicleta talla S",
+      "queryUS": "Giro Agilis MIPS bike helmet small"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problema-ruedas-grandes-cuadros-pequenos",
+      "heading": "Por qué las ruedas de 29\" y 700c complican los cuadros por debajo de 1,60 m",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un fabricante mete a la fuerza unas ruedas enormes de 29 pulgadas en un cuadro de MTB talla XS, se ve obligado a elevar la pipa de dirección o a estirar el tubo superior hacia delante para que la rueda no choque con los pies. El resultado suele ser un manillar demasiado alto respecto al sillín y una postura poco equilibrada.",
+        "En carretera ocurre algo parecido con las ruedas 700c en tallas 44–47 cm: para mantener el cuadro corto, la rueda delantera queda tan cerca del eje pedalier que la puntera de la zapatilla roza con el neumático al girar cerrado a baja velocidad (conocido como toe overlap). Optar por ruedas de 27,5\" en MTB o 650b/26\" en urbana y gravel elimina estos compromisos."
+      ]
+    },
+    {
+      "id": "tabla-referencia-tallas-menos-160",
+      "heading": "Guía de tallas y medidas clave para estaturas de 1,48 a 1,60 m",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la etiqueta comercial (XXS, XS o S), revisa siempre la geometría real en milímetros: el Standover (altura del tubo horizontal al suelo), el Reach (alcance horizontal) y el ancho de componentes periféricos que suelen venir sobredimensionados de fábrica."
+      ],
+      "table": {
+        "caption": "Medidas recomendadas de cuadro y componentes para ciclistas < 1,60 m",
+        "headers": [
+          "Parámetro",
+          "Carretera / Gravel",
+          "MTB / Trail",
+          "Urbana / Paseo"
+        ],
+        "rows": [
+          [
+            "Talla de cuadro",
+            "XXS / XS (44 – 48 cm)",
+            "XS (13\" – 15\")",
+            "XS / S (Barra baja)"
+          ],
+          [
+            "Tamaño de rueda ideal",
+            "650b o 700c (con <28 mm)",
+            "27,5 pulgadas (o 26\")",
+            "26 pulgadas (o 24\" <1,52 m)"
+          ],
+          [
+            "Longitud de bielas",
+            "160 – 165 mm",
+            "165 mm",
+            "160 – 165 mm"
+          ],
+          [
+            "Ancho de manillar",
+            "360 – 380 mm",
+            "680 – 720 mm",
+            "560 – 600 mm"
+          ],
+          [
+            "Longitud de potencia",
+            "60 – 80 mm",
+            "35 – 50 mm",
+            "60 – 80 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "standover-y-bielas-cortas-165",
+      "heading": "Standover, bielas de 165 mm y manillar proporcional",
+      "level": 2,
+      "paragraphs": [
+        "El standover es la distancia desde el suelo hasta la parte superior del tubo horizontal del cuadro. Al bajarte del sillín con ambos pies en el suelo delante de él, debes tener al menos 3 a 5 cm de margen libre hasta la entrepierna. En cuadros de barra baja o MTB con mucho sloping (tubo inclinado), ese margen está garantizado.",
+        "Igual de importante es revisar el ancho del manillar y las bielas. Muchas bicis económicas montan bielas de 170 o 175 mm y manillares de 42 cm de ancho en todas sus tallas. Para alguien de 1,55 m con hombros estrechos, un manillar de 42 cm abre demasiado los brazos y provoca dolor entre los omóplatos; cambiar a 38 cm en carretera o recortar el manillar recto de MTB a 700 mm aporta comodidad inmediata."
+      ],
+      "bullets": [
+        "Bielas de 160 o 165 mm: evitan que la rodilla suba en exceso hacia el pecho y reducen molestias en cadera.",
+        "Manetas con ajuste de alcance (Reach Adjust): casi todas las manetas Shimano y SRAM permiten acercar la leva de freno con un pequeño tornillo Allen de 2 mm para manos pequeñas."
+      ]
+    },
+    {
+      "id": "marcas-con-mejores-cuadros-pequenos",
+      "heading": "Marcas que fabrican tallas pequeñas reales sin improvisar",
+      "level": 2,
+      "paragraphs": [
+        "Si compras una bicicleta completa en tienda o Amazon, huye de los modelos de 'talla única' que prometen servir de 1,55 m a 1,85 m. En la práctica esas bicis están diseñadas para 1,72 m y resultan ingobernables por debajo de 1,60 m.",
+        "Marcas como Liv (la división específica de Giant), Canyon (tallas 2XS y 3XS con ruedas 650b), Trek (talla XS en 27,5\"), Hiland (en su gama XS/S de 26\" y 27,5\") o bicicletas plegables de rueda de 20 pulgadas como Dahon y Brompton ofrecen proporciones pensadas de verdad para estaturas bajas."
+      ],
+      "callout": {
+        "label": "Alternativa urbana imbatible",
+        "text": "Para uso diario en ciudad por debajo de 1,58 m, una bicicleta plegable de rueda de 20 pulgadas ofrece el rango de ajuste más amplio del mercado: el sillín baja hasta el mínimo y el manillar telescópico se regula al centímetro sin que el tubo superior estorbe."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una bicicleta infantil de 24 pulgadas si mido 1,50 m?",
+      "answer": "En bicicletas urbanas o de montaña básicas para estaturas de 1,45 a 1,53 m, una bicicleta juvenil de 24 pulgadas o 26 pulgadas talla XS puede encajar muy bien, siempre que el límite máximo de altura de la tija del sillín permita extender correctamente la pierna y el peso máximo soportado cubra el de un adulto."
+    },
+    {
+      "question": "¿Es peligroso que la punta del zapato roce la rueda delantera al girar (toe overlap)?",
+      "answer": "En marcha normal a partir de 10 km/h nunca giras el manillar tantos grados, por lo que no supone un problema. Solo ocurre al hacer giros muy cerrados casi en parado; basta con acostumbrarse a mantener las bielas horizontales al maniobrar lento."
+    },
+    {
+      "question": "¿Cómo sé si el manillar me queda demasiado ancho?",
+      "answer": "Apoya tus manos en los puños o escaladores en tu postura natural: tus brazos deben formar dos líneas casi paralelas desde los hombros hasta las muñecas. Si notas que tus manos se abren hacia fuera respecto a tus hombros, el manillar es demasiado ancho."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "mejores-bicicletas-plegables-urbanas-ligeras"
+  ],
+  "wordCount": 1234,
+  "readTime": "6 min de lectura"
+}

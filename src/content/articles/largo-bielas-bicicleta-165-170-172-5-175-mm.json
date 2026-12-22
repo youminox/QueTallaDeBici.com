@@ -1,0 +1,194 @@
+{
+  "id": 69,
+  "slug": "largo-bielas-bicicleta-165-170-172-5-175-mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Longitud de Bielas (165, 170, 172,5 o 175 mm): Cómo Elegir Según Entrepierna",
+  "metaDescription": "Por qué las bielas más cortas (165–170 mm) ganan terreno en biomecánica moderna para abrir el ángulo de cadera y proteger la rodilla.",
+  "primaryKeyword": "largo bielas bicicleta 165 170 172 5 175 mm",
+  "secondaryKeywords": [
+    "largo bielas bicicleta 165 170 172 5 175 mm espana",
+    "largo bielas bicicleta 165 170 172 5 175 mm latinoamerica",
+    "guia practica largo bielas bicicleta 165 170 172 5 175 mm"
+  ],
+  "amazonBrandsModels": [
+    "Shimano PD-M520",
+    "Favero Assioma Duo"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Triatlón",
+    "sizingStandard": "Medidas habituales: 165 / 170 / 172,5 / 175 mm",
+    "compatibility": "Rosca estándar de pedal 9/16\" (Shimano, SRAM, Favero)",
+    "keyAlert": "Si acortas tus bielas 5 mm (por ejemplo de 175 a 170 mm), debes subir el sillín exactamente 5 mm para mantener la extensión óptima de pierna."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Durante décadas se recomendaban bielas largas de 172,5 o 175 mm buscando mayor palanca, pero la biomecánica actual demuestra que no producen más potencia real y aumentan la compresión en rodilla y cadera. Como regla moderna, elige 165 mm si tu entrepierna es menor de 78 cm (o buscas postura muy aerodinámica), 170 mm entre 78 y 85 cm, y reserva 172,5–175 mm solo para entrepiernas superiores a 86–90 cm.",
+  "products": [
+    {
+      "name": "Shimano PD-M520",
+      "badge": "Pedal Fiable Universal",
+      "bestFor": "Ciclistas de MTB, gravel y urbano que ajustan su postura y longitud de biela",
+      "priceRange": "32 – 45 € / $",
+      "keySpecs": [
+        "Sistema SPD de doble cara con eje sellado de cromoly (rosca 9/16\")",
+        "Tensión de desenganche regulable de forma independiente",
+        "Incluye calas Shimano SM-SH51 con 4° de flotación angular",
+        "Peso de 380 g el par con máxima evacuación de barro"
+      ],
+      "pros": [
+        "Compatible con cualquier longitud de biela moderna (165 a 175 mm)",
+        "Rodamientos sellados prácticamente indestructibles durante años",
+        "Permite ajustar el factor Q lateral con la posición de la cala"
+      ],
+      "cons": [
+        "Superficie de apoyo pequeña si usas zapatillas de suela blanda",
+        "Requiere llave hexagonal de 8 mm o fija de 15 mm para montar"
+      ],
+      "analysis": "Al cambiar a unas bielas más cortas de 165 o 170 mm en MTB o gravel, la cadencia natural suele subir entre 3 y 5 pedaladas por minuto. Unos pedales automáticos fiables como los Shimano PD-M520 mantienen el pie exactamente alineado sobre el eje en ese giro más rápido, evitando microdeslizamientos que sobrecargan la rótula. Además, su plataforma limpia evacua barro con facilidad y admite ajustes finos de flotación.",
+      "queryES": "Shimano PD-M520 pedales automaticos MTB",
+      "queryUS": "Shimano PD-M520 SPD MTB pedals"
+    },
+    {
+      "name": "Favero Assioma Duo",
+      "badge": "Medición Potencia y Simetría",
+      "bestFor": "Analizar si una biela más corta mejora tu equilibrio izquierda/derecha y cadencia",
+      "priceRange": "620 – 700 € / $",
+      "keySpecs": [
+        "Potenciómetro dual integrado en eje de pedal (rosca 9/16\")",
+        "Compatible con cualquier longitud de biela configurándola en la app",
+        "Precisión ±1 % con compensación automática de temperatura",
+        "Autonomía de 50 horas recargable y conectividad ANT+ / BLE"
+      ],
+      "pros": [
+        "No dependes de la biela: puedes cambiar de 175 mm a 165 mm conservando el medidor",
+        "Mide el equilibrio entre pierna izquierda y derecha y la fluidez de pedaleo",
+        "Permite comprobar con datos reales que acortar biela no resta vatios"
+      ],
+      "cons": [
+        "Inversión elevada pensada para ciclistas orientados al rendimiento",
+        "Versión estándar compatible con calas Look Keo (existe versión MX para SPD)"
+      ],
+      "analysis": "Uno de los mayores miedos al pasar de 172,5 mm a 165 mm es perder potencia por tener menos brazo de palanca. Con un potenciómetro en el pedal como el Favero Assioma Duo, basta actualizar el valor de longitud de biela en la aplicación móvil para comprobar en vatios reales cómo la mayor cadencia compensa el menor radio, a la vez que mejora el equilibrio entre ambas piernas al eliminar bloqueos en la parte superior del pedaleo.",
+      "queryES": "Favero Assioma Duo potenciometro pedales",
+      "queryUS": "Favero Assioma Duo power meter pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-biela-larga-mas-palanca",
+      "heading": "El mito de la palanca: por qué 175 mm no te da más vatios",
+      "level": 2,
+      "paragraphs": [
+        "Durante años la industria aplicó la física básica de forma incompleta: a mayor longitud de biela, mayor brazo de palanca. Lo que se pasaba por alto es que una bicicleta tiene caja de cambios. Con una biela de 175 mm el pie recorre una circunferencia de 1,10 metros en cada vuelta, mientras que con una de 165 mm recorre 1,03 metros. Al ser el círculo más pequeño, el ciclista compensa de forma natural girando las piernas ligeramente más rápido con el mismo esfuerzo cardiovascular.",
+        "Estudios fisiológicos en laboratorio demuestran que la producción máxima de potencia aeróbica y de sprint es prácticamente idéntica entre 165 mm y 175 mm. La gran diferencia no está en los vatios, sino en la salud articular: en el punto muerto superior (cuando el pedal está arriba del todo), cada milímetro extra de biela obliga a flexionar más la rodilla y a cerrar más el ángulo entre el fémur y el abdomen."
+      ]
+    },
+    {
+      "id": "beneficios-biomecanicos-bielas-cortas",
+      "heading": "Ventajas reales de pasar a bielas de 165 o 170 mm",
+      "level": 2,
+      "paragraphs": [
+        "Acortar la longitud de biela de 175 mm a 170 mm (o de 172,5 mm a 165 mm) reduce la flexión máxima de la rodilla en la parte alta de la pedalada. Para ciclistas con molestias en el tendón rotuliano o desgaste de cartílago, este simple cambio disminuye la presión de la rótula contra el fémur en cada giro.",
+        "Al mismo tiempo, abre el ángulo de la cadera en la fase superior. Esto permite respirar mejor con el diafragma cuando vas acoplado en la parte baja del manillar de carretera o en posición aero de triatlón, y evita que el muslo choque contra el abdomen en subidas exigentes. En MTB y gravel técnico, unas bielas de 165 o 170 mm aportan un beneficio extra muy tangible: ganan distancia libre al suelo para no golpear piedras y raíces al pedalear en senderos rotos."
+      ],
+      "bullets": [
+        "Menor compresión rotuliana en el punto muerto superior (12 en punto).",
+        "Ángulo de cadera más abierto que facilita ir más aerodinámico sin dolor lumbar.",
+        "Hasta 5–10 mm extra de altura libre respecto a piedras en MTB y gravel."
+      ]
+    },
+    {
+      "id": "tabla-longitud-biela-segun-entrepierna",
+      "heading": "Qué longitud de biela elegir según tu altura de entrepierna",
+      "level": 2,
+      "paragraphs": [
+        "El parámetro corporal que manda para elegir biela no es tu estatura total, sino la longitud de tus piernas (entrepierna medida descalzo desde el suelo hasta el perineo). Dos personas de 1,78 m pueden tener fémures de longitud muy distinta. Usa esta tabla moderna de biomecánica como referencia segura:"
+      ],
+      "table": {
+        "caption": "Recomendación moderna de longitud de biela según entrepierna",
+        "headers": [
+          "Entrepierna (cm)",
+          "Carretera / Gravel",
+          "MTB / Enduro",
+          "Triatlón / Posición Aero"
+        ],
+        "rows": [
+          [
+            "< 74 cm",
+            "160 – 165 mm",
+            "165 mm",
+            "155 – 160 mm"
+          ],
+          [
+            "74 – 79 cm",
+            "165 mm",
+            "165 – 170 mm",
+            "160 – 165 mm"
+          ],
+          [
+            "80 – 85 cm",
+            "170 mm",
+            "170 mm",
+            "165 mm"
+          ],
+          [
+            "86 – 90 cm",
+            "172,5 mm",
+            "170 – 175 mm",
+            "165 – 170 mm"
+          ],
+          [
+            "> 90 cm",
+            "175 mm",
+            "175 mm",
+            "170 – 172,5 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-ajustar-al-cambiar-longitud-biela",
+      "heading": "Ajustes obligatorios en sillín y calas al cambiar de bielas",
+      "level": 2,
+      "paragraphs": [
+        "Si cambias tus bielas actuales por unas más cortas, no puedes dejar la bicicleta tal como estaba. Imagina que pasas de 175 mm a 165 mm: en el punto más bajo de la pedalada (las 6 en punto), el pedal quedará 10 mm más alto respecto al suelo. Si no tocas el sillín, pedalearás encogido.",
+        "La regla exacta es sencilla: compensa milímetro a milímetro la diferencia en la altura del sillín. Si acortas la biela 5 mm, sube el sillín 5 mm (midiéndolo desde el centro del eje pedalier hasta la parte superior del sillín). Si acortas 10 mm, sube el sillín 10 mm. Como al subir el sillín en un tubo inclinado te alejas ligeramente hacia atrás, también puedes adelantar el sillín 2 o 3 mm si notas el manillar algo lejos."
+      ],
+      "callout": {
+        "label": "Recordatorio de montaje",
+        "text": "Al instalar bielas nuevas, engrasa ligeramente la rosca de los pedales antes de apretarlos a unos 35 Nm y recuerda que el pedal izquierdo tiene rosca inversa (aprieta hacia la izquierda, en sentido antihorario)."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Notaré mucha diferencia pasando de bielas de 172,5 mm a 170 mm?",
+      "answer": "En apenas 2,5 mm de diferencia la adaptación es casi inmediata y apenas perceptible en cadencia, pero suele aliviar ligeras molestias de cadera o pinzamientos en posturas acopladas. Si buscas un cambio biomecánico notable desde 175 mm, el salto a 165 mm es donde se percibe mayor soltura."
+    },
+    {
+      "question": "¿Por qué las bicicletas talla M suelen venir de fábrica con bielas de 172,5 o 175 mm?",
+      "answer": "Por inercia histórica de fabricación en serie. Aunque cada vez más marcas empiezan a montar 170 mm en talla M y 165 mm en talla S, muchos montajes económicos mantienen 172,5 mm en carretera y 175 mm en MTB para simplificar inventario."
+    },
+    {
+      "question": "¿Tengo que cambiar la cadena si pongo bielas más cortas?",
+      "answer": "No. La longitud de la biela no modifica la distancia entre los platos y el cassette ni el tamaño de los dientes. Solo tendrías que ajustar la cadena si al mismo tiempo cambiaras el número de dientes de los platos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis"
+  ],
+  "wordCount": 1314,
+  "readTime": "7 min de lectura"
+}

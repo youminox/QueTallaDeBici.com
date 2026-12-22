@@ -1,0 +1,181 @@
+{
+  "id": 266,
+  "slug": "se-puede-usar-bicicleta-carbono-en-rodillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "¿Se Daña un Cuadro de Carbono en un Rodillo? Garantías y Buenas Prácticas",
+  "metaDescription": "Qué dicen fabricantes como Canyon, Trek y Specialized, diferencia entre rodillo fijo y con inclinación lateral y cómo apretar el eje pasante.",
+  "primaryKeyword": "se puede usar bicicleta carbono en rodillo",
+  "secondaryKeywords": [
+    "se puede usar bicicleta carbono en rodillo espana",
+    "se puede usar bicicleta carbono en rodillo latinoamerica",
+    "guia practica se puede usar bicicleta carbono en rodillo"
+  ],
+  "amazonBrandsModels": [
+    "Wahoo KICKR Core",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB Carbono en Rodillo",
+    "sizingStandard": "Par eje pasante: 10–12 Nm / Adaptadores 142×12 o 148×12 Boost",
+    "compatibility": "Direct Drive (recomendado) vs Rulos libres vs Wheel-On",
+    "keyAlert": "Nunca hagas sprints violentos balanceando la bici de lado a lado sobre un rodillo fijo rígido: el eje trasero queda bloqueado y concentra la torsión en las vainas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, se puede usar una bicicleta de carbono en un rodillo sin dañar el cuadro, siempre que utilices un rodillo compatible con tu eje pasante o cierre rápido, instales los adaptadores exactos de anchura (142×12 mm o 135 mm) y evites retorcer la bici lateralmente en sprints máximos si el rodillo es totalmente rígido. Marcas como Canyon, Trek, Specialized y Giant cubren explícitamente en garantía el uso en rodillos de transmisión directa y de rulos.",
+  "products": [
+    {
+      "name": "Wahoo KICKR Core",
+      "badge": "Seguro para cuadros carbono",
+      "bestFor": "Entrenar en casa con bicicleta de carbono de freno de disco o zapata sin dañar vainas",
+      "priceRange": "500 – 600 € / $",
+      "keySpecs": [
+        "Transmisión directa con adaptadores incluidos para 130/135 QR y 142/148×12 mm",
+        "Medición de potencia ±2 % hasta 1.800 W y simulación de 16 %",
+        "Compatible con patas con ligera flexión lateral (o rocker plates)",
+        "Conectividad ANT+ FE-C y Bluetooth FTMS para Zwift y Rouvy"
+      ],
+      "pros": [
+        "No comprime el cuadro por las punteras como los rodillos antiguos a la rueda",
+        "Apto para bicicletas modernas con eje pasante de disco sin piezas raras",
+        "Funcionamiento muy silencioso y progresivo"
+      ],
+      "cons": [
+        "Base rígida (conviene no hacer sprints violentos retorciendo el manillar)",
+        "No incluye cassette en todas las ofertas (verificar pack Zwift Cog o cassette)"
+      ],
+      "analysis": "Un rodillo de transmisión directa como el Wahoo KICKR Core es la forma más segura de entrenar con un cuadro de carbono. Al apoyar el cuadro directamente sobre los casquillos del eje trasero con tu propio eje pasante apretado a su par correcto, las fuerzas se reparten exactamente por los puntos estructurales diseñados para soportarlas en carretera.",
+      "queryES": "wahoo kickr core rodillo transmision directa",
+      "queryUS": "wahoo kickr core direct drive trainer"
+    },
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Apriete exacto del eje",
+      "bestFor": "Apretar el eje pasante (10–12 Nm) y la potencia/tija de carbono sin pasarse",
+      "priceRange": "55 – 70 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm válido para ejes pasantes y tornillería de carbono",
+        "Puntas Allen de 4, 5 y 6 mm de acero endurecido",
+        "Disparo mecánico con clic al alcanzar el par exacto",
+        "Incluye estuche rígido de almacenamiento"
+      ],
+      "pros": [
+        "Garantiza que el eje pasante quede a 10–12 Nm exactos en el rodillo",
+        "Evita aplastar las punteras de carbono por exceso de apriete",
+        "Imprescindible para el mantenimiento general de cualquier bici de carbono"
+      ],
+      "cons": [
+        "Requiere volver a bajar el dial a 2 Nm tras usarla para no descalibrar el muelle"
+      ],
+      "analysis": "Dejar el eje pasante flojo en un rodillo provoca holguras peligrosas en las punteras de carbono, mientras que apretarlo con demasiada fuerza puede marcar la rosca de aluminio o comprimir el carbono. Usar una dinamométrica como la Pro Bike Tool 2-20 Nm elimina cualquier riesgo.",
+      "queryES": "pro bike tool llave dinamometrica 2 20 nm",
+      "queryUS": "pro bike tool torque wrench 2-20 nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-dicen-los-fabricantes-garantia-carbono",
+      "heading": "Qué dicen oficialmente Trek, Canyon, Specialized y Giant sobre la garantía",
+      "level": 2,
+      "paragraphs": [
+        "Durante años existió el mito de que meter una bicicleta de carbono en un rodillo anulaba automáticamente la garantía del cuadro. Hoy la realidad es muy distinta: fabricantes líderes como Canyon, Specialized, Trek, Giant y Cannondale aprueban explícitamente el uso de sus cuadros de carbono en rodillos de transmisión directa (Direct Drive) y rodillos de equilibrio (rulos), siempre que se monten los adaptadores oficiales correspondientes al eje del cuadro.",
+        "¿Dónde siguen poniendo objeciones algunas marcas? En los rodillos antiguos que sujetan el cuadro apretando las punteras traseras con una mordaza externa (Wheel-On) si se usan con ejes pasantes sin adaptador oficial o si se realizan sprints máximos balanceando el cuadro de lado a lado."
+      ]
+    },
+    {
+      "id": "tabla-riesgo-segun-tipo-rodillo",
+      "heading": "Nivel de estrés sobre el carbono según el tipo de rodillo",
+      "level": 2,
+      "paragraphs": [
+        "No todos los entrenadores indoor someten al triángulo trasero del cuadro a las mismas tensiones mecánicas."
+      ],
+      "table": {
+        "caption": "Seguridad para cuadros de carbono según el tipo de rodillo",
+        "headers": [
+          "Tipo de rodillo",
+          "Estrés sobre el cuadro",
+          "Recomendación para carbono"
+        ],
+        "rows": [
+          [
+            "Rodillo de rulos libres",
+            "Mínimo (la bici se mueve libre)",
+            "100 % seguro; igual que rodar en asfalto liso"
+          ],
+          [
+            "Direct Drive con flexión / Rocker Plate",
+            "Muy bajo",
+            "Óptimo: absorbe la inclinación lateral al pedalear de pie"
+          ],
+          [
+            "Direct Drive rígido (ej. KICKR Core)",
+            "Bajo-Medio (si pedaleas estable)",
+            "Muy seguro; evita sprints violentos retorciendo el manillar"
+          ],
+          [
+            "Wheel-On (sujeción a la rueda)",
+            "Medio-Alto en punteras",
+            "Usa siempre el cierre rápido de acero incluido o eje pasante específico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tres-reglas-de-oro-proteger-carbono-en-rodillo",
+      "heading": "Tres reglas prácticas para proteger tu cuadro de carbono en casa",
+      "level": 2,
+      "paragraphs": [
+        "El carbono es extraordinariamente resistente en las direcciones para las que fue laminado (cargas verticales y tracción de pedaleo), pero más sensible a esfuerzos de torsión laterales bruscos cuando el eje trasero está inmovilizado contra el suelo.",
+        "Para entrenar miles de kilómetros indoor sin sufrir ni un rasguño, respeta tres hábitos muy sencillos en cada sesión."
+      ],
+      "bullets": [
+        "Usa siempre los casquillos exactos (142×12 mm o 148×12 mm en disco; 130 mm QR en zapata) para que las punteras apoyen planas y sin holgura.",
+        "Al ponerte de pie en subidas de Zwift, mantén el tronco centrado y evita balancear agresivamente la bici hacia los lados como harías en un sprint en carretera.",
+        "Coloca un protector de sudor y limpia la tija y la dirección periódicamente: el sudor salado no daña la fibra de carbono en sí, pero sí corroe las piezas de aluminio incrustadas (rodamientos, tornillos y cuñas de tija)."
+      ],
+      "callout": {
+        "label": "Cuidado con el sudor en tijas de carbono",
+        "text": "Si sudas mucho en rodillo y tienes una tija de carbono, sácala cada 2–3 meses para limpiar la sal seca y reaplicar pasta de fricción para carbono; evitarás que la tija quede soldada dentro del cuadro."
+      }
+    },
+    {
+      "id": "cuando-usar-bici-secundaria-de-aluminio",
+      "heading": "Cuándo tiene sentido dejar una bici vieja fija en el rodillo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque tu bicicleta titular de carbono esté perfectamente segura en un rodillo Direct Drive, muchos ciclistas que entrenan 4 o 5 días a la semana en casa prefieren montar una bicicleta secundaria económica de aluminio fija en el rodillo. El motivo no es el miedo a romper el carbono, sino ahorrar desgaste en cadenas caras de 12 velocidades, no tener que quitar la rueda cada vez que hace buen tiempo y evitar que el sudor oxide los rodamientos de su bicicleta principal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una bicicleta de carbono con freno de zapata en un rodillo Direct Drive?",
+      "answer": "Sí, sin problema. Solo debes usar los casquillos de 130 mm para cierre rápido incluidos en el rodillo y utilizar el cierre rápido metálico que viene con el propio rodillo (no los cierres ligeros de titanio/carbono)."
+    },
+    {
+      "question": "¿Es necesario comprar un eje pasante especial para usar bicicleta de disco en rodillo?",
+      "answer": "En rodillos Direct Drive modernos (Wahoo KICKR Core, Tacx Flux/Neo, Elite Suito) utilizas exactamente el mismo eje pasante original de tu bicicleta. Solo los rodillos antiguos a la rueda (Wheel-On) requieren comprar un eje pasante especial con puntas sobresalientes."
+    },
+    {
+      "question": "¿A qué par debo apretar el eje pasante al montar la bici en el rodillo?",
+      "answer": "Al mismo par indicado por el fabricante de tu cuadro en el propio eje, que suele ser entre 10 y 12 Nm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "normativa-bicicleta-electrica-espana-epac-vs-america"
+  ],
+  "wordCount": 1110,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,198 @@
+{
+  "id": 55,
+  "slug": "cuantos-lumenes-necesito-luz-bicicleta-ciudad-mtb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-visibilidad-seguridad",
+  "title": "Cuántos Lúmenes Necesitas en una Luz de Bicicleta (Ciudad, Carretera y MTB)",
+  "metaDescription": "Guía real de potencia óptica sin caer en cifras infladas de marketing: 150–300 lm en ciudad, 600–1.000 lm en carretera y +1.200 lm en MTB nocturno.",
+  "primaryKeyword": "cuantos lumenes necesito luz bicicleta ciudad mtb",
+  "secondaryKeywords": [
+    "cuantos lumenes necesito luz bicicleta ciudad mtb espana",
+    "cuantos lumenes necesito luz bicicleta ciudad mtb latinoamerica",
+    "guia practica cuantos lumenes necesito luz bicicleta ciudad mtb"
+  ],
+  "amazonBrandsModels": [
+    "Magicshine EVO 1700",
+    "Sigma Aura 80 USB"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Urbana / Carretera / Gravel / MTB Nocturno",
+    "sizingStandard": "150–300 lm (Ciudad) · 600–1.000 lm (Carretera) · 1.200–2.000 lm (MTB)",
+    "compatibility": "Abrazadera manillar 22,2 / 31,8 / 35 mm o soporte GoPro inferior",
+    "keyAlert": "Desconfía de focos genéricos de Amazon que prometen 10.000 lúmenes por 25 €: un LED real XM-L2 o SST40 no supera los 1.000–1.800 lm reales por diodo."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La potencia necesaria depende del entorno y la velocidad: para ciudad iluminada con farolas basta entre 150 y 300 lúmenes reales (o 40–80 Lux con óptica recortada) para ser visto y ver baches cercanos. En carretera secundaria sin alumbrado o gravel rápido necesitas entre 600 y 1.000 lúmenes reales para anticipar curvas a 30 km/h, mientras que en MTB nocturno por senderos técnicos conviene contar con 1.200 a 2.000 lúmenes.",
+  "products": [
+    {
+      "name": "Magicshine EVO 1700",
+      "badge": "Carretera y Gravel nocturno",
+      "bestFor": "Ciclistas de carretera y gravel que ruedan de noche sin farolas y no quieren deslumbrar",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "1.700 lúmenes máximos reales con óptica antideslumbrante de corte horizontal",
+        "Luz corta (baja) y luz larga (alta) con mando remoto inalámbrico al manillar",
+        "Batería integrada de 4.000 mAh recargable por USB-C",
+        "Montaje limpio bajo soporte adelantado tipo GoPro"
+      ],
+      "pros": [
+        "Cambia entre haz recortado urbano/carretera y haz abierto de largo alcance",
+        "Acabado de aluminio IPX6 resistente a lluvia intensa",
+        "Mando inalámbrico para no soltar el manillar al cruzarte con coches"
+      ],
+      "cons": [
+        "En modo máximo de 1.700 lm la autonomía ronda 1 h 45 min",
+        "Soporte pensado para anclaje GoPro bajo ciclocomputador (no incluye goma simple)"
+      ],
+      "analysis": "La Magicshine EVO 1700 ejemplifica la evolución moderna de los focos delanteros: en lugar de proyectar un cono circular cegador que desperdicia la mitad de la luz hacia las copas de los árboles, incorpora una lente con línea de corte superior en modo corto. Así aprovechas 600–800 lúmenes útiles concentrados sobre el asfalto sin molestar a conductores ni peatones, y cuando entras en una pista oscura o puerto sin tráfico activas el modo largo de 1.700 lúmenes desde el pulsador remoto del manillar.",
+      "queryES": "Magicshine EVO 1700 luz bicicleta",
+      "queryUS": "Magicshine EVO 1700 bike light"
+    },
+    {
+      "name": "Sigma Aura 80 USB",
+      "badge": "Mejor urbana homologada",
+      "bestFor": "Trayectos urbanos diarios, carril bici y vías interurbanas iluminadas",
+      "priceRange": "35 – 48 € / $",
+      "keySpecs": [
+        "80 Lux de iluminancia homologada StVZO (alcance útil de 90 metros)",
+        "4 niveles de intensidad (80 / 60 / 40 / 20 Lux)",
+        "Indicador LED de batería restante de 5 segmentos",
+        "Abrazadera de silicona compatible con manillares de 22 a 35 mm"
+      ],
+      "pros": [
+        "No deslumbra a otros ciclistas ni peatones en carriles bici bidireccionales",
+        "Autonomía real de hasta 4 h a máxima potencia y 15 h en modo eco",
+        "Ligera (119 g) y rápida de quitar al aparcar"
+      ],
+      "cons": [
+        "Haz estrecho en curvas cerradas de montaña técnica",
+        "Puerto de carga micro-USB en lugar de USB-C en versiones anteriores"
+      ],
+      "analysis": "Si tu uso principal es ciudad o carril bici, la Sigma Aura 80 USB demuestra por qué 80 Lux bien enfocados rinden mucho mejor que un foco genérico de 1.000 lúmenes sin óptica. Su reflector dirige todo el flujo luminoso hacia el suelo formando una alfombra uniforme de 90 metros por delante de la rueda, con un corte nítido a la altura del manillar. Eso significa máxima visibilidad sobre alcantarillas, cristales y bordillos sin cegar a quien viene de frente.",
+      "queryES": "Sigma Aura 80 USB luz bicicleta",
+      "queryUS": "Sigma Aura 80 USB bike light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-lumenes-por-disciplina",
+      "heading": "Tabla de lúmenes reales recomendados según modalidad y velocidad",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar una luz delantera en Amazon es fijarse únicamente en el número más alto del anuncio. Cuantos más kilómetros por hora alcances y más oscuro sea el entorno, mayor distancia de anticipación necesitas para frenar a tiempo ante un bache o una rama.",
+        "A 20 km/h en ciudad recorres 5,5 metros por segundo y te apoya el alumbrado público; a 38 km/h en una bajada de carretera secundaria sin farolas recorres más de 10,5 metros por segundo y necesitas ver con nitidez al menos a 60–80 metros por delante."
+      ],
+      "table": {
+        "caption": "Potencia recomendada (lúmenes reales) según uso, velocidad y autonomía",
+        "headers": [
+          "Escenario de uso",
+          "Lúmenes reales ideales",
+          "Alcance efectivo",
+          "Autonomía mínima recomendada"
+        ],
+        "rows": [
+          [
+            "Ciudad con farolas (ser visto + ver baches)",
+            "150 – 350 lm (o 40–80 Lux)",
+            "25 – 45 m",
+            "3 – 6 horas"
+          ],
+          [
+            "Carril bici oscuro / Paseo periurbano",
+            "400 – 600 lm",
+            "50 – 75 m",
+            "2,5 – 4 horas"
+          ],
+          [
+            "Carretera secundaria sin luz / Gravel",
+            "700 – 1.100 lm",
+            "80 – 120 m",
+            "2 – 3 horas"
+          ],
+          [
+            "MTB nocturno en senderos técnicos",
+            "1.200 – 2.000 lm (+ luz casco)",
+            "100 – 150 m",
+            "2 – 3 horas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lumenes-vs-lux-diferencia-practica",
+      "heading": "Lúmenes frente a Lux: por qué el número no lo es todo",
+      "level": 2,
+      "paragraphs": [
+        "El lumen (lm) mide la cantidad total de luz que emite el LED en todas direcciones, como si abrieras el grifo de una manguera sin boquilla. El lux (lx), en cambio, mide cuánta luz llega realmente a una superficie concreta (un lumen por metro cuadrado a una distancia determinada, normalmente 10 metros).",
+        "Por eso una linterna táctica barata de 1.200 lúmenes con reflector redondo desperdicia casi la mitad de su potencia iluminando las copas de los árboles y el cielo, mientras deslumbra a los coches que vienen de frente. En cambio, un foco de 500 lúmenes con óptica bien diseñada concentra toda la energía sobre el carril por donde ruedas."
+      ],
+      "callout": {
+        "label": "Cómo detectar lúmenes falsos en Amazon",
+        "text": "Si un foco con batería interna de 2.000 mAh afirma ofrecer 5.000 o 10.000 lúmenes durante 4 horas, es físicamente imposible: cada 1.000 lúmenes reales consumen unos 10 W de potencia."
+      }
+    },
+    {
+      "id": "regla-del-segundo-foco-mtb",
+      "heading": "Por qué en MTB nocturno conviene combinar luz en manillar y casco",
+      "level": 2,
+      "paragraphs": [
+        "En senderos revirados de montaña, llevar 2.000 lúmenes únicamente en el manillar tiene una limitación geométrica: el foco apunta siempre hacia donde mira la rueda delantera, no hacia donde miras tú al trazar una curva cerrada o un escalón de piedra.",
+        "La combinación más segura para MTB nocturno es montar un foco principal de 1.000–1.500 lúmenes de haz ancho en el manillar (para dar relieve y profundidad a las sombras de las raíces) junto a una luz ligera de 400–600 lúmenes en el casco que ilumine exactamente hacia donde giras la cabeza."
+      ],
+      "bullets": [
+        "Luz en manillar: crea sombras largas que te permiten leer la profundidad de los baches.",
+        "Luz en casco: elimina el punto ciego en curvas cerradas (switchbacks) y te permite mirar el ciclocomputador o reparar un pinchazo.",
+        "Color de luz: los LED entre 4.500 K y 5.500 K (blanco neutro) distinguen mejor la tierra del musgo que los tonos azulados de 6.500 K."
+      ]
+    },
+    {
+      "id": "autonomia-real-y-baterias",
+      "heading": "Autonomía real: el truco de llevar un modo intermedio para llanear",
+      "level": 2,
+      "paragraphs": [
+        "Ningún foco compacto de manillar mantiene sus 1.500 o 1.700 lúmenes máximos durante toda la noche: a máxima potencia la batería se agota en 90 a 120 minutos y la electrónica suele bajar automáticamente la intensidad (step-down) si el cuerpo de aluminio se calienta demasiado.",
+        "La estrategia inteligente es rodar en modo medio (400–600 lúmenes) durante las subidas lentas y tramos llanos conocidos —donde disfrutarás de 3,5 a 5 horas de batería— y reservar el modo máximo únicamente para descensos rápidos o tramos técnicos."
+      ]
+    },
+    {
+      "id": "luz-trasera-cuantos-lumenes",
+      "heading": "Y detrás, ¿cuántos lúmenes necesita una luz trasera?",
+      "level": 2,
+      "paragraphs": [
+        "En la parte trasera el objetivo nunca es iluminar el suelo, sino hacerte visible a más de 500 metros incluso a plena luz del día. Una luz trasera urbana económica de 15–20 lúmenes sirve de noche en ciudad, pero desaparece bajo el sol directo de mediodía en carretera.",
+        "Para rodar por carretera abierta de día o con niebla, busca luces traseras de entre 50 y 100 lúmenes reales con lente colimadora enfocada hacia atrás, como las gamas de Garmin Varia, Bontrager Flare RT o Magicshine SeeMee."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes necesito para ver bien en carretera de noche sin farolas?",
+      "answer": "Necesitas un mínimo de 600 lúmenes reales, siendo el rango óptimo entre 800 y 1.000 lúmenes si ruedas a más de 28–30 km/h. Con menos de 400 lúmenes no tendrás margen de reacción suficiente ante baches profundos o animales en la calzada."
+    },
+    {
+      "question": "¿Puedo usar una luz de 1.500 lúmenes en ciudad a máxima potencia?",
+      "answer": "No es recomendable ni seguro si lleva haz cónico abierto, ya que cegarás a conductores y peatones aumentando el riesgo de accidente. En ciudad usa el modo bajo (150–300 lm) inclinando el foco ligeramente hacia el suelo, o elige una luz con corte antideslumbrante como StVZO."
+    },
+    {
+      "question": "¿Cuánto dura la batería de una luz recargable USB de 1.000 lúmenes?",
+      "answer": "A máxima potencia (1.000 lm reales), un foco compacto con batería de 3.200–4.000 mAh suele durar entre 1 hora y 45 minutos y 2 horas y media. Si lo usas en modo medio (400–500 lm), la autonomía sube fácilmente a 4 o 5 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-bicicleta-potentes-recargables-usb",
+    "magicshine-evo-1700-luz-delantera-antideslumbrante-analisis",
+    "que-es-normativa-stvzo-luces-bicicleta",
+    "como-ajustar-cambio-trasero-bicicleta-paso-a-paso"
+  ],
+  "wordCount": 1365,
+  "readTime": "7 min de lectura"
+}

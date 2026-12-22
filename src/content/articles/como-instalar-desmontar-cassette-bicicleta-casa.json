@@ -1,0 +1,179 @@
+{
+  "id": 319,
+  "slug": "como-instalar-desmontar-cassette-bicicleta-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Cómo Cambiar el Cassette de tu Bicicleta o Rodillo en Casa en 5 Minutos",
+  "metaDescription": "Herramientas exactas necesarias (llave de cadena + extractor Shimano/SRAM), par de apriete de 40 Nm y limpieza del núcleo.",
+  "primaryKeyword": "como instalar desmontar cassette bicicleta casa",
+  "secondaryKeywords": [
+    "como instalar desmontar cassette bicicleta casa espana",
+    "como instalar desmontar cassette bicicleta casa latinoamerica",
+    "guia practica como instalar desmontar cassette bicicleta casa"
+  ],
+  "amazonBrandsModels": [
+    "BikeHand Kit Herramientas 18p",
+    "Wahoo KICKR Core"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Mecánica Doméstica / Carretera / MTB / Rodillo Direct Drive",
+    "sizingStandard": "Par de apriete tuerca cierre (Lockring): 40 Nm (35–45 Nm)",
+    "compatibility": "Núcleos Shimano HG, SRAM XDR, Micro Spline y Campagnolo",
+    "keyAlert": "Para DESMONTAR un cassette necesitas obligatoriamente DOS herramientas a la vez: la llave de cadena (látigo) para sujetar los piñones y el extractor estriado para girar la tuerca."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar el cassette de una bicicleta o instalarlo en un rodillo de transmisión directa en cinco minutos necesitas una llave de cadena (látigo) para impedir que los piñones giren libres hacia atrás y un vaso extractor de cassette compatible con tu tuerca (estándar Shimano/SRAM HG en el 95 % de bicis). Para apretar el cassette nuevo basta con el vaso extractor y apretar la tuerca de cierre a 40 Nm en sentido horario (el núcleo bloquea solo en esa dirección).",
+  "products": [
+    {
+      "name": "BikeHand Kit Herramientas 18p",
+      "badge": "Maletín completo para cassette y más",
+      "bestFor": "Tener la llave de cadena, el extractor de cassette y llaves básicas de taller en un solo estuche",
+      "priceRange": "48 – 65 € / $",
+      "keySpecs": [
+        "Incluye llave de cadena (chain whip) y vaso extractor Shimano/SRAM HG",
+        "Llave plana/fija grande para hacer palanca en el extractor",
+        "Contiene además tronchacadenas, desmontables, llaves de conos y juego Allen",
+        "Estuche rígido compacto para guardar en casa"
+      ],
+      "pros": [
+        "Cuesta casi lo mismo que comprar las dos herramientas de cassette sueltas de marca cara",
+        "Sirve tanto para ruedas traseras como para montar cassettes en rodillos inteligentes"
+      ],
+      "cons": [
+        "No incluye llave dinamométrica de 40 Nm (el apriete final se hace a pulso firme)"
+      ],
+      "analysis": "Si nunca has tocado el cassette de tu bicicleta ni quieres gastar cien euros en herramientas profesionales para cambiarlo una vez al año o montarlo en tu rodillo, el maletín BikeHand de 18 piezas trae exactamente el dúo necesario: la llave de cadena y el extractor Shimano/SRAM con su maneral largo. Además te queda cubierto todo el mantenimiento básico de cadena, pedales y radios.",
+      "queryES": "BikeHand kit herramientas bicicleta maletin",
+      "queryUS": "BikeHand bike repair tool kit"
+    },
+    {
+      "name": "Wahoo KICKR Core",
+      "badge": "Rodillo compatible con tu cassette",
+      "bestFor": "Montar un cassette de 8–12 velocidades en menos de 5 minutos para entrenar en casa",
+      "priceRange": "499 – 599 € / $",
+      "keySpecs": [
+        "Núcleo estándar Shimano/SRAM HG preinstalado",
+        "Incluye arandela espaciadora de 1,85 mm para cassettes de 8, 9 y 10 velocidades",
+        "Compatible con cassettes de 11v y 12v de carretera directamente",
+        "Opcionalmente compatible con Zwift Cog"
+      ],
+      "pros": [
+        "El cambio o montaje del cassette se realiza exactamente igual que en una rueda trasera",
+        "Arandela espaciadora ya incluida en la caja"
+      ],
+      "cons": [
+        "La versión estándar viene sin cassette: necesitas montarlo tú o en tienda"
+      ],
+      "analysis": "Uno de los motivos más frecuentes por los que los ciclistas aprenden a montar un cassette en casa es al recibir un rodillo de transmisión directa como el Wahoo KICKR Core. Al sacar el rodillo de la caja, enroscar tu cassette nuevo en su núcleo HG lleva apenas tres minutos y solo requiere el vaso extractor (sin llave de cadena para apretar).",
+      "queryES": "Wahoo KICKR Core rodillo bicicleta",
+      "queryUS": "Wahoo KICKR Core smart trainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "herramientas-exactas-segun-tu-tuerca",
+      "heading": "Herramientas exactas que necesitas (y diferencias Shimano vs. Campagnolo)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes compran solo el vaso extractor de cassette y se sorprenden al ver que, cuando giran la llave hacia la izquierda para soltar la tuerca, todo el cassette gira loco acompañando el movimiento de la rueda libre. Por eso para DESMONTAR necesitas dos manos y dos herramientas: una llave de cadena (chain whip) que abraza y sujeta los piñones en sentido horario, y el vaso extractor estriado para girar la tuerca de cierre en sentido antihorario.",
+        "El vaso extractor estándar de 12 estrías (tipo Park Tool FR-5.2) sirve para el 95 % de cassettes del mercado: Shimano HG, Shimano Micro Spline, SRAM PG/XG/XDR y la mayoría de discos de freno Centerlock. Solo las bicicletas con transmisión Campagnolo (13 estrías distintas) requieren un extractor específico de Campagnolo."
+      ],
+      "table": {
+        "caption": "Compatibilidad de extractores y arandelas espaciadoras al montar cassette",
+        "headers": [
+          "Tipo de cassette / núcleo",
+          "Extractor necesario",
+          "Arandela 1,85 mm en núcleo HG 11v"
+        ],
+        "rows": [
+          [
+            "Shimano / SRAM 8, 9, 10 velocidades",
+            "Estándar 12 estrías (Shimano/SRAM)",
+            "SÍ (obligatoria antes de meter el cassette)"
+          ],
+          [
+            "Shimano / SRAM 11v MTB (11-40/42/51T)",
+            "Estándar 12 estrías (Shimano/SRAM)",
+            "SÍ (los cassettes MTB 11v son más estrechos)"
+          ],
+          [
+            "Shimano 11v y 12v Carretera",
+            "Estándar 12 estrías (Shimano/SRAM)",
+            "NO (entra directo sin arandela)"
+          ],
+          [
+            "SRAM 12v XDR (Carretera/Gravel)",
+            "Estándar 12 estrías (Shimano/SRAM)",
+            "Núcleo XDR específico (sin arandela en ruta)"
+          ],
+          [
+            "Campagnolo 10 / 11 / 12v",
+            "Extractor específico Campagnolo",
+            "Núcleo Campagnolo específico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-para-desmontar-el-cassette-viejo",
+      "heading": "Cómo desmontar el cassette viejo paso a paso sin hacerte daño",
+      "level": 2,
+      "paragraphs": [
+        "1. Saca la rueda trasera de la bicicleta (o coloca el rodillo firme en el suelo). 2. Inserta el vaso extractor en el centro de la tuerca de cierre del cassette. Si tiene pasador guía, asegúrate de que entra bien recto para no mellar las estrías de aluminio. 3. Coloca la llave de cadena alrededor de uno de los piñones intermedios o grandes (por ejemplo el 3.º o 4.º piñón) enrollándola hacia la derecha (en sentido horario).",
+        "4. Posiciona los mangos de ambas herramientas formando una «V» abierta para poder hacer fuerza apretando o empujando hacia abajo con seguridad (nunca empujes hacia los dientes afilados del cassette para no cortarte los nudillos si resbala). 5. Gira la llave del extractor en sentido antihorario mientras mantienes firme la llave de cadena hasta oír un chasquido seco y desenrosca la tuerca con la mano."
+      ],
+      "callout": {
+        "label": "Orden de los piñones y arandelas",
+        "text": "Al sacar los piñones sueltos pequeños y sus separadores de plástico del núcleo, átalos en orden con una brida o déjalos en fila sobre un trapo limpio para no equivocarte si vas a volver a montar el mismo cassette."
+      }
+    },
+    {
+      "id": "limpieza-del-nucleo-e-instalacion-a-40-nm",
+      "heading": "Limpieza del núcleo, guía de estría ancha y apriete final a 40 Nm",
+      "level": 2,
+      "paragraphs": [
+        "Antes de instalar el cassette nuevo, limpia con un trapo los surcos del núcleo (freehub) y aplica una película finísima de grasa si el núcleo es de acero o aluminio. Fíjate en las estrías del núcleo Shimano HG: todas son iguales excepto una que es más ancha (o más estrecha según versión), haciendo imposible montar los piñones del revés.",
+        "Desliza el bloque de piñones grandes, los separadores y los piñones pequeños respetando siempre esa estría guía (los números grabados de dientes miran hacia fuera). Enrosca la tuerca de cierre primero con los dedos para asegurarte de que entra recta sin trasroscar. Por último, usa el vaso extractor (sin llave de cadena, porque el trinquete del núcleo bloquea al apretar) y gira en sentido horario hasta alcanzar 40 Nm (un apriete firme con llave larga, sintiendo los 3 o 4 clics dentados de la arandela de bloqueo)."
+      ]
+    },
+    {
+      "id": "cuando-toca-cambiar-el-cassette-y-la-cadena",
+      "heading": "Cuándo debes cambiar el cassette (y por qué siempre con cadena nueva)",
+      "level": 2,
+      "paragraphs": [
+        "Si cambias la cadena a tiempo al 0,5 % de desgaste, un cassette suele durar entre tres y cuatro cadenas (10.000–15.000 km). Si en cambio dejas estirar la cadena más allá del 0,75–1 %, los dientes del cassette se afilan en forma de aleta de tiburón; cuando pongas una cadena nueva, ésta saltará al hacer fuerza en los piñones que más usas, señal inequívoca de que toca cambiar también el cassette."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito la llave de cadena para apretar un cassette nuevo en el rodillo o en la rueda?",
+      "answer": "No. Al girar en sentido horario para apretar la tuerca de cierre, el mecanismo interno de trinquetes del núcleo se bloquea automáticamente y hace tope por sí mismo. La llave de cadena solo es necesaria para aflojar y desmontar."
+    },
+    {
+      "question": "¿Qué pasa si no pongo la arandela espaciadora de 1,85 mm con un cassette de 9 o 10v en un rodillo?",
+      "answer": "La tuerca de cierre llegará al final de la rosca del núcleo antes de presionar los piñones, dejando todo el cassette bailando lateralmente con varios milímetros de holgura y haciendo imposible ajustar el cambio."
+    },
+    {
+      "question": "¿Es imprescindible una llave dinamométrica para apretar el cassette a 40 Nm?",
+      "answer": "Es recomendable si eres perfeccionista, pero la tuerca de cierre del cassette lleva unas estrías dentadas que avisan por tacto y sonido al apretar firme con una llave de 25–30 cm. Lo único que debes evitar es usar un tubo enorme y pasarte de fuerza si la tuerca es de aluminio ligero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "normativa-bicicleta-electrica-espana-epac-vs-america"
+  ],
+  "wordCount": 1269,
+  "readTime": "7 min de lectura"
+}

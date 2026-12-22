@@ -1,0 +1,250 @@
+{
+  "id": 153,
+  "slug": "guia-tallas-bicicletas-trek-marlin-domane-madone",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas Trek: Cómo Elegir Entre M, M/L y L en Marlin, Procaliber y Domane",
+  "metaDescription": "Explicamos el tallaje oficial de Trek incluyendo su famosa talla intermedia M/L (18,5\" / 56 cm) para carretera y montaña.",
+  "primaryKeyword": "guia tallas bicicletas trek marlin domane madone",
+  "secondaryKeywords": [
+    "guia tallas bicicletas trek marlin domane madone espana",
+    "guia tallas bicicletas trek marlin domane madone latinoamerica",
+    "guia practica guia tallas bicicletas trek marlin domane madone"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Varia RTL515",
+    "Shimano PD-M520"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Trek MTB (Marlin/Procaliber) & Carretera (Domane/Émonda/Madone)",
+    "sizingStandard": "Talla exclusiva M/L (18,5\" MTB) y escala 47–62 cm en Ruta",
+    "compatibility": "Smart Wheel Size (27,5\" en XS/S y 29\" desde M en Marlin)",
+    "keyAlert": "Si mides entre 1,73 m y 1,80 m, la talla M/L de Trek suele encajar mucho mejor que forzar una M corta o una L demasiado larga."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Trek destaca en montaña (Marlin, X-Caliber, Procaliber) por incluir la talla intermedia M/L (18,5 pulgadas), pensada específicamente para ciclistas de entre 173 y 180 cm con 81–85 cm de entrepierna que en otras marcas quedan atrapados entre la M y la L. En carretera (Domane, Madone), Trek talla en centímetros pares de 47 a 62 cm, donde una 54 equivale a estaturas de 168–174 cm y una 56 cubre de 174 a 180 cm.",
+  "products": [
+    {
+      "name": "Garmin Varia RTL515",
+      "badge": "Seguridad trasera para tu Domane o Madone",
+      "bestFor": "Ciclistas de carretera que ruedan solos en vías abiertas",
+      "priceRange": "155 – 195 € / $",
+      "keySpecs": [
+        "Radar trasero de 140 metros de alcance + luz diurna de 65 lúmenes",
+        "Alertas visuales y sonoras en ciclocomputadores Garmin, Wahoo y Hammerhead",
+        "Compatible con tijas redondas y tijas D-shaped de Trek Domane/Madone mediante adaptador",
+        "Autonomía de hasta 16 horas en modo destello diurno"
+      ],
+      "pros": [
+        "Aumenta radicalmente la anticipación frente a coches que se acercan por detrás",
+        "Incluye adaptadores de goma para tijas aero y perfil en D",
+        "Visible hasta a 1,6 km bajo sol intenso"
+      ],
+      "cons": [
+        "Precio elevado frente a una luz trasera convencional",
+        "En tijas muy cortas con bolsa de sillín requiere soporte de raíles"
+      ],
+      "analysis": "Muchos modelos actuales de Trek Domane y Madone utilizan tijas de sillín con perfil aero o en forma de D (Seatmast). El Garmin Varia RTL515 incluye cuñas de goma específicas en la caja para abrazar sin holguras tanto tijas redondas de MTB como perfiles aero de carretera, integrándose además con la pantalla de tu GPS para avisarte con antelación cada vez que un vehículo se aproxima por detrás.",
+      "queryES": "Garmin Varia RTL515 radar bicicleta",
+      "queryUS": "Garmin Varia RTL515 rearview radar"
+    },
+    {
+      "name": "Shimano PD-M520",
+      "badge": "Pedales ideales para Trek Marlin y Procaliber",
+      "bestFor": "Estrenar tu MTB Trek con enganche SPD fiable y duradero",
+      "priceRange": "30 – 42 € / $",
+      "keySpecs": [
+        "Doble cara de enganche SPD con tensión regulable por Allen de 3 mm",
+        "Eje sellado de acero cromoly resistente al agua y al polvo",
+        "Diseño abierto que evita atascos de barro",
+        "Incluye calas SM-SH51 listas para montar"
+      ],
+      "pros": [
+        "Relación calidad-durabilidad difícil de igualar",
+        "Permiten ajustar la dureza al mínimo durante tus primeras salidas",
+        "Compatibles con cualquier biela estándar de 9/16\""
+      ],
+      "cons": [
+        "Requieren zapatillas específicas de montaña de 2 tornillos",
+        "Plataforma pequeña para pedalear sin calas"
+      ],
+      "analysis": "Como la mayoría de bicicletas de montaña de gama media y alta como la Trek Marlin o Procaliber se entregan con pedales de plataforma básicos de plástico (o sin pedales), montar unos Shimano PD-M520 es la primera mejora lógica. Al fijar el pie en la posición correcta respecto al eje, aprovechas al máximo la geometría y la altura de sillín calculada para tu talla Trek.",
+      "queryES": "Shimano PD-M520 pedales mtb",
+      "queryUS": "Shimano PD-M520 SPD mountain pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-tallas-trek-mtb-marlin-procaliber",
+      "heading": "Tabla oficial de tallas Trek MTB (Marlin, X-Caliber, Procaliber, Top Fuel)",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja del catálogo de montaña de Trek es su talla intermedia M/L (18,5 pulgadas nominales), que divide el salto habitual entre la M (17,5\") y la L (19,5\"). Esto resulta decisivo para la estatura media masculina y femenina en España y Latinoamérica, donde muchísimos ciclistas miden entre 1,73 m y 1,80 m y suelen encontrarse incómodos tanto en una M justa como en una L larga.",
+        "Además, en la familia Marlin, Trek aplica el criterio Smart Wheel Size: las tallas XXS, XS y S equipan ruedas de 27,5 pulgadas (o 26\" en XXS) para mantener una altura libre segura sobre el cuadro, mientras que desde la talla M hasta la XXL todas montan ruedas de 29 pulgadas."
+      ],
+      "table": {
+        "caption": "Tabla de tallas Trek MTB (Marlin / Procaliber) por estatura y entrepierna",
+        "headers": [
+          "Talla Trek",
+          "Pulgadas",
+          "Tamaño rueda (Marlin)",
+          "Estatura recomendada",
+          "Entrepierna aprox."
+        ],
+        "rows": [
+          [
+            "XS",
+            "13,5\"",
+            "27,5\"",
+            "145 – 155 cm",
+            "69 – 73 cm"
+          ],
+          [
+            "S",
+            "15,5\"",
+            "27,5\"",
+            "155 – 165 cm",
+            "74 – 78 cm"
+          ],
+          [
+            "M",
+            "17,5\"",
+            "29\"",
+            "165 – 173 cm",
+            "77 – 81 cm"
+          ],
+          [
+            "M/L",
+            "18,5\"",
+            "29\"",
+            "173 – 180 cm",
+            "81 – 85 cm"
+          ],
+          [
+            "L",
+            "19,5\"",
+            "29\"",
+            "180 – 188 cm",
+            "84 – 89 cm"
+          ],
+          [
+            "XL",
+            "21,5\"",
+            "29\"",
+            "188 – 195 cm",
+            "89 – 92 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tabla-tallas-trek-carretera-domane-madone",
+      "heading": "Tabla de tallas Trek Carretera (Domane, Émonda y Madone)",
+      "level": 2,
+      "paragraphs": [
+        "En bicicletas de carretera, Trek utiliza numeración en centímetros (47, 50, 52, 54, 56, 58, 60 y 62 cm). Aquí es muy importante prestar atención a un detalle que confunde a muchos compradores: el tallaje de Trek en ruta corre ligeramente más pequeño que el estándar clásico europeo. Por ejemplo, una Trek talla 56 suele corresponder en alcance a lo que otras marcas venden como 54–55 o talla M/L.",
+        "También cambia notablemente el enfoque postural entre modelos. La Trek Domane presenta una geometría Endurance con un tubo de dirección más alto (mayor Stack) y alcance contenido para rutas largas; en cambio, la Madone utiliza una geometría H1.5 más baja y agresiva."
+      ],
+      "table": {
+        "caption": "Tabla orientativa de tallas Trek en carretera (Domane / Madone)",
+        "headers": [
+          "Talla Trek",
+          "Estatura recomendada",
+          "Entrepierna aprox.",
+          "Stack / Reach Domane aprox."
+        ],
+        "rows": [
+          [
+            "50 cm",
+            "158 – 163 cm",
+            "72 – 76 cm",
+            "546 / 368 mm"
+          ],
+          [
+            "52 cm",
+            "163 – 168 cm",
+            "76 – 79 cm",
+            "561 / 374 mm"
+          ],
+          [
+            "54 cm",
+            "168 – 174 cm",
+            "78 – 82 cm",
+            "575 / 377 mm"
+          ],
+          [
+            "56 cm",
+            "174 – 180 cm",
+            "81 – 85 cm",
+            "591 / 380 mm"
+          ],
+          [
+            "58 cm",
+            "180 – 185 cm",
+            "84 – 88 cm",
+            "611 / 383 mm"
+          ],
+          [
+            "60 cm",
+            "185 – 191 cm",
+            "87 – 91 cm",
+            "632 / 387 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-elegir-entre-m-ml-y-l-en-trek",
+      "heading": "Cómo decidir entre M, M/L y L si estás en la frontera de estatura",
+      "level": 2,
+      "paragraphs": [
+        "Si mides 1,73 m exactos y dudas entre M y M/L en una Marlin o Procaliber, la clave está en tu medida de entrepierna y longitud de potencia. Si tu entrepierna mide 79–80 cm (piernas algo más cortas que la media), la talla M te dará mayor altura libre sobre el tubo horizontal y una bici más juguetona en senderos revirados.",
+        "Si por el contrario mides 1,74–1,79 m con 82–84 cm de entrepierna, la talla M/L es casi siempre la ganadora porque te evita llevar la tija demasiado sacada con mucha caída hacia el manillar. Del mismo modo, si mides 1,80 m y dudas entre M/L y L, elige M/L para conducción ágil en Trail/XC o sube a L si tienes brazos largos y ruedas principalmente por pistas rápidas."
+      ],
+      "callout": {
+        "label": "Detalle de la tija Seatmast en Domane/Madone",
+        "text": "Algunos modelos de carbono Trek usan mástil de sillín (Seatmast cap) con margen limitado de subida/bajada; confirma que tu altura de sillín entra en la talla elegida antes de comprar."
+      }
+    },
+    {
+      "id": "diferencia-talla-marlin-gen-2-vs-gen-3",
+      "heading": "Qué cambia en la Trek Marlin Gen 3 frente a generaciones anteriores",
+      "level": 2,
+      "paragraphs": [
+        "Trek actualizó la geometría de la popular Marlin en su tercera generación (Gen 3), lanzando el ángulo de dirección a 66,5° (más tumbado para bajar con más seguridad) y alargando el Reach unos 15–20 mm en cada talla respecto a la Gen 2, acompañándolo de potencias más cortas.",
+        "A pesar de ese cambio moderno hacia el Trail ligero, las recomendaciones de estatura de Trek para cada letra (M, M/L, L) se mantienen consistentes porque la potencia corta compensa el cuadro más largo. Simplemente notarás una bicicleta más estable en bajadas rápidas sin perder comodidad en subidas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué talla es la M/L en Trek y a qué equivale?",
+      "answer": "La M/L de Trek equivale a 18,5 pulgadas en montaña y está pensada para ciclistas de entre 173 y 180 cm de altura (81–85 cm de entrepierna). En carretera su equivalente aproximado es la talla 56 de Trek."
+    },
+    {
+      "question": "¿Qué talla de Trek Marlin necesito si mido 1,75 m?",
+      "answer": "Con 1,75 m entras de lleno en la talla M/L (18,5\") con ruedas de 29 pulgadas. Es precisamente la estatura para la que Trek creó esta talla intermedia."
+    },
+    {
+      "question": "¿La Trek Domane talla igual que una Orbea o Specialized?",
+      "answer": "No exactamente. Trek suele marcar un número más arriba respecto a su Reach real: una Trek Domane talla 56 tiene un alcance de 380 mm, muy cercano al de muchas tallas 54 o M de otras marcas, aunque con una pipa delantera alta muy cómoda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta"
+  ],
+  "wordCount": 1286,
+  "readTime": "7 min de lectura"
+}

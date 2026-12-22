@@ -1,0 +1,181 @@
+{
+  "id": 217,
+  "slug": "zapatillas-bicicleta-spinning-indoor-que-calas-llevan",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Qué Calas y Zapatillas Necesitas para Bicicleta de Spinning o Ciclo Indoor",
+  "metaDescription": "Confirmamos el estándar universal SPD de 2 tornillos en gimnasios, diferencias con Look Delta (Peloton) y cómo elegir zapatillas transpirables.",
+  "primaryKeyword": "zapatillas bicicleta spinning indoor que calas llevan",
+  "secondaryKeywords": [
+    "zapatillas bicicleta spinning indoor que calas llevan espana",
+    "zapatillas bicicleta spinning indoor que calas llevan latinoamerica",
+    "guia practica zapatillas bicicleta spinning indoor que calas llevan"
+  ],
+  "amazonBrandsModels": [
+    "Shimano SM-SH51",
+    "Shimano SH-XC300"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Spinning / Ciclo Indoor / Peloton / Gimnasio",
+    "sizingStandard": "Calas SPD de 2 tornillos (95 % gimnasios) | Look Delta (Peloton)",
+    "compatibility": "Zapatillas suela MTB/Indoor con 2 ranuras paralelas",
+    "keyAlert": "Las calas NO vienen incluidas dentro de la caja de las zapatillas: debes comprar el juego de calas Shimano SPD aparte."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El 95 % de bicicletas de spinning en gimnasios de España y Latinoamérica (Technogym, Keiser, Schwinn, Body Bike) utilizan el sistema universal Shimano SPD de 2 tornillos. Necesitas unas zapatillas con suela compatible con 2 tornillos (tipo MTB o ciclo indoor) y comprar aparte unas calas Shimano SM-SH51 o SM-SH56. La única gran excepción es la bicicleta Peloton original, que utiliza calas Look Delta de 3 tornillos.",
+  "products": [
+    {
+      "name": "Shimano SM-SH51",
+      "badge": "Cala Estándar Gimnasio",
+      "bestFor": "Enganchar en cualquier bicicleta de spinning comercial con pedal SPD",
+      "priceRange": "11 – 16 € / $",
+      "keySpecs": [
+        "Sistema Shimano SPD universal de 2 tornillos en acero forjado",
+        "Liberación lateral firme al girar el talón hacia fuera",
+        "Incluye las dos pletinas y los 4 tornillos Allen de 4 mm",
+        "Compatible con todas las zapatillas de suela MTB e indoor"
+      ],
+      "pros": [
+        "Encaja a la perfección en pedales de Keiser, Technogym, Schwinn y BH",
+        "Acero muy duradero que no se desgasta al caminar por el vestuario",
+        "Evita que el pie se suelte por accidente al hacer sprints de pie"
+      ],
+      "cons": [
+        "Requiere llave Allen de 4 mm para instalar y apretar fuerte (5–6 Nm)",
+        "Si eres principiante nervioso, la versión plateada SM-SH56 suelta más fácil"
+      ],
+      "analysis": "Muchos usuarios compran sus primeras zapatillas de spinning y descubren en el vestuario que la caja no trae calas. Las Shimano SM-SH51 son el estándar de acero que encaja en prácticamente todos los pedales mixtos de gimnasio. Si prefieres una liberación aún más suave hacia cualquier ángulo, puedes optar por sus hermanas plateadas SM-SH56.",
+      "queryES": "Shimano SM-SH51 calas SPD spinning",
+      "queryUS": "Shimano SM-SH51 SPD cleats"
+    },
+    {
+      "name": "Shimano SH-XC300",
+      "badge": "Zapatilla Transpirable Top",
+      "bestFor": "Clases intensas de ciclo indoor y uso mixto posterior en MTB o gravel",
+      "priceRange": "85 – 110 € / $",
+      "keySpecs": [
+        "Suela compatible con calas SPD de 2 tornillos con tacos de goma estables",
+        "Dial giratorio BOA L6 para ajuste milimétrico sin puntos de presión",
+        "Empeine de piel sintética microperforada de alta ventilación",
+        "Entresuela rígida de nailon reforzado con fibra de vidrio (índice rigidez 5)"
+      ],
+      "pros": [
+        "Permite caminar sin resbalar por el suelo del gimnasio porque la cala queda hundida",
+        "Excelente ventilación para clases de 50 minutos con mucho calor",
+        "El dial BOA permite aflojar un clic rápido si el pie se hincha a mitad de clase"
+      ],
+      "cons": [
+        "Horma algo estrecha; conviene pedir media o una talla más según tu largo en cm",
+        "No incluye las calas SPD en la caja"
+      ],
+      "analysis": "La Shimano SH-XC300 es una de las zapatillas más cómodas y duraderas para ciclo indoor. Al contar con un cierre BOA uniforme, suela suficientemente rígida para no clavar el pedal en el arco plantar y tacos de goma que protegen la cala al caminar hacia las duchas, supera ampliamente a las zapatillas blandas de fitness.",
+      "queryES": "Shimano SH-XC300 zapatillas ciclismo SPD",
+      "queryUS": "Shimano SH-XC300 mountain cycling shoes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estandar-spd-vs-look-delta-peloton",
+      "heading": "SPD (2 tornillos) frente a Look Delta (3 tornillos): confirma tu pedal",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar zapatillas, echa un vistazo al pedal de la bicicleta donde entrenas. En la gran mayoría de gimnasios, las bicicletas montan un pedal mixto metálico: por un lado tiene una correa o rastral para zapatillas deportivas normales y por el otro tiene un enganche metálico pequeño en forma de pinza. Ese enganche es casi siempre el estándar Shimano SPD de 2 tornillos.",
+        "La única excepción habitual en hogares y hoteles estadounidenses o europeos es la bicicleta Peloton (que usa calas rojas Look Delta de 3 tornillos, grandes y triangulares) o algunas bicicletas antiguas con cala Look Keo. Si compras unas zapatillas de carretera puras de 3 agujeros para un gimnasio normal, no podrás atornillar las calas SPD sin un adaptador voluminoso que resbala al andar."
+      ],
+      "table": {
+        "caption": "Identificación rápida de calas según la bicicleta de ciclo indoor",
+        "headers": [
+          "Marca de bici / Gimnasio",
+          "Sistema de cala habitual",
+          "Tornillos en suela",
+          "¿Se puede caminar cómodo?"
+        ],
+        "rows": [
+          [
+            "Technogym, Keiser, Schwinn, Body Bike, BH",
+            "Shimano SPD",
+            "2 tornillos paralelos",
+            "Sí (cala empotrada en taco)"
+          ],
+          [
+            "Peloton Bike / Bike+",
+            "Look Delta (9° flotación)",
+            "3 tornillos en triángulo",
+            "No (cala saliente de plástico)"
+          ],
+          [
+            "Bicicletas domésticas básicas sin clip",
+            "Solo rastral / puntera",
+            "Cualquier deportiva",
+            "Sí"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ventajas-reales-zapatillas-rigidas-spinning",
+      "heading": "Por qué merece la pena dejar las deportivas blandas en casa",
+      "level": 2,
+      "paragraphs": [
+        "Entrenar spinning con zapatillas de running tiene dos inconvenientes claros: primero, la suela blanda de espuma se dobla sobre el pedal concentrando toda la presión en los metatarsos, lo que provoca hormigueo y ardor en la planta del pie tras 30 minutos. Segundo, solo puedes empujar hacia abajo, perdiendo estabilidad en los sprints rápidos de pie a 110 pedaladas por minuto.",
+        "Unas zapatillas de ciclismo con suela rígida reparten la fuerza por toda la planta del pie, permiten pedalear de forma más redonda sin que el pie baile dentro del rastral y mejoran la alineación de la rodilla."
+      ]
+    },
+    {
+      "id": "transpirabilidad-y-talla-en-centimetros",
+      "heading": "Transpirabilidad y cómo elegir la talla exacta por centímetros",
+      "level": 2,
+      "paragraphs": [
+        "En una sala de ciclo indoor no hay viento que refrigere los pies como en la carretera. Busca zapatillas con paneles amplios de malla transpirable o microperforaciones y evita modelos cerrados de invierno o impermeables. Además, el pie tiende a dilatarse ligeramente tras 40 minutos de ejercicio intenso.",
+        "No te fíes de tu talla habitual de calle sin medir: apoya el talón contra la pared sobre un folio, marca la punta del dedo más largo, mide los centímetros exactos y suma 0,5 cm de margen para buscar el equivalente en la tabla oficial en centímetros (JP/CM) del fabricante."
+      ],
+      "bullets": [
+        "Shimano suele tallar ligeramente pequeño: casi todo el mundo necesita una talla europea más que en calzado de calle.",
+        "Si tus pies son anchos, busca modelos con dos velcros anchos o cierre BOA con versión 'Wide'."
+      ],
+      "callout": {
+        "label": "Colocación básica de la cala",
+        "text": "Sitúa el centro de la cala SPD justo debajo de la articulación del juanete (primer metatarsiano) o un par de milímetros hacia atrás. Alinea la cala recta respecto al eje longitudinal de la suela y aprieta los dos tornillos con firmeza a 5–6 Nm."
+      }
+    },
+    {
+      "id": "mantenimiento-higiene-calzado-indoor",
+      "heading": "Cuidado de las zapatillas tras la clase",
+      "level": 2,
+      "paragraphs": [
+        "Al terminar la sesión, saca las plantillas interiores y deja las zapatillas aireándose fuera de la bolsa del gimnasio para evitar malos olores y humedad acumulada. Comprueba cada dos meses que los dos tornillos de la cala siguen bien apretados, ya que el giro continuo al desenganchar puede aflojarlos poco a poco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las zapatillas de spinning sirven luego para salir con bicicleta de montaña o gravel?",
+      "answer": "Sí, exactamente las mismas. Cualquier zapatilla de MTB o gravel con anclaje de 2 tornillos SPD funciona a la perfección en el gimnasio y en la montaña. Lo único recomendable es limpiar el barro de los tacos antes de entrar en la sala."
+    },
+    {
+      "question": "¿Qué diferencia hay entre las calas Shimano SM-SH51 (negras) y SM-SH56 (plateadas) en spinning?",
+      "answer": "Las SH51 sueltan solo girando el talón hacia fuera y sujetan con más firmeza si haces sprints muy explosivos de pie. Las SH56 sueltan en varias direcciones (también tirando en diagonal) y resultan más cómodas si te da miedo quedarte enganchado al bajar de la bici."
+    },
+    {
+      "question": "¿Vienen los tornillos y la placa metálica interna con las calas o con las zapatillas?",
+      "answer": "La pletina roscada interna suele venir ya preinstalada dentro de la suela de las zapatillas de ciclismo, mientras que los dos tornillos y la cala metálica vienen siempre dentro del paquete de las calas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta"
+  ],
+  "wordCount": 1171,
+  "readTime": "6 min de lectura"
+}

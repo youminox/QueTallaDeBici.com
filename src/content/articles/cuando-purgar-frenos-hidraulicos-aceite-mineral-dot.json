@@ -1,0 +1,191 @@
+{
+  "id": 238,
+  "slug": "cuando-purgar-frenos-hidraulicos-aceite-mineral-dot",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Cuándo Purgar Frenos Hidráulicos: Aceite Mineral (Shimano) vs Líquido DOT (SRAM)",
+  "metaDescription": "Síntomas de aire en el circuito (maneta esponjosa), por qué jamás se deben mezclar fluidos y cada cuánto renovar el líquido.",
+  "primaryKeyword": "cuando purgar frenos hidraulicos aceite mineral dot",
+  "secondaryKeywords": [
+    "cuando purgar frenos hidraulicos aceite mineral dot espana",
+    "cuando purgar frenos hidraulicos aceite mineral dot latinoamerica",
+    "guia practica cuando purgar frenos hidraulicos aceite mineral dot"
+  ],
+  "amazonBrandsModels": [
+    "BikeHand Kit Herramientas 18p",
+    "Park Tool PCS-10.3"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Gravel / Carretera Disco / E-Bike",
+    "sizingStandard": "Mineral (Shimano/Tektro/Magura) vs DOT 4/5.1 (SRAM/Hope)",
+    "compatibility": "Prohibido mezclar fluidos · Usar jeringas y vasos dedicados",
+    "keyAlert": "Mezclar aceite mineral con líquido DOT hincha y destruye las juntas de goma de pinza y maneta en cuestión de horas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes purgar tus frenos hidráulicos cuando notes la maneta esponjosa, el recorrido llegue casi hasta el puño del manillar o la frenada falle tras descensos largos; como mantenimiento preventivo, conviene renovar el líquido DOT (SRAM/Hope) cada 12 meses porque absorbe humedad, y el aceite mineral (Shimano/Magura/Tektro) cada 18–24 meses. Nunca mezcles ambos fluidos porque destruyen los retenes internos.",
+  "products": [
+    {
+      "name": "BikeHand Kit Herramientas 18p",
+      "badge": "Maletín completo de taller doméstico",
+      "bestFor": "Realizar mantenimiento general, desmontar discos y ajustar frenos en casa",
+      "priceRange": "55 – 75 € / $",
+      "keySpecs": [
+        "18 herramientas específicas de ciclismo en maletín rígido",
+        "Incluye llaves Torx T25 para tornillos de discos de freno y Allen de precisión",
+        "Extractor de cassette, llave de pedalier, tronchacadenas y desmontables",
+        "Acero tratado térmicamente compatible con transmisiones Shimano y SRAM"
+      ],
+      "pros": [
+        "Reúne las llaves Torx T25 y Allen necesarias para manipular pinzas y discos",
+        "Ahorra dinero frente a comprar cada herramienta suelta",
+        "Maletín ordenado fácil de guardar en cualquier armario"
+      ],
+      "cons": [
+        "No incluye jeringas ni embudo específico de purgado",
+        "Calidad de nivel aficionado avanzado, no para uso diario de taller profesional"
+      ],
+      "analysis": "Antes de purgar unos frenos hidráulicos en casa necesitarás retirar las ruedas, desmontar las pastillas para no contaminarlas con líquido y colocar el bloque separador de pistones, además de revisar que los discos estén firmemente apretados con llave Torx T25. El maletín BikeHand de 18 piezas cubre todas esas tareas mecánicas periféricas de tu bicicleta por un precio contenido, evitando improvisar con llaves domésticas que redondean los tornillos pequeños de la tapa del depósito.",
+      "queryES": "BikeHand kit herramientas bicicleta",
+      "queryUS": "BikeHand bike repair tool kit"
+    },
+    {
+      "name": "Park Tool PCS-10.3",
+      "badge": "Caballete imprescindible para purgar sin derrames",
+      "bestFor": "Sujetar la bicicleta estable y nivelar la maneta durante el purgado",
+      "priceRange": "210 – 260 € / $",
+      "keySpecs": [
+        "Pinza microajustable de liberación rápida compatible con tubos de 22 a 76 mm",
+        "Altura regulable de 99 a 145 cm y rotación de 360° para inclinar el cuadro",
+        "Capacidad máxima de carga de 36 kg (apto para bicicletas eléctricas)",
+        "Base trípode plegable con bandeja portaherramientas integrada"
+      ],
+      "pros": [
+        "Permite inclinar la bicicleta para que las burbujas suban directo al depósito",
+        "Estabilidad total para no volcar el embudo lleno de aceite mineral o DOT",
+        "Soporta bicicletas eléctricas pesadas sin tambalearse"
+      ],
+      "cons": [
+        "Inversión elevada si solo ajustas la bici una vez al año",
+        "Ocupa algo de espacio incluso plegado (~114 cm de largo)"
+      ],
+      "analysis": "Quien ha intentado purgar un freno hidráulico apoyando la bicicleta contra una pared sabe lo fácil que es que el manillar se gire y derrame el vaso de aceite mineral o líquido DOT corrosivo sobre el cuadro y el disco. Un caballete robusto como el Park Tool PCS-10.3 no solo mantiene la bici inmóvil a la altura de tus manos, sino que permite rotar ligeramente el ángulo del cuadro en su mordaza para facilitar que las burbujas atrapadas en el latiguillo suban sin obstáculos hasta la maneta.",
+      "queryES": "Park Tool PCS-10.3 caballete bicicleta",
+      "queryUS": "Park Tool PCS-10.3 bike repair stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sintomas-claros-de-aire-en-el-circuito",
+      "heading": "5 síntomas claros de que tus frenos hidráulicos necesitan un purgado urgente",
+      "level": 2,
+      "paragraphs": [
+        "El circuito hidráulico de un freno de bicicleta es un sistema cerrado lleno de fluido incompresible. Cuando entra aire por un retén desgastado, al cortar un latiguillo o al invertir la bicicleta con pastillas muy gastadas, ese aire sí se comprime al apretar la maneta, arruinando el tacto seco característico.",
+        "Antes de asumir que necesitas purgar, comprueba primero el grosor de las pastillas de freno: si tienen menos de 1 mm de material útil es normal que la maneta baje más. Si las pastillas están bien pero notas alguno de estos cinco síntomas, toca purgar:"
+      ],
+      "bullets": [
+        "Tacto esponjoso o elástico: la maneta sigue cediendo después de que las pastillas toquen el disco.",
+        "Bombear para que frene: necesitas apretar dos o tres veces seguidas la maneta para recuperar firmeza.",
+        "Recorrido excesivo: la palanca llega a tocar tus dedos o el puño en frenadas fuertes.",
+        "Fading en bajadas largas: el freno pierde potencia de golpe al calentarse (agua hervida dentro de líquido DOT viejo).",
+        "Líquido oscuro o turbio al abrir el puerto de purga de la maneta."
+      ]
+    },
+    {
+      "id": "aceite-mineral-vs-liquido-dot-diferencias",
+      "heading": "Aceite Mineral (Shimano/Magura) vs Líquido DOT (SRAM/Hope): diferencias reales",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes de frenos se dividen en dos bandos incompatibles según el fluido que utilizan sus juntas tóricas. Shimano, Tektro, TRP, Campagnolo y Magura emplean aceite mineral (normalmente teñido de rosa, azul o verde). Es un fluido hidrofóbico: no absorbe humedad del aire, no es corrosivo con la pintura del cuadro ni irrita la piel.",
+        "Por su parte, SRAM (Guide, Level, Code, Rival/Force/Red AXS), Avid, Hope y Hayes utilizan líquido de frenos sintético DOT 4 o DOT 5.1 (el mismo estándar que los automóviles). El líquido DOT ofrece un punto de ebullición muy alto, pero es higroscópico: con el paso de los meses absorbe microscópicas partículas de agua a través de los sellos, bajando su temperatura de ebullición y volviéndose corrosivo para la pintura del cuadro si se derrama."
+      ],
+      "table": {
+        "caption": "Comparativa entre frenos de aceite mineral y líquido DOT",
+        "headers": [
+          "Característica",
+          "Aceite Mineral",
+          "Líquido DOT 4 / 5.1"
+        ],
+        "rows": [
+          [
+            "Marcas principales",
+            "Shimano, Tektro, TRP, Magura, Campagnolo",
+            "SRAM, Avid, Hope, Hayes"
+          ],
+          [
+            "¿Absorbe humedad?",
+            "No (hidrofóbico)",
+            "Sí (higroscópico)"
+          ],
+          [
+            "Frecuencia de renovación",
+            "Cada 18 – 24 meses",
+            "Cada 12 meses"
+          ],
+          [
+            "¿Daña la pintura del cuadro?",
+            "No",
+            "Sí, limpiar al instante con agua/alcohol"
+          ],
+          [
+            "Compatibilidad entre sí",
+            "Cero (destruye juntas)",
+            "Cero (destruye juntas)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-nunca-mezclar-aceite-mineral-y-dot",
+      "heading": "Por qué jamás debes mezclar aceite mineral con DOT ni reutilizar jeringas",
+      "level": 2,
+      "paragraphs": [
+        "Las juntas de goma internas de una pinza Shimano están fabricadas con caucho nitrílico (Buna-N) diseñado para resistir hidrocarburos minerales, mientras que las juntas de una pinza SRAM utilizan caucho EPDM formulado específicamente para éteres de glicol (DOT). Si viertes líquido DOT en un freno Shimano, las gomas se hinchan, se ablandan y quedan inutilizables en cuestión de horas; si metes aceite mineral en un freno SRAM, ocurre exactamente lo mismo.",
+        "Por idéntica razón, nunca uses el mismo kit de jeringas para dos bicicletas con marcas distintas de frenos. Aunque laves la jeringa con agua o alcohol, siempre quedan trazas químicas suficientes para contaminar el circuito contrario. Etiqueta tus jeringas con rotulador permanente ('SOLO MINERAL' / 'SOLO DOT')."
+      ],
+      "callout": {
+        "label": "Seguridad con las pastillas",
+        "text": "Retira siempre las pastillas de freno y coloca el bloque separador amarillo/rojo antes de purgar; una sola gota de aceite o DOT inutiliza las pastillas por completo."
+      }
+    },
+    {
+      "id": "purgado-rapido-de-maneta-vs-purgado-completo",
+      "heading": "Cuándo basta un purgado rápido de vaso en la maneta y cuándo cambiar todo el fluido",
+      "level": 2,
+      "paragraphs": [
+        "En frenos Shimano de montaña, muchas veces basta con realizar un 'mini-purgado' superior colocando el embudo roscado en la maneta con un poco de aceite mineral limpio, nivelando la palanca horizontal y dando toques suaves mientras giras el manillar a izquierda y derecha para liberar las microburbujas acumuladas en la parte alta del latiguillo.",
+        "Sin embargo, si el líquido lleva más de un año en frenos DOT o sale negro y espeso en frenos de aceite mineral, el mini-purgado no basta: debes empujar fluido nuevo desde la pinza inferior hasta la maneta superior hasta que salga completamente limpio y sin burbujas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar líquido DOT 5 en lugar de DOT 4 o DOT 5.1 en frenos SRAM?",
+      "answer": "No. El DOT 5 (a secas) tiene base de silicona y es incompatible con el DOT 4 y el DOT 5.1 (base glicol). Usa exclusivamente DOT 4 o DOT 5.1 según indique la tapa de tu maneta."
+    },
+    {
+      "question": "¿Por qué no debo apretar la maneta si tengo la bicicleta boca abajo?",
+      "answer": "Al poner la bicicleta boca abajo, las pequeñas burbujas de aire que pudieran estar arriba en el depósito de la maneta pueden subir hacia la pinza. Si además aprietas la maneta sin la rueda puesta, los pistones saldrán demasiado y se bloquearán cerrados."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que purgar unos frenos Shimano?",
+      "answer": "Si no han perdido tacto ni sufrido golpes, el aceite mineral Shimano aguanta perfectamente entre 18 y 24 meses antes de necesitar una renovación preventiva para mantener la suavidad de los pistones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio"
+  ],
+  "wordCount": 1275,
+  "readTime": "7 min de lectura"
+}

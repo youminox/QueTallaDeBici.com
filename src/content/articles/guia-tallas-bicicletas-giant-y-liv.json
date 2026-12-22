@@ -1,0 +1,201 @@
+{
+  "id": 182,
+  "slug": "guia-tallas-bicicletas-giant-y-liv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas Giant y Liv: TCR, Defy, Talon, Anthem y Revolt",
+  "metaDescription": "Cómo interpretar el tallaje Compact Road de Giant (incluyendo la talla M/L) y las geometrías femeninas Liv por estatura y entrepierna.",
+  "primaryKeyword": "guia tallas bicicletas giant y liv",
+  "secondaryKeywords": [
+    "guia tallas bicicletas giant y liv espana",
+    "guia tallas bicicletas giant y liv latinoamerica",
+    "guia practica guia tallas bicicletas giant y liv"
+  ],
+  "amazonBrandsModels": [
+    "Shimano PD-EH500",
+    "Giro Agilis MIPS"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB (Giant & Liv)",
+    "sizingStandard": "XS, S, M, M/L, L, XL (Compact Road)",
+    "compatibility": "Talla puente exclusiva M/L (1,77 – 1,87 m)",
+    "keyAlert": "No busques tallas numéricas (52, 54, 56) en Giant; su geometría con mucho sloping usa letras y la talla intermedia M/L."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Giant utiliza el tallaje Compact Road por letras (XS, S, M, M/L, L, XL) en lugar de números clásicos en centímetros. Su gran particularidad en carretera y gravel es la talla intermedia M/L, diseñada específicamente para ciclistas de 1,77 a 1,87 m que suelen dudar entre una 54 y una 56. Por su parte, Liv (la marca hermana femenina) ofrece tallas desde XXS hasta L con Reach más corto.",
+  "products": [
+    {
+      "name": "Shimano PD-EH500",
+      "badge": "Pedal versátil para Revolt, Defy o Talon",
+      "bestFor": "Ciclistas que estrenan una Giant o Liv de gravel, híbrida o carretera cómoda",
+      "priceRange": "65 – 85 € / $",
+      "keySpecs": [
+        "Doble cara: anclaje SPD automático + plataforma plana con pines",
+        "Mecanismo Light Action de tensión regulable",
+        "Incluye calas multidireccionales Shimano SM-SH56",
+        "Peso: 383 g el par"
+      ],
+      "pros": [
+        "Ideal para adaptarse con seguridad a una bicicleta nueva de carretera o gravel",
+        "Permite usar la bici también con calzado deportivo urbano",
+        "Rodamientos sellados muy duraderos"
+      ],
+      "cons": [
+        "Algo más pesado que un pedal SPD puro de doble cara",
+        "Requiere un gesto rápido de puntera para buscar la cara automática"
+      ],
+      "analysis": "La mayoría de bicicletas Giant (TCR, Defy, Revolt, Talon) y Liv (Langma, Avail, Devote) se entregan sin pedales o con simples pedales plásticos de prueba. El Shimano PD-EH500 es uno de los complementos más recomendados al estrenar una Revolt de gravel o una Defy de gran fondo si quieres combinar rutas deportivas con calzado automático SPD y paseos ocasionales con zapatillas normales.",
+      "queryES": "Shimano PD-EH500 pedales",
+      "queryUS": "Shimano PD-EH500 pedals"
+    },
+    {
+      "name": "Giro Agilis MIPS",
+      "badge": "Casco ligero carretera y gravel",
+      "bestFor": "Ciclistas de ruta y gravel con Giant TCR, Defy, Revolt o Liv Langma",
+      "priceRange": "75 – 99 € / $",
+      "keySpecs": [
+        "Sistema de protección rotacional MIPS integrado",
+        "Carcasa policarbonato In-Mold con 32 aberturas de ventilación",
+        "Ajuste occipital Roc Loc 5.5 preciso y cómodo",
+        "Peso aproximado: 280 g (talla M)"
+      ],
+      "pros": [
+        "Ventilación excelente en puertos largos de verano",
+        "Estética limpia que combina con bicicletas de carretera y gravel",
+        "Seguridad MIPS certificada a un precio muy contenido"
+      ],
+      "cons": [
+        "Sin visera desmontable si haces MTB técnico con sol bajo",
+        "Horma ligeramente redondeada (conviene medir perímetro craneal)"
+      ],
+      "analysis": "Para acompañar el estreno de una bicicleta de carretera o gravel Giant/Liv, el Giro Agilis MIPS ofrece una protección craneal actualizada con tecnología MIPS y una ventilación notable por debajo de los 100 euros. Su sistema de retención Roc Loc 5.5 permite ajustar tanto la tensión circunferencial como la altura trasera para que no choque con las patillas de las gafas de ciclismo.",
+      "queryES": "Giro Agilis MIPS casco ciclismo",
+      "queryUS": "Giro Agilis MIPS bike helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-compact-road-giant",
+      "heading": "El sistema Compact Road de Giant y el secreto de la talla M/L",
+      "level": 2,
+      "paragraphs": [
+        "A finales de los años noventa, Giant revolucionó los cuadros de carretera introduciendo el diseño Compact Road: un tubo horizontal muy inclinado hacia atrás (sloping) que creaba un triángulo trasero más pequeño, rígido y ligero, permitiendo cubrir todo el espectro de estaturas con menos tallas gracias a tijas de sillín más largas.",
+        "Por eso en modelos como Giant TCR, Defy, Propel o Revolt no verás tallas 52, 54 o 56. En su lugar, Giant ofrece seis tallas claras: XS, S, M, M/L, L y XL. La existencia de la talla M/L es una enorme ventaja para quienes miden entre 1,78 m y 1,85 m: mientras que en otras marcas quedan atrapados entre una 54 pequeña y una 56 larga, en Giant la M/L ofrece un tubo superior efectivo de unos 56–56,5 cm con una pipa de dirección equilibrada."
+      ],
+      "bullets": [
+        "Talla S en TCR/Defy/Revolt: equivale aproximadamente a una 52–53 clásica.",
+        "Talla M en TCR/Defy/Revolt: equivale aproximadamente a una 54–55 clásica.",
+        "Talla M/L en TCR/Defy/Revolt: equivale a una 56 clásica (1,77 – 1,87 m).",
+        "Talla L en Giant: equivale a una 58 clásica (1,83 – 1,93 m)."
+      ]
+    },
+    {
+      "id": "tabla-tallas-giant-carretera-gravel-mtb",
+      "heading": "Tabla oficial de tallas Giant: TCR, Defy, Revolt, Talon y Anthem",
+      "level": 2,
+      "paragraphs": [
+        "Ten en cuenta que Giant diferencia ligeramente el tallaje entre sus bicicletas de carretera/gravel (que incluyen la talla M/L) y sus bicicletas de montaña (Talon, XTC, Anthem, Trance), que pasan directamente de M a L. Consulta la columna correspondiente a tu modelo."
+      ],
+      "table": {
+        "caption": "Guía de estatura recomendada en los modelos principales de Giant",
+        "headers": [
+          "Talla Giant",
+          "Carretera (TCR / Defy)",
+          "Gravel (Revolt)",
+          "MTB (Talon / Anthem / XTC)"
+        ],
+        "rows": [
+          [
+            "XS",
+            "1,57 – 1,69 m",
+            "1,59 – 1,71 m",
+            "1,55 – 1,66 m (27,5\")"
+          ],
+          [
+            "S",
+            "1,65 – 1,75 m",
+            "1,69 – 1,79 m",
+            "1,63 – 1,74 m"
+          ],
+          [
+            "M",
+            "1,71 – 1,81 m",
+            "1,74 – 1,85 m",
+            "1,71 – 1,82 m"
+          ],
+          [
+            "M/L",
+            "1,77 – 1,87 m",
+            "1,80 – 1,90 m",
+            "No disponible en MTB"
+          ],
+          [
+            "L",
+            "1,83 – 1,93 m",
+            "1,85 – 1,95 m",
+            "1,80 – 1,90 m"
+          ],
+          [
+            "XL",
+            "1,89 – 1,99 m",
+            "1,90 – 2,00 m",
+            "1,88 – 1,98 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-tallas-liv-femeninas",
+      "heading": "Liv Cycling: cómo talla la gama femenina frente a Giant",
+      "level": 2,
+      "paragraphs": [
+        "Liv no es simplemente un cambio de colores sobre cuadros Giant: diseña geometrías propias pensadas para las proporciones estadísticas femeninas (piernas proporcionalmente más largas respecto al torso y hombros algo más estrechos). Sus modelos equivalentes (Langma frente a TCR, Avail frente a Defy, Devote frente a Revolt, Tempt frente a Talon) utilizan un Reach ligeramente más corto en cada talla, manillares más estrechos de serie (380–400 mm) y bielas de 165 o 170 mm.",
+        "Además, Liv arranca en una talla XXS capaz de dar cabida a ciclistas desde 1,45 m de estatura con total comodidad. Si eres mujer y mides entre 1,58 m y 1,68 m, la talla S de Liv suele encajar de forma mucho más natural que una XS de Giant, evitando tener que cambiar la potencia por una ultra corta de 60 mm nada más comprarla."
+      ],
+      "callout": {
+        "label": "Referencia rápida Liv (Langma / Avail / Devote)",
+        "text": "XXS: 1,45–1,57 m | XS: 1,53–1,62 m | S: 1,58–1,69 m | M: 1,65–1,76 m | L: 1,73–1,84 m."
+      }
+    },
+    {
+      "id": "entrepierna-y-eleccion-entre-dos-tallas",
+      "heading": "Cómo decidir en Giant si estás en la zona de solapamiento entre tallas",
+      "level": 2,
+      "paragraphs": [
+        "Como habrás visto en la tabla, los rangos de Giant se solapan unos 4 centímetros entre una talla y la siguiente (por ejemplo, con 1,79 m entras tanto en una M como en una M/L en carretera). Para resolver ese empate sin dudar, mide tu entrepierna y observa tus proporciones.",
+        "Si mides 1,79 m con una entrepierna corta (80–82 cm) y brazos largos, la talla M/L te dará el alcance adecuado sin sentirte encogido; pero si tienes las piernas largas (86–88 cm) y torso corto, una M/L podría obligarte a acortar la potencia, mientras que una talla M con la tija subida te ofrecerá una postura más equilibrada. En la gama de gravel Revolt, recuerda además que sus modelos modernos incorporan un chip reversible en la puntera trasera (Flip Chip) que alarga 1 cm la distancia entre ejes y permite montar cubiertas de hasta 53 mm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué talla numérica equivale una talla M de Giant TCR?",
+      "answer": "Una talla M en Giant TCR o Defy tiene un tubo superior efectivo de 55,0 cm (TCR) o 54,5 cm (Defy), por lo que equivale aproximadamente a una talla 54 estándar de marcas como Specialized o Cannondale."
+    },
+    {
+      "question": "¿Qué talla de Giant Talon necesito si mido 1,78 m?",
+      "answer": "Con 1,78 m encajas en el centro-alto de la talla M en Giant Talon (1,71–1,82 m), siendo la elección más ágil y manejable para senderos. Solo deberías mirar la talla L (1,80–1,90 m) si tienes brazos muy largos y prefieres mayor estabilidad en pistas rápidas."
+    },
+    {
+      "question": "¿Pueden usar bicicletas Liv los hombres o bicicletas Giant las mujeres?",
+      "answer": "Por supuesto. Las etiquetas de género en bicicletas son solo referencias estadísticas de proporciones corporales. Un hombre de estatura baja o torso corto puede ir comodísimo en una Liv, y una mujer alta con torso largo puede encontrar su ajuste perfecto en una Giant."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa"
+  ],
+  "wordCount": 1238,
+  "readTime": "6 min de lectura"
+}

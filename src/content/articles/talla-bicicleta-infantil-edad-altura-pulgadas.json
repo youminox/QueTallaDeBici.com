@@ -1,0 +1,216 @@
+{
+  "id": 89,
+  "slug": "talla-bicicleta-infantil-edad-altura-pulgadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Guía de Tallas de Bicicleta Infantil por Edad y Estatura (12\" a 24\")",
+  "metaDescription": "Tabla real de ruedas de 12, 14, 16, 18, 20 y 24 pulgadas según altura y entrepierna infantil para que aprendan seguros sin caídas.",
+  "primaryKeyword": "talla bicicleta infantil edad altura pulgadas",
+  "secondaryKeywords": [
+    "talla bicicleta infantil edad altura pulgadas espana",
+    "talla bicicleta infantil edad altura pulgadas latinoamerica",
+    "guia practica talla bicicleta infantil edad altura pulgadas"
+  ],
+  "amazonBrandsModels": [
+    "RoyalBaby Freestyle",
+    "Abus Smiley 3.0"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Infantil / Aprendizaje / Júnior",
+    "sizingStandard": "Diámetro de rueda (12\" a 24\") según estatura",
+    "compatibility": "Altura mínima de sillín vs Entrepierna del niño",
+    "keyAlert": "Nunca compres una bici infantil 'para que le dure varios años': si el niño no apoya los pies en el suelo al parar, perderá la confianza y caerá."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bicicletas infantiles se tallan por el diámetro de sus ruedas en pulgadas (12\", 14\", 16\", 18\", 20\" y 24\") y deben elegirse por la estatura y entrepierna del niño, nunca solo por su edad. Como referencia rápida: 12\" sirve de 85 a 100 cm; 14\" de 95 a 110 cm; 16\" de 105 a 120 cm; 20\" de 115 a 135 cm; y 24\" de 130 a 150 cm.",
+  "products": [
+    {
+      "name": "RoyalBaby Freestyle",
+      "badge": "Referencia infantil en varias pulgadas",
+      "bestFor": "Niños de 2 a 9 años que buscan bicicleta resistente con geometría adaptada",
+      "priceRange": "135 – 195 € / $",
+      "keySpecs": [
+        "Disponible en 12, 14, 16, 18 y 20 pulgadas",
+        "Manetas de freno de corto alcance para manos pequeñas",
+        "Cubrecadenas integral y ruedines desmontables incluidos en tallas pequeñas",
+        "Tija de sillín y potencia ajustables en altura"
+      ],
+      "pros": [
+        "Amplio abanico de tamaños intermedios como 14\" y 18\" para no forzar saltos",
+        "Frenos fáciles de accionar con poca fuerza infantil",
+        "Neumáticos anchos estables que absorben baches en parque y acera"
+      ],
+      "cons": [
+        "El cuadro de acero es algo más pesado que modelos premium de aluminio",
+        "Requiere revisar el ajuste de frenos tras el montaje inicial en casa"
+      ],
+      "analysis": "La RoyalBaby Freestyle destaca en Amazon por ofrecer tallas intermedias clave como 14 y 18 pulgadas, evitando tener que saltar directamente de 12 a 16 o de 16 a 20 pulgadas cuando un niño está en una estatura límite. Sus manetas de freno están acercadas al puño para que los dedos pequeños puedan frenar sin soltar el manillar, y su sillín incorpora en las tallas pequeñas un asa trasera integrada para que los padres puedan acompañar el equilibrio sin encorvarse en exceso.",
+      "queryES": "RoyalBaby Freestyle bicicleta infantil",
+      "queryUS": "RoyalBaby Freestyle kids bike"
+    },
+    {
+      "name": "Abus Smiley 3.0",
+      "badge": "Seguridad esencial desde la primera bici",
+      "bestFor": "Niños en bicicletas sin pedales (12\") hasta bicicletas de 16\"–18\"",
+      "priceRange": "32 – 45 € / $",
+      "keySpecs": [
+        "Fabricación In-Mold con nuca y sienes extendidas para mayor cobertura",
+        "Sistema de ajuste trasero Zoom Ace Kids compatible con coleta",
+        "Tallas S (45–50 cm de perímetro craneal) y M (50–55 cm)",
+        "Mosquitera integrada en las aberturas frontales"
+      ],
+      "pros": [
+        "Muy ligero para que no cargue el cuello del niño",
+        "Protege la parte trasera de la cabeza en caídas hacia atrás",
+        "Ajuste fino por ruleta muy cómodo y sin pellizcos en la barbilla"
+      ],
+      "cons": [
+        "Conviene medir siempre el perímetro de la cabeza antes de pedir talla S o M",
+        "Sin luz trasera integrada de serie en la versión estándar"
+      ],
+      "analysis": "Tan importante como acertar con las pulgadas de la bicicleta es ajustar un casco ligero y bien ventilado desde el primer día. El Abus Smiley 3.0 desciende más abajo en la zona de la nuca y las sienes que un casco adulto miniaturizado, protegiendo las áreas más expuestas durante el aprendizaje del equilibrio. Su ruleta trasera permite adaptarlo al crecimiento del niño durante varias temporadas sin que baile sobre la frente.",
+      "queryES": "Abus Smiley 3.0 casco infantil",
+      "queryUS": "Abus Smiley 3.0 kids helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-elegir-por-edad-o-para-que-dure",
+      "heading": "El error de comprar una bici grande 'para que le dure más'",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los adultos, los niños aprenden a montar en bicicleta a base de confianza física inmediata. El error más común de padres y familiares es comprar una bicicleta de 20 pulgadas para un niño que mide 1,10 m pensando en ahorrar el paso por las 16 pulgadas.",
+        "Cuando una bicicleta le queda grande, el niño no llega con seguridad al suelo desde el sillín, alcanza con dificultad las manetas de freno porque el manillar queda demasiado lejos y no tiene fuerza suficiente para controlar el peso extra del cuadro. El resultado suele ser miedo, caídas evitables y rechazo a montar en bici."
+      ],
+      "bullets": [
+        "Prueba del sillín al mínimo: el niño debe poder apoyar ambos pies completos (en aprendizaje) o las puntas firmes (si ya sabe rodar).",
+        "Prueba del Reach: con los brazos ligeramente flexionados, debe girar el manillar 45 grados sin que el puño opuesto quede fuera de su alcance.",
+        "Peso máximo recomendado: intenta que la bicicleta no supere el 40% del peso corporal del niño."
+      ]
+    },
+    {
+      "id": "tabla-tallas-infantiles-pulgadas",
+      "heading": "Tabla real de tallas infantiles: estatura, entrepierna y pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Dos niños de seis años pueden llevarse hasta 15 centímetros de estatura. Por eso la edad es únicamente una referencia orientativa; la medida que manda siempre es la estatura total descalzo y, especialmente, la longitud de entrepierna comparada con la altura mínima del sillín que declara el fabricante."
+      ],
+      "table": {
+        "caption": "Correspondencia de pulgadas de rueda infantil según estatura y entrepierna",
+        "headers": [
+          "Tamaño de rueda",
+          "Estatura recomendada",
+          "Entrepierna mínima",
+          "Edad orientativa",
+          "Características habituales"
+        ],
+        "rows": [
+          [
+            "12 pulgadas",
+            "85 – 100 cm",
+            "32 – 38 cm",
+            "2 – 4 años",
+            "Sin pedales (equilibrio) o 1 velocidad"
+          ],
+          [
+            "14 pulgadas",
+            "95 – 110 cm",
+            "38 – 43 cm",
+            "3 – 5 años",
+            "1 velocidad, ruedines opcionales"
+          ],
+          [
+            "16 pulgadas",
+            "105 – 120 cm",
+            "43 – 50 cm",
+            "4 – 6 años",
+            "1 velocidad, frenos de mano suaves"
+          ],
+          [
+            "18 pulgadas",
+            "110 – 128 cm",
+            "48 – 54 cm",
+            "5 – 7 años",
+            "Talla puente sin marchas complejas"
+          ],
+          [
+            "20 pulgadas",
+            "115 – 138 cm",
+            "52 – 60 cm",
+            "6 – 9 años",
+            "Primeros cambios (6–7v) y suspensión opc."
+          ],
+          [
+            "24 pulgadas",
+            "130 – 150 cm",
+            "58 – 68 cm",
+            "8 – 12 años",
+            "Tipo MTB/urbana júnior con 7–21v"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-medir-entrepierna-infantil",
+      "heading": "Cómo comprobar en dos minutos si la altura mínima del sillín encaja",
+      "level": 2,
+      "paragraphs": [
+        "Coloca al niño descalzo con la espalda apoyada en una pared y un libro fino entre sus piernas imitando el sillín. Mide desde el suelo hasta el lomo superior del libro: esa es su entrepierna real.",
+        "Si está empezando a aprender a pedalear sin ruedines, la altura mínima del sillín de la bicicleta elegida debe ser igual o 2 cm menor que su entrepierna (con calzado puesto), para que pueda plantar ambos pies planos en el suelo cuando pierda el equilibrio. Si ya sabe mantener el equilibrio y arrancar solo, la altura correcta del sillín será entre 3 y 5 cm superior a su entrepierna para que pedalee sin encoger en exceso las rodillas."
+      ],
+      "callout": {
+        "label": "Paso de 24\" a 26\" o talla XS de adulto",
+        "text": "Cuando el niño supera los 1,45–1,50 m de estatura, suele pasar directamente de una rueda de 24\" a una bicicleta de 26\" o 27,5\" en talla XS (13\"–14\" de cuadro)."
+      }
+    },
+    {
+      "id": "bicicleta-equilibrio-vs-ruedines",
+      "heading": "Bicicleta sin pedales (12\") vs ruedines: qué facilita el cambio de talla",
+      "level": 2,
+      "paragraphs": [
+        "Hoy está ampliamente demostrado que empezar entre los 2 y 3 años con una bicicleta de equilibrio sin pedales de 12 pulgadas (balance bike) acelera enormemente el aprendizaje. El niño aprende de forma natural a inclinar el cuerpo y girar el manillar para mantener el equilibrio, algo que los ruedines laterales bloquean al mantener la bici artificialmente vertical.",
+        "Los niños que dominan la bici sin pedales suelen pasar directamente a una bicicleta de 14 o 16 pulgadas con pedales alrededor de los 4 años y salen rodando solos en apenas una tarde, sin necesidad de instalar ruedines ni forzar posturas."
+      ]
+    },
+    {
+      "id": "frenos-y-peso-cuadro",
+      "heading": "Detalles clave más allá de la talla: peso y alcance de frenos",
+      "level": 2,
+      "paragraphs": [
+        "Una bicicleta infantil de 16 pulgadas que pesa 11 kilos equivale proporcionalmente a que un adulto de 75 kilos intentase manejar una bicicleta de más de 35 kilos. Siempre que el presupuesto lo permita, prioriza cuadros de aluminio ligero frente a acero pesado y evita horquillas de suspensión delanteras en tallas de 16 o 20 pulgadas, ya que añaden 1,5 kg muertos sin llegar a comprimirse con el poco peso del niño.",
+        "Por último, comprueba que las manetas de freno tienen un pequeño tornillo de aproximación (reach adjust) para acercar la palanca al puño y verifica que el niño puede apretar ambos frenos con sus propios dedos antes de su primera bajada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la talla de bicicleta ideal para un niño de 6 años?",
+      "answer": "La mayoría de niños de 6 años miden entre 112 y 122 cm, por lo que suelen encajar en una bicicleta de 16 pulgadas (si aún están ganando confianza) o de 18–20 pulgadas si ya miden más de 118 cm y pedalean con soltura. Mide siempre su estatura antes de decidir."
+    },
+    {
+      "question": "¿Cuándo debe pasar un niño a una bicicleta con cambios de marchas?",
+      "answer": "Lo ideal es introducir los cambios a partir de las 20 pulgadas (aproximadamente desde los 6 o 7 años y 1,20 m de estatura), empezando por un solo plato y 6 o 7 piñones traseros. En 14 y 16 pulgadas las marchas añaden peso innecesario y distraen al niño."
+    },
+    {
+      "question": "¿Es mejor freno contrapedal o frenos de mano en bicicletas infantiles?",
+      "answer": "Aunque algunas bicicletas americanas de 12\" y 16\" incluyen freno contrapedal, los frenos de mano V-Brake con manetas adaptadas a manos pequeñas permiten al niño colocar los pedales libremente al arrancar y le preparan para cualquier bicicleta futura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "calcular-autonomia-real-bateria-wh-ebike"
+  ],
+  "wordCount": 1413,
+  "readTime": "7 min de lectura"
+}

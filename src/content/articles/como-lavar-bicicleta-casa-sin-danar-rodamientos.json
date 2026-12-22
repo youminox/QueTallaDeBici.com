@@ -1,0 +1,200 @@
+{
+  "id": 129,
+  "slug": "como-lavar-bicicleta-casa-sin-danar-rodamientos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Cómo Lavar tu Bicicleta en Casa Sin Dañar Pedalier, Dirección ni Frenos",
+  "metaDescription": "Pasos seguros con jabón específico, cepillos suaves, secado y lubricación posterior evitando chorros a presión en bujes y suspensión.",
+  "primaryKeyword": "como lavar bicicleta casa sin danar rodamientos",
+  "secondaryKeywords": [
+    "como lavar bicicleta casa sin danar rodamientos espana",
+    "como lavar bicicleta casa sin danar rodamientos latinoamerica",
+    "guia practica como lavar bicicleta casa sin danar rodamientos"
+  ],
+  "amazonBrandsModels": [
+    "Muc-Off Nano Tech",
+    "Park Tool CM-5.3"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / E-Bike",
+    "sizingStandard": "Presión de agua segura: manguera sin boquilla o cubo (< 2 bares)",
+    "compatibility": "Cuadros carbono/aluminio, frenos disco hidráulicos y transmisiones",
+    "keyAlert": "Nunca apuntes una hidrolimpiadora a presión hacia ejes de pedalier, bujes, dirección, retenes de horquilla ni batería de e-bike."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lavar tu bicicleta en casa sin estropear rodamientos ni frenos, empieza desengrasando la transmisión (cadena, cassette y platos) antes de mojar el cuadro. Usa agua sin presión con manguera abierta o cubo y esponja suave con limpiador neutro específico (nunca lavavajillas agresivo ni hidrolimpiadora de gasolinera cerca de bujes o pedalier), seca con paño de microfibra, lubrica la cadena gota a gota y evita tocar los discos de freno con trapos sucios.",
+  "products": [
+    {
+      "name": "Muc-Off Nano Tech Limpiador de Bicicletas 1L",
+      "badge": "Limpiador seguro para frenos y carbono",
+      "bestFor": "Lavar cuadros mate o brillo, retenes de horquilla y anodizados sin resecar gomas.",
+      "priceRange": "12 – 18 € / $",
+      "keySpecs": [
+        "Fórmula biodegradable alcalina suave sin ácidos ni disolventes",
+        "Seguro en fibra de carbono, titanio, retenes de suspensión y pastillas",
+        "Envase con pulverizador de espuma de 1 litro (admite recargas)",
+        "Actúa en 3–5 minutos desincrustando barro y sudor seco"
+      ],
+      "pros": [
+        "No ataca la grasa interna de rodamientos ni reseca juntas de goma",
+        "Deja acabados mate sin cercos ni brillos grasientos"
+      ],
+      "cons": [
+        "No sustituye a un desengrasante específico para limpiar cadenas muy negras"
+      ],
+      "analysis": "Muchos ciclistas usan lavavajillas de cocina o limpiadores multiusos domésticos que contienen sales y desengrasantes agresivos capaces de opacar barnices mate o corroer aluminio anodizado. El Muc-Off Nano Tech está formulado específicamente para disolver barro y sudor en minutos sin dañar retenes de horquilla, fibra de carbono ni contaminar pastillas de freno.",
+      "queryES": "Muc-Off Nano Tech limpiador bicicleta",
+      "queryUS": "Muc-Off Nano Tech bike cleaner"
+    },
+    {
+      "name": "Park Tool CM-5.3 Limpiador de Cadena Cyclone",
+      "badge": "Limpieza profunda sin desmontar cadena",
+      "bestFor": "Dejar la cadena y roldanas relucientes en 2 minutos sin manchar discos ni suelo.",
+      "priceRange": "28 – 35 € / $",
+      "keySpecs": [
+        "Depósito cerrado con 4 cepillos rotativos de nylon y esponja secadora",
+        "Imán inferior que atrapa partículas metálicas desprendidas de la cadena",
+        "Mango reversible compatible con cuadros de carretera, MTB y e-bikes",
+        "Funciona con cualquier desengrasante biodegradable para bicicleta"
+      ],
+      "pros": [
+        "Limpia el interior de los bulones donde la arena desgasta la transmisión",
+        "Evita salpicar grasa negra hacia el disco de freno trasero"
+      ],
+      "cons": [
+        "Requiere enjuagar el depósito interno tras cada uso para que dure años"
+      ],
+      "analysis": "Lavar la bici por fuera dejando una pasta negra de aceite y polvo en la cadena sirve de poco: esa mezcla actúa como lija y destroza cassette y platos en pocos cientos de kilómetros. El limpiador cerrado Park Tool CM-5.3 abraza la cadena y la cepilla por las cuatro caras mientras giras los pedales hacia atrás, atrapando esquirlas metálicas con su imán interno.",
+      "queryES": "Park Tool CM-5.3 limpiador cadena",
+      "queryUS": "Park Tool CM-5.3 Cyclone chain scrubber"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peligro-hidrolimpiadora-gasolinera",
+      "heading": "Por qué las pistolas a presión de gasolinera destrozan tus rodamientos",
+      "level": 2,
+      "paragraphs": [
+        "Llevar la bicicleta llena de barro al lavadero a presión de la gasolinera es tentador por rapidez, pero es la causa número uno de crujidos en el pedalier y direcciones oxidadas. Los rodamientos modernos de una bicicleta llevan sellos de goma pensados para frenar salpicaduras de lluvia o charcos, no un chorro de agua a 100 bares de presión.",
+        "Cuando apuntas la lanza a menos de medio metro hacia el eje de pedalier, los bujes de las ruedas, la pipa de dirección o los pivotes de una doble suspensión, el agua penetra por los labios del sello mezclándose con la grasa de montaje y lavándola hacia fuera. En pocas semanas las bolas de acero se oxidan y tendrás que cambiar rodamientos en el taller."
+      ]
+    },
+    {
+      "id": "orden-correcto-lavado-en-casa",
+      "heading": "El orden profesional paso a paso para lavar la bici en casa (15 minutos)",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para no contaminar los frenos ni ensuciar dos veces el cuadro es seguir un orden estricto: primero la transmisión, luego el cuadro y al final el aclarado y lubricado. Coloca la bicicleta en un caballete o apóyala estable y aplica desengrasante específico en la cadena, cassette, platos y roldanas del cambio dejando actuar 3 minutos mientras pasas un cepillo de cerdas duras o el limpiacadenas Park Tool CM-5.3.",
+        "A continuación, aclara suavemente la transmisión con agua sin presión y rocía toda la bicicleta (cuadro, horquilla y ruedas) con jabón específico como Muc-Off Nano Tech. Usa una esponja suave exclusiva para el cuadro y un cepillo distinto para cubiertas y llantas (nunca el mismo que usaste en la cadena), aclara con agua en modo ducha suave desde arriba hacia abajo y seca."
+      ],
+      "bullets": [
+        "Paso 1: Desengrasar cadena, cassette y platos (con los frenos protegidos).",
+        "Paso 2: Enjabonar cuadro y ruedas con esponja limpia de arriba a abajo.",
+        "Paso 3: Aclarar con manguera abierta o cubo (cero chorros directos a ejes).",
+        "Paso 4: Botar la bici suavemente 5 cm sobre el suelo para expulsar agua acumulada y secar con microfibra."
+      ]
+    },
+    {
+      "id": "proteger-frenos-disco-y-ebikes",
+      "heading": "Cómo evitar contaminar los discos de freno (y cuidados extra en E-Bikes)",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has escuchado un chirrido ensordecedor al frenar después de lavar la bici y has notado que apenas frena, es porque una gota de desengrasante o lubricante cayó sobre el disco de freno y contaminó las pastillas porosas. Si vas a usar desengrasante en spray cerca de la rueda trasera, cubre la pinza y el disco con una bolsa de plástico o aplica el producto con brocha directamente sobre el cassette.",
+        "En bicicletas eléctricas (e-bikes), retira la batería antes de lavar si es posible o asegúrate de que la tapa del puerto de carga esté bien cerrada. Limpia la zona del motor y pantalla con un paño húmedo en lugar de echar agua directa."
+      ],
+      "callout": {
+        "label": "Limpieza rápida de discos",
+        "text": "Al terminar de lavar toda la bici, pasa un papel de cocina limpio con un poco de alcohol isopropílico por ambas caras de los discos de freno para eliminar cualquier resto microscópico de jabón."
+      }
+    },
+    {
+      "id": "tabla-zonas-lavado-bicicleta",
+      "heading": "Tabla de zonas seguras vs zonas prohibidas durante el lavado",
+      "level": 2,
+      "paragraphs": [
+        "Ten presente esta guía rápida de productos y precauciones para cada parte de la bicicleta antes de abrir el grifo."
+      ],
+      "table": {
+        "caption": "Guía de productos y precauciones según zona de la bicicleta",
+        "headers": [
+          "Zona de la bici",
+          "Producto recomendado",
+          "Herramienta",
+          "Precaución crítica"
+        ],
+        "rows": [
+          [
+            "Cadena, cassette y platos",
+            "Desengrasante específico bici",
+            "Limpiacadenas CM-5.3 / Cepillo duro",
+            "No salpicar hacia el disco de freno trasero"
+          ],
+          [
+            "Cuadro y horquilla",
+            "Jabón neutro bici (Muc-Off)",
+            "Esponja suave o guante microfibra",
+            "No frotar barro seco sin mojar antes (raya el barniz)"
+          ],
+          [
+            "Pedalier, bujes y dirección",
+            "Jabón neutro + agua suave",
+            "Paño húmedo",
+            "PROHIBIDO chorro a presión a menos de 1 metro"
+          ],
+          [
+            "Discos y pinzas de freno",
+            "Alcohol isopropílico / Limpiafrenos",
+            "Papel limpio exclusivo",
+            "Jamás usar trapos que hayan tocado aceite o cera"
+          ],
+          [
+            "Barras de suspensión",
+            "Agua limpia / Jabón neutro",
+            "Paño microfibra muy suave",
+            "Secar bien y limpiar guardapolvos; no echar aceite normal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lubricacion-posterior-cera-vs-aceite",
+      "heading": "Secado y lubricación posterior: cera frente a aceite",
+      "level": 2,
+      "paragraphs": [
+        "Nunca guardes la bicicleta recién lavada con la cadena mojada, ya que aparecerá óxido superficial en cuestión de horas. Pasa un trapo seco agarrando la cadena mientras giras las bielas hacia atrás hasta que quede seca al tacto.",
+        "Con la cadena limpia y seca, aplica una sola gota de lubricante (aceite húmedo si llueve mucho o cera lubricante seca si ruedas en seco) en cada rodillo interno por la cara superior del tramo inferior, da 15 vueltas completas a los pedales y retira el exceso exterior con un trapo limpio para que no atraiga polvo en la siguiente salida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar jabón de coche o lavavajillas Fairy para lavar la bicicleta?",
+      "answer": "El champú neutro de coche sin ceras funciona aceptablemente en cuadros brillantes, aunque puede dejar brillos en cuadros mate. En cambio, evita el lavavajillas de cocina habitual de forma continuada porque contiene sales y desengrasantes fuertes que resecan gomas y atacan el aluminio anodizado."
+    },
+    {
+      "question": "¿Cómo limpio la bicicleta si vivo en un piso sin patio ni manguera?",
+      "answer": "Usa un pulverizador de presión manual de jardín de 2 litros (cuesta unos 10 €) lleno de agua tibia, un cubo pequeño, un limpiador sin aclarado o Muc-Off y un par de toallas viejas en el suelo del balcón o trastero. Apenas ensucias el suelo y proteges los rodamientos al 100 %."
+    },
+    {
+      "question": "¿Es malo echar aceite WD-40 multiusos normal en la cadena después de lavar?",
+      "answer": "Sí. El WD-40 azul multiusos tradicional es un desplazador de humedad y disolvente ligero, no un lubricante de cadena; disuelve la grasa interna de los eslabones y se evapora rápido dejando la cadena seca y ruidosa. Usa siempre lubricante específico para cadenas de bicicleta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "mejores-luces-bicicleta-potentes-recargables-usb"
+  ],
+  "wordCount": 1333,
+  "readTime": "7 min de lectura"
+}

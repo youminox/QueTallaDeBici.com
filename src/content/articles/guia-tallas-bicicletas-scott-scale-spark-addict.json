@@ -1,0 +1,244 @@
+{
+  "id": 191,
+  "slug": "guia-tallas-bicicletas-scott-scale-spark-addict",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas Scott: Equivalencias en Scale, Spark, Addict y Speedster",
+  "metaDescription": "Guía práctica de tallaje Scott por altura y entrepierna (XS/49 a XXL/61) y consejos de potencia Syncros si quedas entre dos tallas.",
+  "primaryKeyword": "guia tallas bicicletas scott scale spark addict",
+  "secondaryKeywords": [
+    "guia tallas bicicletas scott scale spark addict espana",
+    "guia tallas bicicletas scott scale spark addict latinoamerica",
+    "guia practica guia tallas bicicletas scott scale spark addict"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Edge 540",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB (Scale / Spark) y Carretera / Gravel (Addict / Speedster)",
+    "sizingStandard": "MTB: XS, S, M, L, XL, XXL | Carretera: XXS/47, XS/49, S/52, M/54, L/56, XL/58, XXL/61",
+    "compatibility": "Componentes Syncros integrados; potencias de 60–120 mm según modelo",
+    "keyAlert": "En las Scott Spark RC y Scale modernas, la geometría es más larga de alcance (Reach) que hace cinco años; si estás justo entre dos tallas, mide bien tu entrepierna y longitud de torso antes de subir de talla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bicicletas Scott tallan de forma bastante fiel al estándar europeo, usando letras (XS a XXL) en MTB (Scale y Spark) y equivalencia numérica en carretera (XS/49, S/52, M/54, L/56, XL/58 en Addict y Speedster). Por ejemplo, para 1,75 m de estatura y 82 cm de entrepierna corresponde normalmente una talla M (54 en carretera). Si quedas justo en el límite entre dos tallas, prioriza la inferior para uso deportivo ágil o la superior si buscas postura menos agachada.",
+  "products": [
+    {
+      "name": "Pro Bike Tool Llave Dinamométrica 2-20 Nm",
+      "badge": "Esencial para cuadros Scott de carbono",
+      "bestFor": "Ajustar altura de tija, sillín y potencia Syncros en cuadros Scott de carbono sin pasarse de par",
+      "priceRange": "48 – 62 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm con precisión de ±4 %",
+        "Incluye puntas Allen 3, 4, 5, 6, 8, 10 mm y Torx T20/T25/T30",
+        "Cabezal reversible con clic sonoro y táctil al alcanzar el par"
+      ],
+      "pros": [
+        "Protege tijas y manillares de carbono Syncros frente a fisuras por exceso de apriete",
+        "Incluye extensión larga para llegar a tornillos ocultos bajo el sillín"
+      ],
+      "cons": [
+        "Requiere volver a 2 Nm tras cada uso para no fatigar el muelle interno"
+      ],
+      "analysis": "Si vas a ajustar la altura del sillín o cambiar la potencia Syncros en una Scott Scale, Spark o Addict de carbono para clavar tu talla, una llave dinamométrica de 2 a 20 Nm como la Pro Bike Tool es obligatoria. Los cuadros Scott suelen marcar pares máximos de 4-5 Nm en abrazaderas de tija y potencias integradas que nunca debes apretar 'a ojo'.",
+      "queryES": "Pro Bike Tool llave dinamometrica bicicleta",
+      "queryUS": "Pro Bike Tool torque wrench bike"
+    },
+    {
+      "name": "Garmin Edge 540 Ciclocomputador GPS",
+      "badge": "Compañero ideal para tu Scott",
+      "bestFor": "Seguir rutas MTB/carretera, medir rendimiento y gestionar alertas de radar en tus salidas",
+      "priceRange": "320 – 360 € / $",
+      "keySpecs": [
+        "GPS multibanda de máxima precisión bajo bosque cerrado en rutas de MTB",
+        "Botones físicos manejables con guantes de invierno o barro",
+        "Autonomía de hasta 26 horas en uso exigente",
+        "Compatible con soportes adelantados Syncros iC de Scott"
+      ],
+      "pros": [
+        "Lectura de mapas clara sin perder señal bajo árboles densos",
+        "Métricas de recuperación y ClimbPro para dosificar puertos"
+      ],
+      "cons": [
+        "No tiene pantalla táctil (solo botones, aunque en MTB con barro es ventaja)"
+      ],
+      "analysis": "Una vez acertada la talla de tu Scott Spark o Addict, el Garmin Edge 540 se integra limpio en el manillar (especialmente con soportes adelantados tipo Syncros) ofreciendo navegación GPS multibanda fiable incluso en senderos cerrados.",
+      "queryES": "Garmin Edge 540 GPS",
+      "queryUS": "Garmin Edge 540 cycling computer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-tallas-scott-mtb-scale-spark",
+      "heading": "Tabla de tallas Scott MTB: Scale, Spark y Aspect (XS a XXL)",
+      "level": 2,
+      "paragraphs": [
+        "En montaña, Scott utiliza un tallaje progresivo de seis tallas (XS, S, M, L, XL y XXL) con ruedas de 29 pulgadas en prácticamente toda su gama actual de XC y Maratón (Scale y Spark). Es importante destacar que las últimas generaciones de Spark y Scale han alargado el alcance delantero (Reach) y relajado el ángulo de dirección para ganar estabilidad bajando, acompañándolo de potencias Syncros ligeramente más cortas (60-70 mm).",
+        "Por eso, si mides 1,78 m y dudas entre M y L en una Spark moderna, ten en cuenta que la talla L tendrá un Reach notablemente largo: si tienes brazos cortos o poca flexibilidad lumbar, la talla M con tija un poco más salida suele resultar más manejable en senderos revirados."
+      ],
+      "table": {
+        "caption": "Equivalencia oficial orientativa de tallas Scott MTB (Scale, Spark, Aspect)",
+        "headers": [
+          "Talla Scott MTB",
+          "Estatura recomendada",
+          "Entrepierna orientativa",
+          "Tubo vertical aprox. (Scale)"
+        ],
+        "rows": [
+          [
+            "XS",
+            "1,52 – 1,62 m",
+            "68 – 74 cm",
+            "370 mm"
+          ],
+          [
+            "S",
+            "1,60 – 1,70 m",
+            "72 – 79 cm",
+            "390 mm"
+          ],
+          [
+            "M",
+            "1,68 – 1,80 m",
+            "77 – 84 cm",
+            "440 mm"
+          ],
+          [
+            "L",
+            "1,78 – 1,88 m",
+            "83 – 89 cm",
+            "480 mm"
+          ],
+          [
+            "XL",
+            "1,86 – 1,96 m",
+            "88 – 94 cm",
+            "530 mm"
+          ],
+          [
+            "XXL",
+            "1,94 – 2,05 m",
+            "93+ cm",
+            "560 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tabla-tallas-scott-carretera-addict-speedster",
+      "heading": "Tabla de tallas Scott Carretera y Gravel: Addict, Foil y Speedster",
+      "level": 2,
+      "paragraphs": [
+        "En carretera y gravel, Scott mantiene la doble nomenclatura combinando letra y número clásico en centímetros: XXS (47), XS (49), S (52), M (54), L (56), XL (58) y XXL (61). Dentro de la familia Addict conviene distinguir bien entre la Addict RC (geometría de competición más baja y agresiva, pipa de dirección más corta) y la Addict 'a secas' o Speedster (geometría Endurance/Gran Fondo más alta y relajada).",
+        "A igualdad de talla (por ejemplo M/54), una Addict Endurance tiene entre 15 y 20 mm más de altura frontal (Stack) que una Addict RC, lo que permite ir mucho más cómodo sin apilar espaciadores bajo la potencia."
+      ],
+      "table": {
+        "caption": "Equivalencia oficial orientativa de tallas Scott Carretera y Gravel (Addict, Speedster)",
+        "headers": [
+          "Talla Scott",
+          "Equivalencia (cm)",
+          "Estatura recomendada",
+          "Entrepierna orientativa"
+        ],
+        "rows": [
+          [
+            "XXS",
+            "47",
+            "1,52 – 1,60 m",
+            "68 – 73 cm"
+          ],
+          [
+            "XS",
+            "49",
+            "1,58 – 1,68 m",
+            "72 – 77 cm"
+          ],
+          [
+            "S",
+            "52",
+            "1,66 – 1,75 m",
+            "76 – 81 cm"
+          ],
+          [
+            "M",
+            "54",
+            "1,73 – 1,81 m",
+            "80 – 86 cm"
+          ],
+          [
+            "L",
+            "56",
+            "1,79 – 1,88 m",
+            "85 – 90 cm"
+          ],
+          [
+            "XL",
+            "58",
+            "1,86 – 1,95 m",
+            "89 – 95 cm"
+          ],
+          [
+            "XXL",
+            "61",
+            "1,93 – 2,04 m",
+            "93+ cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-estas-entre-dos-tallas-scott",
+      "heading": "Qué hacer si estás justo entre dos tallas Scott (el papel de la potencia Syncros)",
+      "level": 2,
+      "paragraphs": [
+        "Si mides exactamente 1,79 m (límite entre M y L en MTB) o 1,74 m (límite entre S/52 y M/54 en carretera), la altura por sí sola no basta para decidir: necesitas saber tu longitud de entrepierna descalzo. Multiplica tu entrepierna en centímetros por 0,885 para saber a qué altura irá tu sillín desde el centro del pedalier.",
+        "Si tienes piernas largas y torso corto, elige la talla inferior para no quedar demasiado estirado hasta el manillar (y compensa si hace falta con un espaciador bajo la potencia). Si tienes piernas cortas y torso largo, la talla superior te dará el espacio horizontal que necesitas. Ten muy presente que muchos modelos Scott de gama media-alta llevan manillar integrado Syncros Creston iC o potencia con cableado interno Fraser iC: cambiar la longitud de un cockpit integrado cuesta bastante más dinero que cambiar una potencia convencional."
+      ],
+      "callout": {
+        "label": "Regla rápida entre dos tallas",
+        "text": "En caso de duda real: la talla más pequeña siempre es más fácil de alargar con una potencia de +10 mm y algo más de tija, mientras que una talla grande jamás se puede encoger por debajo de su tubo superior."
+      }
+    },
+    {
+      "id": "como-medir-entrepierna-para-clavar-tu-talla",
+      "heading": "Cómo medir tu entrepierna en 60 segundos antes de encargar tu Scott",
+      "level": 2,
+      "paragraphs": [
+        "Descalzo y con el culote ciclista puesto, apóyate de espaldas contra una pared lisa con los talones ligeramente separados (unos 15 cm). Coloca un libro de tapa dura entre tus piernas y súbelo firmemente hacia arriba simulando la presión real del sillín contra los isquiones.",
+        "Pide a alguien que mida la distancia exacta desde el suelo hasta el lomo superior del libro (o marca con un lápiz suave en la pared). Con esa cifra exacta y tu estatura podrás situarte con total seguridad en las tablas anteriores de Scott."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tallan grande o pequeño las bicicletas Scott en comparación con Orbea o Trek?",
+      "answer": "Scott talla prácticamente igual que Orbea y ligeramente más estándar que Trek (que suele tener tallas intermedias como ML). Una M/54 de Scott Addict equivale casi al milímetro en Reach y Stack a una 54 de Specialized o una M de Orbea Orca."
+    },
+    {
+      "question": "¿Qué talla de Scott Scale elijo si mido 1,78 m y tengo 83 cm de entrepierna?",
+      "answer": "Con 1,78 m y 83 cm de entrepierna estás justo en el solapamiento entre M y L. Si buscas una bici ágil, ligera y reactiva para senderos técnicos, elige la M (y si acaso pon potencia de 70-80 mm). Si prefieres estabilidad en bajadas rápidas y llevar el manillar algo más alto respecto al sillín, la L te encajará bien."
+    },
+    {
+      "question": "¿Las bicicletas Scott de carretera Addict RC y Addict normal usan la misma talla?",
+      "answer": "Usan las mismas denominaciones (XS/49, S/52, M/54, L/56), pero la Addict RC tiene una pipa de dirección más baja (menos Stack) y una postura más racing. Si ya vas al límite de flexibilidad en una M/54 Endurance, en la Addict RC necesitarás llevar varios espaciadores bajo la potencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "selle-italia-slr-boost-superflow-analisis"
+  ],
+  "wordCount": 1301,
+  "readTime": "7 min de lectura"
+}

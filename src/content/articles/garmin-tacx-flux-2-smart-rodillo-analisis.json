@@ -1,0 +1,223 @@
+{
+  "id": 176,
+  "slug": "garmin-tacx-flux-2-smart-rodillo-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Garmin Tacx Flux 2 Smart: Análisis, Volante 7,6 kg y Compatibilidad",
+  "metaDescription": "Análisis técnico del Garmin Tacx Flux 2 Smart: capacidad hasta 2.000 W, compatibilidad con cambios pata larga, ruido y comparativa frente a Flux S.",
+  "primaryKeyword": "garmin tacx flux 2 smart rodillo analisis",
+  "secondaryKeywords": [
+    "garmin tacx flux 2 smart rodillo analisis espana",
+    "garmin tacx flux 2 smart rodillo analisis latinoamerica",
+    "comparativa garmin tacx flux 2 smart rodillo analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Tacx Flux 2 Smart",
+    "Garmin Tacx Flux S Smart",
+    "Wahoo KICKR Core"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Entrenamiento Indoor / Carretera / MTB",
+    "sizingStandard": "Volante 7,6 kg | Máx. 2.000 W | Pendiente 16%",
+    "compatibility": "QR 130/135 & Ejes 12x142 / 12x148 | Pata larga",
+    "keyAlert": "No incluye cassette en la caja y sus patas rígidas no se pliegan: mide bien el espacio donde lo vas a guardar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Garmin Tacx Flux 2 Smart es un rodillo de transmisión directa muy robusto que destaca por su pesado volante de inercia de 7,6 kg, capaz de simular rampas del 16% y soportar hasta 2.000 W con precisión de ±2,5%. Frente al Flux S, añade compatibilidad directa con ejes pasantes en la caja y admite cambios de pata larga, siendo una alternativa muy sólida al Wahoo KICKR Core si buscas máxima estabilidad.",
+  "comparisonTable": {
+    "caption": "Garmin Tacx Flux 2 Smart frente a sus dos rivales directos en Amazon",
+    "headers": [
+      "Especificación",
+      "Garmin Tacx Flux 2 Smart",
+      "Garmin Tacx Flux S Smart",
+      "Wahoo KICKR Core"
+    ],
+    "rows": [
+      [
+        "Volante de inercia",
+        "7,6 kg (efecto 31,2 kg)",
+        "7,0 kg (efecto 22,8 kg)",
+        "5,4 kg"
+      ],
+      [
+        "Potencia máx. y pendiente",
+        "2.000 W / 16%",
+        "1.500 W / 10%",
+        "1.800 W / 16%"
+      ],
+      [
+        "Precisión declarada",
+        "±2,5%",
+        "±3,0%",
+        "±2,0%"
+      ],
+      [
+        "Compatibilidad pata larga",
+        "Sí (diseño optimizado)",
+        "No (límite 32T máx.)",
+        "Sí"
+      ],
+      [
+        "Adaptadores eje pasante",
+        "Incluidos (12x142 / 12x148)",
+        "Se venden por separado",
+        "Incluidos (12x142 / 12x148)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garmin Tacx Flux 2 Smart",
+      "badge": "Protagonista: Potencia y volante pesado",
+      "bestFor": "Ciclistas potentes, usuarios de MTB/Gravel con cambios de caja larga y entrenamientos duros en Zwift",
+      "priceRange": "590 – 690 € / $",
+      "keySpecs": [
+        "Volante de inercia de 7,6 kg con sensación de rodadura pesada y fluida",
+        "Resistencia máxima de 2.000 W y simulación de pendientes de hasta 16%",
+        "Adaptadores incluidos para QR 5 mm y ejes pasantes 12x142 y 12x148",
+        "Peso total de la unidad: 23,6 kg (muy estable en sprints)"
+      ],
+      "pros": [
+        "Estabilidad sobresaliente sin balanceos gracias a sus casi 24 kg",
+        "Admite cambios traseros de pata larga y cassettes grandes de MTB/Gravel",
+        "Incluye todos los adaptadores de eje pasante necesarios de serie"
+      ],
+      "cons": [
+        "No es plegable y pesa bastante si necesitas moverlo tras cada sesión",
+        "Requiere calibración ocasional (spindown) para mantener precisión",
+        "No incluye cassette en la caja"
+      ],
+      "analysis": "El Garmin Tacx Flux 2 Smart ocupa el escalón intermedio-alto del catálogo indoor de Garmin, justo por debajo de la gama Neo. Su principal argumento técnico frente a rivales más ligeros es su volante de inercia de 7,6 kg: al pedalear, aporta una sensación de inercia natural en puertos virtuales y transiciones rápidas de cadencia sin tirones mecánicos. Otro punto decisivo respecto al Flux S es su rediseño en la zona del cambio: eleva la altura respecto al suelo y libera espacio para que las bicicletas modernas de gravel o MTB con cambios de caja larga y piñones de 42–50 dientes trabajen sin rozar la carcasa. Su peso total de 23,6 kg lo convierte en un bloque inamovible cuando esprintas de pie a más de 1.000 vatios, aunque exige tener un rincón fijo en casa porque sus patas son rígidas y no se pliegan.",
+      "queryES": "Garmin Tacx Flux 2 Smart rodillo",
+      "queryUS": "Garmin Tacx Flux 2 Smart trainer"
+    },
+    {
+      "name": "Garmin Tacx Flux S Smart",
+      "badge": "Hermano pequeño para carretera clásica",
+      "bestFor": "Ciclistas de carretera con cambios de caja corta/media y presupuesto más contenido",
+      "priceRange": "460 – 540 € / $",
+      "keySpecs": [
+        "Volante de 7,0 kg con resistencia máxima de 1.500 W",
+        "Simulación de pendiente máxima del 10%",
+        "Precisión de ±3,0% con conectividad ANT+ y Bluetooth",
+        "Peso de 22,8 kg con patas fijas"
+      ],
+      "pros": [
+        "Más económico que el Flux 2 manteniendo gran estabilidad",
+        "Silencioso y fluido para sesiones de fondo y modo ERG",
+        "Compatible con las mismas apps (Tacx, Zwift, TrainerRoad)"
+      ],
+      "cons": [
+        "No es compatible con cambios de pata larga (máximo piñón ~32T)",
+        "Los adaptadores de eje pasante 12x142/148 suelen comprarse aparte"
+      ],
+      "analysis": "El Garmin Tacx Flux S Smart es una opción tentadora por precio, pero esconde dos limitaciones que debes revisar antes de comprarlo. Su carcasa inferior no deja espacio para patillas de cambio largas de MTB o gravel, y en muchas tiendas no incluye los casquillos para bicicletas modernas de freno de disco con eje pasante, lo que obliga a gastar 30–40 € adicionales. Si usas una bici de carretera con cierre rápido y desarrollo estándar (11-28 o 11-30), cumple muy bien; si usas disco o gravel, el Flux 2 merece la diferencia.",
+      "queryES": "Garmin Tacx Flux S Smart rodillo",
+      "queryUS": "Garmin Tacx Flux S Smart trainer"
+    },
+    {
+      "name": "Wahoo KICKR Core",
+      "badge": "Alternativa más compacta y con auto-calibración",
+      "bestFor": "Ciclistas en pisos pequeños que valoran precisión ±2% y menor peso",
+      "priceRange": "490 – 599 € / $",
+      "keySpecs": [
+        "Volante de inercia de 5,4 kg y resistencia máxima de 1.800 W",
+        "Precisión de ±2,0% con calibración automática por firmware",
+        "Peso de 18 kg con patas plegables planas",
+        "Hasta 3 conexiones Bluetooth simultáneas"
+      ],
+      "pros": [
+        "5,6 kg más ligero y fácil de guardar que el Flux 2",
+        "Calibración automática sin necesidad de hacer spindown manual",
+        "Algo más silencioso en desarrollos altos"
+      ],
+      "cons": [
+        "Volante de inercia físico ligeramente inferior al del Flux 2",
+        "Tampoco incluye cassette en la versión estándar"
+      ],
+      "analysis": "El Wahoo KICKR Core es el rival directo que casi todos comparan con el Tacx Flux 2. Aunque su volante físico pesa algo menos (5,4 kg frente a 7,6 kg), ofrece una precisión ligeramente superior (±2% frente a ±2,5%) y evita tener que realizar calibraciones manuales periódicas tras actualizaciones recientes. Además, sus patas se pliegan parcialmente y pesa casi 6 kg menos, un factor práctico muy relevante si no puedes dejar el rodillo montado todo el invierno en el salón.",
+      "queryES": "Wahoo KICKR Core rodillo",
+      "queryUS": "Wahoo KICKR Core smart trainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-volante-76kg",
+      "heading": "Construcción, peso y qué aporta el volante de inercia de 7,6 kg",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar el Garmin Tacx Flux 2 Smart de la caja llama la atención su solidez industrial: con 23,6 kg de peso repartidos en una base ancha de patas atornilladas, es uno de los rodillos que menos se mueven al pedalear de pie sin necesidad de alfombrillas especiales de balanceo.",
+        "El volante de inercia interno de 7,6 kg genera un efecto de masa equivalente a 31,2 kg en movimiento. En la práctica, esto se traduce en una pedalada muy redonda en cadencias bajas (60–70 rpm) simulando puertos duros del 12% al 16%, evitando esa sensación de 'punto muerto' artificial que tienen los rodillos con volantes ligeros."
+      ]
+    },
+    {
+      "id": "compatibilidad-pata-larga-y-ejes",
+      "heading": "Compatibilidad con ejes pasantes, frenos de disco y cambios pata larga",
+      "level": 2,
+      "paragraphs": [
+        "Garmin corrigió en el Flux 2 los dos grandes fallos de compatibilidad de la primera generación y del Flux S. En primer lugar, la caja incluye de serie los adaptadores para cierre rápido tradicional (130 y 135 mm) y para ejes pasantes de 12x142 mm (carretera/gravel) y 12x148 mm Boost (MTB).",
+        "En segundo lugar, la carcasa plástica trasera y el brazo de apoyo están perfilados para dejar despeje suficiente a pinzas de freno de disco flat-mount y, sobre todo, a cambios traseros de caja larga (SGS) con cassettes de 11-34, 11-42 o 10-50 dientes. Ten en cuenta únicamente que el núcleo incluido es Shimano/SRAM HG de 8 a 11/12v carretera; si usas SRAM XDR o Shimano Micro Spline deberás adquirir el núcleo Tacx Tipo 2 aparte."
+      ],
+      "callout": {
+        "label": "Aviso de espacio en casa",
+        "text": "Las dos patas laterales del Tacx Flux 2 quedan fijas una vez atornilladas (ocupan 67 × 64 cm). Si necesitas guardarlo bajo una cama después de entrenar, este modelo no es el adecuado."
+      }
+    },
+    {
+      "id": "rendimiento-zwift-erg-y-ruido",
+      "heading": "Comportamiento en Zwift, modo ERG y nivel de ruido real",
+      "level": 2,
+      "paragraphs": [
+        "En sesiones interactivas de Zwift o Rouvy mediante ANT+ FE-C o Bluetooth FTMS, el Flux 2 responde a los cambios de pendiente en unos 1,5 segundos de forma progresiva. En modo ERG para series de intervalos, mantiene la potencia objetivo con suavidad siempre que mantengas una cadencia estable, aunque como casi todos los rodillos electromagnéticos, funciona mejor si llevas plato pequeño y cadena recta en mitad del cassette.",
+        "Respecto al ruido, es muy silencioso: a 30 km/h constantes produce en torno a 54–57 dB medidos a un metro, donde el sonido dominante es el roce de tu propia cadena y las roldanas del cambio, sin zumbidos agudos molestos para los vecinos."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-flux-2",
+      "heading": "Veredicto: cuándo elegir el Tacx Flux 2 Smart y cuándo descartarlo",
+      "level": 2,
+      "paragraphs": [
+        "El Garmin Tacx Flux 2 Smart es una compra muy acertada si dispones de una zona fija para entrenar en casa, pesas más de 75–80 kg o realizas sprints potentes donde agradeces un chasis pesado de casi 24 kg que no cabecea, o si entrenas con una bici de gravel o MTB de pata larga.",
+        "En cambio, descártalo si necesitas plegar y esconder el rodillo tras cada entrenamiento en un piso pequeño, o si sueles entrenar a baja potencia y prefieres la calibración automática y el menor peso del Wahoo KICKR Core."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el Garmin Tacx Flux 2 Smart en Amazon",
+    "paragraphs": [
+      "Lo primero es comprobar que tienes un cassette compatible listo para instalar (la caja no incluye piñones ni llave extractora) y verificar qué estándar de núcleo usa tu transmisión. Si llevas Shimano 105, Ultegra o Tiagra de 8 a 12 velocidades de carretera, el núcleo que viene montado te sirve directamente (usando la arandela espaciadora si es de 8, 9 o 10v).",
+      "Si el precio del Flux 2 en oferta se acerca al del Wahoo KICKR Core, decide únicamente por tu espacio en casa: Flux 2 si lo dejas fijo y priorizas máxima masa de volante y peso estable; KICKR Core si necesitas moverlo con frecuencia y buscas auto-calibración."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Garmin Tacx Flux 2 Smart funciona sin estar enchufado a la corriente?",
+      "answer": "No. A diferencia del Tacx Neo 2T, la serie Flux necesita estar conectada a la red eléctrica mediante su adaptador de corriente para alimentar el freno electromagnético y transmitir datos por ANT+ y Bluetooth."
+    },
+    {
+      "question": "¿Qué cassette necesito comprar para el Tacx Flux 2?",
+      "answer": "Debes comprar un cassette con el mismo número de velocidades que el cambio de tu bicicleta (por ejemplo, 11v si tu bici es 11v). No hace falta que sea de gama alta: un Shimano 105 o Tiagra económico funciona igual en rodillo."
+    },
+    {
+      "question": "¿Con qué frecuencia hay que calibrar el Tacx Flux 2?",
+      "answer": "Garmin recomienda realizar una calibración rápida (spindown) desde la app Tacx Training cada 2 o 3 semanas, o cada vez que muevas el rodillo de habitación o cambie mucho la temperatura, tras calentar el rodillo pedaleando 10 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "mejores-bicicletas-infantiles-por-edad-talla"
+  ],
+  "wordCount": 1593,
+  "readTime": "8 min de lectura"
+}

@@ -1,0 +1,188 @@
+{
+  "id": 175,
+  "slug": "gps-multibanda-doble-frecuencia-ciclismo-que-es",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "GPS Multibanda en Ciclocomputadores: Qué Aporta en Bosque y Montaña",
+  "metaDescription": "Cómo la recepción simultánea L1 + L5 elimina saltos de track bajo árboles densos y cañones urbanos y cuánto afecta a la batería.",
+  "primaryKeyword": "gps multibanda doble frecuencia ciclismo que es",
+  "secondaryKeywords": [
+    "gps multibanda doble frecuencia ciclismo que es espana",
+    "gps multibanda doble frecuencia ciclismo que es latinoamerica",
+    "guia practica gps multibanda doble frecuencia ciclismo que es"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Edge 540",
+    "Garmin Edge 1040"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Gravel / Carretera de Montaña",
+    "sizingStandard": "Doble frecuencia L1 (1575 MHz) + L5 (1176 MHz)",
+    "compatibility": "GPS, GLONASS, Galileo y BeiDou simultáneos",
+    "keyAlert": "Activa el modo multibanda solo cuando ruedes en bosques cerrados o cañones; en carretera abierta consume un 20–30% más de batería sin mejora visible."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El GPS multibanda (Dual-Band) permite al ciclocomputador recibir simultáneamente dos frecuencias distintas de cada satélite (L1 tradicional y L5 moderna). Al cruzar ambas señales, el procesador filtra los rebotes causados por copas densas de árboles, paredes de roca o edificios altos, reduciendo el error de posición de 10–15 metros a menos de 2 metros en senderos de MTB y gravel.",
+  "products": [
+    {
+      "name": "Garmin Edge 540",
+      "badge": "Multibanda compacto con botones",
+      "bestFor": "Ciclistas de MTB y gravel que buscan máxima precisión en bosques con botones físicos",
+      "priceRange": "330 – 385 € / $",
+      "keySpecs": [
+        "Chip GNSS multibanda (L1 + L5) con modo Auto-Select SatIQ",
+        "Pantalla a color de 2,6\" con 7 botones físicos de control",
+        "Autonomía de hasta 26 horas (hasta 42 h en modo ahorro)",
+        "Mapas topográficos Trailforks integrados de serie"
+      ],
+      "pros": [
+        "La función Auto-Select cambia sola entre banda única y multibanda para ahorrar batería",
+        "Precisión excelente bajo pinares cerrados y senderos paralelos",
+        "Botones infalibles con lluvia, barro o guantes largos"
+      ],
+      "cons": [
+        "Sin pantalla táctil para arrastrar mapas manualmente",
+        "La interfaz inicial requiere unos días de adaptación"
+      ],
+      "analysis": "El Garmin Edge 540 democratizó la recepción GNSS multibanda con tecnología SatIQ en formato compacto. Su gran ventaja frente a los GPS antiguos de banda única es la capacidad de gestionar automáticamente las frecuencias: cuando sales a una carretera despejada utiliza una sola banda para estirar la batería más de 25 horas, y en cuanto detecta pérdida de visibilidad satelital al entrar en un bosque denso o barranco, activa de inmediato la doble frecuencia L1+L5 para mantener la flecha clavada en el sendero exacto.",
+      "queryES": "Garmin Edge 540 ciclocomputador GPS",
+      "queryUS": "Garmin Edge 540 bike computer"
+    },
+    {
+      "name": "Garmin Edge 1040",
+      "badge": "Referencia absoluta en autonomía y mapas",
+      "bestFor": "Ultrafondistas, viajeros de bikepacking y quienes buscan la pantalla más grande y nítida",
+      "priceRange": "490 – 570 € / $",
+      "keySpecs": [
+        "GNSS Multibanda de alta sensibilidad con antena optimizada",
+        "Pantalla táctil de 3,5\" de gran formato",
+        "Autonomía real de hasta 35 horas en uso exigente",
+        "32 GB de memoria interna (64 GB en versión Solar)"
+      ],
+      "pros": [
+        "Lectura comodísima de cruces complejos en trails rápidos",
+        "Batería sobresaliente incluso con multibanda fijo activado",
+        "Soporte metálico reforzado y puerto USB-C rápido"
+      ],
+      "cons": [
+        "Tamaño voluminoso en potencias cortas de MTB (60 mm)",
+        "Precio elevado para uso recreativo ocasional"
+      ],
+      "analysis": "El Garmin Edge 1040 fue el primer ciclocomputador de gran formato en integrar chip multibanda con una batería capaz de aguantar 35 horas reales. En rutas largas de montaña donde el track pasa por varios senderos paralelos separados apenas por cinco metros, la combinación de su pantalla de 3,5 pulgadas y el posicionamiento L1+L5 evita errores de desvío y recálculos constantes que arruinan el ritmo en bajadas rápidas.",
+      "queryES": "Garmin Edge 1040 GPS ciclismo",
+      "queryUS": "Garmin Edge 1040 cycling GPS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-doble-frecuencia",
+      "heading": "Cómo funciona la doble frecuencia L1 + L5 frente al GPS tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Los ciclocomputadores convencionales reciben únicamente la señal civil L1 (1575,42 MHz) emitida por los satélites. Aunque esa señal basta en espacios abiertos, sufre retrasos al atravesar la ionosfera y, sobre todo, rebota contra superficies sólidas como laderas de montaña, troncos húmedos o fachadas de edificios (fenómeno conocido como efecto multitrayecto o multipath).",
+        "Cuando una señal rebotada llega unas millonésimas de segundo más tarde que la señal directa, el GPS calcula mal tu distancia al satélite y dibuja tu track desplazado 15 metros dentro de un barranco o te marca que vas a 0 km/h bajo los árboles. Los chips multibanda escuchan simultáneamente la frecuencia L1 y la nueva frecuencia L5 (1176,45 MHz), más ancha y resistente a interferencias. Al comparar el desfase entre ambas ondas, el dispositivo descarta las señales rebotadas y calcula tu posición real con precisión casi topográfica."
+      ],
+      "bullets": [
+        "Banda L1 (clásica): mayor penetración, pero más sensible a rebotes en cañones y árboles.",
+        "Banda L5 (moderna): señal de mayor potencia y ancho de banda diseñada para navegación de alta precisión.",
+        "Multi-GNSS: no confundir con multibanda; Multi-GNSS solo suma satélites (GPS + Galileo + GLONASS) en la misma frecuencia L1."
+      ]
+    },
+    {
+      "id": "diferencia-real-en-bici",
+      "heading": "Qué cambia realmente sobre la bicicleta: 4 escenarios claros",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia práctica del GPS multibanda no se percibe en una recta llana de carretera comarcal, sino en cuatro situaciones concretas donde los ciclocomputadores de banda única suelen fallar:",
+        "En primer lugar, en bosques húmedos cerrados (hayas, robles o pinos densos), la humedad de las hojas absorbe la señal L1 y provoca la típica pérdida de velocidad instantánea (el GPS marca 11 km/h cuando vas a 22 km/h sin sensor de rueda). En segundo lugar, en senderos en zigzag o switchbacks de montaña, donde un GPS antiguo corta las curvas en línea recta reduciendo la distancia total registrada y fallando en los avisos de giro. También marca una diferencia notable en ciudad entre edificios altos y al grabar segmentos de Strava bajo arboledas."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Incluso con GPS multibanda, si entrenas MTB en bosques muy cerrados conviene montar un sensor de velocidad magnético/acelerómetro en el buje de la rueda; cuesta 30 € y te garantiza velocidad y distancia al milímetro."
+      }
+    },
+    {
+      "id": "tabla-comparativa-modos-gnss",
+      "heading": "Tabla comparativa: GPS clásico vs Multi-GNSS vs Multibanda",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de ciclocomputadores modernos permiten elegir en el menú de perfiles qué modo de satélites quieres usar. Esta tabla te ayuda a escoger la configuración óptima según tu disciplina y duración de ruta."
+      ],
+      "table": {
+        "caption": "Comparación de precisión, escenarios ideales y consumo de batería por modo GNSS",
+        "headers": [
+          "Modo de recepción",
+          "Precisión típica en bosque",
+          "Impacto en batería",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Solo GPS (Banda L1)",
+            "8 – 15 metros (frecuentes saltos)",
+            "Muy bajo (máxima autonomía)",
+            "Rutas llanas despejadas o emergencia de batería"
+          ],
+          [
+            "Multi-GNSS (GPS+Galileo+GLONASS)",
+            "4 – 8 metros",
+            "Moderado (+10% consumo)",
+            "Carretera abierta y gravel ligero"
+          ],
+          [
+            "Multibanda fijo (L1 + L5)",
+            "1 – 2 metros",
+            "Alto (+25–35% consumo)",
+            "MTB técnico, senderos cerrados y cañones"
+          ],
+          [
+            "Automático (ej. SatIQ)",
+            "1 – 3 metros (dinámico)",
+            "Equilibrado (+12–18%)",
+            "Uso mixto todo el año sin tocar ajustes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "consumo-bateria-y-configuracion",
+      "heading": "Cómo configurar el GPS multibanda sin quedarte sin batería",
+      "level": 2,
+      "paragraphs": [
+        "Mantener dos receptores de radio activos en múltiples constelaciones de satélites consume bastante más energía que escuchar una sola banda. En dispositivos con batería más justa (como relojes deportivos o ciclocomputadores compactos de 12–15 horas), activar el modo multibanda fijo puede recortar la autonomía entre un 25% y un 35%.",
+        "La mejor estrategia es crear dos perfiles de actividad separados en tu ciclocomputador: un perfil 'Carretera' configurado en Multi-GNSS estándar (ahorra batería para tiradas largas de 6 horas) y un perfil 'MTB / Gravel' con el modo Multibanda o Auto-Select activado para no perder nunca el cruce correcto en el monte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es lo mismo Multi-GNSS que GPS Multibanda?",
+      "answer": "No. Multi-GNSS significa que el dispositivo escucha satélites de varias redes (GPS americano, Galileo europeo, GLONASS ruso) pero en una única frecuencia (L1). Multibanda (Dual-Band) significa que escucha dos frecuencias distintas (L1 y L5) al mismo tiempo, lo que sí elimina eficazmente los rebotes en bosques y edificios."
+    },
+    {
+      "question": "¿Vale la pena pagar extra por GPS multibanda si solo hago carretera?",
+      "answer": "Si únicamente ruedas por carreteras abiertas y puertos despejados sin arboleda densa ni edificios altos, un dispositivo Multi-GNSS estándar te ofrecerá prácticamente la misma precisión y mayor autonomía de batería. El multibanda brilla sobre todo en MTB, gravel y puertos boscosos."
+    },
+    {
+      "question": "¿El GPS multibanda mejora la medición de altitud y desnivel?",
+      "answer": "Indirectamente muy poco, ya que los ciclocomputadores de gama media y alta miden la altitud mediante un altímetro barométrico interno (presión atmosférica) y no por GPS. El multibanda solo mejora la calibración inicial de altura al arrancar la ruta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "mejores-bicicletas-plegables-urbanas-ligeras"
+  ],
+  "wordCount": 1195,
+  "readTime": "6 min de lectura"
+}

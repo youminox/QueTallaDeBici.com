@@ -1,0 +1,206 @@
+{
+  "id": 270,
+  "slug": "guia-tallas-bicicletas-bmc-y-cervelo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas BMC y Cervélo: Teammachine, Roadmachine, Soloist y Caledonia",
+  "metaDescription": "Análisis de tallas 47 a 61 cm en BMC y Cervélo, diferencias de Reach y longitud de tija recomendada.",
+  "primaryKeyword": "guia tallas bicicletas bmc y cervelo",
+  "secondaryKeywords": [
+    "guia tallas bicicletas bmc y cervelo espana",
+    "guia tallas bicicletas bmc y cervelo latinoamerica",
+    "guia practica guia tallas bicicletas bmc y cervelo"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Edge 540",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera Racing & Endurance (BMC / Cervélo)",
+    "sizingStandard": "BMC: 47, 51, 54, 56, 58, 61 | Cervélo: 48, 51, 54, 56, 58, 61",
+    "compatibility": "Tijas D-Shape integradas (carbono con par 5–6 Nm)",
+    "keyAlert": "BMC no fabrica talla 49 ni 52; el salto de 51 a 54 en Teammachine exige revisar el Reach si mides entre 1,70 y 1,74 m."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto BMC como Cervélo tallan con números clásicos (47/48, 51, 54, 56, 58 y 61), pero presentan un detalle clave: entre las tallas centrales (51 a 54) el salto de Reach ronda los 9–10 mm, y los cuadros racing como BMC Teammachine SLR o Cervélo Soloist son algo largos y bajos. Si mides entre 1,72 y 1,78 m, la talla 54 es el estándar, mientras que para 1,66–1,72 m suele encajar la 51.",
+  "products": [
+    {
+      "name": "Garmin Edge 540",
+      "badge": "Compañero ideal para manillares BMC/Cervélo",
+      "bestFor": "Ciclistas de carretera que buscan datos de escalada y navegación en cuadros racing",
+      "priceRange": "330 – 385 € / $",
+      "keySpecs": [
+        "Formato compacto aerodinámico de 80 g",
+        "Compatible con soportes integrados de potencia BMC ICS y Cervélo ST",
+        "GNSS multibanda y función ClimbPro sin ruta previa",
+        "Hasta 26 horas de autonomía"
+      ],
+      "pros": [
+        "Encaja limpio delante de potencias integradas aero sin estorbar",
+        "Ligero para no sobrecargar los tornillos frontales del cockpit",
+        "Botones físicos cómodos al bajar puertos rápidos"
+      ],
+      "cons": [
+        "Sin pantalla táctil para mover mapas con el dedo",
+        "Requiere adaptador específico si usas soporte de marca propia del cockpit"
+      ],
+      "analysis": "En bicicletas de carretera de altas prestaciones como la BMC Teammachine o la Cervélo Soloist, los cockpits integrados dejan poco espacio para accesorios voluminosos. El Garmin Edge 540 encaja de forma limpia delante de las potencias ICS de BMC o los soportes frontales de Cervélo, aportando métricas de potencia, navegación GPX y control por botones sin añadir peso ni resistencia frontal innecesaria.",
+      "queryES": "Garmin Edge 540 ciclocomputador",
+      "queryUS": "Garmin Edge 540 bike computer"
+    },
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Imprescindible para tijas D-Shape de carbono",
+      "bestFor": "Propietarios de cuadros BMC o Cervélo de carbono que ajustan altura de sillín y potencia en casa",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm en pasos de 0,1 Nm",
+        "Incluye puntas Allen 3, 4, 5 mm y Torx T25 (frecuente en BMC)",
+        "Cabezal de carraca reversible con clic audible claro",
+        "Estuche rígido con certificado de calibración"
+      ],
+      "pros": [
+        "Evita fisurar tijas aero de carbono D-Shape o cuñas internas de BMC",
+        "Incluye puntas largas para llegar a tornillos ocultos bajo el tubo superior",
+        "Precisión excelente por un precio muy contenido"
+      ],
+      "cons": [
+        "Hay que devolverla siempre al ajuste mínimo (2 Nm) tras usarla",
+        "El ajuste por giro del mango requiere fijarse bien en la escala"
+      ],
+      "analysis": "Tanto BMC como Cervélo emplean tijas de carbono con perfil en D (D-Shape) y sistemas de cuña interna en el tubo horizontal cuyo par máximo de apriete suele oscilar entre 5 y 6 Nm. Apretar a ojo con una llave multiherramienta es la forma más rápida de aplastar la pared de carbono de una tija propietaria que cuesta más de 250 euros reponer; una llave dinamométrica fiable como la Pro Bike Tool 2-20 Nm resulta obligatoria desde el primer ajuste.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench 2-20 Nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "salto-tallas-bmc-y-cervelo",
+      "heading": "Particularidades del tallaje en BMC y Cervélo (sin talla 52)",
+      "level": 2,
+      "paragraphs": [
+        "Quienes vienen de marcas americanas como Specialized o Trek suelen buscar automáticamente una talla 52 o 56. En BMC y Cervélo el escalonado es ligeramente distinto: tras la talla 47/48 y la 51, ambas marcas saltan directamente a la talla 54 (no existe talla 52), y después pasan a 56, 58 y 61.",
+        "Esto significa que la talla 51 en BMC (Teammachine/Roadmachine) y en Cervélo (Soloist/R5/Caledonia) es más capaz que una 50 clásica: cubre hasta aproximadamente 1,73 m gracias a un tubo superior horizontal efectivo de unos 530–535 mm. Si estás entre 1,72 y 1,75 m, estás justo en la frontera donde debes comparar el Stack y el Reach antes de decidirte entre 51 y 54."
+      ],
+      "bullets": [
+        "BMC Teammachine SLR / Cervélo R5 y S5: geometría pura de competición (Stack bajo y Reach largo).",
+        "BMC Roadmachine / Cervélo Caledonia: geometría Endurance / All-Road (Stack +15–20 mm más alto y postura más relajada)."
+      ]
+    },
+    {
+      "id": "tabla-tallas-bmc-cervelo",
+      "heading": "Tabla comparativa de tallas BMC y Cervélo por estatura y entrepierna",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume las recomendaciones reales de estatura, entrepierna y cotas principales de Stack y Reach en los modelos más populares de ambas marcas suizo-canadienses."
+      ],
+      "table": {
+        "caption": "Guía de tallas por estatura y entrepierna en BMC y Cervélo",
+        "headers": [
+          "Talla cuadro",
+          "Estatura recomendada",
+          "Entrepierna aprox.",
+          "BMC Teammachine / Roadmachine",
+          "Cervélo Soloist / Caledonia"
+        ],
+        "rows": [
+          [
+            "47 / 48",
+            "1,55 – 1,66 m",
+            "71 – 76 cm",
+            "Talla 47 (Reach ~365 mm)",
+            "Talla 48 (Reach ~360 mm)"
+          ],
+          [
+            "51",
+            "1,65 – 1,74 m",
+            "76 – 81 cm",
+            "Talla 51 (Reach ~377 mm)",
+            "Talla 51 (Reach ~369 mm)"
+          ],
+          [
+            "54",
+            "1,73 – 1,81 m",
+            "80 – 86 cm",
+            "Talla 54 (Reach ~386 mm)",
+            "Talla 54 (Reach ~378 mm)"
+          ],
+          [
+            "56",
+            "1,79 – 1,87 m",
+            "84 – 89 cm",
+            "Talla 56 (Reach ~394 mm)",
+            "Talla 56 (Reach ~387 mm)"
+          ],
+          [
+            "58",
+            "1,85 – 1,93 m",
+            "88 – 93 cm",
+            "Talla 58 (Reach ~402 mm)",
+            "Talla 58 (Reach ~396 mm)"
+          ],
+          [
+            "61",
+            "1,92 – 2,02 m",
+            "92 – 98 cm",
+            "Talla 61 (Reach ~410 mm)",
+            "Talla 61 (Reach ~405 mm)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-tijas-y-potencias-integradas",
+      "heading": "El detalle crítico: tijas propietarias y cambio de potencia ICS",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una talla al límite en BMC o Cervélo, revisa cuánto margen de ajuste tendrás después. Modelos como la Teammachine o la Roadmachine utilizan tijas en forma de D propietarias (disponibles en versión con 15 mm o 0 mm de retroceso) y potencias integradas ICS donde los cables de freno pasan por debajo.",
+        "Cambiar una potencia integrada ICS de BMC o una potencia integrada de Cervélo S5/Soloist para corregir un error de talla cuesta entre 150 y 350 euros y exige en muchos casos purgar los latiguillos hidráulicos. Por eso, si dudas entre la talla 51 y la 54 porque mides 1,73 m, ten en cuenta que en la 51 podrás montar una potencia de 100–110 mm y sacar tija con estética limpia, mientras que si tienes poca flexibilidad cervical y buscas ir alto delante, en una 54 te ahorrarás llevar cuatro centímetros de espaciadores bajo la potencia."
+      ],
+      "callout": {
+        "label": "Consejo de compra en Roadmachine / Caledonia",
+        "text": "Si vienes de una bici racing 54 y pasas a una gran fondo (Roadmachine o Caledonia), mantén la talla 54: el cuadro ya sube el manillar entre 15 y 22 mm de forma natural sin obligarte a bajar de talla."
+      }
+    },
+    {
+      "id": "como-decidir-entre-54-y-56",
+      "heading": "Cómo resolver el empate clásico: ¿talla 54 o 56 si mido 1,80 m?",
+      "level": 2,
+      "paragraphs": [
+        "La duda más frecuente en España y Latinoamérica se da exactamente en el 1,80 m de estatura. En Cervélo (Soloist o Caledonia), la talla 54 tiene un Reach de unos 378 mm con Stack de 555–565 mm, mientras que la talla 56 sube a 387 mm de Reach y ~580 mm de Stack.",
+        "Si tienes una entrepierna de 83–85 cm y buena movilidad lumbar (acostumbrado a llevar el sillín entre 7 y 10 cm por encima del manillar), la talla 54 con potencia de 110 mm te dará una bicicleta más reactiva y ligera. Si en cambio superas los 86 cm de entrepierna o priorizas llevar el manillar más cerca en altura del sillín para salidas de 150 km sin tensión cervical, la talla 56 te evitará apilar espaciadores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué talla de BMC equivale una 52 de Specialized o Trek?",
+      "answer": "La talla más cercana en BMC es la 51. Aunque el número sea menor, su tubo superior efectivo mide 535 mm (muy similar a una 52 estándar) y se adapta perfectamente a ciclistas de entre 1,66 y 1,74 m."
+    },
+    {
+      "question": "¿Qué longitud de tija traen de serie las bicicletas BMC y Cervélo?",
+      "answer": "En tallas 47/48 y 51 suelen incluir tijas de 300 a 350 mm; a partir de la talla 54 montan tijas de 350 a 400 mm. Si tienes piernas muy largas para tu estatura y compras una talla menor, verifica antes la inserción mínima en el cuadro."
+    },
+    {
+      "question": "¿La Cervélo Caledonia talla igual que la R5 o la Soloist?",
+      "answer": "Comparten prácticamente el mismo Reach en cada talla (51, 54, 56...), pero la Caledonia ofrece un Stack unos 15–20 mm más alto y un ángulo de dirección ligeramente más relajado para llevar cubiertas de hasta 34–36 mm con mayor comodidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma"
+  ],
+  "wordCount": 1289,
+  "readTime": "7 min de lectura"
+}

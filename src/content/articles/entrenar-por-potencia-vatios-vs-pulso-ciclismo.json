@@ -1,0 +1,203 @@
+{
+  "id": 125,
+  "slug": "entrenar-por-potencia-vatios-vs-pulso-ciclismo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Entrenar por Potencia (Vatios) vs Frecuencia Cardíaca: Diferencias Prácticas",
+  "metaDescription": "Por qué los vatios responden al segundo mientras el pulso sufre deriva cardíaca, y cuándo compensa invertir en un potenciómetro.",
+  "primaryKeyword": "entrenar por potencia vatios vs pulso ciclismo",
+  "secondaryKeywords": [
+    "entrenar por potencia vatios vs pulso ciclismo espana",
+    "entrenar por potencia vatios vs pulso ciclismo latinoamerica",
+    "guia practica entrenar por potencia vatios vs pulso ciclismo"
+  ],
+  "amazonBrandsModels": [
+    "Favero Assioma Uno",
+    "Magene PES P505"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB XC / Rodillo Indoor",
+    "sizingStandard": "FTP (Umbral Funcional) en W y W/kg | Frecuencia Cardíaca Máx/Umbral",
+    "compatibility": "ANT+ & Bluetooth Smart (BLE) para ciclocomputadores GPS",
+    "keyAlert": "La potencia mide la carga externa exacta al instante; el pulso mide cómo reacciona tu organismo y tarda 30–60 segundos en estabilizarse."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entrenar por potencia mide la fuerza mecánica real que aplicas a los pedales en vatios (W) con respuesta instantánea, ideal para series cortas, puertos y dosificación exacta. El pulso cardíaco mide la respuesta fisiológica interna, pero tarda entre 30 y 90 segundos en subir y sufre deriva cardíaca por calor, fatiga o deshidratación. Combinar ambos datos ofrece el control más preciso posible.",
+  "products": [
+    {
+      "name": "Favero Assioma Uno Potenciómetro en Pedal",
+      "badge": "Referencia de precisión en pedales",
+      "bestFor": "Ciclistas que cambian de bicicleta o quieren instalar vatios en 5 minutos sin tocar bielas.",
+      "priceRange": "410 – 470 € / $",
+      "keySpecs": [
+        "Medición unilateral en pedal izquierdo con precisión ±1 % (sistema Look Keo)",
+        "Batería recargable integrada de hasta 50 horas por carga",
+        "Compensación automática de temperatura e IAV Power basado en giroscopio",
+        "Conectividad ANT+ y Bluetooth para Garmin, Wahoo, iGPSPORT y Zwift"
+      ],
+      "pros": [
+        "Se transfiere de una bici a otra con una llave Allen de 8 mm",
+        "Fiabilidad contrastada y sin pilas de botón CR2032 que se agotan en frío"
+      ],
+      "cons": [
+        "Solo compatible con calas tipo Look Keo (no SPD de montaña)"
+      ],
+      "analysis": "Los Favero Assioma Uno son el estándar de entrada más fiable en potenciómetros de pedal. Al medir directamente en el eje del pedal izquierdo mediante giroscopio interno, ofrecen una precisión constante incluso con platos ovalados y resisten sin problemas lluvia o traslados entre bicicletas.",
+      "queryES": "Favero Assioma Uno potenciometro",
+      "queryUS": "Favero Assioma Uno power meter pedals"
+    },
+    {
+      "name": "Magene PES P505 Araña Potenciómetro",
+      "badge": "Mejor relación precio-vatios en araña",
+      "bestFor": "Ciclistas con bielas Shimano de carretera/gravel que buscan medición de ambas piernas por menos de 330 €.",
+      "priceRange": "280 – 340 € / $",
+      "keySpecs": [
+        "Medición en araña (spider) de ambas piernas combinadas (±1,5 % de precisión)",
+        "Eje estándar de 24 mm compatible con cazoletas Shimano Hollowtech II",
+        "Batería recargable magnética de hasta 200 horas de uso",
+        "Estándar BCD 110 mm de 4 tornillos para platos de carretera"
+      ],
+      "pros": [
+        "Mide la potencia total real izquierda + derecha por el precio de un unilateral",
+        "Autonomía sobresaliente de 200 horas y compatibilidad ANT+/BLE"
+      ],
+      "cons": [
+        "Exige desmontar las bielas para instalarlo (requiere herramienta Shimano)"
+      ],
+      "analysis": "El Magene PES P505 ha democratizado el entrenamiento por vatios al ofrecer un potenciómetro de araña con bielas incluidas que mide la suma real de ambas piernas por debajo de 340 euros. Es compatible con ejes Shimano de 24 mm y calcula cadencia, equilibrio aproximado izquierda/derecha y fluidez de pedaleo.",
+      "queryES": "Magene PES P505 potenciometro",
+      "queryUS": "Magene PES P505 power meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "carga-externa-vs-interna",
+      "heading": "Carga externa (vatios) frente a carga interna (pulsaciones)",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia fundamental entre ambos métodos radica en qué estás midiendo exactamente. Un potenciómetro mide la carga externa: cuánta fuerza y velocidad angular estás aplicando sobre las bielas o pedales en ese segundo exacto, expresada en vatios (W). Si hoy aplicas 250 W en llano, estás realizando exactamente el mismo trabajo mecánico que hace seis meses aplicando 250 W.",
+        "El pulsómetro, en cambio, mide la carga interna: cómo responde tu sistema cardiovascular ante ese esfuerzo. Dos días seguidos a 250 W pueden reflejar 152 latidos por minuto un día fresco y descansado, pero dispararse a 168 latidos por minuto un día de calor húmedo, tras haber dormido mal o después de tres horas sin hidratarte bien."
+      ]
+    },
+    {
+      "id": "inercia-del-pulso-y-deriva-cardiaca",
+      "heading": "Por qué falla el pulso en series cortas y puertos largos",
+      "level": 2,
+      "paragraphs": [
+        "Si entrenas intervalos intensos de 1 a 3 minutos (por ejemplo, series de VO2 máx) guiándote solo por frecuencia cardíaca, te encontrarás con el retraso fisiológico del corazón. Al arrancar la serie a tope, tus piernas ya están generando 350 vatios en el segundo uno, pero tu pulso tarda entre 45 y 75 segundos en alcanzar la zona objetivo. Cuando quieres darte cuenta, has arrancado demasiado fuerte y acabas fundido antes de mitad del intervalo.",
+        "En salidas largas o marchas cicloturistas aparece además la deriva cardíaca: a partir de la segunda o tercera hora, la temperatura corporal sube y el volumen de sangre por latido disminuye levemente, obligando al corazón a latir entre 8 y 12 pulsaciones más rápido para sostener exactamente los mismos vatios."
+      ],
+      "bullets": [
+        "Series de 30 segundos a 3 minutos: el pulso no sirve para dosificar el ritmo en tiempo real.",
+        "Viento en contra o repechos cortos: los vatios evitan que te pases de rosca al instante.",
+        "Descanso y fatiga acumulada: el pulso te avisa si estás enfermo o sobreentrenado cuando no sube."
+      ]
+    },
+    {
+      "id": "tabla-zonas-potencia-vs-pulso",
+      "heading": "Tabla comparativa: zonas de entrenamiento por FTP (vatios) y pulso",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla relaciona las zonas clásicas de entrenamiento de Coggan basadas en tu Umbral Funcional de Potencia (FTP) con sus equivalencias aproximadas respecto a tu Umbral de Frecuencia Cardíaca (LTHR)."
+      ],
+      "table": {
+        "caption": "Equivalencia práctica entre zonas de potencia (% FTP) y zonas de pulso (% LTHR)",
+        "headers": [
+          "Zona",
+          "Nombre fisiológico",
+          "% del FTP (Vatios)",
+          "% del Umbral Pulso (LTHR)",
+          "Uso principal en ruta"
+        ],
+        "rows": [
+          [
+            "Z1",
+            "Recuperación activa",
+            "< 55 %",
+            "< 68 %",
+            "Soltar piernas tras días duros"
+          ],
+          [
+            "Z2",
+            "Resistencia aeróbica",
+            "56 – 75 %",
+            "69 – 83 %",
+            "Base de fondo; conversación fluida"
+          ],
+          [
+            "Z3",
+            "Tempo / Ritmo sostenido",
+            "76 – 90 %",
+            "84 – 94 %",
+            "Puertos largos y rodaje alegre"
+          ],
+          [
+            "Z4",
+            "Umbral láctico (FTP)",
+            "91 – 105 %",
+            "95 – 105 %",
+            "Contrareloj y subidas de 20–40 min"
+          ],
+          [
+            "Z5",
+            "VO2 Máx",
+            "106 – 120 %",
+            "> 106 % (tarda en subir)",
+            "Intervalos intensos de 3 a 6 minutos"
+          ],
+          [
+            "Z6",
+            "Capacidad anaeróbica",
+            "> 121 %",
+            "No aplica (demasiado corto)",
+            "Arrancadas, muros y esprints de < 2 min"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-compensa-comprar-potenciometro",
+      "heading": "Cuándo merece la pena invertir en un potenciómetro (y cuándo basta el pulso)",
+      "level": 2,
+      "paragraphs": [
+        "Si sales dos días por semana por disfrutar del paisaje sin seguir un plan estructurado, una banda de frecuencia cardíaca de 35 euros junto a un ciclocomputador GPS es más que suficiente para controlar tu esfuerzo aeróbico y evitar pasarte en los primeros puertos del día.",
+        "En cambio, invertir entre 280 y 450 euros en un potenciómetro se vuelve muy rentable cuando entrenas entre 6 y 12 horas semanales con poco tiempo disponible, quieres medir tu progreso real en W/kg (vatios por kilo de peso), compites en marchas gran fondo donde dosificar los primeros 80 km marca el resultado final, o entrenas en rodillo indoor con plataformas como Zwift o TrainerRoad."
+      ],
+      "callout": {
+        "label": "La dupla ganadora",
+        "text": "Los ciclistas avanzados nunca tiran la banda de pulso al comprar un potenciómetro: usan los vatios para ejecutar la intensidad exacta y vigilan el pulso para medir su eficiencia (relación W/latido) y su fatiga."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un potenciómetro que solo mide la pierna izquierda o necesito medición dual?",
+      "answer": "Para el 95 % de ciclistas amateur, un potenciómetro unilateral en biela o pedal izquierdo (como Favero Assioma Uno o Stages) es más que suficiente para entrenar con precisión, siempre que no tengas una lesión grave o dismetría marcada entre piernas."
+    },
+    {
+      "question": "¿Qué es el FTP y cómo se calcula sin ir a un laboratorio?",
+      "answer": "El FTP (Functional Threshold Power) representa los vatios máximos que puedes sostener de forma constante durante una hora. En casa o carretera se estima realizando una prueba de 20 minutos a tope sostenido tras buen calentamiento y multiplicando la potencia media de esos 20 minutos por 0,95."
+    },
+    {
+      "question": "¿Por qué mis pulsaciones no suben en una salida aunque me duelan las piernas?",
+      "answer": "Es el síntoma clásico de fatiga acumulada o falta de glucógeno muscular. Tus piernas no pueden empujar vatios altos y el corazón responde con un pulso anormalmente bajo para la sensación de esfuerzo percibida: es la señal de que toca descansar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa"
+  ],
+  "wordCount": 1182,
+  "readTime": "6 min de lectura"
+}

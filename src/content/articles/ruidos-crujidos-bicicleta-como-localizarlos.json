@@ -1,0 +1,188 @@
+{
+  "id": 268,
+  "slug": "ruidos-crujidos-bicicleta-como-localizarlos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Guía para Localizar y Eliminar Crujidos en tu Bicicleta (Sillín, Pedales y Pedalier)",
+  "metaDescription": "Diagnóstico sistemático paso a paso —sentado vs de pie— para encontrar el origen real del crujido antes de desmontar el pedalier.",
+  "primaryKeyword": "ruidos crujidos bicicleta como localizarlos",
+  "secondaryKeywords": [
+    "ruidos crujidos bicicleta como localizarlos espana",
+    "ruidos crujidos bicicleta como localizarlos latinoamerica",
+    "guia practica ruidos crujidos bicicleta como localizarlos"
+  ],
+  "amazonBrandsModels": [
+    "Pro Bike Tool 2-20 Nm",
+    "Finish Line Dry Teflon"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / E-Bike",
+    "sizingStandard": "Par estándar: Tija/Potencia 4–6 Nm / Bielas 12–14 Nm / Pedales 35 Nm",
+    "compatibility": "Cuadros Carbono & Aluminio / Pedalieres BSA, PressFit, BB30",
+    "keyAlert": "El 70 % de los crujidos que parecen venir del pedalier en realidad nacen en la tija del sillín, las calas o un eje pasante seco."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para localizar un crujido en tu bicicleta sin desmontar el pedalier a ciegas, realiza tres pruebas rápidas en ruta: primero ponte de pie sin pedalear (si suena al bajar baches es el sillín o dirección); segundo pedalea de pie (si el ruido desaparece por completo, el culpable es la tija o los raíles del sillín); tercero pedalea fuerte solo con una pierna cada vez para aislar pedales, calas o bielas.",
+  "products": [
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Apriete sin crujidos",
+      "bestFor": "Aplicar el par exacto en potencia, tija y tornillos de plato donde nacen los crujidos",
+      "priceRange": "55 – 70 € / $",
+      "keySpecs": [
+        "Rango de 2 a 20 Nm con precisión de ±4 %",
+        "Puntas Allen de 3, 4, 5, 6, 8 mm y Torx T20/T25/T30",
+        "Cabezal de carraca reversible con clic audible",
+        "Extensión de 100 mm para tornillos embutidos de sillín"
+      ],
+      "pros": [
+        "Evita dejar tornillos flojos (causa nº 1 de crujidos) o pasarse en carbono",
+        "Cubre el 95 % de la tornillería donde aparecen ruidos en ruta",
+        "Muy compacta y fácil de usar en casa"
+      ],
+      "cons": [
+        "No llega a los 40 Nm de cassettes o cazoletas roscadas",
+        "Exige volver a cero el ajuste tras guardar"
+      ],
+      "analysis": "Muchos crujidos en bicicletas de carbono y aluminio aparecen simplemente porque los tornillos de la nuez del sillín, la abrazadera de la tija o la tapa de la potencia se han aflojado un cuarto de vuelta o se apretaron de forma desigual. Con la Pro Bike Tool 2-20 Nm puedes repasar toda la tornillería crítica al par exacto en diez minutos.",
+      "queryES": "pro bike tool llave dinamometrica 2 20 nm",
+      "queryUS": "pro bike tool torque wrench 2-20 nm"
+    },
+    {
+      "name": "Finish Line Dry Teflon",
+      "badge": "Silencia cadena y calas",
+      "bestFor": "Lubricar cadena en seco, puntos de giro del cambio y muelles de pedales automáticos",
+      "priceRange": "9 – 14 € / $",
+      "keySpecs": [
+        "Lubricante seco con fluoropolímero PTFE que no atrae polvo",
+        "Envase con boquilla aplicadora precisa de 120 ml",
+        "Apto para cadenas, cables, pivotes de desviador y muelles de pedal",
+        "Secado rápido sin dejar película pegajosa"
+      ],
+      "pros": [
+        "Elimina al instante chirridos secos en calas y muelles de pedales SPD",
+        "Mantiene la transmisión limpia sin pasta negra de aceite",
+        "Muy económico y duradero"
+      ],
+      "cons": [
+        "En lluvia intensa dura menos kilómetros que un lubricante húmedo (Wet)",
+        "Requiere agitar muy bien el bote antes de aplicar"
+      ],
+      "analysis": "Cuando un ruido rítmico coincide con cada pedalada pero no es un chasquido metálico sino un chirrido molesto, suele deberse a sequedad en los muelles de los pedales automáticos o en una cadena reseca tras rodar por polvo. Aplicar Finish Line Dry Teflon en la cadena y una gota mínima en el enganche del pedal devuelve el silencio al instante.",
+      "queryES": "finish line dry teflon lubricante bicicleta",
+      "queryUS": "finish line dry bike lubricant"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-todo-suena-como-si-viniera-del-pedalier",
+      "heading": "Por qué los cuadros de carbono y aluminio engañan al oído",
+      "level": 2,
+      "paragraphs": [
+        "Los tubos huecos modernos de fibra de carbono y aluminio hidroformado actúan exactamente como la caja de resonancia de una guitarra acústica. Un pequeño grano de arena atrapado entre la tija del sillín y el tubo vertical, o un eje pasante trasero ligeramente seco, transmite la vibración por todo el cuadro y hace que el ciclista jure que el ruido sale del eje de pedalier.",
+        "Por eso, desmontar las bielas y cambiar los rodamientos del pedalier suele ser el último paso, nunca el primero. Aplicando un método de eliminación ordenado de arriba hacia abajo ahorrarás dinero en taller y darás con el culpable real en quince minutos."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-rapido-crujidos",
+      "heading": "Tabla de diagnóstico rápido: identifica el ruido en 4 pruebas",
+      "level": 2,
+      "paragraphs": [
+        "Haz estas pruebas en una calle tranquila y sin tráfico para aislar el punto exacto del sonido."
+      ],
+      "table": {
+        "caption": "Guía de localización de ruidos y crujidos por síntomas",
+        "headers": [
+          "Cuándo suena el crujido",
+          "Origen más probable",
+          "Solución rápida en casa"
+        ],
+        "rows": [
+          [
+            "Solo al pedalear sentado (desaparece de pie)",
+            "Tija del sillín o raíles del sillín",
+            "Limpiar tija, aplicar pasta de carbono / grasa y apretar a 5 Nm"
+          ],
+          [
+            "Suena sentado y de pie con ritmo de pedalada",
+            "Pedales, calas, tornillos de plato o pedalier",
+            "Engrasar roscas de pedales, limpiar calas y revisar ejes"
+          ],
+          [
+            "Suena al tirar del manillar en subidas de pie",
+            "Potencia, manillar o rodamientos de dirección",
+            "Limpiar unión potencia-manillar y engrasar pistas dirección"
+          ],
+          [
+            "Suena al dejar de pedalear o en baches",
+            "Eje pasante trasero seco o patilla de cambio",
+            "Sacar eje pasante, limpiar y dar fina capa de grasa en eje/rosca"
+          ],
+          [
+            "Solo suena en un piñón concreto",
+            "Cassette algo flojo o cambio desajustado",
+            "Apretar tuerca de cierre del cassette (40 Nm) y ajustar cable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "los-cinco-culpables-habituales-y-como-limpiarlos",
+      "heading": "Los 5 culpables más frecuentes (y cómo silenciarlos en 10 minutos)",
+      "level": 2,
+      "paragraphs": [
+        "1. Tija y raíles del sillín: saca la tija por completo, limpia el polvo del interior del tubo con un trapo seco y vuelve a montarla con grasa de montaje (si es aluminio con aluminio) o pasta de fricción granulada (si hay carbono). Limpia también la nuez donde apoyan los raíles del sillín.",
+        "2. Ejes pasantes y patilla de cambio: desmonta la rueda trasera, limpia la rosca del eje pasante y aplica una película muy fina de grasa en la parte cilíndrica lisa del eje (nunca en exceso) y en la unión de la patilla con el cuadro. Muchos crujidos 'fantasma' de bicicletas de disco desaparecen al instante con esto."
+      ],
+      "bullets": [
+        "3. Roscas de pedales y calas: desenrosca los pedales, limpia las bielas, aplica grasa en las roscas y vuelve a apretar.",
+        "4. Tornillos de los platos: comprueba con llave Allen/Torx que los 4 o 5 tornillos que sujetan el plato a la araña no estén flojos.",
+        "5. Unión manillar-potencia: desmonta la tapa frontal de la potencia, limpia el polvo y aprieta los 4 tornillos en cruz (X) a 4–5 Nm."
+      ],
+      "callout": {
+        "label": "No confundas grasa normal con pasta de carbono",
+        "text": "Si tu cuadro o tu tija son de fibra de carbono, NO pongas grasa resbaladiza tradicional en la tija o el manillar: haría que la tija se baje y te obligaría a apretar demasiado. Usa siempre pasta de montaje específica para carbono."
+      }
+    },
+    {
+      "id": "cuando-si-es-el-pedalier-pressfit",
+      "heading": "Cuándo el culpable sí es el pedalier (BSA o PressFit)",
+      "level": 2,
+      "paragraphs": [
+        "Si tras limpiar y engrasar tija, sillín, ejes pasantes, pedales y potencia el chasquido metálico persiste al pedalear fuerte de pie (tanto con la pierna izquierda como con la derecha), entonces sí apunta al eje de pedalier o a los rodamientos de los pedales.",
+        "En bicicletas con pedalier PressFit (cazoletas embutidas a presión en el cuadro), la entrada de agua tras lavar la bici con pistola a presión suele secar la grasa entre la cazoleta y el cuadro. En ese caso, conviene acudir a un taller para extraer el pedalier, limpiar la caja, revisar el estado de los rodamientos y reinstalar con pasta retenedora o grasa específica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué cruje mi bicicleta después de lavarla?",
+      "answer": "El agua a presión o el desengrasante arrastran la grasa protectora de las roscas de pedales, ejes pasantes y unión de la tija del sillín, dejando metal contra metal o polvo fino atrapado que cruje al flexar el cuadro."
+    },
+    {
+      "question": "¿Puedo echar aceite en spray (tipo WD-40) en la tija o el pedalier para quitar un crujido?",
+      "answer": "No es recomendable. Los sprays multiusos disuelven la grasa densa de los rodamientos y empeoran el problema a los pocos días. Es mejor desmontar, limpiar con un trapo y aplicar grasa de montaje o pasta de carbono."
+    },
+    {
+      "question": "¿Un crujido en el cuadro de carbono significa que está fisurado?",
+      "answer": "En el 98 % de los casos no; es simplemente fricción seca entre dos piezas (tija, eje, potencia o pedalier). No obstante, aprovecha al limpiar la tija y las punteras para revisar visualmente con buena luz que no existan grietas en el barniz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas"
+  ],
+  "wordCount": 1227,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,189 @@
+{
+  "id": 195,
+  "slug": "indice-rigidez-suela-zapatillas-ciclismo-nylon-carbono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Suela de Nylon vs Carbono en Zapatillas de Ciclismo: Índice de Rigidez Explicado",
+  "metaDescription": "Cómo interpretar las escalas de rigidez (de 5 a 12) para equilibrar transferencia de potencia en carretera y comodidad al caminar en MTB/gravel.",
+  "primaryKeyword": "indice rigidez suela zapatillas ciclismo nylon carbono",
+  "secondaryKeywords": [
+    "indice rigidez suela zapatillas ciclismo nylon carbono espana",
+    "indice rigidez suela zapatillas ciclismo nylon carbono latinoamerica",
+    "guia practica indice rigidez suela zapatillas ciclismo nylon carbono"
+  ],
+  "amazonBrandsModels": [
+    "Shimano SH-RC302",
+    "Shimano SH-XC300"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB XC / Gravel / Cicloturismo",
+    "sizingStandard": "Escala Shimano 1–12 | Suela Nylon (5–7), Fibra Vidrio (7–8), Carbono (9–12)",
+    "compatibility": "Calas 3 tornillos (SPD-SL / Look Keo) o 2 tornillos (SPD MTB)",
+    "keyAlert": "No existe un estándar universal entre marcas: un índice 8 de Shimano equivale aproximadamente a un 70–80 en la escala de Specialized o Fizik."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El índice de rigidez mide cuánto se flexiona la suela de una zapatilla de ciclismo al aplicar fuerza sobre el pedal. Las suelas de nylon reforzado con fibra de vidrio (índices 5 a 7 sobre 12) ofrecen comodidad para caminar, absorben vibraciones y cuestan menos; las suelas de carbono puro (índices 9 a 12) maximizan la transferencia de vatios en sprints y salidas largas de carretera, aunque resultan más secas y caras.",
+  "products": [
+    {
+      "name": "Shimano SH-RC302",
+      "badge": "Equilibrio carretera (Índice 6)",
+      "bestFor": "Ciclistas de carretera y rodillo que buscan comodidad de ajuste BOA sin rigidez extrema",
+      "priceRange": "95 – 120 € / $",
+      "keySpecs": [
+        "Suela de nylon reforzado con fibra de vidrio (índice rigidez 6/12 Shimano)",
+        "Cierre único dial BOA L6 centrado en el empeine",
+        "Entresuela integrada sin costuras que baja la altura sobre el pedal",
+        "Compatible con calas de 3 tornillos (SPD-SL / Look Keo)"
+      ],
+      "pros": [
+        "Equilibrio ideal entre rigidez suficiente para rutas de 100 km y confort plantar",
+        "Horma cómoda que no comprime los dedos en salidas calurosas",
+        "Relación calidad-precio sobresaliente en Amazon"
+      ],
+      "cons": [
+        "Si esprintas a más de 1.000 W notarás ligera flexión frente a una RC702 de carbono",
+        "Suela lisa de carretera poco práctica para caminar trechos largos"
+      ],
+      "analysis": "La Shimano SH-RC302 representa el punto dulce para el 80 % de ciclistas aficionados de carretera. Con un índice de rigidez 6 en la escala de Shimano (suela de nylon reforzado con fibra de vidrio), evita el hormigueo en la planta del pie que sufren muchos principiantes cuando compran una suela de carbono índice 12 demasiado pronto. Su construcción envolvente reduce la distancia entre el pie y el eje del pedal, mejorando la estabilidad.",
+      "queryES": "Shimano SH-RC302 zapatillas carretera",
+      "queryUS": "Shimano SH-RC302 road cycling shoes"
+    },
+    {
+      "name": "Shimano SH-XC300",
+      "badge": "MTB y Gravel versátil (Índice 5)",
+      "bestFor": "MTB XC, gravel, spinning y cicloturismo donde hay que echar pie a tierra",
+      "priceRange": "85 – 110 € / $",
+      "keySpecs": [
+        "Suela de nylon reforzado con índice 5/12 y tacos de goma XC",
+        "Compatible con calas de 2 tornillos (SPD MTB)",
+        "Dial BOA L6 lateral con protección frente a roces",
+        "Puntera reforzada y buena ventilación perforada"
+      ],
+      "pros": [
+        "Cala embutida que permite caminar por cafeterías, piedras o senderos sin resbalar",
+        "Flexión controlada que alivia la tensión en el tendón de Aquiles al portear la bici",
+        "Excelente durabilidad de la suela frente a rocas"
+      ],
+      "cons": [
+        "Menor rigidez pura que modelos XC702 de carbono en carreras explosivas",
+        "Sin tacos metálicos delanteros desmontables para barro extremo"
+      ],
+      "analysis": "En montaña y gravel, la rigidez máxima no siempre es sinónimo de mejor rendimiento. La Shimano SH-XC300 utiliza un índice 5 en nylon reforzado que permite flexionar sutilmente la puntera cuando te bajas de la bici en una rampa imposible de tierra o caminas por escaleras. Al mismo tiempo, ofrece una plataforma firme bajo la cala SPD para pedalear tres o cuatro horas sin que se clave el pedal en el arco plantar.",
+      "queryES": "Shimano SH-XC300 zapatillas MTB",
+      "queryUS": "Shimano SH-XC300 mountain bike shoes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-mide-indice-rigidez",
+      "heading": "Qué mide exactamente el índice de rigidez y por qué no es universal",
+      "level": 2,
+      "paragraphs": [
+        "El índice de rigidez indica la resistencia de la suela a doblarse bajo carga vertical cuando empujas el pedal hacia abajo. Cuanto más rígida es la suela, menos energía se disipa deformando el calzado y mayor es la superficie de reparto de presión bajo el metatarso.",
+        "Sin embargo, no existe una norma ISO única en la industria: cada fabricante usa su propia escala numérica. Shimano y Fizik emplean una escala del 1 al 12 (o 10), Specialized mide de 5.0 a 15.0, Scott llega al 10 y Northwave alcanza el 15. Por ello solo debes comparar números dentro de la misma marca, fijándote siempre en el material real de la placa de la suela."
+      ],
+      "table": {
+        "caption": "Equivalencia práctica de materiales de suela y nivel de rigidez recomendado",
+        "headers": [
+          "Material de la suela",
+          "Escala típica (base 12)",
+          "Comodidad al caminar",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Nylon básico / Goma turismo",
+            "3 – 4",
+            "Alta (flexiona como deportiva)",
+            "Cicloturismo, ciudad, spinning ocasional"
+          ],
+          [
+            "Nylon reforzado fibra de vidrio",
+            "5 – 7",
+            "Media (buena en MTB/gravel)",
+            "Iniciación-medio carretera, gravel, trail"
+          ],
+          [
+            "Nylon con inserto de carbono",
+            "8 – 9",
+            "Baja-Media",
+            "Gran fondo, MTB XC exigente, marchas"
+          ],
+          [
+            "Full Carbon (100 % carbono)",
+            "10 – 12",
+            "Muy baja (tabla rígida)",
+            "Competición, sprints, triatlón, carretera"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nylon-reforzado-vs-carbono",
+      "heading": "Suela de nylon reforzado frente a suela de carbono: ventajas ocultas",
+      "level": 2,
+      "paragraphs": [
+        "El marketing ciclista empuja hacia las suelas 100 % carbono de índice 12, pero para un ciclista recreativo o de gran fondo pueden resultar contraproducentes. Una suela de carbono puro no absorbe ninguna microvibración de la carretera ni perdona una mala colocación de la cala: si tu cala está 3 mm adelantada o tu plantilla no da soporte al arco, sufrirás ardor en la planta del pie ('hot foot').",
+        "Las suelas de nylon reforzado con fibra de vidrio (índices 5 a 7) ofrecen una ligera flexión elástica que actúa como amortiguador natural en carreteras rugosas y pistas de gravel, además de permitir un precio entre 80 y 140 € más bajo."
+      ],
+      "callout": {
+        "label": "Consejo de biomecánica",
+        "text": "Si pesas menos de 65 kg o haces salidas tranquilas sin esprintar fuerte, una suela índice 6–8 te dará prácticamente la misma velocidad media que una 12 con mayor confort plantar."
+      }
+    },
+    {
+      "id": "cuando-si-merece-la-pena-carbono",
+      "heading": "Cuándo sí merece la pena dar el salto a una suela de carbono",
+      "level": 2,
+      "paragraphs": [
+        "La inversión en una suela completa de carbono (índice 10 o superior) se justifica en tres perfiles claros: ciclistas pesados (> 85 kg) que deforman las suelas de nylon al ponerse de pie en puertos, competidores que realizan sprints y cambios de ritmo explosivos por encima de 800 W, y usuarios de carretera con pedales de plataforma estrecha.",
+        "Al ser mucho más fina la lámina de carbono que el plástico moldeado para lograr la misma rigidez, las zapatillas de carbono reducen además unos 2–3 mm la altura total de la suela sobre el eje del pedal (stack height), mejorando la sensación de conexión directa."
+      ],
+      "bullets": [
+        "Carretera gran fondo / competitivo: busca índice 8 a 12.",
+        "Gravel / MTB XC: busca índice 5 a 8 para poder caminar en tramos rotos.",
+        "Si sientes hormigueo en los dedos, revisa antes el ancho de la horma y la posición de la cala que la rigidez."
+      ]
+    },
+    {
+      "id": "relacion-con-tipo-de-pedal",
+      "heading": "Cómo influye tu tipo de pedal (SPD vs SPD-SL) en la rigidez necesaria",
+      "level": 2,
+      "paragraphs": [
+        "Cuanto más pequeña es la superficie de apoyo del pedal, más rigidez necesita la suela de la zapatilla para que no notes un punto de presión clavado bajo el metatarso. Los pedales de carretera (Shimano SPD-SL, Look Keo) tienen una plataforma ancha y reparten muy bien la fuerza incluso con suelas de nylon índice 6.",
+        "Por el contrario, si usas pedales minimalistas de montaña SPD o Crankbrothers Eggbeater en rutas largas de gravel de más de 4 horas, una suela demasiado blanda (índice 3–4) terminará generando dolor en el arco del pie; en ese caso conviene subir al menos a índice 6–8."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierden muchos vatios reales con una suela de nylon frente a una de carbono?",
+      "answer": "En pruebas biomecánicas independientes a ritmo constante de resistencia (200–250 W), la diferencia de pérdida mecánica entre una suela moderna de nylon reforzado y una de carbono puro es mínima (inferior al 1–2 %). La ventaja del carbono se nota sobre todo en sprints máximos de pie y en confort estable para ciclistas pesados."
+    },
+    {
+      "question": "¿Un índice 10 de Shimano es igual que un 10 de Specialized o Fizik?",
+      "answer": "No. Cada marca define su propia escala. Por ejemplo, Shimano puntúa del 1 al 12, Fizik del 1 al 10 y Specialized del 5 al 15. Fíjate siempre en el material descrito en la ficha técnica (nylon, composite con carbono o carbono completo) para comparar entre marcas distintas."
+    },
+    {
+      "question": "¿Puedo usar zapatillas con suela de carbono para clases de spinning?",
+      "answer": "Técnicamente sí, pero no es lo más práctico si tienes que caminar por vestuarios y suelos resbaladizos del gimnasio. Para spinning o rodillo ocasional rinde mejor una zapatilla con suela de nylon índice 5–6 y cala SPD embutida como la Shimano XC300."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "selle-italia-slr-boost-superflow-analisis"
+  ],
+  "wordCount": 1293,
+  "readTime": "7 min de lectura"
+}

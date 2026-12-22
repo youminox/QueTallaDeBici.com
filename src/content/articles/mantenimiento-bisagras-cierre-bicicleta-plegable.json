@@ -1,0 +1,189 @@
+{
+  "id": 283,
+  "slug": "mantenimiento-bisagras-cierre-bicicleta-plegable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Mantenimiento de Bisagras y Cierres de Bicicleta Plegable para Evitar Holguras",
+  "metaDescription": "Cómo limpiar, ajustar la tensión de las palancas de bloqueo y eliminar crujidos en el mástil de dirección y el cuadro plegable.",
+  "primaryKeyword": "mantenimiento bisagras cierre bicicleta plegable",
+  "secondaryKeywords": [
+    "mantenimiento bisagras cierre bicicleta plegable espana",
+    "mantenimiento bisagras cierre bicicleta plegable latinoamerica",
+    "guia practica mantenimiento bisagras cierre bicicleta plegable"
+  ],
+  "amazonBrandsModels": [
+    "Crankbrothers M19",
+    "Finish Line Dry Teflon"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Bicicletas Plegables / E-Bikes Plegables (250W)",
+    "sizingStandard": "Bisagra central cuadro + Cierre columna manillar + Collarín tija",
+    "compatibility": "Llaves Allen 3/4/5 mm + Llave fija 8–10 mm + Lubricante seco",
+    "keyAlert": "Si notas un 'clac' metálico al frenar delante o pedalear de pie, detente y ajusta la tuerca tensora de la bisagra: rodar con holgura ovaliza los pasadores."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los crujidos y holguras en una bicicleta plegable casi nunca proceden del cuadro roto, sino de polvo acumulado en las caras de contacto de las bisagras o de una palanca de cierre destensada. Para eliminarlos en 5 minutos, limpia las superficies metálicas con un trapo seco, aplica una gota de lubricante seco únicamente en los ejes móviles (nunca en la zona de apoyo plano) y ajusta la tuerca interna del tirante de bloqueo hasta que la palanca cierre firme.",
+  "products": [
+    {
+      "name": "Crankbrothers M19",
+      "badge": "Multiherramienta completa",
+      "bestFor": "Llevar siempre en la plegable para reajustar bisagras, manillar y frenos sobre la marcha",
+      "priceRange": "28 – 36 € / 32 – 40 $",
+      "keySpecs": [
+        "19 herramientas de acero de alta resistencia en cuerpo compacto de 175 gramos",
+        "Incluye llaves Allen 2, 2.5, 3, 4, 5, 6 y 8 mm más Torx T10 y T25",
+        "Llaves fijas de 8 mm y 10 mm integradas junto al tronchacadenas",
+        "Estuche metálico protector incluido"
+      ],
+      "pros": [
+        "Cubre el 100 % de los tornillos prisioneros y tensores de bisagras plegables (2.5, 3, 4, 5 mm)",
+        "Incluye llave de 8 y 10 mm útil para contratuercas de cierre",
+        "Acero duro que no redondea los pequeños tornillos de ajuste"
+      ],
+      "cons": [
+        "Sin desmontables de cubierta integrados",
+        "Algo más pesada que multiherramientas minimalistas de carretera"
+      ],
+      "analysis": "En una bicicleta plegable —tanto mecánica como eléctrica tipo Hitway BK5 o Brompton/Dahon— la vibración urbana va aflojando progresivamente los pequeños tornillos de ajuste de las bisagras. Llevar una Crankbrothers M19 en la bolsa de sillín o mochila te permite apretar el tensor de la columna de dirección o el collarín de la tija al instante en cuanto notes el más mínimo juego.",
+      "queryES": "crankbrothers m19 multiherramienta",
+      "queryUS": "crankbrothers m19 multi tool"
+    },
+    {
+      "name": "Finish Line Dry Teflon",
+      "badge": "Lubricante seco limpio",
+      "bestFor": "Lubricar pasadores de bisagras y pestillos sin atraer polvo ni manchar la ropa al plegar",
+      "priceRange": "9 – 14 € / 10 – 15 $",
+      "keySpecs": [
+        "Lubricante sintético seco con fluoropolímero (Teflón) en bote con dosificador de gota",
+        "Seca formando una película limpia que no pega arena ni pelusa",
+        "Apto para cadena, pivotes de cambio y ejes de bisagras plegables",
+        "Bote compacto de 60 ml o 120 ml"
+      ],
+      "pros": [
+        "Evita que las manos o el pantalón se manchen de grasa negra al cargar la bici plegada",
+        "No crea pasta abrasiva con el polvo de la calle en el pivote de la bisagra",
+        "Sirve simultáneamente para la transmisión"
+      ],
+      "cons": [
+        "Si ruedas bajo lluvia intensa a diario requiere reaplicación más frecuente que un aceite húmedo",
+        "Hay que agitarlo bien antes de aplicar cada gota"
+      ],
+      "analysis": "Aplicar grasa espesa o aceite húmedo de cocina en las bisagras de una bicicleta plegable es un error habitual: atrapa la arenilla de la calzada, acelera el desgaste del cierre y mancha tu abrigo cada vez que metes la bici en el metro o el maletero. El Finish Line Dry Teflon lubrica los pasadores y muelles internos dejando una capa seca y limpia.",
+      "queryES": "finish line dry teflon lubricante",
+      "queryUS": "finish line dry teflon bike lube"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-puntos-criticos-bicicleta-plegable",
+      "heading": "Los 4 puntos críticos donde aparecen ruidos y holguras en una plegable",
+      "level": 2,
+      "paragraphs": [
+        "Una bicicleta plegable sustituye la rigidez continua de un cuadro triangular cerrado por tres o cuatro articulaciones mecánicas que soportan toda la palanca del pedaleo y las frenadas. Cuando aparece un crujido rítmico o una sensación de 'clic' en el manillar, casi siempre procede de uno de estos cuatro puntos: la bisagra central del cuadro, la base abatible de la columna de dirección (mástil), el cierre telescópico de altura del manillar o la guía de la tija del sillín.",
+        "Ignorar una holgura incipiente sale caro: si las dos caras de aluminio de la bisagra central no quedan comprimidas con la tensión adecuada, golpean milimétricamente entre sí en cada bache, deformando el pasador de acero o desgastando el asiento de aluminio hasta volver imposible el ajuste futuro."
+      ]
+    },
+    {
+      "id": "limpieza-y-lubricacion-correcta-sin-atrapar-polvo",
+      "heading": "Limpieza y lubricación correcta (y qué zonas deben quedar 100 % secas)",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso ante cualquier crujido es desplegar y plegar la bicicleta por completo para inspeccionar las caras planas donde apoyan las dos mitades de la bisagra. La arena fina y el polvo urbano se cuelan en esa junta y crujen bajo presión como si el aluminio estuviera fisurado. Pasa un trapo limpio ligeramente humedecido en alcohol isopropílico o agua jabonosa por las superficies de contacto hasta dejarlas impecables.",
+        "Aquí viene la regla de oro de taller: las caras planas de apoyo de la bisagra deben quedar limpias y SECAS (o con una película mínima de cera seca en casos concretos según fabricante), mientras que el lubricante seco en gota se aplica únicamente en el eje de giro de la bisagra, el pivote de la palanca y el muelle del seguro de plástico."
+      ],
+      "table": {
+        "caption": "Guía de mantenimiento periódico para bisagras y cierres plegables",
+        "headers": [
+          "Zona de la plegable",
+          "Frecuencia revisión",
+          "Qué hacer",
+          "Qué evitar"
+        ],
+        "rows": [
+          [
+            "Caras planas de bisagra cuadro",
+            "Cada 2 semanas / tras lluvia",
+            "Limpiar polvo y arenilla con trapo seco",
+            "No llenar de grasa espesa que pegue arena"
+          ],
+          [
+            "Pasador y leva de palanca",
+            "Cada 1–2 meses",
+            "1 gota de lubricante seco en eje y muelle",
+            "No usar aceite de cocina ni WD-40 multiusos continuo"
+          ],
+          [
+            "Tornillo tensor interno",
+            "Cuando cierre flojo",
+            "Girar 1/4 de vuelta hasta cierre firme",
+            "No forzar la palanca a golpes de martillo"
+          ],
+          [
+            "Casquillo plástico de la tija",
+            "Cada 3 meses",
+            "Limpiar tija seca (sin grasa) y revisar collarín",
+            "Nunca engrasar la tija: resbalará hacia abajo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-ajustar-tension-palanca-bisagra",
+      "heading": "Cómo ajustar la tensión de la palanca de cierre paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Con el uso diario, el tirante roscado interno que conecta la palanca con el bloque opuesto de la bisagra se estira ligeramente o cede la contratuerca, haciendo que la palanca cierre demasiado suave con dos dedos. La fuerza correcta de cierre debe exigir una presión firme con la palma de la mano (dejando una leve marca en la palma, pero sin necesitar una fuerza sobrehumana que pueda partir la leva de aluminio).",
+        "Para ajustarla, abre la bisagra y localiza el tornillo o tuerca hexagonal (normalmente de 8 mm, 10 mm o Allen de 4/5 mm) situado en el extremo del eje roscado o en el lateral de la placa de cierre. Afloja primero el pequeño prisionero lateral de bloqueo si lo lleva (suele ser Allen de 2 o 2,5 mm), gira la tuerca tensora apenas un cuarto de vuelta para acortar el recorrido, prueba a cerrar la palanca y repite hasta eliminar todo juego vertical y lateral."
+      ],
+      "callout": {
+        "label": "Prueba de seguridad antes de rodar",
+        "text": "Con la bici desplegada y los cierres bloqueados, frena a tope la rueda delantera y empuja el manillar hacia delante y atrás con fuerza. Si notas un mínimo escalón en la base de la columna o en mitad del cuadro, vuelve a tensar un cuarto de vuelta la bisagra."
+      }
+    },
+    {
+      "id": "cuidado-seguro-plastico-y-tija-sillin",
+      "heading": "Revisión del seguro secundario y solución al sillín que se baja solo",
+      "level": 2,
+      "paragraphs": [
+        "Todas las bicicletas plegables homologadas cuentan con un seguro secundario (normalmente una pestaña plástica deslizante o un botón con muelle) que impide que la palanca principal se abra accidentalmente si rozas con la pierna o golpeas un bordillo. Comprueba siempre que ese seguro encaja haciendo 'clic' al cerrar; si el muelle está roto o la pestaña partida, sustitúyelo antes de volver a circular.",
+        "Otro clásico en plegables es la tija del sillín que va bajando milímetro a milímetro en marcha. Como muchas tijas de plegable deslizan dentro de un casquillo interno de polímero, nunca pongas grasa convencional en el tubo de la tija. Limpia el tubo con alcohol para quitar restos aceitosos y aprieta ligeramente la tuerca del collarín rápido hasta que cierre con firmeza."
+      ],
+      "bullets": [
+        "Revisa visualmente la soldadura alrededor de la bisagra cada 6 meses buscando líneas finas en la pintura.",
+        "Asegura que los cables de freno y cambio no quedan pellizcados dentro de la bisagra al desplegar.",
+        "En e-bikes plegables como la Hitway BK5, verifica también el cierre de llave de la batería."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué cruje el manillar de mi bicicleta plegable al pedalear de pie?",
+      "answer": "Casi siempre se debe a suciedad seca en la junta plana de la base abatible del mástil de dirección o a falta de tensión en su palanca de bloqueo. Limpia las caras metálicas con alcohol y ajusta un cuarto de vuelta el tornillo tensor interno."
+    },
+    {
+      "question": "¿Sirve el WD-40 multiusos normal para lubricar las bisagras de la plegable?",
+      "answer": "El WD-40 clásico sirve para limpiar o soltar una bisagra oxidada al principio, pero no es un lubricante duradero: se evapora rápido y reseca las juntas. Tras limpiar, aplica siempre una gota de lubricante seco de teflón o cera específico para bicicleta."
+    },
+    {
+      "question": "¿Cuánto debe costar apretar la palanca de cierre de una bici plegable?",
+      "answer": "Debe requerir una presión firme y decidida con la palma de la mano para llegar al tope. Si cierra sin apenas esfuerzo con un solo dedo, está demasiado floja y cogerá holgura; si tienes que hacer fuerza con ambas manos o dar golpes, está demasiado tensa y puedes romper la palanca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "normativa-luces-bicicleta-espana-dgt-parpadeante"
+  ],
+  "wordCount": 1451,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,197 @@
+{
+  "id": 50,
+  "slug": "como-colocar-calas-spd-spd-sl-sin-lesiones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Cómo Colocar y Alinear las Calas (SPD y SPD-SL) Paso a Paso Sin Dolor de Rodilla",
+  "metaDescription": "Guía anatómica para ubicar el eje del pedal entre el primer y quinto metatarso, ajustar rotación natural del pie y aplicar el par correcto.",
+  "primaryKeyword": "como colocar calas spd spd sl sin lesiones",
+  "secondaryKeywords": [
+    "como colocar calas spd spd sl sin lesiones espana",
+    "como colocar calas spd spd sl sin lesiones latinoamerica",
+    "guia practica como colocar calas spd spd sl sin lesiones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano SM-SH51",
+    "Shimano PD-EH500"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera (SPD-SL) / MTB & Gravel (SPD)",
+    "sizingStandard": "Eje entre 1.º y 5.º metatarso (5–10 mm atrás)",
+    "compatibility": "2 tornillos (SPD) / 3 tornillos (SPD-SL, Look)",
+    "keyAlert": "Una rotación forzada de apenas 2 grados puede sobrecargar el tendón rotuliano o la cintilla iliotibial."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar las calas sin lesionarte, palpa las cabezas del primer y quinto metatarso con la zapatilla puesta, márcalas en el lateral y traza el punto medio entre ambas: ahí debe quedar el eje del pedal (o entre 5 y 10 mm más atrás si haces larga distancia). Ajusta la rotación respetando el ángulo natural de tus pies al caminar, y aprieta los tornillos a 5–6 Nm con grasa de montaje.",
+  "products": [
+    {
+      "name": "Shimano SM-SH51",
+      "badge": "Estándar MTB y Gravel",
+      "bestFor": "Ciclistas de montaña, gravel y rodillo que buscan anclaje firme sin salidas accidentales",
+      "priceRange": "12 – 18 € / $",
+      "keySpecs": [
+        "Sistema SPD de 2 tornillos en acero forjado",
+        "Desenganche lateral único hacia el exterior",
+        "4 grados de flotación lateral aproximada",
+        "Incluye placas de fijación y tornillería Allen 4 mm"
+      ],
+      "pros": [
+        "Durabilidad sobresaliente frente al barro y caminatas",
+        "Enganche nítido y retención segura en sprints o saltos",
+        "Compatibilidad total con pedales Shimano y clones SPD"
+      ],
+      "cons": [
+        "Requiere giro claro de talón hacia fuera para liberar el pie",
+        "Menor superficie de apoyo que una cala de carretera"
+      ],
+      "analysis": "La Shimano SM-SH51 es la cala de referencia absoluta para cualquier pedal SPD de dos tornillos. Su diseño en acero tratado soporta miles de kilómetros de uso y permite caminar sobre tierra o asfalto sin que el mecanismo quede expuesto al desgaste directo si la suela de la zapatilla tiene buen taqueado. Ofrece una flotación cercana a los 4 grados, margen suficiente para que la rodilla realice su micro-movimiento natural durante la fase de empuje sin sentirse bloqueada, siempre que la alineación inicial de la cala respete la postura anatómica del ciclista.",
+      "queryES": "Shimano SM-SH51 calas mtb",
+      "queryUS": "Shimano SM-SH51 SPD cleats"
+    },
+    {
+      "name": "Shimano PD-EH500",
+      "badge": "Pedal mixto ideal para ajuste progresivo",
+      "bestFor": "Ciclistas urbanos, gravel ligero o principiantes en automáticos",
+      "priceRange": "65 – 85 € / $",
+      "keySpecs": [
+        "Doble cara: anclaje SPD por un lado y plataforma con pines por el otro",
+        "Tensión de muelle regulable con llave Allen de 3 mm",
+        "Eje de cromoly sellado de bajo mantenimiento",
+        "Peso: 383 g el par"
+      ],
+      "pros": [
+        "Permite soltar el pie en cruces urbanos usando la cara plana",
+        "Mecanismo Light Action muy suave para desenganchar sin tirones",
+        "Incluye juego de calas SH56 de serie en la caja"
+      ],
+      "cons": [
+        "Más pesado que un pedal SPD de doble cara puro",
+        "Hay que girar el pedal con la punta del pie al arrancar"
+      ],
+      "analysis": "El Shimano PD-EH500 resuelve la transición al pedal automático sin sacrificar comodidad ni seguridad. Su cara plana incorpora pines metálicos reemplazables que ofrecen agarre real con zapatillas de calle, mientras que la cara automática utiliza un resorte de tensión ligera pensado para liberar la cala con mínimo esfuerzo articular. Es una opción muy práctica cuando estás probando el ajuste fino de tus calas en trayectos mixtos o urbanos antes de pasar a rutas largas de montaña o carretera.",
+      "queryES": "Shimano PD-EH500 pedales mixtos",
+      "queryUS": "Shimano PD-EH500 pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-tres-ejes-cala",
+      "heading": "Los tres ejes de ajuste que protegen tus articulaciones",
+      "level": 2,
+      "paragraphs": [
+        "Colocar una cala no consiste simplemente en atornillarla en el centro de los carriles de la zapatilla. Cada ajuste modifica tres variables biomecánicas independientes: el avance o retroceso longitudinal (fore-aft), la rotación angular (toe-in / toe-out) y el desplazamiento lateral o Factor Q.",
+        "Un desajuste en el eje longitudinal altera la palanca del tobillo y sobrecarga los gemelos o el tendón de Aquiles; un error en la rotación obliga a la tibia a girar de forma antinatural en cada pedalada, irritando la rodilla; y un mal ajuste lateral cambia la alineación entre cadera, rodilla y tobillo. Comprender estos tres ejes te permitirá corregir molestias específicas en cuestión de minutos con una simple llave Allen de 4 mm."
+      ],
+      "bullets": [
+        "Eje longitudinal: controla la carga entre gemelos/Aquiles (cala adelantada) y cuádriceps/rodilla (cala retrasada).",
+        "Eje rotacional: alinea el movimiento natural del pie para evitar torsiones en el menisco y ligamentos.",
+        "Eje lateral (Factor Q): ajusta la separación entre ambos pies respecto al cuadro."
+      ]
+    },
+    {
+      "id": "ajuste-longitudinal-metatarsos",
+      "heading": "Paso 1: Cómo ubicar el eje longitudinal mediante los metatarsos",
+      "level": 2,
+      "paragraphs": [
+        "Ponte las zapatillas cerradas con normalidad y siéntate en una silla con los pies apoyados en el suelo. Palpa con el dedo el borde interno de la zapatilla hasta localizar el hueso saliente de la base del dedo gordo (cabeza del primer metatarso) y pega un trozo pequeño de cinta de carrocero justo sobre ese punto en el lateral del empeine. Haz lo mismo en el borde exterior para localizar el bulto de la base del dedo pequeño (quinto metatarso).",
+        "Si trasladas esas dos marcas hacia la suela, el quinto metatarso queda siempre ligeramente más atrás que el primero, formando una línea diagonal. La posición neutra estándar sitúa el centro del eje del pedal —que viene indicado mediante una pequeña muesca o línea grabada en el lateral de la cala SPD o SPD-SL— exactamente en el punto medio entre ambas marcas. Si practicas ciclismo de gran fondo, gravel o sufres sobrecarga en los gemelos, retrasar la cala entre 5 y 8 mm respecto a esa línea media reduce el brazo de palanca del tobillo y aporta mayor estabilidad."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Si tu talla de zapatilla es ligeramente grande, nunca uses la escala impresa en la suela como referencia ciega; guía siempre el ajuste palpando tus propios metatarsos."
+      }
+    },
+    {
+      "id": "rotacion-natural-y-factor-q",
+      "heading": "Paso 2: Rotación natural del pie y ancho lateral (Factor Q)",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de personas no caminamos con los pies perfectamente paralelos, sino con las puntas apuntando ligeramente hacia fuera (entre 3 y 10 grados). Para replicar tu postura natural sobre la bici, siéntate en una mesa alta dejando las piernas colgando relajadas en el aire y observa hacia dónde apuntan tus talones y punteras sin forzarlos.",
+        "Al montar la cala, orienta su eje de modo que, una vez enganchada al pedal, el pie mantenga esa misma angulación natural justo en el centro de la flotación libre de la cala. Si la cala obliga a tu talón a ir más hacia dentro o hacia fuera de su postura relajada, notarás resistencia contra el tope del muelle en cada pedalada. Respecto al ajuste lateral, parte con la cala centrada; si tus rodillas rozan el tubo superior al pedalear o tienes caderas anchas, desplaza la cala hacia el interior de la zapatilla para separar el pie de la biela."
+      ]
+    },
+    {
+      "id": "diagnostico-dolor-rodilla",
+      "heading": "Tabla de diagnóstico rápido: qué corregir según dónde duele",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aparece una molestia repetitiva tras ajustar las calas, el punto exacto del dolor suele indicar qué eje necesita corrección. Realiza cambios mínimos de 1 a 2 milímetros cada vez y prueba el ajuste durante al menos dos salidas antes de volver a tocar los tornillos."
+      ],
+      "table": {
+        "caption": "Relación entre molestias habituales y ajuste biomecánico de la cala",
+        "headers": [
+          "Zona de molestia",
+          "Causa probable en la cala",
+          "Corrección recomendada"
+        ],
+        "rows": [
+          [
+            "Parte delantera de la rodilla (rótula)",
+            "Cala demasiado retrasada o sillín bajo",
+            "Adelantar cala 2–3 mm o subir sillín ligeramente"
+          ],
+          [
+            "Cara interna de la rodilla",
+            "Punta del pie forzada hacia fuera",
+            "Girar punta de la cala hacia fuera (acercar talón a la biela)"
+          ],
+          [
+            "Cara externa de la rodilla / cintilla",
+            "Punta del pie forzada hacia dentro",
+            "Girar punta de la cala hacia dentro (separar talón de la biela)"
+          ],
+          [
+            "Gemelos cargados o tendón de Aquiles",
+            "Cala demasiado adelantada",
+            "Retrasar cala entre 3 y 6 mm hacia el puente"
+          ],
+          [
+            "Ardor o hormigueo en los dedos",
+            "Cala muy adelantada o horma estrecha",
+            "Retrasar cala 4 mm y comprobar presión del cierre"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "montaje-limpio-par-apriete",
+      "heading": "Paso 3: Grasa, par de apriete y mantenimiento preventivo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de atornillar las calas definitivamente, aplica una gota mínima de grasa de montaje o fijador suave en la rosca de los tornillos. Esto evita que el sudor, la lluvia y el barro gripen el acero contra la placa interna de la zapatilla, un problema muy común tras varios meses de uso que obliga a taladrar los tornillos pasados.",
+        "Aprieta los tornillos de forma alterna y progresiva hasta alcanzar entre 5 y 6 Nm (firme pero sin forzar la llave Allen hasta deformar la cabeza). Después de tu primera salida de prueba, comprueba el apriete de nuevo y marca el contorno de la cala en la suela con un rotulador permanente o lápiz corrector blanco; así podrás sustituir las calas desgastadas en el futuro conservando la posición exacta al milímetro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos grados de flotación debo elegir en calas SPD-SL de carretera?",
+      "answer": "Para la gran mayoría de ciclistas se recomiendan las calas Shimano amarillas (SM-SH11) con 6 grados de flotación, o las azules (SM-SH10) de 2 grados si ya tienes un ajuste biomecánico muy consolidado. Las rojas de 0 grados solo se aconsejan bajo supervisión profesional porque no perdonan errores milimétricos."
+    },
+    {
+      "question": "¿Con qué frecuencia hay que cambiar las calas?",
+      "answer": "En carretera (SPD-SL o Look de composite), debes cambiarlas cuando los topes de goma de colores desaparezcan y empiece a desgastarse el plástico estructural, normalmente cada 3.000 a 5.000 km. En MTB (SPD metálicas), duran mucho más, aunque conviene sustituirlas si notas holgura vertical excesiva o desenganches imprevistos."
+    },
+    {
+      "question": "¿Es normal que el pie derecho y el izquierdo lleven la cala en distinta posición?",
+      "answer": "Sí, es completamente habitual. Muy pocas personas tienen una simetría corporal perfecta en longitud de fémur, rotación de cadera o apoyo plantar. Ajusta cada zapatilla de forma independiente según la anatomía real de ese pie."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "que-es-normativa-stvzo-luces-bicicleta"
+  ],
+  "wordCount": 1498,
+  "readTime": "8 min de lectura"
+}

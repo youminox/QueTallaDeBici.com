@@ -1,0 +1,189 @@
+{
+  "id": 203,
+  "slug": "como-vincular-strava-komoot-ciclocomputador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Cómo Sincronizar Automáticamente tus Rutas con Strava y Komoot",
+  "metaDescription": "Configuración paso a paso de subida automática por Bluetooth/WiFi, privacidad de zona de casa y segmentos en directo.",
+  "primaryKeyword": "como vincular strava komoot ciclocomputador",
+  "secondaryKeywords": [
+    "como vincular strava komoot ciclocomputador espana",
+    "como vincular strava komoot ciclocomputador latinoamerica",
+    "guia practica como vincular strava komoot ciclocomputador"
+  ],
+  "amazonBrandsModels": [
+    "iGPSPORT BSC200",
+    "Garmin Edge 540"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Cicloturismo (GPS)",
+    "sizingStandard": "Archivos .FIT (actividades) y .GPX / .TCX (rutas de navegación)",
+    "compatibility": "Garmin Connect, Wahoo ELEMNT, iGPSPORT App, Bryton Active → Strava & Komoot",
+    "keyAlert": "La vinculación se hace siempre dentro de la app puente del fabricante (Garmin Connect, iGPSPORT, Wahoo), no directamente en Strava."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sincronizar automáticamente tus rutas con Strava y Komoot, abre la aplicación oficial de tu ciclocomputador (Garmin Connect, iGPSPORT, Wahoo o Bryton), ve a 'Ajustes > Aplicaciones conectadas / Terceros' y autoriza tu cuenta de Strava y Komoot. A partir de ese momento, al guardar una salida en el GPS se subirá sola por WiFi o Bluetooth a Strava, y los tracks que planifiques en Komoot aparecerán automáticamente en tu dispositivo.",
+  "products": [
+    {
+      "name": "iGPSPORT BSC200",
+      "badge": "GPS económico con sincronización Strava",
+      "bestFor": "Ciclistas que quieren subir rutas automáticamente a Strava y seguir tracks GPX por menos de 75 €",
+      "priceRange": "58 – 75 € / $",
+      "keySpecs": [
+        "Pantalla monocroma de 2,5 pulgadas de alta visibilidad al sol",
+        "Sincronización directa vía Bluetooth con app iGPSPORT → Strava y TrainingPeaks",
+        "Navegación paso a paso mediante tracks GPX/TCX importados desde Komoot",
+        "Autonomía real de hasta 30 horas y carga USB-C"
+      ],
+      "pros": [
+        "Sube las actividades a Strava en segundos al abrir la app en el móvil",
+        "Soporta sensores de velocidad, cadencia, pulso y potenciómetro (ANT+ / BLE)",
+        "Precio imbatible en Amazon España y América"
+      ],
+      "cons": [
+        "No tiene WiFi ni integración nativa bidireccional de Komoot (hay que exportar el GPX)",
+        "No soporta Strava Live Segments en directo en pantalla"
+      ],
+      "analysis": "El iGPSPORT BSC200 es la opción más accesible para dejar de grabar con la batería del móvil y empezar a subir tus salidas de forma automática a Strava. Una vez vinculas tu cuenta de Strava dentro de la app gratuita de iGPSPORT, cada vez que terminas una ruta y pulsas guardar, la actividad en formato .FIT pasa por Bluetooth al teléfono y aparece en tu perfil de Strava en menos de 20 segundos. Para seguir rutas de Komoot, basta compartir el archivo GPX desde Komoot a la app iGPSPORT.",
+      "queryES": "iGPSPORT BSC200 ciclocomputador GPS",
+      "queryUS": "iGPSPORT BSC200 bike computer"
+    },
+    {
+      "name": "Garmin Edge 540",
+      "badge": "Sincronización total WiFi + Live",
+      "bestFor": "Ciclistas que quieren subida automática sin sacar el móvil y mapas Komoot nativos",
+      "priceRange": "320 – 380 € / $",
+      "keySpecs": [
+        "Sincronización automática por WiFi al llegar a casa (sin abrir el móvil)",
+        "Integración nativa bidireccional con Komoot y Strava Live Segments",
+        "GNSS Multibanda de alta precisión bajo bosques densos o cañones urbanos",
+        "Autonomía de hasta 26 horas (42 h en modo ahorro)"
+      ],
+      "pros": [
+        "Las rutas guardadas en Komoot aparecen solas en el menú del Garmin sin tocar cables",
+        "Avisos en tiempo real de segmentos favoritos de Strava mientras pedaleas",
+        "Mapas completos en color con recálculo automático si te desvías"
+      ],
+      "cons": [
+        "Precio notablemente superior a modelos de entrada como el BSC200",
+        "Manejo exclusivo por botones físicos (sin pantalla táctil como el Edge 840)"
+      ],
+      "analysis": "El Garmin Edge 540 ofrece la experiencia más cómoda posible con Strava y Komoot. Al disponer de antena WiFi propia, ni siquiera necesitas abrir la aplicación del teléfono al llegar a casa: en cuanto detecta tu red doméstica, sube el entreno a Garmin Connect, Strava y TrainingPeaks en segundo plano. Además, gracias a la integración nativa de Komoot en Connect IQ, cualquier ruta que marques como 'Planeada' en la web de Komoot se descarga automáticamente lista para navegar con mapas.",
+      "queryES": "Garmin Edge 540 ciclocomputador GPS",
+      "queryUS": "Garmin Edge 540 bike computer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-puente-vinculacion",
+      "heading": "Cómo funciona el puente de sincronización (y por qué no se hace desde Strava)",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al estrenar ciclocomputador es entrar en la app de Strava buscando el botón para emparejar el Garmin, Wahoo o iGPSPORT. En realidad, el flujo siempre pasa por la aplicación oficial del fabricante del GPS, que actúa como puente.",
+        "Primero emparejas tu ciclocomputador por Bluetooth con su propia app (Garmin Connect, Wahoo ELEMNT, iGPSPORT o Bryton Active). Después, dentro de esa misma aplicación entras en 'Ajustes > Aplicaciones conectadas / Terceros' e inicias sesión en Strava y Komoot concediendo permisos de lectura y escritura."
+      ],
+      "table": {
+        "caption": "Ruta exacta de vinculación según la marca de tu ciclocomputador",
+        "headers": [
+          "Marca GPS",
+          "App puente oficial",
+          "Ruta de menú para Strava / Komoot",
+          "Subida por WiFi sin móvil"
+        ],
+        "rows": [
+          [
+            "Garmin Edge",
+            "Garmin Connect",
+            "Más > Ajustes > Aplicaciones conectadas",
+            "Sí (Edge 540/840/1040)"
+          ],
+          [
+            "Wahoo ELEMNT",
+            "App ELEMNT",
+            "Perfil > Aplicaciones autorizadas",
+            "Sí (Bolt/Roam)"
+          ],
+          [
+            "iGPSPORT",
+            "iGPSPORT App",
+            "Yo > Más > Cuenta de terceros",
+            "Solo Bluetooth (BSC200) / WiFi (iGS630S)"
+          ],
+          [
+            "Bryton Rider",
+            "Bryton Active",
+            "Perfil > Enlace de cuenta de terceros",
+            "Según modelo (Rider 750 SE)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-strava-vs-komoot",
+      "heading": "Strava vs Komoot: por qué casi todos los ciclistas conectan ambos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas plataformas parecen competir, cumplen funciones complementarias. Strava es el estándar social y de análisis deportivo: registra tus kilómetros semanales, compara tus tiempos en segmentos (Live Segments) y mide tu carga de entrenamiento.",
+        "Komoot, en cambio, brilla como planificador de rutas y mapas topográficos: distingue perfectamente entre asfalto, pista de grava compacta y sendero técnico de MTB, evitando meterte con una bici de carretera por un camino de piedras. Lo ideal es planificar el track en Komoot para enviarlo al GPS y dejar que al terminar la ruta se publique automáticamente en Strava."
+      ],
+      "callout": {
+        "label": "Evita actividades duplicadas",
+        "text": "Si vinculas tanto Garmin/Wahoo con Strava como con Komoot, activa la subida automática hacia Strava solo desde la app de tu GPS (y desactiva el reenvío automático de Komoot a Strava) para no duplicar cada salida."
+      }
+    },
+    {
+      "id": "privacidad-zona-oculta-strava",
+      "heading": "Paso obligatorio de seguridad: oculta el inicio y fin de tus rutas en casa",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto actives la subida automática a Strava, cualquiera que vea tu perfil público podría localizar exactamente en qué edificio o chalé guardas tus bicicletas mirando dónde empiezan y terminan todos tus tracks.",
+        "Antes de empezar a publicar rutas, entra en Strava > Ajustes > Controles de privacidad > Visibilidad del mapa y configura un radio oculto de al menos 500 metros (o 1 km) alrededor de tu domicilio y de tu lugar de trabajo. Strava seguirá calculando la distancia y el tiempo totales completos, pero recortará visualmente los primeros y últimos metros del mapa público."
+      ],
+      "bullets": [
+        "Oculta la dirección de casa y trabajo con un radio mínimo de 500 metros.",
+        "Puedes marcar bicicletas nuevas como 'privadas' o evitar fotos en el garaje.",
+        "Si usas Live Segments, marca con estrella en Strava solo los 5–10 puertos o tramos que te interesen para no saturar la pantalla."
+      ]
+    },
+    {
+      "id": "solucion-fallos-sincronizacion",
+      "heading": "Qué hacer si una ruta guardada en el GPS no aparece en Strava",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez terminas una salida y pasan 10 minutos sin aparecer en Strava, el problema casi nunca es del ciclocomputador: suele deberse a una caducidad temporal del token de permiso entre apps o a un corte momentáneo de datos móviles.",
+        "Comprueba primero que la actividad sí aparezca dentro de la app puente (Garmin Connect o iGPSPORT). Si está ahí, basta con revocar y volver a autorizar el enlace con Strava en los ajustes de la app, o bien descargar el archivo .FIT desde la web del fabricante y subirlo manualmente desde el botón '+' de Strava en el ordenador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito Strava de pago (suscripción) para sincronizar mi ciclocomputador?",
+      "answer": "No. La sincronización automática de rutas desde cualquier ciclocomputador Garmin, Wahoo, iGPSPORT o Bryton hacia Strava es 100 % gratuita. La suscripción de pago de Strava solo es necesaria para funciones avanzadas como Live Segments en directo o planificación de rutas propia."
+    },
+    {
+      "question": "¿Tengo que pagar en Komoot para enviar rutas a mi GPS?",
+      "answer": "Komoot regala tu primera región local gratis al crear la cuenta, suficiente para planificar y enviar rutas alrededor de tu ciudad. Para descargar mapas de todo el país o el mundo necesitas comprar el Paquete Mundo de pago único (unos 29,99 €, frecuentemente rebajado a 19,99 €)."
+    },
+    {
+      "question": "¿Se puede sincronizar el GPS si no tengo datos móviles al terminar la ruta?",
+      "answer": "Sí, el ciclocomputador guarda la actividad en su memoria interna (caben cientos de horas). En cuanto llegues a casa y te conectes al WiFi o abras la app con cobertura, la salida se sincronizará manteniendo la fecha y hora reales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "entre-dos-tallas-bicicleta-cual-elegir"
+  ],
+  "wordCount": 1249,
+  "readTime": "6 min de lectura"
+}

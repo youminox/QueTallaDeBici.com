@@ -1,0 +1,192 @@
+{
+  "id": 60,
+  "slug": "cera-seca-vs-aceite-lubricante-cadena-bicicleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Cera vs Aceite para Cadena de Bicicleta: Ventajas y Cómo Hacer la Transición",
+  "metaDescription": "Comparamos limpieza, duración en seco y lluvia, reducción de vatios perdidos y protocolo exacto de desengrasado total antes de pasar a cera.",
+  "primaryKeyword": "cera seca vs aceite lubricante cadena bicicleta",
+  "secondaryKeywords": [
+    "cera seca vs aceite lubricante cadena bicicleta espana",
+    "cera seca vs aceite lubricante cadena bicicleta latinoamerica",
+    "guia practica cera seca vs aceite lubricante cadena bicicleta"
+  ],
+  "amazonBrandsModels": [
+    "Squirt Long Lasting Lube",
+    "Muc-Off Bio Drivetrain Cleaner"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Rodillo indoor",
+    "sizingStandard": "Emulsión de cera en base agua vs lubricante sintético seco/húmedo",
+    "compatibility": "Válido para cadenas de 6 a 13 velocidades (Shimano, SRAM, KMC)",
+    "keyAlert": "Nunca apliques cera líquida sobre una cadena con restos de aceite o grasa de fábrica: la cera no se adhiere y forma grumos negros inmediatos."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cera líquida supera al aceite convencional en limpieza, menor desgaste de transmisión y ahorro de vatios en condiciones secas y rodillo indoor, ya que no atrapa polvo ni forma pasta abrasiva. Sin embargo, el aceite húmedo sigue siendo imprescindible bajo lluvia intensa y barro persistente. Para pasar de aceite a cera con éxito debes desengrasar a fondo cadena, cassette y platos antes de la primera aplicación.",
+  "products": [
+    {
+      "name": "Squirt Long Lasting Lube (Cera Líquida 120 ml)",
+      "badge": "Referencia en cera seca",
+      "bestFor": "Ciclistas de carretera, gravel seco, MTB y rodillo que quieren transmisión limpia y silenciosa",
+      "priceRange": "11 – 16 € / $",
+      "keySpecs": [
+        "Emulsión biodegradable de ceras naturales y agua sin disolventes agresivos",
+        "No atrae polvo ni arena tras secarse completamente",
+        "Bote de 120 ml válido para más de 30-40 aplicaciones",
+        "Disponible también en versión Low-Temp para invierno"
+      ],
+      "pros": [
+        "Adiós a las manchas negras de grasa en el gemelo o al tocar la cadena",
+        "Alarga notablemente la vida útil de cadena y cassette en seco",
+        "No requiere desengrasar en cada relubricación: basta pasar un trapo seco"
+      ],
+      "cons": [
+        "Exige aplicar la noche anterior para que el agua se evapore por completo",
+        "En lluvia intensa se lava antes que un aceite húmedo espeso"
+      ],
+      "analysis": "Squirt Long Lasting Lube es el lubricante de cera líquida más probado y vendido en Amazon por su equilibrio entre facilidad de uso y durabilidad. Al aplicarlo penetra en los bulones en estado líquido y, tras unas horas de secado, el agua se evapora dejando una película sólida de cera seca en el interior de los eslabones. El resultado es una transmisión limpia al tacto, sin barro negro pegado en las roldanas del cambio y con una fricción mínima que se nota desde los primeros kilómetros.",
+      "queryES": "Squirt cera cadena bicicleta 120ml",
+      "queryUS": "Squirt long lasting dry lube cycling"
+    },
+    {
+      "name": "Muc-Off Bio Drivetrain Cleaner",
+      "badge": "Desengrasante clave para transición",
+      "bestFor": "Eliminar por completo la grasa de fábrica o aceite viejo antes de estrenar cera en la cadena",
+      "priceRange": "15 – 22 € / $",
+      "keySpecs": [
+        "Fórmula biodegradable específica para cadenas, cassettes y roldanas",
+        "Seguro para cuadros de carbono, aluminio, titanio y gomas",
+        "Botella de 500 ml con pulverizador o formato compatible con limpiacadenas"
+      ],
+      "pros": [
+        "Disuelve con rapidez aceite negro pegajoso sin dañar el acabado del cuadro",
+        "Se aclara fácilmente con agua dejando el metal listo para cera"
+      ],
+      "cons": [
+        "En cadenas nuevas con grasa muy densa conviene hacer dos pasadas o complementar con alcohol isopropílico"
+      ],
+      "analysis": "El error número uno al pasarse a la cera es aplicar el bote directamente sobre la cadena sin eliminar por completo la grasa anterior. Muc-Off Bio Drivetrain Cleaner facilita esa limpieza inicial tanto en el cassette y los platos como en las roldanas del cambio trasero, asegurando que el metal quede totalmente libre de residuos aceitosos sin riesgo para la pintura de la bicicleta.",
+      "queryES": "Muc-Off Bio Drivetrain Cleaner",
+      "queryUS": "Muc-Off Bio Drivetrain Cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tecnicas-cera-vs-aceite",
+      "heading": "Cera seca frente a aceite lubricante: cómo trabajan dentro de la cadena",
+      "level": 2,
+      "paragraphs": [
+        "Un aceite lubricante tradicional (ya sea en versión seca con PTFE o versión húmeda más densa) mantiene su estado líquido dentro y fuera de los eslabones. Esa película fluida lubrica bien bajo carga y resiste el agua, pero actúa como un imán constante para el polvo del camino, la tierra fina y las partículas metálicas del desgaste. Al cabo de dos salidas se forma esa pasta negra característica que acelera el estiramiento de la cadena y mancha ropa, manos y gemelos.",
+        "La cera líquida por goteo funciona bajo un principio distinto: utiliza agua como vehículo para transportar microesferas de cera sólida hasta el interior de los rodillos y pasadores. Una vez que el agua se evapora (idealmente dejando reposar la bici toda la noche), queda una película seca, cerosa y repelente al polvo. Al no haber aceite pegajoso en el exterior, la arena no se adhiere, la transmisión permanece brillante y, según pruebas de laboratorio independientes, ahorra entre 2 y 4 vatios de fricción frente a un aceite sucio."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-cera-aceite-seco-aceite-humedo",
+      "heading": "Comparativa directa: cera líquida vs aceite seco vs aceite húmedo",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre cera o aceite no es una cuestión de modas, sino de clima y tipo de rutas. Si vives en una zona seca o utilizas mucho el rodillo inteligente en casa, la cera ofrece ventajas abrumadoras. Si entrenas durante todo el invierno bajo lluvia continua en el norte o haces MTB con charcos profundos cada semana, el aceite húmedo mantiene su papel protector frente al óxido."
+      ],
+      "table": {
+        "caption": "Rendimiento real de cera líquida, aceite seco y aceite húmedo",
+        "headers": [
+          "Criterio",
+          "Cera líquida (ej. Squirt)",
+          "Aceite seco (PTFE)",
+          "Aceite húmedo (Wet)"
+        ],
+        "rows": [
+          [
+            "Limpieza de transmisión",
+            "Excelente (casi nula suciedad negra)",
+            "Media (atrapa algo de polvo)",
+            "Baja (forma pasta negra densa)"
+          ],
+          [
+            "Resistencia a lluvia y barro",
+            "Media-Baja (se lava en 1-2 h de lluvia)",
+            "Baja (se lava rápido)",
+            "Muy alta (aguanta salidas largas bajo agua)"
+          ],
+          [
+            "Duración por aplicación (seco)",
+            "150 – 250 km (carretera) / 80-120 km (MTB)",
+            "100 – 150 km",
+            "200 – 300 km (pero sucio)"
+          ],
+          [
+            "Protección contra óxido",
+            "Media (secar tras lavar)",
+            "Media",
+            "Muy alta"
+          ],
+          [
+            "Ideal para rodillo indoor",
+            "Sí (cero salpicaduras en suelo)",
+            "Aceptable",
+            "No recomendado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-transicion-aceite-a-cera",
+      "heading": "Protocolo exacto para pasar de aceite a cera sin arruinar el resultado",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de malas experiencias con la cera ocurren porque quedan restos de aceite viejo o de la grasa protectora que traen las cadenas nuevas de fábrica. La cera y el aceite se repelen químicamente: si se mezclan, crean pelotillas grises pegajosas en el cassette y la cadena chirría a los 30 kilómetros. Dedicar 20 minutos a una limpieza profunda inicial marca toda la diferencia.",
+        "Para hacerlo bien en casa, desmonta la cadena usando un alicate de eslabón rápido (o utiliza un limpiacadenas cerrado si no quieres quitarla). Sumerge la cadena en un bote con desengrasante potente o disolvente cítrico y agita varios minutos hasta que el líquido salga limpio; luego aclara con agua caliente y da un último baño rápido en alcohol isopropílico para eliminar cualquier resto aceitoso y secar por completo. Mientras tanto, limpia a conciencia el cassette, los dientes del plato y las dos roldanas del cambio trasero con cepillo y desengrasante."
+      ],
+      "bullets": [
+        "Paso 1: Desmonta la cadena y desengrasa por completo cadena, cassette, platos y roldanas.",
+        "Paso 2: Aclara y seca al 100 % con un trapo limpio o aire comprimido.",
+        "Paso 3: Monta la cadena seca y aplica una gota de cera en cada rodillo por la cara interna mientras giras las bielas hacia atrás.",
+        "Paso 4: Deja reposar al menos 4-8 horas antes de rodar; en la primera aplicación conviene dar una segunda capa ligera tras 2 horas."
+      ],
+      "callout": {
+        "label": "Regla de oro tras el primer día",
+        "text": "Una vez hecha la transición, no vuelvas a usar desengrasante líquido en cada lavado habitual. Para mantener la cadena encerada basta pasar un trapo seco tras la ruta y añadir una gota de cera cada 100-200 km."
+      }
+    },
+    {
+      "id": "cera-liquida-vs-cera-caliente-inmersion",
+      "heading": "Cera líquida por goteo vs inmersión en cera caliente: ¿merece la pena?",
+      "level": 2,
+      "paragraphs": [
+        "En los últimos años se ha popularizado también el encerado por inmersión en caliente, fundiendo bloques de parafina con aditivos (PTFE o disulfuro de tungsteno) en una olla eléctrica a 90 °C y sumergiendo la cadena dentro. Este método logra la máxima eficiencia del mercado (hasta 500-700 km en seco por baño) y una limpieza casi quirúrgica, pero exige desmontar la cadena con frecuencia y disponer de espacio y tiempo en casa.",
+        "Para el 95 % de los ciclistas, la cera líquida por goteo (como Squirt o similares) ofrece casi las mismas ventajas de limpieza y durabilidad con una comodidad incomparablemente mayor: simplemente aplicas el bote en dos minutos la noche antes de salir y te olvidas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo echar cera directamente sobre una cadena nueva recién sacada de la caja?",
+      "answer": "No. Las cadenas nuevas vienen recubiertas de fábrica con una grasa espesa antioxidante diseñada para almacenarlas sin óxido, no para mezclarse con cera. Si echas cera encima sin desengrasar primero la cadena nueva, se formará una pasta pegajosa y la cera no penetrará en los bulones."
+    },
+    {
+      "question": "¿Por qué hace algo más de ruido mi cadena al usar cera seca?",
+      "answer": "El aceite espeso amortigua ligeramente el sonido metálico entre rodillos y dientes, mientras que la cera seca deja un tacto más directo y nítido. Un ligero rumor mecánico limpio es normal, pero si escuchas un chirrido agudo tras 100 km significa que toca reponer cera o que la lluvia la ha lavado."
+    },
+    {
+      "question": "¿Qué hago si me pilla un chaparrón llevando cera en la cadena?",
+      "answer": "Al llegar a casa, seca la cadena inmediatamente con un trapo limpio para evitar que aparezcan puntos de óxido superficial en los eslabones durante la noche. Una vez seca, vuelve a aplicar una dosis generosa de cera líquida y déjala curar antes de la próxima salida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "mejores-bicicletas-electricas-plegables-calidad-precio"
+  ],
+  "wordCount": 1414,
+  "readTime": "7 min de lectura"
+}

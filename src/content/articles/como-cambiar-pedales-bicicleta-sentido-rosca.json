@@ -1,0 +1,180 @@
+{
+  "id": 156,
+  "slug": "como-cambiar-pedales-bicicleta-sentido-rosca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Cómo Quitar y Poner Pedales de Bicicleta: Sentido de Rosca Izquierda y Derecha",
+  "metaDescription": "Truco infalible para recordar hacia dónde aflojar cada pedal (rosca inversa en biela izquierda), qué grasa usar y llave de 15 mm o Allen 6/8 mm.",
+  "primaryKeyword": "como cambiar pedales bicicleta sentido rosca",
+  "secondaryKeywords": [
+    "como cambiar pedales bicicleta sentido rosca espana",
+    "como cambiar pedales bicicleta sentido rosca latinoamerica",
+    "guia practica como cambiar pedales bicicleta sentido rosca"
+  ],
+  "amazonBrandsModels": [
+    "Park Tool AWS-10",
+    "Shimano PD-M520"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana / Rodillo",
+    "sizingStandard": "Rosca estándar 9/16\" × 20 TPI (Derecho: normal / Izquierdo: inversa)",
+    "compatibility": "Llave fija plana 15 mm o llave Allen 6 mm / 8 mm por detrás de biela",
+    "keyAlert": "Regla de oro: ambos pedales se AFLOJAN girando hacia la rueda trasera por la parte superior y se APRIETAN girando hacia la rueda delantera."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar los pedales de una bicicleta sin pasar la rosca de la biela debes recordar una regla física sencilla: el pedal derecho ('R') tiene rosca normal y el pedal izquierdo ('L') tiene rosca inversa. En la práctica, ambos pedales se aprietan girando la llave hacia la rueda delantera por la parte superior y ambos se aflojan girando hacia la rueda trasera.",
+  "products": [
+    {
+      "name": "Shimano PD-M520",
+      "badge": "Estándar SPD eterno",
+      "bestFor": "Quienes cambian a pedales automáticos MTB/gravel fiables con montaje por llave de 15 mm o Allen 8 mm",
+      "priceRange": "32 – 45 € / 40 – 52 $",
+      "keySpecs": [
+        "Sistema automático SPD de doble cara con eje de acero cromoly sellado",
+        "Doble opción de montaje: caras planas para llave de 15 mm y hueco trasero para Allen de 8 mm",
+        "Tensión de desenganche regulable e incluye calas Shimano SM-SH51",
+        "Peso de 380 gramos el par"
+      ],
+      "pros": [
+        "Muy fácil de instalar y desmontar gracias a la doble compatibilidad de llave 15 mm y Allen 8 mm",
+        "Durabilidad de rodamientos probada durante decenas de miles de kilómetros",
+        "Excelente evacuación de barro y precio imbatible en Amazon"
+      ],
+      "cons": [
+        "Plataforma pequeña pensada exclusivamente para zapatillas con calas SPD",
+        "Requiere llave de plástico Shimano aparte si algún día quieres desmontar el eje interno"
+      ],
+      "analysis": "El Shimano PD-M520 es el pedal ideal para ilustrar la facilidad de montaje: permite usar tanto una llave fija clásica de 15 mm por el lado exterior de la biela como una llave Allen de 8 mm desde la cara interna. Si estás cambiando tus pedales de fábrica por unos automáticos fiables, su relación precio-durabilidad es prácticamente imbatible.",
+      "queryES": "shimano pd-m520 pedales",
+      "queryUS": "shimano pd-m520 pedals"
+    },
+    {
+      "name": "Park Tool AWS-10",
+      "badge": "Llave resistente taller",
+      "bestFor": "Apretar y soltar pedales modernos con anclaje trasero Allen de 6 u 8 mm sin redondear tornillos",
+      "priceRange": "14 – 22 € / 15 – 22 $",
+      "keySpecs": [
+        "Juego plegable de llaves hexagonales de acero industrial templado (1,5 a 6 mm)",
+        "Cuerpo ergonómico antideslizante de composite más resistente que el acero básico",
+        "Puntas biseladas de alta precisión que evitan holguras en cabezas de aluminio",
+        "Compacta para llevar en el bolsillo o caja de herramientas"
+      ],
+      "pros": [
+        "Acero de alta dureza que no se retuerce ni daña el hexágono del eje del pedal",
+        "Cubre el resto de ajustes habituales de la bicicleta (potencia, tija, portabidones)",
+        "Garantía de taller profesional Park Tool"
+      ],
+      "cons": [
+        "Para pedales muy gripados que usan Allen de 8 mm o llave de 15 mm conviene una llave de brazo largo",
+        "No incluye llave fija de 15 mm"
+      ],
+      "analysis": "Muchos pedales actuales de gama media y alta ya no tienen caras planas para llave de 15 mm y solo se instalan mediante llave Allen de 6 u 8 mm por la parte trasera de la biela. Usar una llave blanda de baja calidad puede redondear el alojamiento hexagonal del eje, complicando muchísimo la extracción futura.",
+      "queryES": "park tool aws-10 llave allen",
+      "queryUS": "park tool aws-10 hex wrench"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-rosca-inversa-pedal-izquierdo",
+      "heading": "Por qué el pedal izquierdo tiene rosca inversa (y el truco para no olvidarlo)",
+      "level": 2,
+      "paragraphs": [
+        "No es un capricho de los fabricantes: la rosca inversa del pedal izquierdo existe por física pura (precesión mecánica) para evitar que el pedal se desenrosque solo mientras pedaleas. Cuando giras las bielas hacia delante, la fricción interna de los rodamientos del eje tiende a arrastrar la rosca en sentido contrario al giro de la biela. Con rosca normal a la derecha e inversa a la izquierda, cada pedalada tiende ligeramente a mantener apretados ambos pedales en lugar de soltarlos.",
+        "Para no memorizar 'horario' ni 'antihorario' (que cambian según desde qué lado de la bicicleta mires), aplica este truco universal: coloca la llave apuntando hacia arriba (a las 12 del reloj). Para APRIETE, empuja siempre la llave hacia la RUEDA DELANTERA en ambos lados; para AFLOJAR, tira siempre de la llave hacia la RUEDA TRASERA en ambos lados."
+      ],
+      "table": {
+        "caption": "Guía rápida de sentido de rosca en pedales (mirando cada lado de frente)",
+        "headers": [
+          "Lado del pedal",
+          "Marca en eje",
+          "Tipo de rosca",
+          "Sentido para APRETAR",
+          "Sentido para AFLOJAR"
+        ],
+        "rows": [
+          [
+            "Pedal Derecho (lado platos/cadena)",
+            "R (Right)",
+            "Rosca normal derecha",
+            "Horario (hacia rueda delantera)",
+            "Antihorario (hacia rueda trasera)"
+          ],
+          [
+            "Pedal Izquierdo (lado sin platos)",
+            "L (Left)",
+            "Rosca inversa izquierda",
+            "Antihorario (hacia rueda delantera)",
+            "Horario (hacia rueda trasera)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "herramientas-necesarias-15mm-vs-allen",
+      "heading": "Qué herramienta necesitas: llave plana de 15 mm o llave Allen de 6/8 mm",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, observa la base del eje del pedal donde se une con la biela. Los pedales urbanos, de plataforma económicos y muchos mixtos cuentan con dos caras planas paralelas diseñadas para una llave fija de 15 mm. En cambio, la mayoría de pedales de carretera y muchos MTB de gama media-alta tienen un eje cilíndrico liso por fuera y un hueco hexagonal por la parte trasera de la biela para llave Allen de 6 mm u 8 mm.",
+        "Ten en cuenta un detalle importante al usar una llave Allen por la parte trasera de la biela: como estás mirando el eje desde el lado opuesto, el sentido de giro visual se invierte si piensas en reloj, pero la regla física de 'hacia la rueda delantera aprieta / hacia la rueda trasera afloja' sigue funcionando exactamente igual si colocas el brazo de la llave hacia arriba."
+      ],
+      "callout": {
+        "label": "Cuidado con las llaves de boca ancha",
+        "text": "Una llave inglesa ajustable o una llave fija de ferretería muy gruesa a veces no entra en el hueco estrecho entre el cuerpo del pedal y la biela, arañando la biela. Una llave específica de pedales de 15 mm es más fina y tiene el mango largo para hacer palanca sin dañar los nudillos."
+      }
+    },
+    {
+      "id": "paso-a-paso-quitar-pedales-gripados",
+      "heading": "Paso a paso para quitar pedales antiguos o muy apretados sin lastimarte",
+      "level": 2,
+      "paragraphs": [
+        "Si los pedales llevan años puestos sin grasa, pueden estar soldados por corrosión galvánica entre el eje de acero y la biela de aluminio. Para soltarlos con seguridad y no clavarte los dientes del plato en los nudillos si ceden de golpe, sigue este orden: coloca la cadena en el plato grande (cubre los dientes y da firmeza), posiciona la biela del pedal que vas a soltar apuntando hacia delante (a las 3 en punto en el lado derecho) y encaja la llave formando una 'V' cómoda.",
+        "Sujeta el freno trasero o apoya el pie en el suelo sobre el pedal contrario para inmovilizar la biela, y empuja hacia abajo en dirección a la rueda trasera usando el peso del cuerpo en lugar de dar tirones bruscos. Si está bloqueado, aplica aceite penetrante tipo WD-40 en la unión trasera de la rosca y espera 15 minutos antes de volver a intentarlo."
+      ],
+      "bullets": [
+        "Pon siempre la cadena en el plato grande para proteger tus manos de los dientes afilados.",
+        "Si usas biela de carbono con casquillo metálico, nunca golpees la llave con un martillo.",
+        "Limpia los hilos de rosca de la biela con un trapo seco antes de instalar los pedales nuevos."
+      ]
+    },
+    {
+      "id": "instalacion-correcta-grasa-par-apriete",
+      "heading": "Cómo instalar los pedales nuevos: grasa, arandelas y par de apriete",
+      "level": 2,
+      "paragraphs": [
+        "Al montar los pedales nuevos, verifica primero las letras grabadas en el eje o cuerpo: 'R' para el lado de la cadena/platos y 'L' para el lado izquierdo. Aplicar una fina capa de grasa de montaje o pasta antiadherente en las roscas antes de atornillar es obligatorio si quieres poder desmontarlos sin sufrir dentro de dos años. Si tus bielas son de aluminio o carbono de gama alta y el fabricante incluye dos arandelas finas de acero, colócalas entre el eje del pedal y la biela para no marcar la superficie.",
+        "Comienza enroscando siempre las primeras 4 o 5 vueltas con los dedos: debe entrar suave y sin resistencia. Si notas que se endurece en la primera vuelta, para inmediatamente porque estás cruzando la rosca o intentando meter el pedal 'L' en la biela 'R'. Una vez llegue al tope, aprieta con la llave hacia la rueda delantera hasta notar un ajuste firme (alrededor de 35 Nm; no hace falta colgarse de la llave, ya que el propio pedaleo ayuda a mantenerlo fijado)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no entra el pedal nuevo aunque giro en el sentido correcto?",
+      "answer": "Comprueba dos cosas: primero, que no estés confundiendo el pedal izquierdo ('L') con el derecho ('R'), ya que las roscas son opuestas y jamás entrarán en el lado contrario sin destrozar el aluminio de la biela; segundo, verifica si se trata de una bici infantil o BMX antigua que usa rosca estrecha de 1/2\" en lugar del estándar actual de 9/16\"."
+    },
+    {
+      "question": "¿Qué pasa si intento meter el pedal a la fuerza con la llave desde el principio?",
+      "answer": "Si el pedal entra torcido o en el lado equivocado y haces fuerza con una llave larga de 15 mm, arrancarás los hilos de aluminio de la biela (que es mucho más blanda que el eje de acero del pedal). Reparar una biela trasroscada requiere pasar un macho de roscar y poner un casquillo Helicoil en taller, o cambiar la biela entera."
+    },
+    {
+      "question": "¿Es obligatorio poner grasa en la rosca de los pedales nuevos?",
+      "answer": "Muy recomendable. Sin grasa o pasta anti-seize, el contacto directo entre el acero del eje del pedal y el aluminio de la biela unido al sudor o lluvia genera corrosión galvánica que puede soldar literalmente el pedal con el paso de los meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas"
+  ],
+  "wordCount": 1496,
+  "readTime": "8 min de lectura"
+}

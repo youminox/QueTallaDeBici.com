@@ -1,0 +1,202 @@
+{
+  "id": 52,
+  "slug": "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Tipos de Rodillos de Bicicleta: Transmisión Directa, Rueda Trasera y Rulos",
+  "metaDescription": "Comparamos ruido, realismo de pedaleo, desgaste de cubierta, compatibilidad con Zwift y presupuesto para elegir tu tipo de rodillo ideal.",
+  "primaryKeyword": "tipos rodillos bicicleta direct drive rueda rulos",
+  "secondaryKeywords": [
+    "tipos rodillos bicicleta direct drive rueda rulos espana",
+    "tipos rodillos bicicleta direct drive rueda rulos latinoamerica",
+    "guia practica tipos rodillos bicicleta direct drive rueda rulos"
+  ],
+  "amazonBrandsModels": [
+    "Wahoo KICKR Core",
+    "Elite Novo Force 8"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Entrenamiento Indoor / Zwift / Invierno",
+    "sizingStandard": "Direct Drive (50 dB) vs Rueda (70 dB) vs Rulos",
+    "compatibility": "ANT+ FE-C & Bluetooth FTMS en modelos Smart",
+    "keyAlert": "Si entrenas en un piso o departamento con vecinos debajo, evita los rodillos de fricción a la rueda trasera."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Existen tres tipos de rodillos para bicicleta: de transmisión directa (direct drive), donde quitas la rueda trasera y montas la cadena en un cassette propio; de rueda trasera (wheel-on), que presionan un rulo contra tu cubierta; y de rulos libres, sobre los que ruedas en equilibrio. Para entrenar con Zwift en un piso sin ruido ni desgaste de neumáticos, el direct drive es claramente superior.",
+  "products": [
+    {
+      "name": "Wahoo KICKR Core",
+      "badge": "Estándar Direct Drive calidad-precio",
+      "bestFor": "Ciclistas que entrenan regularmente en Zwift o Rouvy y viven en pisos",
+      "priceRange": "490 – 599 € / $",
+      "keySpecs": [
+        "Volante de inercia de 5,4 kg de tacto realista",
+        "Resistencia máxima de 1.800 W y pendientes de hasta el 16%",
+        "Precisión de potencia de ±2% sin calibración manual constante",
+        "Conectividad dual ANT+ y hasta 3 canales Bluetooth simultáneos"
+      ],
+      "pros": [
+        "Muy silencioso: solo se oye el sonido de la cadena",
+        "Cero desgaste de cubierta trasera",
+        "Estructura metálica pesada y estable en sprints"
+      ],
+      "cons": [
+        "Requiere comprar cassette aparte en algunas versiones",
+        "Pesa 18 kg y no es tan rápido de guardar en un armario"
+      ],
+      "analysis": "El Wahoo KICKR Core representa el punto de equilibrio más sólido dentro de los rodillos de transmisión directa. Al eliminar por completo el contacto con el neumático trasero, desaparecen las vibraciones agudas que molestan a los vecinos y el gasto continuo en cubiertas especiales de entrenamiento. Su volante de inercia ofrece una sensación de pedaleo fluida, tanto en modo ERG para series de vatios como al simular rampas reales en plataformas virtuales, convirtiéndolo en la inversión más rentable si entrenas más de dos días por semana.",
+      "queryES": "Wahoo KICKR Core rodillo transmision directa",
+      "queryUS": "Wahoo KICKR Core smart trainer"
+    },
+    {
+      "name": "Elite Novo Force 8",
+      "badge": "Opción económica de rueda trasera",
+      "bestFor": "Uso ocasional, presupuesto ajustado o calentamiento previo a carreras",
+      "priceRange": "135 – 170 € / $",
+      "keySpecs": [
+        "Unidad de resistencia magnética con 8 niveles por mando al manillar",
+        "Rulo Elastogel de 30 mm que reduce ruido y desgaste frente al metal",
+        "Plegado compacto rápido para guardar bajo la cama",
+        "Compatible con ruedas de 24 a 29 pulgadas"
+      ],
+      "pros": [
+        "Precio muy accesible para probar el entrenamiento en casa",
+        "Se monta y desmonta en segundos sin quitar la rueda",
+        "Muy ligero y fácil de transportar en el maletero"
+      ],
+      "cons": [
+        "No es interactivo ni mide potencia real por Bluetooth de serie",
+        "Desgasta cubiertas estándar y genera más vibración en el suelo"
+      ],
+      "analysis": "El Elite Novo Force 8 demuestra por qué los rodillos clásicos a la rueda trasera siguen teniendo sentido para presupuestos contenidos o sesiones esporádicas de lluvia. Su rulo rojo de Elastogel amortigua parte del zumbido típico de los modelos de fricción metálicos y protege algo más la goma, aunque sigue siendo recomendable montar una cubierta específica lisa si vas a usarlo con frecuencia. Al contar con un mando mecánico de 8 niveles en el manillar, no depende de enchufes ni aplicaciones para funcionar en cualquier lugar.",
+      "queryES": "Elite Novo Force 8 rodillo bicicleta",
+      "queryUS": "Elite Novo Force bike trainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rodillos-transmision-directa",
+      "heading": "1. Rodillos de transmisión directa (Direct Drive)",
+      "level": 2,
+      "paragraphs": [
+        "En un rodillo de transmisión directa desmontas la rueda trasera de tu bicicleta y anclas las punteras del cuadro directamente sobre el eje del rodillo, engranando la cadena en un cassette instalado en su núcleo. Esto elimina por completo la fricción y el deslizamiento entre goma y metal.",
+        "Son los reyes indiscutibles del entrenamiento indoor moderno. Al contar con volantes de inercia pesados (entre 4 y 7 kg) y motores electromagnéticos interactivos, reproducen con fidelidad la resistencia de un puerto de montaña en Zwift o MyWhoosh y mantienen una potencia clavada en modo ERG. Su nivel sonoro ronda los 50–58 decibelios, prácticamente lo mismo que el ruido mecánico normal de tu transmisión."
+      ],
+      "bullets": [
+        "Ventajas: silenciosos, precisos (±1% a ±2%), cero desgaste de cubierta y alta estabilidad.",
+        "Inconvenientes: precio más elevado (450–1.000 €), mayor peso y necesidad de cassette compatible."
+      ]
+    },
+    {
+      "id": "rodillos-rueda-trasera",
+      "heading": "2. Rodillos de rueda trasera (Wheel-On)",
+      "level": 2,
+      "paragraphs": [
+        "Los rodillos de rueda trasera sujetan el eje trasero de la bicicleta mediante dos pinzas laterales y presionan un pequeño rulo metálico o de elastómero contra la cubierta. Pueden ser básicos (resistencia magnética o fluida manual) o inteligentes (Smart Wheel-On como el Tacx Flow o Wahoo KICKR Snap), que regulan la dureza automáticamente.",
+        "Su gran baza es el precio de entrada y la rapidez para montar cualquier bicicleta sin mancharse las manos con la cadena. Sin embargo, presentan tres limitaciones claras: generan bastante ruido y vibración por el rozamiento de la goma (especialmente si usas cubiertas taqueadas de MTB), desgastan el neumático rápidamente dejando virutas negras en el suelo y su medición de potencia es menos precisa porque depende de la presión de aire de la rueda y de cuánto aprietes el rulo."
+      ],
+      "callout": {
+        "label": "Tip para rueda trasera",
+        "text": "Si usas un rodillo wheel-on con bicicleta de montaña, monta una cubierta trasera específica lisa de entrenamiento (azul o roja); reducirás el ruido a la mitad."
+      }
+    },
+    {
+      "id": "rodillos-de-rulos",
+      "heading": "3. Rodillos de rulos libres (Rollers)",
+      "level": 2,
+      "paragraphs": [
+        "Un rodillo de rulos consta de un bastidor bajo con tres cilindros paralelos sobre los que apoyas ambas ruedas sin ningún punto de sujeción fijo al cuadro. Para no salirte del bastidor, debes pedalear manteniendo tu propio equilibrio igual que en la carretera.",
+        "Son la herramienta favorita para mejorar la técnica de pedaleo redondo, la cadencia alta y el equilibrio sobre la bicicleta, además de permitir calentamientos muy rápidos antes de competir. Como contrapartida, tienen una curva de aprendizaje inicial (conviene empezar apoyado junto a un marco de puerta), no permiten exprimir vatios máximos de pie con seguridad y, salvo modelos muy avanzados con resistencia magnética o inteligente, ofrecen poca dureza para simular subidas."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-tipos-rodillos",
+      "heading": "Tabla comparativa: Direct Drive vs Rueda Trasera vs Rulos",
+      "level": 2,
+      "paragraphs": [
+        "Para decidir qué arquitectura encaja mejor con tu vivienda, presupuesto y objetivo semanal, compara estos cinco criterios clave antes de comprar."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre los tres tipos de rodillos de ciclismo",
+        "headers": [
+          "Criterio",
+          "Direct Drive (Transmisión directa)",
+          "Wheel-On (Rueda trasera)",
+          "Rulos libres (Rollers)"
+        ],
+        "rows": [
+          [
+            "Nivel de ruido",
+            "Muy bajo (solo cadena)",
+            "Medio-Alto (zumbido de goma)",
+            "Medio (rodadura de ambas ruedas)"
+          ],
+          [
+            "Desgaste de cubierta",
+            "Nulo (sin rueda trasera)",
+            "Alto (requiere cubierta especial)",
+            "Bajo / Moderado"
+          ],
+          [
+            "Realismo y potencia máx.",
+            "Excelente (1.500–2.200 W)",
+            "Correcto (600–1.500 W)",
+            "Limitado en modelos básicos"
+          ],
+          [
+            "Compatibilidad Zwift / ERG",
+            "Total e inmediata",
+            "Solo en versiones Smart",
+            "Muy rara (modelos gama alta)"
+          ],
+          [
+            "Rango de precio habitual",
+            "450 – 1.100 € / $",
+            "120 – 380 € / $",
+            "140 – 450 € / $"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-accesorios-necesitas",
+      "heading": "Accesorios imprescindibles para entrenar en casa",
+      "level": 2,
+      "paragraphs": [
+        "Independientemente del rodillo que escojas, entrenar bajo techo tiene un enemigo principal: el calor acumulado al no haber viento frontal. Un ventilador potente colocado frente a ti mejora tu rendimiento mucho más que cualquier ajuste menor en el rodillo.",
+        "También conviene colocar una esterilla de goma EVA debajo de la bicicleta para absorber vibraciones hacia el suelo de los vecinos y proteger el parqué o la tarima del sudor ácido. Por último, usa una toalla sobre el manillar y la potencia para evitar que el sudor corroa los tornillos de aluminio o los rodamientos de la dirección."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede dañar un cuadro de carbono en un rodillo?",
+      "answer": "Los cuadros de carbono modernos de marcas reconocidas soportan sin problema el uso en rodillos Direct Drive si se utilizan los adaptadores de eje pasante correctos y no se aplican torsiones laterales brutales forzando sprints de pie. En rodillos wheel-on antiguos de cierre rápido, evita apretar en exceso la mordaza sobre las punteras."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un rodillo inteligente (Smart) y uno interactivo?",
+      "answer": "Un rodillo Smart básico únicamente envía datos de velocidad o potencia estimada por Bluetooth/ANT+ a tu ordenador o móvil, pero eres tú quien cambia la dureza con las marchas de la bici. Un rodillo interactivo (FE-C / FTMS), en cambio, recibe órdenes de aplicaciones como Zwift y endurece o suaviza la resistencia automáticamente según la pendiente."
+    },
+    {
+      "question": "¿Necesito un potenciómetro en la bici si compro un rodillo Direct Drive?",
+      "answer": "No es necesario. Los rodillos de transmisión directa inteligentes integran su propio medidor de potencia interno con una precisión habitual de entre el ±1% y ±2,5%, suficiente para seguir planes de entrenamiento por zonas de vatios o competir en ligas virtuales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "compatibilidad-ejes-pasantes-cassette-rodillo",
+    "tabla-pares-apriete-nm-bicicleta-carbono"
+  ],
+  "wordCount": 1308,
+  "readTime": "7 min de lectura"
+}

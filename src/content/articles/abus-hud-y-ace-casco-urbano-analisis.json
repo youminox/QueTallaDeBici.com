@@ -1,0 +1,211 @@
+{
+  "id": 174,
+  "slug": "abus-hud-y-ace-casco-urbano-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Abus HUD-Y y HUD-Y Ace: Análisis del Casco Urbano con Luz Magnética",
+  "metaDescription": "Probamos el casco urbano Abus HUD-Y con LED recargable USB y visera abatible en su versión Ace: tallaje real S/M/L y comparativa con Lumos Ultra.",
+  "primaryKeyword": "abus hud y ace casco urbano analisis",
+  "secondaryKeywords": [
+    "abus hud y ace casco urbano analisis espana",
+    "abus hud y ace casco urbano analisis latinoamerica",
+    "comparativa abus hud y ace casco urbano analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Abus HUD-Y Ace",
+    "Abus HUD-Y",
+    "Lumos Ultra"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Urbana / Commuter / E-Bike / Patinete VMP",
+    "sizingStandard": "Tallas S (51–55 cm) / M (54–58 cm) / L (57–61 cm)",
+    "compatibility": "LED magnético USB 9 lm / Hebilla Fidlock / Homologación EN 1078",
+    "keyAlert": "La versión HUD-Y Ace añade una visera abatible integrada para lluvia, viento e insectos; la HUD-Y estándar trae solo visera de tela."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Abus HUD-Y Ace es uno de los cascos urbanos más completos y elegantes de Amazon gracias a su luz LED trasera magnética recargable por micro-USB/USB-C, su hebilla magnética Fidlock y una pantalla transparente abatible que protege los ojos del viento, la lluvia y los insectos incluso si llevas gafas graduadas. Frente al Lumos Ultra destaca por su diseño de inspiración deportiva más compacto y ligero (~300–330 g).",
+  "comparisonTable": {
+    "caption": "Abus HUD-Y Ace frente a Abus HUD-Y estándar y Lumos Ultra en Amazon",
+    "headers": [
+      "Modelo",
+      "Visera / Pantalla",
+      "Iluminación integrada",
+      "Cierre barbilla",
+      "Peso aprox. (M)"
+    ],
+    "rows": [
+      [
+        "Abus HUD-Y Ace",
+        "Pantalla transparente abatible",
+        "LED trasero magnético 9 lm (4 modos)",
+        "Hebilla magnética Fidlock",
+        "~330 g"
+      ],
+      [
+        "Abus HUD-Y (Estándar)",
+        "Visera corta ajustable",
+        "LED trasero magnético 9 lm (4 modos)",
+        "Hebilla magnética Fidlock",
+        "~300 g"
+      ],
+      [
+        "Lumos Ultra",
+        "Sin pantalla (versión base)",
+        "LED frontal blanco + trasero rojo + intermitentes",
+        "Hebilla clásica (MIPS opcional)",
+        "~370 g"
+      ],
+      [
+        "Giro Ethos Shield MIPS",
+        "Pantalla transparente integrada",
+        "LED frontal + trasero + intermitentes",
+        "Hebilla estándar + MIPS",
+        "~475 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Abus HUD-Y Ace",
+      "badge": "Top urbano con visera",
+      "bestFor": "Ciclistas urbanos y usuarios de e-bike que llevan gafas graduadas o ruedan con lluvia y frío",
+      "priceRange": "115 – 145 € / $",
+      "keySpecs": [
+        "Visera transparente integrada abatible con topes de posición",
+        "Luz LED trasera magnética gran angular de 9 lúmenes (4 modos)",
+        "Carcasa multi-capa In-Mold con refuerzo estructural ActiCage",
+        "Cierre magnético Fidlock y ajuste Zoom Ace Urban compatible con coleta"
+      ],
+      "pros": [
+        "La pantalla protege ojos y gafas graduadas del viento frío y la lluvia",
+        "La luz trasera se extrae con un clic magnético para cargarla en casa",
+        "Acabado mate sofisticado sin parecer un casco deportivo llamativo"
+      ],
+      "cons": [
+        "No incorpora sistema de protección rotacional MIPS",
+        "Con el tiempo la pantalla transparente puede rayarse si se guarda sin funda"
+      ],
+      "analysis": "El Abus HUD-Y Ace toma la base estética inspirada en los cascos de carretera deportivos de Abus y la adapta a la perfección al ciclista urbano moderno. Su gran elemento diferenciador frente al HUD-Y normal es la pantalla frontal abatible: si vas a trabajar en bicicleta eléctrica a 25 km/h en invierno o con llovizna, bloquea por completo el aire helado en los ojos y deja espacio holgado debajo para llevar tus gafas graduadas sin que se empañen tanto. Además, su luz LED trasera magnética —visible desde un ángulo muy amplio de 180 grados gracias a su posición elevada— se quita en medio segundo para recargarla por USB sin tener que acercar todo el casco a un enchufe. La hebilla magnética Fidlock de la barbilla es otro acierto enorme cuando llevas guantes de invierno.",
+      "queryES": "abus hud y ace casco urbano",
+      "queryUS": "abus hud-y ace urban bike helmet"
+    },
+    {
+      "name": "Abus HUD-Y",
+      "badge": "Más ligero sin pantalla",
+      "bestFor": "Quienes ya usan gafas de sol o prefieren un casco urbano más fresco en verano",
+      "priceRange": "85 – 115 € / $",
+      "keySpecs": [
+        "Mismo chasis In-Mold y refuerzo ActiCage que la versión Ace",
+        "Visera corta multiposición estilo gorra ciclista",
+        "Luz LED trasera magnética recargable de 9 lúmenes",
+        "Peso ligero de unos 300 g en talla M"
+      ],
+      "pros": [
+        "30 euros más barato y 30 gramos más ligero que el Ace",
+        "Estética muy limpia para ciudad o gravel urbano",
+        "Misma hebilla Fidlock y ajuste Zoom Ace para pelo largo"
+      ],
+      "cons": [
+        "Sin protección frontal contra lluvia o viento si no llevas gafas",
+        "Tampoco incluye tecnología MIPS"
+      ],
+      "analysis": "Si ya utilizas gafas fotocromáticas o graduadas deportivas y no te convence llevar una pantalla de policarbonato delante de la cara, el Abus HUD-Y estándar te da exactamente la misma calidad constructiva, la misma luz trasera magnética y el mismo cierre Fidlock por unos 30 euros menos.",
+      "queryES": "abus hud y casco bicicleta",
+      "queryUS": "abus hud-y bike helmet"
+    },
+    {
+      "name": "Lumos Ultra",
+      "badge": "Con luz frontal + MIPS",
+      "bestFor": "Ciclistas nocturnos que buscan iluminación 360° e intermitentes con mando en manillar",
+      "priceRange": "110 – 140 € / $",
+      "keySpecs": [
+        "Tira LED frontal blanca + doble módulo trasero rojo con intermitentes",
+        "Mando inalámbrico en el manillar y app móvil para personalizar destellos",
+        "Disponible en versión con sistema rotacional MIPS",
+        "Carga USB-C y resistencia al agua IPX6"
+      ],
+      "pros": [
+        "Visibilidad 360° muy superior de noche gracias a sus LEDs delanteros",
+        "Opción de comprarlo con MIPS para mayor seguridad en impactos",
+        "Intermitentes muy útiles al señalizar giros en tráfico denso"
+      ],
+      "cons": [
+        "Más pesado (~370 g) y voluminoso sobre la cabeza",
+        "Exige acordarse de cargar el casco completo y el mando inalámbrico"
+      ],
+      "analysis": "El Lumos Ultra compite en el mismo rango de precio que el Abus HUD-Y Ace, pero apuesta por la máxima iluminación activa (luz delantera, trasera e intermitentes) y la disponibilidad de MIPS. Es mejor opción para conducción nocturna pura, mientras que el Abus HUD-Y Ace gana en ligereza, elegancia diaria y protección ocular gracias a su pantalla.",
+      "queryES": "lumos ultra casco bicicleta",
+      "queryUS": "lumos ultra bike helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-hud-y-vs-hud-y-ace",
+      "heading": "Abus HUD-Y frente a HUD-Y Ace: qué cambia realmente entre ambos",
+      "level": 2,
+      "paragraphs": [
+        "A nivel estructural ambos cascos comparten exactamente la misma carcasa In-Mold de cuatro piezas, la jaula interna ActiCage que permite grandes aberturas sin perder rigidez, la hebilla magnética Fidlock y el módulo de luz trasera magnética. La diferencia física radica exclusivamente en la parte frontal.",
+        "El HUD-Y estándar monta una pequeña visera abatible de tres posiciones diseñada para cortar el sol bajo, mientras que el HUD-Y Ace sustituye esa visera por una pantalla envolvente transparente de policarbonato que baja por delante de los ojos. Si circulas en e-bike o patinete a 25 km/h con frío, aire o mosquitos al amanecer, esa pantalla marca un antes y un después."
+      ]
+    },
+    {
+      "id": "tallaje-real-abus-hud-y-ace",
+      "heading": "Tallaje real S, M y L del Abus HUD-Y Ace y ajuste para pelo largo",
+      "level": 2,
+      "paragraphs": [
+        "Abus fabrica el HUD-Y Ace en tres tallas ligeramente más compactas que la media norteamericana: S (51–55 cm), M (54–58 cm) y L (57–61 cm). Fíjate bien en ese detalle porque la talla M termina en 58 cm (en lugar de 59 cm como en Giro o Specialized). Si tu cabeza mide 58,5 cm o más, o si tienes el cráneo ancho en las sienes, pasa directamente a la talla L.",
+        "Su sistema de retención trasero Zoom Ace Urban permite regular la altura de la cuna en la nuca y deja un hueco generoso en la parte posterior para sacar una coleta o trenza sin que el plástico oprima el pelo."
+      ],
+      "callout": {
+        "label": "Nota sobre la luz trasera magnética",
+        "text": "La luz trasera de 9 lúmenes incluye cuatro modos (fijo, Eco, parpadeo lento y pulso) y es de posición/presencia urbana para ser visto a distancia, pero no sustituye a una luz trasera potente en la tija si circulas por carreteras interurbanas sin farolas."
+      }
+    },
+    {
+      "id": "veredicto-abus-hud-y-ace",
+      "heading": "Veredicto: cuándo comprar el Abus HUD-Y Ace",
+      "level": 2,
+      "paragraphs": [
+        "El Abus HUD-Y Ace es la compra más acertada si vas a trabajar en bicicleta urbana o e-bike todo el año y buscas un casco que combine estética discreta, cierre rápido Fidlock, luz trasera integrada y pantalla protectora compatible con gafas graduadas. Si no necesitas pantalla y priorizas pagar menos o llevar protección rotacional MIPS, valora el HUD-Y normal o el Lumos Ultra MIPS."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Antes de pedir tu Abus HUD-Y Ace en Amazon",
+    "paragraphs": [
+      "Mide tu contorno craneal 2 cm por encima de las cejas. Recuerda que la talla M de Abus llega hasta 58 cm: si estás entre 57,5 y 58,5 cm o piensas usar un gorro fino en invierno, elige la talla L para evitar presión lateral en las sienes.",
+      "Guarda el casco dentro de una bolsa de tela cuando lo lleves en la mochila o cesta para evitar que las llaves rayen la pantalla transparente abatible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo llevar gafas graduadas debajo de la visera del Abus HUD-Y Ace?",
+      "answer": "Sí, la pantalla transparente tiene curvatura suficiente para dejar espacio libre delante de la mayoría de gafas graduadas estándar sin rozar los cristales."
+    },
+    {
+      "question": "¿Cuánto dura la batería de la luz trasera magnética?",
+      "answer": "Dependiendo del modo elegido (fijo o parpadeo), ofrece entre 4 y 12 horas de uso continuo y se recarga por completo en menos de dos horas mediante cable USB."
+    },
+    {
+      "question": "¿Se puede quitar o sustituir la visera transparente si se raya?",
+      "answer": "Sí, la pantalla se desmonta mediante los dos puntos laterales de fijación y Abus comercializa pantallas de recambio tanto transparentes como ahumadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "como-atar-bicicleta-calle-evitar-robo-candados"
+  ],
+  "wordCount": 1290,
+  "readTime": "7 min de lectura"
+}

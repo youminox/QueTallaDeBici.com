@@ -1,0 +1,195 @@
+{
+  "id": 295,
+  "slug": "homologaciones-cascos-ciclismo-ce-en1078-cpsc-nta8776",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Homologaciones de Cascos Ciclistas: CE EN1078, CPSC y NTA 8776 para E-Bikes",
+  "metaDescription": "Cómo comprobar la etiqueta interior de seguridad antes de comprar en Amazon y qué aporta el estándar NTA 8776 en bicicletas eléctricas rápidas.",
+  "primaryKeyword": "homologaciones cascos ciclismo ce en1078 cpsc nta8776",
+  "secondaryKeywords": [
+    "homologaciones cascos ciclismo ce en1078 cpsc nta8776 espana",
+    "homologaciones cascos ciclismo ce en1078 cpsc nta8776 latinoamerica",
+    "guia practica homologaciones cascos ciclismo ce en1078 cpsc nta8776"
+  ],
+  "amazonBrandsModels": [
+    "Abus HUD-Y Ace",
+    "Giro Register MIPS II"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Urbana / E-Bike (Seguridad)",
+    "sizingStandard": "CE EN 1078 (UE 25 km/h) · CPSC 1203 (EE. UU.) · NTA 8776 (S-Pedelec 45 km/h)",
+    "compatibility": "Etiqueta interior obligatoria con fecha de fabricación y norma",
+    "keyAlert": "Evita cascos genéricos sin marca de menos de 20 € en Amazon que no muestren en su etiqueta interior el código CE EN 1078 o CPSC."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tres homologaciones principales en cascos de ciclismo son CE EN 1078 (obligatoria en España y la Unión Europea para bicis convencionales y e-bikes de hasta 25 km/h), CPSC 1203 (estándar estadounidense ligeramente más exigente en impactos de bordillo) y NTA 8776 (certificación holandesa específica para speed-pedelecs de hasta 45 km/h que prueba impactos a mayor velocidad y cubre más nuca y sienes).",
+  "products": [
+    {
+      "name": "Abus HUD-Y Ace",
+      "badge": "Urbano e-bike con luz trasera",
+      "bestFor": "Desplazamientos urbanos diarios, e-bikes y visibilidad nocturna integrada",
+      "priceRange": "110 – 145 € / $",
+      "keySpecs": [
+        "Homologación europea CE EN 1078 con cobertura occipital profunda",
+        "Luz trasera LED magnética recargable por USB integrada en la nuca",
+        "Visera de vidrio transparente o ahumada abatible (en versión Ace)",
+        "Cierre magnético Fidlock muy cómodo para abrochar con guantes"
+      ],
+      "pros": [
+        "Visera integrada que protege los ojos del viento, lluvia e insectos en e-bike",
+        "Luz LED trasera en posición alta muy visible entre coches",
+        "Cobertura trasera extendida inspirada en cascos urbanos de alta velocidad"
+      ],
+      "cons": [
+        "Peso algo superior (~380–400 g) por la visera y batería de la luz",
+        "Precio medio-alto frente a cascos urbanos básicos"
+      ],
+      "analysis": "El Abus HUD-Y Ace está pensado específicamente para el ciclista urbano moderno y usuario de bicicleta eléctrica que circula entre tráfico denso a 25 km/h. Cumple sobradamente la normativa CE EN 1078 con una estructura de cuatro capas In-Mold que baja bastante por la zona temporal y occipital, sumando una pantalla abatible muy práctica cuando llueve o hace frío.",
+      "queryES": "Abus HUD-Y Ace casco bicicleta",
+      "queryUS": "Abus HUD-Y Ace bike helmet"
+    },
+    {
+      "name": "Giro Register MIPS II",
+      "badge": "Polivalente CE + CPSC + MIPS",
+      "bestFor": "Ciclistas que buscan doble certificación CE/CPSC más protección rotacional MIPS por poco dinero",
+      "priceRange": "55 – 75 € / $",
+      "keySpecs": [
+        "Doble homologación CE EN 1078 y CPSC 1203",
+        "Sistema de protección rotacional MIPS integrado",
+        "Carcasa In-Mold con visera desmontable Quick Link",
+        "Talla Universal Fit (54–61 cm) y versión XL (58–65 cm)"
+      ],
+      "pros": [
+        "Cumple tanto la norma europea como la exigente norma estadounidense CPSC",
+        "Incluye MIPS real por debajo de 75 €",
+        "Disponible en talla XL real para cabezas grandes"
+      ],
+      "cons": [
+        "Almohadillas básicas frente a gamas superiores de Giro",
+        "Un solo tamaño estándar cubre un rango muy amplio"
+      ],
+      "analysis": "El Giro Register MIPS II demuestra que no hace falta gastar 200 € para llevar un casco con las certificaciones de seguridad más estrictas del mercado. Cuenta con homologación CE EN 1078 para Europa, CPSC para América y añade la capa de baja fricción MIPS para disipar impactos oblicuos.",
+      "queryES": "Giro Register MIPS II casco bicicleta",
+      "queryUS": "Giro Register MIPS II bike helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-normas-casco",
+      "heading": "Diferencias técnicas entre CE EN 1078, CPSC 1203 y NTA 8776",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lees las especificaciones de un casco en Amazon, verás siglas como EN 1078, CPSC o NTA 8776. No son sellos de marketing, sino protocolos de ensayo en laboratorio que miden desde qué altura se deja caer el casco con una cabeza instrumentada dentro y qué fuerzas G máximas puede transmitir al cerebro.",
+        "Esta tabla resume qué exige exactamente cada normativa:"
+      ],
+      "table": {
+        "caption": "Comparativa de las tres homologaciones principales de cascos ciclistas",
+        "headers": [
+          "Parámetro de ensayo",
+          "CE EN 1078 (Europa)",
+          "CPSC 1203 (EE. UU.)",
+          "NTA 8776 (E-Bike 45 km/h)"
+        ],
+        "rows": [
+          [
+            "Velocidad impacto yunque plano",
+            "5,42 m/s (~19,5 km/h)",
+            "6,2 m/s (~22,3 km/h)",
+            "6,5 m/s (~23,4 km/h)"
+          ],
+          [
+            "Velocidad impacto bordillo",
+            "4,57 m/s (~16,5 km/h)",
+            "4,8 m/s (~17,3 km/h)",
+            "5,4 m/s (~19,5 km/h)"
+          ],
+          [
+            "Aceleración máx. permitida",
+            "250 G",
+            "300 G",
+            "250 G"
+          ],
+          [
+            "Cobertura adicional sienes/nuca",
+            "Estándar",
+            "Estándar",
+            "Extendida (~10 % más área)"
+          ],
+          [
+            "Uso legal recomendado",
+            "Bicis y EPAC hasta 25 km/h",
+            "Bicis y e-bikes en América",
+            "Speed-Pedelec hasta 45 km/h"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-aporta-nta-8776-en-ebikes",
+      "heading": "Qué aporta el estándar NTA 8776 y cuándo lo necesitas en una e-bike",
+      "level": 2,
+      "paragraphs": [
+        "En España y la Unión Europea, las bicicletas eléctricas estándar (EPAC, hasta 250 W y 25 km/h) pueden usarse legalmente con cualquier casco homologado CE EN 1078. Sin embargo, para las Speed-Pedelec (ciclomotores eléctricos con pedaleo asistido hasta 45 km/h, matriculados), los Países Bajos crearon la norma específica NTA 8776.",
+        "Un casco NTA 8776 absorbe cerca de un 40 % más de energía de impacto que un EN 1078 convencional y protege un área mayor en las sienes y la parte trasera de la cabeza. Aunque no sea obligatorio en una e-bike de 25 km/h, elegir un casco con certificación NTA 8776 es una excelente inversión si circulas rápido a diario entre tráfico motorizado."
+      ],
+      "callout": {
+        "label": "Etiqueta interior obligatoria",
+        "text": "Al recibir tu casco de Amazon, mira siempre la pegatina blanca pegada dentro del corcho EPS: debe mostrar el marcado CE, el código EN 1078 (o CPSC/NTA), la talla en cm y el año de fabricación."
+      }
+    },
+    {
+      "id": "mips-wavecel-y-tests-virginia-tech",
+      "heading": "Qué añaden MIPS, WaveCel o los rankings de Virginia Tech frente a la homologación",
+      "level": 2,
+      "paragraphs": [
+        "Las normas legales EN 1078 y CPSC evalúan principalmente impactos lineales rectos contra yunques planos o en cuña, pero la mayoría de caídas reales en bicicleta ocurren en ángulo oblicuo mientras avanzas, generando fuerzas rotacionales sobre el cerebro.",
+        "Tecnologías como MIPS (Multi-directional Impact Protection System), SPIN o WaveCel permiten un microdeslizamiento de pocos milímetros en el momento del impacto para reducir esa aceleración rotacional. Para comprobar qué modelos protegen mejor en la vida real, puedes consultar el ranking independiente de 5 estrellas del laboratorio de Virginia Tech."
+      ],
+      "bullets": [
+        "Mínimo legal: CE EN 1078 (Europa) o CPSC 1203 (EE. UU./Latam).",
+        "Plus de seguridad recomendado: tecnología rotacional (MIPS / WaveCel / Kineticore).",
+        "Caducidad práctica: sustituye el casco tras cualquier golpe o pasados 4–5 años."
+      ]
+    },
+    {
+      "id": "cuidado-con-falsificaciones-y-sin-marca",
+      "heading": "Cómo evitar cascos sin homologación real al comprar online",
+      "level": 2,
+      "paragraphs": [
+        "En marketplaces online circulan cascos sin marca muy llamativos que imitan diseños de gama alta por 18–25 €, pero carecen de ensayos reales o llevan pegatinas 'CE' falsificadas (China Export, con las letras C y E pegadas sin separación). Un casco sin certificación real suele usar espuma EPS de baja densidad que se parte en trozos grandes al primer golpe sin absorber energía.",
+        "Compra siempre marcas reconocidas con distribuidor oficial (Giro, Abus, POC, Bell, Met, Specialized, Lazer, Uvex) o modelos vendidos directamente por Amazon."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un casco con homologación americana CPSC en España?",
+      "answer": "En España, la normativa exige oficialmente el marcado CE EN 1078 para la comercialización de cascos de bicicleta. Afortunadamente, la inmensa mayoría de cascos de marcas internacionales vendidos en Amazon llevan la doble certificación CE EN 1078 y CPSC 1203."
+    },
+    {
+      "question": "¿Es obligatorio llevar casco en bicicleta en España?",
+      "answer": "En España el casco homologado es obligatorio para todos los ciclistas en vías interurbanas (carreteras fuera de poblado), y también en ciudad para los menores de 16 años. No llevarlo cuando es obligatorio conlleva multa de 200 €."
+    },
+    {
+      "question": "¿Por qué un casco NTA 8776 pesa un poco más que uno normal?",
+      "answer": "Porque para disipar impactos a mayor velocidad sin transmitir más de 250 G al cráneo, necesita una capa de espuma EPS ligeramente más gruesa y mayor cobertura en las sienes y la nuca, lo que suma entre 60 y 100 gramos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "mejores-sillines-bicicleta-antiprostaticos-comodos"
+  ],
+  "wordCount": 1100,
+  "readTime": "6 min de lectura"
+}

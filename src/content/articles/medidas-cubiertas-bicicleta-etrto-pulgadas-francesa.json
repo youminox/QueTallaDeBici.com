@@ -1,0 +1,201 @@
+{
+  "id": 63,
+  "slug": "medidas-cubiertas-bicicleta-etrto-pulgadas-francesa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Cómo Leer las Medidas de Cubiertas de Bicicleta: Sistema ETRTO, 700c y Pulgadas",
+  "metaDescription": "Aprende a interpretar códigos como 28-622 (700x28c) o 57-622 (29x2,25) para comprar siempre cubiertas y cámaras 100 % compatibles con tu llanta.",
+  "primaryKeyword": "medidas cubiertas bicicleta etrto pulgadas francesa",
+  "secondaryKeywords": [
+    "medidas cubiertas bicicleta etrto pulgadas francesa espana",
+    "medidas cubiertas bicicleta etrto pulgadas francesa latinoamerica",
+    "guia practica medidas cubiertas bicicleta etrto pulgadas francesa"
+  ],
+  "amazonBrandsModels": [
+    "Continental Grand Prix 5000",
+    "Schwalbe Marathon Plus"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Urbana / Plegable",
+    "sizingStandard": "Sistema ISO/ETRTO (mm): Ancho - Diámetro de asiento (ej. 28-622, 57-622, 54-584)",
+    "compatibility": "El segundo número ETRTO (ej. 622, 584, 559) debe coincidir exactamente con tu llanta",
+    "keyAlert": "700c y 29 pulgadas comparten exactamente el mismo diámetro de llanta (ETRTO 622 mm), pero no todas las cubiertas caben en cualquier ancho de aro ni paso de cuadro."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sistema ETRTO (por ejemplo 28-622 o 57-584) es el único estándar infalible para comprar cubiertas y cámaras de bicicleta compatibles. El primer número indica la anchura del neumático en milímetros y el segundo señala el diámetro exacto de la llanta donde talona (622 mm para 700c y 29\", 584 mm para 27,5\" y 650B, 559 mm para 26\"). Si el segundo número coincide, la cubierta encajará en tu aro.",
+  "products": [
+    {
+      "name": "Continental Grand Prix 5000 (700x25c / 28c / 30c / 32c)",
+      "badge": "Referencia carretera ETRTO 622",
+      "bestFor": "Ciclistas de carretera que buscan mínimo rozamiento, gran agarre en mojado y protección antipinchazos Vectran",
+      "priceRange": "42 – 58 € / $ (unidad)",
+      "keySpecs": [
+        "Medidas ETRTO disponibles: 25-622, 28-622, 30-622 y 32-622",
+        "Compuesto BlackChili de alto agarre y baja resistencia a la rodadura",
+        "Banda antipinchazos Vectran Breaker bajo la banda de rodadura",
+        "Disponible en versión cámara (plegable) y Tubeless Ready (S TR)"
+      ],
+      "pros": [
+        "Equilibrio imbatible entre velocidad, agarre en curva mojada y resistencia a cortes",
+        "Anchura real muy fiel a su medida ETRTO sobre llantas modernas",
+        "Excelente durabilidad de 4.000 a 6.000 km en uso de carretera"
+      ],
+      "cons": [
+        "Flancos ajustados que requieren algo de maña o desmontables buenos al montarlas nuevas",
+        "Precio superior al de cubiertas de entrenamiento básico"
+      ],
+      "analysis": "La Continental Grand Prix 5000 es la cubierta de carretera más vendida y valorada en Amazon por una combinación difícil de igualar: rueda casi tan rápido como un neumático de contrarreloj puro pero aguanta miles de kilómetros sobre asfalto rugoso gracias a su refuerzo Vectran. Al comprarla, fíjate bien en elegir tu medida ETRTO exacta (28-622 para la mayoría de bicis modernas con freno de disco o 25-622 en cuadros antiguos con puente de freno estrecho).",
+      "queryES": "Continental Grand Prix 5000 700x28c",
+      "queryUS": "Continental Grand Prix 5000 700x28c"
+    },
+    {
+      "name": "Schwalbe Marathon Plus",
+      "badge": "Antipinchazos urbana/trekking",
+      "bestFor": "Bicicletas urbanas, e-bikes de paseo y cicloturismo que exigen olvidarse de los pinchazos por cristales o espinas",
+      "priceRange": "28 – 40 € / $ (unidad)",
+      "keySpecs": [
+        "Capa interna SmartGuard de 5 mm de caucho elástico altamente resistente",
+        "Disponible en ETRTO 622 (700c/28\"), 584 (27,5\"), 559 (26\") y 406 (20\" plegables)",
+        "Banda reflectante lateral para visibilidad nocturna en ciudad",
+        "Homologada para bicicletas eléctricas hasta 25 y 50 km/h (E-50)"
+      ],
+      "pros": [
+        "Prácticamente inmune a chinchetas, cristales urbanos y abrojos",
+        "Disponible en casi todas las medidas ETRTO del mercado, incluidas plegables de 20\"",
+        "Dura fácilmente más de 8.000-10.000 km"
+      ],
+      "cons": [
+        "Peso elevado por su gruesa protección interna",
+        "Tacto de rodadura más rígido que una cubierta ligera deportiva"
+      ],
+      "analysis": "Si utilizas la bicicleta a diario para ir al trabajo y quieres eliminar la posibilidad de llegar tarde por un pinchazo, la Schwalbe Marathon Plus es la reina indiscutible. Su banda azul SmartGuard de 5 mm detiene cristales y tachuelas antes de que alcancen la cámara. Además, Schwalbe indica con total claridad el código ETRTO exacto en todas sus referencias desde 20 hasta 29 pulgadas.",
+      "queryES": "Schwalbe Marathon Plus cubierta",
+      "queryUS": "Schwalbe Marathon Plus tire"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existen-tres-sistemas-de-medida",
+      "heading": "Por qué existen tres sistemas distintos en el lateral de tu cubierta",
+      "level": 2,
+      "paragraphs": [
+        "Si miras el flanco de cualquier neumático actual verás grabados dos o incluso tres códigos diferentes para decir lo mismo: por ejemplo, '28-622', '700x28C' y a veces '28 x 1 5/8 x 1 1/8'. Esta mezcla histórica ocurre porque cada región desarrolló su propio estándar antes de unificarse bajo la norma internacional ISO/ETRTO (European Tyre and Rim Technical Organisation).",
+        "El sistema francés (700x28c, 650x47B) y el sistema en pulgadas anglosajón (29x2,25, 26x2,10, 28x1,50) miden aproximadamente el diámetro exterior total del neumático inflado, lo cual genera confusiones enormes: por ejemplo, una llanta de '28 pulgadas' alemana de trekking y una de '29 pulgadas' de MTB comparten exactamente el mismo aro metálico que una '700c' de carretera."
+      ]
+    },
+    {
+      "id": "como-leer-el-codigo-etrto-sin-errores",
+      "heading": "Cómo leer el código ETRTO (XX-YYY) sin equivocarte jamás",
+      "level": 2,
+      "paragraphs": [
+        "Olvídate de las pulgadas comerciales y busca siempre la pareja de números separada por un guion en el flanco de tu cubierta actual (por ejemplo, 37-622 o 54-584). Ese código ETRTO te da dos datos reales e inequívocos en milímetros:",
+        "El primer número (37 o 54) es la anchura nominal del neumático inflado en milímetros. El segundo número (622 o 584) es el diámetro exacto de la llanta en la zona donde encaja el talón de la cubierta (BSD o Bead Seat Diameter). Para que una cubierta nueva entre en tu llanta actual sin quedar suelta ni imposible de montar, el segundo número ETRTO tiene que ser idéntico al de tu rueda."
+      ],
+      "table": {
+        "caption": "Tabla maestra de equivalencias entre sistema ETRTO, sistema francés y pulgadas",
+        "headers": [
+          "Diámetro ETRTO (mm)",
+          "Denominación comercial",
+          "Ejemplos habituales (ETRTO)",
+          "Uso principal"
+        ],
+        "rows": [
+          [
+            "622 mm",
+            "700c / 28\" / 29\"",
+            "25-622, 28-622, 40-622, 57-622",
+            "Carretera, gravel, híbridas, trekking y MTB 29\""
+          ],
+          [
+            "584 mm",
+            "27,5\" / 650B",
+            "47-584, 54-584, 60-584",
+            "MTB 27,5\", gravel 650B y muchas e-bikes urbanas"
+          ],
+          [
+            "559 mm",
+            "26\"",
+            "47-559, 54-559",
+            "MTB clásica de 26\", ciudad y cicloturismo robusto"
+          ],
+          [
+            "406 mm",
+            "20\" (estándar)",
+            "40-406, 47-406",
+            "Bicicletas plegables (Dahon, Tern), BMX y cargo"
+          ],
+          [
+            "349 mm",
+            "16\" (Brompton)",
+            "35-349",
+            "Bicicletas plegables Brompton y equivalentes"
+          ],
+          [
+            "305 mm",
+            "16\" (infantil)",
+            "47-305",
+            "Bicicletas infantiles de 16 pulgadas (¡distinto a 349!)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Cuidado con las ruedas de 16\" y 20\"",
+        "text": "En bicicletas plegables e infantiles existen distintos diámetros bajo el mismo nombre comercial en pulgadas (por ejemplo 16\" puede ser ETRTO 305 mm o 349 mm, y 28\" puede ser 622 mm o 635 mm en bicis holandesas antiguas). Comprueba siempre el código ETRTO de tres cifras."
+      }
+    },
+    {
+      "id": "compatibilidad-ancho-cubierta-vs-ancho-interno-llanta",
+      "heading": "Compatibilidad entre ancho de cubierta y ancho interno de la llanta",
+      "level": 2,
+      "paragraphs": [
+        "Que el segundo número ETRTO coincida (por ejemplo 622) garantiza que la cubierta encajará en el diámetro de tu rueda, pero todavía debes respetar dos límites para elegir el primer número (el ancho): el paso libre de tu cuadro/horquilla y el ancho interno de tu llanta.",
+        "Una llanta estrecha clásica de carretera de 15 mm internos admite bien cubiertas de 23 a 32 mm, pero si intentas montar una goma de MTB de 54 mm (2,1 pulgadas) quedará abombada en forma de bombilla e inestable en curva. A la inversa, en un aro moderno de gravel o MTB de 25 mm internos no conviene montar cubiertas de carretera estrechas de 25 mm porque el perfil quedaría demasiado plano y expuesto a llantazos."
+      ],
+      "bullets": [
+        "Llanta 15-17 mm internos: ideal para cubiertas de 23 a 32 mm (carretera clásica).",
+        "Llanta 19-23 mm internos: ideal para cubiertas de 28 a 50 mm (carretera disco moderna, gravel, trekking).",
+        "Llanta 25-30 mm internos: ideal para cubiertas de 45 a 65 mm (gravel ancho y MTB XC/Trail)."
+      ]
+    },
+    {
+      "id": "como-elegir-la-camara-de-aire-correcta",
+      "heading": "Cómo elegir la cámara de aire correcta usando el sistema ETRTO",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras de aire de butilo son elásticas y cubren un rango de anchuras para un mismo diámetro ETRTO (por ejemplo, una caja marcada como 700x25-32c o 25/32-622 sirve para cubiertas de 25, 28, 30 y 32 mm sobre llanta 622). Verifica únicamente dos detalles antes de comprar el pack de repuesto en Amazon: que el rango de ancho ETRTO incluya tu medida exacta y el tipo y longitud de válvula.",
+        "Las bicicletas de carretera, gravel y MTB deportivas suelen llevar válvula fina Presta (con longitud de 42-48 mm para llantas bajas y de 60-80 mm para perfiles aerodinámicos altos), mientras que muchas bicis urbanas básicas o infantiles usan válvula ancha Schrader (como la del coche)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo montar una cubierta de gravel de 700x40c en una llanta de carretera 700c?",
+      "answer": "En la llanta probablemente sí encajará porque ambas tienen diámetro ETRTO 622 mm, pero el límite real suele estar en el cuadro y la horquilla de tu bicicleta. En una bici de carretera con frenos de puente tradicionales rara vez cabe más de un 28c (28-622); en bicis de disco suele haber paso hasta 32-35c."
+    },
+    {
+      "question": "¿Cuál es la diferencia real entre 700c y 29 pulgadas?",
+      "answer": "El diámetro de la llanta es exactamente el mismo (622 mm ETRTO). La diferencia reside únicamente en el ancho del aro y en el balón de la cubierta: llamamos 700c a neumáticos estrechos y medios de carretera/gravel (25 a 47 mm) y 29\" a neumáticos anchos de montaña (50 a 65 mm)."
+    },
+    {
+      "question": "¿Qué pasa si monto una cubierta ligeramente más ancha en mi bicicleta?",
+      "answer": "Ganarás comodidad, menor riesgo de pinchazos por pellizco y mejor agarre en curva al poder usar menos presión. Solo asegúrate de dejar al menos 4-5 mm de espacio libre entre los tacos laterales de la cubierta y las vainas del cuadro o el puente de la horquilla para evitar roces con el barro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+    "mejores-sillines-bicicleta-antiprostaticos-comodos"
+  ],
+  "wordCount": 1371,
+  "readTime": "7 min de lectura"
+}

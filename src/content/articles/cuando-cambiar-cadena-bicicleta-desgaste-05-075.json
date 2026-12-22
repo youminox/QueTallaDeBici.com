@@ -1,0 +1,195 @@
+{
+  "id": 59,
+  "slug": "cuando-cambiar-cadena-bicicleta-desgaste-05-075",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Cuándo Cambiar la Cadena de Bicicleta (0,5 % en 11-12v vs 0,75 % en 8-10v)",
+  "metaDescription": "Cómo medir el estiramiento exacto con una galga para cambiar solo la cadena y salvar tu cassette y platos de un desgaste prematuro.",
+  "primaryKeyword": "cuando cambiar cadena bicicleta desgaste 05 075",
+  "secondaryKeywords": [
+    "cuando cambiar cadena bicicleta desgaste 05 075 espana",
+    "cuando cambiar cadena bicicleta desgaste 05 075 latinoamerica",
+    "guia practica cuando cambiar cadena bicicleta desgaste 05 075"
+  ],
+  "amazonBrandsModels": [
+    "Park Tool CC-4",
+    "Park Tool CC-3.2"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana / E-Bike",
+    "sizingStandard": "Paso estándar 1/2\" (12,7 mm) | Límite 0,5 % (11-12-13v) y 0,75 % (6-10v)",
+    "compatibility": "Transmisiones Shimano, SRAM, Campagnolo y MicroSHIFT",
+    "keyAlert": "No esperes a que la cadena salte al pedalear fuerte: cuando una cadena salta, normalmente ya ha deformado los dientes del cassette y tendrás que cambiar ambos."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes cambiar la cadena de tu bicicleta cuando alcance un estiramiento del 0,5 % en transmisiones de 11, 12 o 13 velocidades (como Shimano 105/XT o SRAM Eagle/AXS), y al 0,75 % en transmisiones de 6 a 10 velocidades. Sustituirla justo a tiempo con una galga medidora de 15 € permite encadenar entre 3 y 4 cambios de cadena antes de tener que reemplazar el cassette y los platos.",
+  "products": [
+    {
+      "name": "Park Tool CC-4 Medidor de Desgaste de Cadena",
+      "badge": "Medidor más preciso (3 puntos)",
+      "bestFor": "Ciclistas con transmisiones de 11 y 12 velocidades (Shimano 12v, SRAM AXS, Eagle) que exigen lectura real sin error de rodillos",
+      "priceRange": "18 – 24 € / $",
+      "keySpecs": [
+        "Contacto en 3 puntos que aísla la holgura real de los bulones frente al juego de los rodillos",
+        "Marcas cortadas por láser al 0,5 % y al 0,75 %",
+        "Compatible con todas las cadenas de 5 a 13 velocidades, incluyendo SRAM Flattop",
+        "Acero inoxidable endurecido de alta durabilidad"
+      ],
+      "pros": [
+        "No da falsos positivos de desgaste en cadenas nuevas de 12 velocidades",
+        "Lectura inmediata sin necesidad de herramientas adicionales",
+        "Aprobado específicamente para cadenas SRAM AXS Flattop y Shimano Hyperglide+"
+      ],
+      "cons": [
+        "Requiere presionar ligeramente con el dedo el eslabón mientras se introduce",
+        "Algo más caro que las galgas genéricas de 2 puntos"
+      ],
+      "analysis": "El Park Tool CC-4 resuelve el mayor defecto de las galgas baratas de dos puntos: la suma del juego de los rodillos en la medición. Al apoyar sobre tres puntos y empujar los rodillos en la misma dirección de tensión, mide exclusivamente el alargamiento real entre los pasadores (bulones). Si usas grupos modernos de 11 o 12 velocidades donde un cassette supera fácilmente los 100 o 200 euros, esta pequeña inversión se amortiza con el primer cambio de cadena salvado.",
+      "queryES": "Park Tool CC-4 medidor cadena",
+      "queryUS": "Park Tool CC-4 chain checker"
+    },
+    {
+      "name": "Park Tool CC-3.2 Galga Clásica",
+      "badge": "Opción sencilla y rápida",
+      "bestFor": "Bicicletas urbanas, trekking y MTB de 8, 9 o 10 velocidades que buscan comprobación instantánea",
+      "priceRange": "13 – 18 € / $",
+      "keySpecs": [
+        "Diseño tradicional go/no-go de dos extremos (0,5 % y 0,75 %)",
+        "Acero cortado con precisión para larga vida útil",
+        "Uso inmediato en dos segundos sin presionar eslabones"
+      ],
+      "pros": [
+        "Muy rápida de usar tras cada lavado semanal",
+        "Precio contenido y prácticamente indestructible"
+      ],
+      "cons": [
+        "En cadenas de 12 velocidades con rodillos más sueltos puede adelantar ligeramente el aviso"
+      ],
+      "analysis": "La Park Tool CC-3.2 es la galga clásica de taller presente en miles de cajas de herramientas domésticas. Basta con dejarla caer sobre el tramo superior de la cadena: si la punta marcada con 0,5 % entra hasta el fondo entre los rodillos, toca planificar el cambio en transmisiones de 11-12v; si entra el extremo de 0,75 %, la cadena ya está pasada incluso en grupos de 9 o 10 velocidades.",
+      "queryES": "Park Tool CC-3.2 medidor cadena",
+      "queryUS": "Park Tool CC-3.2 chain wear indicator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-estira-una-cadena-bicicleta",
+      "heading": "Por qué se estira una cadena de bicicleta (aunque el acero no se alargue)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando hablamos de 'estiramiento' de la cadena, en realidad las placas metálicas laterales no se alargan bajo la fuerza de tus piernas. Lo que ocurre con el paso de los kilómetros es un desgaste interno por fricción entre los pasadores (bulones) y los casquillos o rodillos que giran alrededor de ellos. El polvo del camino, el barro y los restos de lubricante viejo forman una pasta abrasiva que va comiendo micras de metal en cada articulación.",
+        "Cada eslabón estándar de bicicleta mide exactamente media pulgada (12,7 mm) entre centro y centro de pasador. Aunque el desgaste en un solo eslabón sea minúsculo, al multiplicarlo por los más de 100 eslabones de la cadena, la longitud total aumenta varios milímetros. Al volverse más larga que el paso fijo de los dientes del cassette y los platos, la cadena empieza a apoyar solo en un diente cada vez, excavando el perfil en forma de 'aleta de tiburón'."
+      ]
+    },
+    {
+      "id": "tabla-desgaste-cadena-por-velocidades",
+      "heading": "Tabla de desgaste límite: 0,5 % en 11-12v frente a 0,75 % en 8-10v",
+      "level": 2,
+      "paragraphs": [
+        "No todas las transmisiones toleran el mismo margen de alargamiento. A medida que los fabricantes han metido más coronas en el mismo ancho de núcleo trasero (pasando de 8 a 12 o 13 piñones), las cadenas y los dientes se han vuelto mucho más estrechos y sensibles a cualquier desviación de paso.",
+        "Por eso el umbral crítico bajó del histórico 0,75 % al 0,5 % actual. Si apuras una cadena de 12 velocidades hasta el 0,75 % o el 1 %, cuando montes una cadena nueva notarás saltos bruscos en los piñones más usados (normalmente los centrales o el de 11-13 dientes) porque la corona ya habrá adoptado la forma deformada de la cadena vieja."
+      ],
+      "table": {
+        "caption": "Límite de desgaste recomendado según número de velocidades",
+        "headers": [
+          "Transmisión",
+          "Límite máximo de cambio",
+          "Duración orientativa (km)",
+          "Consecuencia de pasarse del límite"
+        ],
+        "rows": [
+          [
+            "6, 7 y 8 velocidades",
+            "0,75 % – 1,0 %",
+            "3.000 – 5.000 km",
+            "Desgaste lento del piñón libre; fácil sustitución barata"
+          ],
+          [
+            "9 y 10 velocidades",
+            "0,75 %",
+            "2.500 – 4.000 km",
+            "Saltos al montar cadena nueva en los piñones pequeños"
+          ],
+          [
+            "11, 12 y 13 velocidades",
+            "0,5 %",
+            "1.500 – 3.000 km",
+            "Destruye cassettes de 100-350 € y platos de aluminio"
+          ],
+          [
+            "E-Bike (motor central)",
+            "0,5 % estricto",
+            "1.000 – 2.000 km",
+            "El par motor elevado acelera el tallado de dientes si no se vigila"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-medir-cadena-con-galga-o-regla",
+      "heading": "Cómo medir el desgaste paso a paso con una galga o una regla metálica",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener una lectura fiable, coloca la cadena en el plato grande y un piñón intermedio con la bicicleta apoyada en el suelo o en un caballete. Asegúrate de que el tramo superior esté ligeramente tenso aplicando una leve presión sobre el pedal hacia delante (sin hacer fuerza excesiva). Limpia si hay barro acumulado en la zona donde apoyarás el medidor.",
+        "Si utilizas una galga de tres puntos como la Park Tool CC-4, engancha la muesca trasera, presiona suavemente el eslabón intermedio y observa si la punta delantera entra hasta el fondo entre los rodillos. Si entra por completo en la marca de 0,5 % (en 11-12v) o de 0,75 % (en 8-10v), es el momento exacto de cambiarla. Repite la medición en tres puntos distintos de la cadena, ya que el desgaste no siempre es uniforme."
+      ],
+      "bullets": [
+        "Método casero sin galga: mide exactamente 12 eslabones completos (24 medios eslabones) desde el centro de un pasador con una regla rígida en pulgadas.",
+        "En una cadena nueva, 12 eslabones miden exactamente 12 pulgadas (304,8 mm).",
+        "Al 0,5 % de desgaste medirán 12 1/16 pulgadas (306,4 mm); al 0,75 % medirán 12 3/32 pulgadas (307,1 mm)."
+      ],
+      "callout": {
+        "label": "Truco para ahorrar cientos de euros",
+        "text": "Muchos ciclistas de gravel y MTB rotan dos o tres cadenas cada 500-800 km. Al repartir el desgaste progresivo, todas envejecen al mismo ritmo que el cassette y alargas la vida útil del conjunto hasta superar los 10.000 km."
+      }
+    },
+    {
+      "id": "que-hacer-si-ya-has-pasado-el-limite",
+      "heading": "Qué hacer si ya has superado el 1 % y la cadena nueva salta",
+      "level": 2,
+      "paragraphs": [
+        "Si nunca habías medido la cadena y al instalar una nueva notas que patina o da tirones secos cuando te pones de pie sobre los pedales, significa que los dientes del cassette ya están deformados. En ese escenario tienes dos caminos según el coste de tu transmisión.",
+        "Si es una transmisión económica de 8 o 9 velocidades, lo más sensato es cambiar también el cassette nuevo (apenas 20-30 €) y disfrutar de cambios nítidos desde el primer metro. Si es un cassette de gama alta que aún no salta en las coronas grandes, a veces la cadena nueva tarda unos 100-150 km en asentarse; pero si salta de forma peligrosa al pedalear fuerte, sustituye el cassette de inmediato para evitar dañar la cadena recién estrenada."
+      ]
+    },
+    {
+      "id": "como-alargar-la-vida-util-de-la-cadena",
+      "heading": "Hábitos que duplican la vida útil de tu cadena",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre cambiar una cadena a los 1.200 km o estirarla hasta los 3.500 km rara vez depende de la marca de la cadena, sino de la limpieza y del tipo de lubricante. Rodar en seco con aceite húmedo convierte la transmisión en un imán para la arena fina, multiplicando por tres la abrasión interna de los bulones.",
+        "Mantén la cadena limpia pasando un trapo seco después de cada salida, lubrica únicamente la cara interna de los rodillos (retirando siempre el sobrante exterior) y evita cruzar en exceso la cadena usando plato grande con los dos piñones más grandes o plato pequeño con las coronas más pequeñas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuántos kilómetros hay que cambiar la cadena de una bicicleta?",
+      "answer": "No existe una cifra fija porque depende del terreno, el clima, tu peso y la limpieza: en MTB con barro o e-bikes puede durar 1.000-1.500 km, mientras que en carretera seca con cera lubricante supera fácilmente los 3.500-4.500 km. Mídela siempre con una galga cada 500 km."
+    },
+    {
+      "question": "¿Por qué no entra el medidor de cadena en algunos eslabones y en otros sí?",
+      "answer": "El desgaste de una cadena no siempre es idéntico en toda su longitud debido a diferencias en la tensión de pedalada o zonas donde se acumuló suciedad. Por seguridad, toma como referencia la zona más estirada: si la galga entra al 0,5 % o 0,75 % en dos o tres puntos, cámbiala."
+    },
+    {
+      "question": "¿Puedo poner un eslabón rápido nuevo al cambiar la cadena?",
+      "answer": "Sí, y es lo más recomendable. Todas las cadenas modernas de Shimano, SRAM o KMC incluyen un eslabón rápido (Quick-Link o PowerLock) específico para el número de velocidades de tu transmisión. No reutilices eslabones rápidos de un solo uso tras cambiar de cadena."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "mejores-bicicletas-infantiles-por-edad-talla"
+  ],
+  "wordCount": 1540,
+  "readTime": "8 min de lectura"
+}

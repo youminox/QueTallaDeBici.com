@@ -1,0 +1,276 @@
+{
+  "id": 155,
+  "slug": "mejores-cascos-bicicleta-ninos-seguros",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Mejores Cascos de Bicicleta para Niños por Perímetro Craneal (cm)",
+  "metaDescription": "Guía de compra de cascos infantiles ligeros con ajuste fácil y MIPS en Amazon: Abus Smiley 3.0, Giro Tremor MIPS, Bell Sidetrack II y Nutcase Little Nutty.",
+  "primaryKeyword": "mejores cascos bicicleta ninos seguros",
+  "secondaryKeywords": [
+    "mejores cascos bicicleta ninos seguros espana",
+    "mejores cascos bicicleta ninos seguros latinoamerica",
+    "comparativa mejores cascos bicicleta ninos seguros amazon"
+  ],
+  "amazonBrandsModels": [
+    "Abus Smiley 3.0",
+    "Giro Tremor MIPS",
+    "Bell Sidetrack II MIPS",
+    "Uvex Kid 3"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Infantil / Urbano / MTB Junior / Silla portabebé",
+    "sizingStandard": "XS (45–50 cm) / S (50–55 cm) / Universal Youth (47–54 cm)",
+    "compatibility": "Norma CE EN 1078 / CPSC / Hebillas anti-pellizco",
+    "keyAlert": "Nunca compres un casco 'para que le dure varios años': si baila sobre la cabeza al inclinarse hacia delante, no protegerá la frente en una caída."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor casco infantil depende estrictamente de la edad y el perímetro craneal en centímetros del niño. Para bebés en sillita o bici de equilibrio (45–50 cm), el Abus Smiley 3.0 destaca por su parte trasera plana y bajo peso (~220 g). Para niños de 5 a 10 años en parques o MTB ligero (47–54 cm), el Giro Tremor MIPS y el Bell Sidetrack II MIPS ofrecen protección rotacional MIPS contrastada.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores cascos infantiles seguros en Amazon",
+    "headers": [
+      "Modelo",
+      "Tallas (cm)",
+      "Sistema MIPS",
+      "Peso aprox.",
+      "Edad orientativa",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Abus Smiley 3.0",
+        "S (45–50 cm) / M (50–55 cm)",
+        "No (versión ACE con LED)",
+        "220–240 g",
+        "1 a 6 años",
+        "Silla portabebé, triciclo y paseos"
+      ],
+      [
+        "Giro Tremor MIPS",
+        "Universal Youth (47–54 cm)",
+        "Sí (integrado Roc Loc)",
+        "285 g",
+        "4 a 10 años",
+        "MTB infantil, senderos y carril bici"
+      ],
+      [
+        "Bell Sidetrack II MIPS",
+        "Universal Youth (47–54 cm)",
+        "Sí (integrado Ergo Fit)",
+        "280 g",
+        "4 a 10 años",
+        "MTB junior, pumptrack y rutas"
+      ],
+      [
+        "Uvex Kid 3",
+        "51–55 cm / 55–58 cm",
+        "No (carcasa rígida ABS)",
+        "350 g",
+        "6 a 12 años",
+        "Patinete, BMX y uso urbano duro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Abus Smiley 3.0",
+      "badge": "Mejor para los más pequeños",
+      "bestFor": "Niños de 1 a 5 años en silla portabebé trasera, remolque o bici sin pedales",
+      "priceRange": "32 – 48 € / 38 – 55 $",
+      "keySpecs": [
+        "Tallas S (45–50 cm) y M (50–55 cm) con ruleta trasera Zoom Ace Kids",
+        "Construcción In-Mold ligera (~220 g) con parte trasera plana para apoyar en sillitas",
+        "Malla anti-insectos en las tomas frontales y almohadillas lavables",
+        "Versión LED disponible con luz trasera integrada a 180°"
+      ],
+      "pros": [
+        "Parte trasera vertical plana que no empuja la cabeza hacia delante en sillas de bici",
+        "Peso pluma que no sobrecarga el cuello todavía en desarrollo de niños pequeños",
+        "Ajuste Zoom Ace compatible con coletas y trenzas traseras"
+      ],
+      "cons": [
+        "Sin tecnología MIPS en la versión estándar",
+        "La talla S se queda pequeña rápido al superar los 4–5 años"
+      ],
+      "analysis": "El Abus Smiley 3.0 es el estándar de oro europeo para la primera etapa sobre ruedas. Cuando un bebé o niño pequeño viaja en una silla portabebé trasera o en un remolque, un casco deportivo con visera trasera afilada choca contra el respaldo del asiento y empuja su barbilla contra el pecho. Abus diseña la nuca del Smiley 3.0 completamente plana, permitiendo que el niño apoye la cabeza cómodamente si se queda dormido en marcha. Además, su peso de apenas 220 gramos evita fatiga cervical, la hebilla bajo la barbilla lleva almohadilla protectora para no pellizcar la piel al cerrar, y el borde inferior protege toda la zona de las sienes y la nuca.",
+      "queryES": "abus smiley 3.0 casco nino",
+      "queryUS": "abus smiley 3.0 kids bike helmet"
+    },
+    {
+      "name": "Giro Tremor MIPS",
+      "badge": "Mejor con MIPS infantil",
+      "bestFor": "Niños activos de 4 a 10 años en parques, pistas de tierra y rutas familiares",
+      "priceRange": "52 – 68 € / 55 – 69 $",
+      "keySpecs": [
+        "Talla Universal Youth (47–54 cm) con sistema de ajuste Roc Loc Sport MIPS",
+        "Construcción In-Mold con calota Hardbody completa y 18 ventilaciones",
+        "Visera desmontable para proteger del sol y ramas",
+        "Peso real contenido de unos 285 gramos"
+      ],
+      "pros": [
+        "Incorpora sistema MIPS integrado contra impactos rotacionales al nivel de cascos adultos",
+        "Amplio margen de ajuste (47 a 54 cm) que acompaña varios años de crecimiento seguro",
+        "Excelente ventilación para salidas de verano en familia"
+      ],
+      "cons": [
+        "En cabezas muy pequeñas de 47–48 cm puede verse algo voluminoso lateralmente",
+        "Hebilla tradicional que requiere cuidado al abrochar cerca del cuello"
+      ],
+      "analysis": "El Giro Tremor MIPS traslada exactamente la misma tecnología de seguridad que usan los cascos de adultos de la marca a un formato adaptado para niños. Su sistema Roc Loc Sport MIPS integra la lámina de baja fricción en la cuna de retención trasera, absorbiendo fuerzas oblicuas en caídas laterales sobre grava o asfalto. Las 18 aberturas mantienen la cabeza fresca en verano y la visera frontal desmontable aporta un extra de protección si el niño empieza a rodar por senderos de tierra o parques.",
+      "queryES": "giro tremor mips casco nino",
+      "queryUS": "giro tremor mips kids helmet"
+    },
+    {
+      "name": "Bell Sidetrack II MIPS",
+      "badge": "Máxima cobertura MTB",
+      "bestFor": "Niños de 5 a 11 años que practican MTB ligero, pumptrack o saltos pequeños",
+      "priceRange": "55 – 72 € / 58 – 75 $",
+      "keySpecs": [
+        "Talla Universal Youth (47–54 cm) y versión Child (45–52 cm)",
+        "Sistema rotacional MIPS integrado con ajuste Ergo Fit",
+        "Cobertura occipital extendida hacia la nuca y guía de correas No-Twist Tri-Glides",
+        "Hebilla anti-pellizco y almohadillas Sweat Guide"
+      ],
+      "pros": [
+        "Cobertura trasera profunda muy segura para caídas hacia atrás en pumptracks",
+        "Correas planas que no se retuercen ni molestan debajo de las orejas",
+        "Gran resistencia de la carcasa In-Mold frente a golpes cotidianos"
+      ],
+      "cons": [
+        "Algo menos ventilado que el Giro Tremor en días muy calurosos",
+        "La visera fija integrada no permite retirarla si el niño la prefiere lisa"
+      ],
+      "analysis": "El Bell Sidetrack II MIPS comparte categoría y precio con el Giro Tremor, pero apuesta por una silueta de MTB más agresiva que baja bastante más por detrás de la nuca, protegiendo la zona occipital cuando el niño cae hacia atrás en un pumptrack o en rampas de tierra suelta. Un detalle muy agradecido por padres e hijos es su sistema de hebilla anti-pellizco y las guías laterales No-Twist Tri-Glides, que evitan que las correas se enreden cada vez que el niño se quita el casco deprisa al llegar a casa. Su visera integrada protege bien del sol bajo de la tarde y su carcasa In-Mold resiste con solvencia los golpes cotidianos contra el suelo o el manillar.",
+      "queryES": "bell sidetrack ii mips",
+      "queryUS": "bell sidetrack ii mips kids helmet"
+    },
+    {
+      "name": "Uvex Kid 3",
+      "badge": "Carcasa dura urbana/BMX",
+      "bestFor": "Niños mayores de 6 a 12 años en ciudad, patinete, skate y BMX",
+      "priceRange": "35 – 48 € / 42 – 55 $",
+      "keySpecs": [
+        "Dos tallas amplias: 51–55 cm y 55–58 cm con ajuste IAS 3D",
+        "Construcción Hardshell (carcasa exterior de ABS rígido muy resistente a golpes)",
+        "Sistema de cierre rápido Monomatic manejable con una sola mano",
+        "10 aberturas de ventilación con peso de ~350 g"
+      ],
+      "pros": [
+        "Carcasa exterior durísima que resiste caídas en el patio del colegio o suelo de cemento",
+        "Cierre Monomatic con trinquete milimétrico imposible de pellizcar",
+        "Válido también para patinete y monopatín por su cobertura tipo skate"
+      ],
+      "cons": [
+        "Más pesado (350 g) y menos ventilado que los modelos In-Mold de ciclismo",
+        "No incluye sistema MIPS"
+      ],
+      "analysis": "El Uvex Kid 3 es un casco tipo Hardshell (carcasa dura ABS inyectada sobre EPS) pensado para niños mayores que alternan la bicicleta con el patinete o el skate en entornos urbanos. Aunque pesa unos 70 gramos más que un casco In-Mold, su caparazón aguanta mejor los golpes diarios contra paredes o el asfalto sin abollarse al primer roce.",
+      "queryES": "uvex kid 3 casco",
+      "queryUS": "uvex kid 3 helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-cabeza-nino-tabla-edades",
+      "heading": "Cómo medir el perímetro craneal infantil (y por qué la edad no basta)",
+      "level": 2,
+      "paragraphs": [
+        "Dos niños de 5 años pueden tener cabezas completamente distintas en tamaño, por lo que comprar un casco infantil guiándose únicamente por la etiqueta de '3 a 6 años' suele acabar en devoluciones o en un casco inseguro. Coge una cinta métrica de costura (o un cordón y una regla) y rodea la cabeza del niño justo por encima de las cejas, pasando por encima de las orejas hasta la parte más saliente de la nuca.",
+        "Nunca compres una talla superior esperando 'que le crezca la cabeza el año que viene': un casco grande se desplaza hacia atrás al caer dejando la frente desprotegida. Por suerte, modelos modernos con ruleta trasera como el Giro Tremor MIPS (47–54 cm) cubren varios centímetros de crecimiento real manteniendo la sujeción firme desde el primer día."
+      ],
+      "table": {
+        "caption": "Guía orientativa de perímetro craneal infantil y tipo de casco",
+        "headers": [
+          "Perímetro craneal",
+          "Edad habitual aprox.",
+          "Tipo de casco recomendado",
+          "Peso máximo aconsejado"
+        ],
+        "rows": [
+          [
+            "45 – 50 cm",
+            "1 a 4 años",
+            "Nuca plana para sillita / In-Mold ligero (Abus Smiley 3.0 S)",
+            "< 240 g"
+          ],
+          [
+            "48 – 53 cm",
+            "4 a 7 años",
+            "Universal Youth In-Mold con MIPS (Giro Tremor / Bell Sidetrack)",
+            "< 300 g"
+          ],
+          [
+            "52 – 56 cm",
+            "7 a 12 años",
+            "Youth/Junior o talla S de adulto con ajuste fino",
+            "< 320 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "normativas-seguridad-mips-ninos",
+      "heading": "Certificaciones obligatorias, MIPS y hebillas anti-pellizco",
+      "level": 2,
+      "paragraphs": [
+        "Verifica siempre que el casco elegido en Amazon indique claramente el cumplimiento de la norma europea CE EN 1078 (o CPSC en Estados Unidos). Desconfía de cascos genéricos muy baratos sin marca reconocible o con pegatinas dudosas: los cascos de marcas contrastadas como Abus, Giro, Bell o Uvex pasan pruebas reales de impacto y retención de correas.",
+        "Además de la protección frente a golpes directos, valora dos detalles prácticos: el sistema MIPS (que reduce fuerzas rotacionales cuando el niño cae rodando en ángulo) y las hebillas acolchadas o magnéticas bajo la barbilla. Muchos niños rechazan ponerse el casco simplemente porque una hebilla mal diseñada les pellizcó la piel una vez."
+      ],
+      "callout": {
+        "label": "Seguridad crítica en parques infantiles",
+        "text": "Recuerda quitarle siempre el casco al niño cuando baje de la bicicleta para jugar en columpios, toboganes o estructuras de cuerdas: las correas del casco pueden quedar enganchadas y suponer un riesgo grave."
+      }
+    },
+    {
+      "id": "regla-dos-dedos-ajuste-correcto",
+      "heading": "La regla de los dos dedos: cómo saber si el niño lo lleva bien puesto",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve el mejor casco del mercado si el niño lo lleva echado hacia la coronilla dejando toda la frente al aire. Aplica la regla visual 2-V-2 cada vez que salgáis: el borde delantero del casco debe quedar a máximo dos dedos de distancia por encima de las cejas; las correas laterales deben formar una 'V' justo debajo de cada oreja; y entre la correa cerrada de la barbilla y la piel debe caber máximo un o dos dedos.",
+        "Por último, haz la prueba del movimiento: con la ruleta trasera apretada sin hacer daño, pide al niño que diga 'sí' y 'no' con fuerza o sacuda la cabeza. El casco debe moverse junto con la piel de la frente, nunca bailar de forma independiente."
+      ],
+      "bullets": [
+        "2 dedos por encima de las cejas: protege la frente frente a caídas frontales.",
+        "Correas en 'V' bajo la oreja: impide que el casco se desplace hacia la nuca.",
+        "Sustitución inmediata tras cualquier golpe fuerte aunque por fuera parezca intacto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con el casco infantil según la edad y actividad",
+    "paragraphs": [
+      "Si el niño viaja todavía en silla trasera portabebé o empieza con una bicicleta sin pedales de 12 pulgadas, prioriza ante todo la ligereza (menos de 240 g) y la parte trasera plana como la del Abus Smiley 3.0 para no forzar su cuello. A partir de los 4 o 5 años, cuando ya pedalea solo y gana velocidad en cuestas o grava, dar el salto a un casco In-Mold con MIPS como el Giro Tremor o el Bell Sidetrack II añade una capa real de seguridad.",
+      "Involucrar al niño en la elección del color o estampado dentro de la selección de modelos seguros que tú filtres previamente suele ser la mejor estrategia para que quiera ponérselo siempre sin protestar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A qué edad puede usar casco de bicicleta un bebé en sillita?",
+      "answer": "Los pediatras recomiendan esperar a que el bebé tenga suficiente fuerza cervical para sostener la cabeza erguida con el peso del casco (normalmente a partir de los 9–12 meses) antes de llevarlo en silla portabebé o remolque, usando siempre un casco ligero talla XS/S (45–50 cm) con parte trasera plana."
+    },
+    {
+      "question": "¿Sirve un casco de bicicleta infantil para patinete o skate?",
+      "answer": "Sí, los cascos certificados bajo norma EN 1078 son válidos para bicicleta, patinete y patines. No obstante, si el niño usa mucho el patinete en asfalto o parques de skate, modelos con carcasa exterior dura ABS como el Uvex Kid 3 resisten mejor los roces repetidos que un casco In-Mold ligero."
+    },
+    {
+      "question": "¿Cuándo hay que cambiar el casco de un niño?",
+      "answer": "Debe cambiarse inmediatamente después de cualquier caída en la que el casco golpee el suelo, cuando la ruleta de ajuste llegue al límite y apriete las sienes al crecer la cabeza, o como máximo cada 4–5 años por degradación natural de la espuma EPS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "dolor-rodilla-bicicleta-causas-ajuste-sillin-calas"
+  ],
+  "wordCount": 1903,
+  "readTime": "10 min de lectura"
+}

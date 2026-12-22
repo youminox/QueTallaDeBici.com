@@ -1,0 +1,189 @@
+{
+  "id": 57,
+  "slug": "normativa-luces-bicicleta-espana-dgt-parpadeante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-visibilidad-seguridad",
+  "title": "Normativa de Luces de Bicicleta en España (DGT): ¿Son Legales las Luces Parpadeantes?",
+  "metaDescription": "Requisitos obligatorios de luz blanca delantera, roja trasera, reflectantes y qué indica exactamente la instrucción de la DGT sobre modos destellantes.",
+  "primaryKeyword": "normativa luces bicicleta espana dgt parpadeante",
+  "secondaryKeywords": [
+    "normativa luces bicicleta espana dgt parpadeante espana",
+    "normativa luces bicicleta espana dgt parpadeante latinoamerica",
+    "guia practica normativa luces bicicleta espana dgt parpadeante"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Varia RTL515",
+    "Rockbros Q5 Smart"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Urbana / Seguridad Vial España (DGT)",
+    "sizingStandard": "Delantera blanca + Trasera roja + Catadióptrico rojo trasero",
+    "compatibility": "Montaje en tija/sillín (trasera) y manillar (delantera) sin ocultamiento",
+    "keyAlert": "La instrucción 18/S-146 de la DGT permite luces traseras parpadeantes siempre que no produzcan deslumbramiento a otros usuarios."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, en España las luces parpadeantes en bicicleta son legales. La Dirección General de Tráfico (DGT) aclaró mediante la Instrucción 18/S-146 que el modo destellante en bicicletas no vulnera el Reglamento General de Circulación siempre que no produzca deslumbramiento. Además, de noche, en túneles o con baja visibilidad es obligatorio llevar luz blanca delantera, luz roja trasera, catadióptrico rojo trasero y prenda reflectante en vías interurbanas.",
+  "products": [
+    {
+      "name": "Garmin Varia RTL515",
+      "badge": "Radar + luz legal DGT",
+      "bestFor": "Ciclistas de carretera y gravel que buscan máxima seguridad en vías interurbanas",
+      "priceRange": "155 – 195 € / $",
+      "keySpecs": [
+        "Radar trasero que detecta vehículos a 140 metros en tu GPS o móvil",
+        "Luz roja visible hasta 1,6 km de día (65 lm en modo flash diurno)",
+        "Modo pelotón suave de 8 lm para no deslumbrar a compañeros en grupeta",
+        "Autonomía de hasta 16 horas en modo parpadeo diurno"
+      ],
+      "pros": [
+        "Anticipación real de adelantamientos antes de oír el coche",
+        "Modos de intensidad adaptados a día, noche y grupeta sin deslumbrar",
+        "Compatible con Garmin, Wahoo, Hammerhead y app móvil propia"
+      ],
+      "cons": [
+        "Precio elevado frente a una luz trasera convencional",
+        "Requiere recarga periódica tras salidas muy largas"
+      ],
+      "analysis": "El Garmin Varia RTL515 cumple con creces la normativa española y eleva la seguridad pasiva a otro nivel. Su modo parpadeo diurno llama la atención de los conductores a más de un kilómetro de distancia sin generar destellos cegadores, mientras que de noche su modo fijo o pelotón mantiene una visibilidad constante y legal. El radar integrado avisa en la pantalla de tu ciclocomputador cuántos coches se acercan y a qué velocidad relativa, algo impagable en carreteras secundarias con viento.",
+      "queryES": "Garmin Varia RTL515 radar luz trasera",
+      "queryUS": "Garmin Varia RTL515 rearview radar"
+    },
+    {
+      "name": "Rockbros Q5 Smart",
+      "badge": "Trasera económica con sensor freno",
+      "bestFor": "Uso urbano diario, carril bici y salidas ocasionales bajo presupuesto ajustado",
+      "priceRange": "16 – 24 € / $",
+      "keySpecs": [
+        "Sensor de frenado que aumenta la intensidad al decelerar",
+        "4 modos de iluminación (fijo, flash lento, respiración y destello rápido)",
+        "Cuerpo de aluminio CNC resistente al agua (IPX6)",
+        "Incluye doble soporte para raíles del sillín y para tija"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio con carcasa metálica duradera",
+        "Apagado automático tras 30 segundos sin movimiento para ahorrar batería",
+        "Fácil de desmontar a rosca para recargar por USB"
+      ],
+      "cons": [
+        "Potencia moderada (~30–40 lm), pensada más para ciudad/noche que para sol extremo",
+        "Puerto micro-USB en las versiones estándar"
+      ],
+      "analysis": "Para quienes buscan cumplir la normativa de la DGT en ciudad o trayectos cortos sin gastar más de 25 €, la Rockbros Q5 Smart es una solución práctica y bien construida. Su acelerómetro interno detecta cuando reduces la velocidad al llegar a un semáforo y enciende el LED al máximo durante 3 segundos a modo de luz de freno. Recuerda que para cumplir estrictamente el Reglamento General de Circulación debes mantener además un catadióptrico rojo trasero no triangular si circulas de noche.",
+      "queryES": "Rockbros Q5 luz trasera bicicleta freno",
+      "queryUS": "Rockbros Q5 smart bike tail light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-dice-reglamento-y-dgt",
+      "heading": "Qué exige el Reglamento General de Circulación y la Instrucción 18/S-146",
+      "level": 2,
+      "paragraphs": [
+        "Durante años existió confusión entre ciclistas y agentes sobre si las luces traseras parpadeantes eran sancionables en España, porque el Reglamento General de Vehículos prohíbe con carácter general las luces intermitentes no autorizadas en automóviles. Para zanjar el debate, la DGT publicó en 2018 la Instrucción 18/S-146.",
+        "Dicha instrucción establece de forma expresa que las luces destellantes o parpadeantes en bicicletas no deben ser denunciadas, ya que aumentan la visibilidad del ciclista frente al tráfico motorizado, poniendo como única condición técnica que no produzcan deslumbramiento a otros usuarios de la vía."
+      ],
+      "table": {
+        "caption": "Equipamiento obligatorio de visibilidad para bicicletas en España (DGT)",
+        "headers": [
+          "Elemento",
+          "Cuándo es obligatorio",
+          "Multa habitual por incumplimiento"
+        ],
+        "rows": [
+          [
+            "Luz blanca delantera (posición)",
+            "Noche, túneles, pasos inferiores y baja visibilidad",
+            "Hasta 200 € (grave)"
+          ],
+          [
+            "Luz roja trasera (fija o parpadeante)",
+            "Noche, túneles, pasos inferiores y baja visibilidad",
+            "Hasta 200 € (grave)"
+          ],
+          [
+            "Catadióptrico rojo trasero (no triangular)",
+            "Siempre que sea obligatorio llevar alumbrado",
+            "80 – 200 €"
+          ],
+          [
+            "Prenda reflectante homologada (visible a 150 m)",
+            "Obligatorio en vías interurbanas con alumbrado activo",
+            "80 – 200 €"
+          ],
+          [
+            "Timbre",
+            "Obligatorio en todas las bicicletas para circular",
+            "80 € (leve)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-es-obligatorio-encenderlas",
+      "heading": "Cuándo es obligatorio encender las luces y llevar chaleco reflectante",
+      "level": 2,
+      "paragraphs": [
+        "El artículo 98 del Reglamento General de Circulación obliga a llevar encendido el alumbrado entre la puesta y la salida del sol, así como a cualquier hora del día dentro de túneles, pasos inferiores o tramos señalizados con 'túnel', y cuando existan condiciones meteorológicas adversas (niebla, lluvia intensa, nevada o nubes de humo).",
+        "En vías interurbanas (carreteras fuera de poblado), siempre que sea obligatorio llevar encendidas las luces, el ciclista debe vestir además una prenda o elemento reflectante que permita distinguirlo a una distancia mínima de 150 metros. Dentro de ciudad no es obligatorio el chaleco reflectante, aunque sí las luces y el catadióptrico trasero."
+      ],
+      "callout": {
+        "label": "Ojo con los túneles de día",
+        "text": "Aunque salgas a entrenar a mediodía bajo sol radiante, si tu ruta atraviesa un túnel o paso inferior señalizado, necesitas llevar ambas luces montadas y encendidas para evitar sanción."
+      }
+    },
+    {
+      "id": "diferencia-luz-roja-y-catadioptrico",
+      "heading": "Por qué una luz trasera no sustituye al catadióptrico obligatorio",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle técnico que pasa desapercibido es que la normativa española exige llevar tanto una luz trasera roja activa como un catadióptrico (reflectante pasivo) rojo no triangular. El motivo es de seguridad redundante: si la batería de tu luz USB se agota en mitad de un trayecto nocturno, el catadióptrico sigue reflejando los faros de los coches.",
+        "Algunas luces traseras modernas integran un aro reflectante homologado alrededor del LED, pero la mayoría de modelos deportivos compactos (como los que van bajo el sillín) no lo incluyen, por lo que conviene añadir una pequeña cinta reflectante roja homologada en la tija o los tirantes traseros."
+      ]
+    },
+    {
+      "id": "buenas-practicas-grupeta-y-ciudad",
+      "heading": "Buenas prácticas: modo diurno en carretera y modo fijo en grupeta",
+      "level": 2,
+      "paragraphs": [
+        "Que el modo parpadeante sea legal no significa que sea la mejor opción en todas las situaciones. Si sales en grupeta con otros ciclistas detrás de tu rueda, un destello potente de 65–100 lúmenes a un metro de distancia resulta muy molesto y fatiga la vista de quien va a relevo. En esos casos activa el modo pelotón o luz fija de baja intensidad.",
+        "Por el contrario, cuando ruedas solo por carretera abierta a plena luz del día, el parpadeo irregular (como el patrón de doble destello de Garmin o Bontrager) rompe la monotonía visual del asfalto y capta la atención del conductor mucho antes que una luz continua."
+      ],
+      "bullets": [
+        "De día en carretera solo: usa modo flash diurno potente para maximizar contraste.",
+        "En grupeta: usa modo fijo suave o modo pelotón para no deslumbrar a compañeros.",
+        "De noche en ciudad: combina luz trasera fija/suave y delantera bien enfocada al suelo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me pueden multar por llevar una luz trasera parpadeante en España?",
+      "answer": "No, siempre que el destello no deslumbre a otros conductores. La Instrucción 18/S-146 de la DGT autoriza expresamente las luces destellantes en bicicletas por su eficacia para mejorar la visibilidad."
+    },
+    {
+      "question": "¿Es obligatorio llevar luces en la bicicleta durante el día?",
+      "answer": "No es obligatorio en condiciones normales de buena visibilidad en ciudad o carretera abierta, salvo al entrar en túneles, pasos inferiores o con lluvia intensa y niebla. No obstante, la propia DGT recomienda usar luz trasera diurna en carretera por seguridad."
+    },
+    {
+      "question": "¿Puedo llevar la luz trasera enganchada al casco o a la mochila en lugar de la bici?",
+      "answer": "Puedes llevar luces adicionales en el casco o mochila para mejorar tu visibilidad, pero la normativa exige que el alumbrado obligatorio y el catadióptrico vayan instalados en la propia bicicleta sin quedar tapados por alforjas o ropa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-bicicleta-potentes-recargables-usb",
+    "magicshine-evo-1700-luz-delantera-antideslumbrante-analisis",
+    "cuantos-lumenes-necesito-luz-bicicleta-ciudad-mtb",
+    "medidas-cubiertas-bicicleta-etrto-pulgadas-francesa"
+  ],
+  "wordCount": 1223,
+  "readTime": "6 min de lectura"
+}

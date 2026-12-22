@@ -1,0 +1,190 @@
+{
+  "id": 257,
+  "slug": "como-reparar-cadena-rota-ruta-eslabon-rapido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Cómo Reparar una Cadena Rota en Ruta con Tronchacadenas y Eslabón Rápido",
+  "metaDescription": "Aprende a extraer el eslabón doblado, montar un Quick-Link compatible con tu número de velocidades (9/10/11/12v) y cerrarlo con el pedal.",
+  "primaryKeyword": "como reparar cadena rota ruta eslabon rapido",
+  "secondaryKeywords": [
+    "como reparar cadena rota ruta eslabon rapido espana",
+    "como reparar cadena rota ruta eslabon rapido latinoamerica",
+    "guia practica como reparar cadena rota ruta eslabon rapido"
+  ],
+  "amazonBrandsModels": [
+    "Crankbrothers M19",
+    "Park Tool CC-4"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / E-Bike",
+    "sizingStandard": "Eslabón rápido específico: 8/9v (6,6 mm) | 10v (5,9 mm) | 11v (5,5 mm) | 12v (5,25 mm)",
+    "compatibility": "Shimano / SRAM / KMC (respetar sentido de flecha si es direccional)",
+    "keyAlert": "Nunca vuelvas a meter el pasador viejo de una cadena de 10, 11 o 12 velocidades con el tronchacadenas; usa siempre un eslabón rápido nuevo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reparar una cadena rota en ruta, retira la cadena del desviador si está enredada, usa el tronchacadenas de tu multiherramienta para sacar el pasador del eslabón dañado dejando ambos extremos terminados en placas interiores (eslabón estrecho), encaja las dos mitades de un eslabón rápido compatible con tus velocidades en cada extremo, colócalo en el tramo superior de la cadena, frena la rueda trasera y pisa con fuerza el pedal para cerrarlo con un clic.",
+  "products": [
+    {
+      "name": "Crankbrothers M19 Multiherramienta con Tronchacadenas",
+      "badge": "Herramienta clave en ruta",
+      "bestFor": "Extraer el pasador del eslabón partido en carretera o montaña sin doblar el husillo.",
+      "priceRange": "28 – 36 € / $",
+      "keySpecs": [
+        "Tronchacadenas de acero endurecido compatible con 8, 9, 10, 11 y 12 velocidades",
+        "19 herramientas esenciales (Allen 2–8 mm, Torx T10/T25, radios)",
+        "Cuerpo compacto de 175 g que cabe en cualquier bolsa de sillín",
+        "Estuche protector metálico incluido"
+      ],
+      "pros": [
+        "Brazo de palanca cómodo para empujar pasadores duros de Shimano/SRAM",
+        "No falla en el peor momento como los tronchacadenas baratos de chapa"
+      ],
+      "cons": [
+        "No incluye eslabón rápido de repuesto (cómpralo aparte según tus velocidades)"
+      ],
+      "analysis": "Cuando una cadena se parte en mitad de una subida, un tronchacadenas blando se dobla o se rompe el punzón al primer intento. El integrado en la Crankbrothers M19 soporta sin problemas la dureza de las cadenas modernas de 11 y 12 velocidades, permitiéndote sanear el eslabón retorcido en menos de dos minutos.",
+      "queryES": "Crankbrothers M19 multiherramienta",
+      "queryUS": "Crankbrothers M19 multi tool"
+    },
+    {
+      "name": "Park Tool CC-4 Medidor de Desgaste de Cadena",
+      "badge": "Prevención en casa antes de romper",
+      "bestFor": "Comprobar en 5 segundos si tu cadena está estirada al 0,5 % o 0,75 % y evitar que rompa en ruta.",
+      "priceRange": "15 – 22 € / $",
+      "keySpecs": [
+        "Medición precisa de tres puntos de apoyo (elimina errores por holgura de rodillos)",
+        "Indicadores exactos de desgaste al 0,5 % (11/12v) y 0,75 % (9/10v)",
+        "Compatible con todas las cadenas de 5 a 13 velocidades (incluida SRAM Flattop)",
+        "Acero cortado con láser en EE. UU. muy duradero"
+      ],
+      "pros": [
+        "Evita roturas de cadena y ahorra cientos de euros en cassettes y platos",
+        "Compatible con cadenas modernas de 12v SRAM Flattop y Shimano Hyperglide+"
+      ],
+      "cons": [
+        "Es una herramienta de taller en casa, no hace falta llevarla en ruta"
+      ],
+      "analysis": "La mayoría de roturas de cadena en ruta ocurren porque la cadena superó hace tiempo su vida útil o sufrió un cambio brusco bajo carga. Medir tu cadena cada 500 km en casa con el galga Park Tool CC-4 te avisa exactamente al llegar al 0,5 % de estiramiento para cambiarla a tiempo antes de que parta.",
+      "queryES": "Park Tool CC-4 medidor cadena",
+      "queryUS": "Park Tool CC-4 chain checker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-a-paso-reparar-cadena-ruta",
+      "heading": "Paso a paso: cómo reparar la cadena rota en 4 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando notas que los pedales giran de golpe en vacío y la cadena cae al suelo, detente con calma, pon el cambio trasero en el piñón más pequeño para quitar tensión al muelle y localiza ambos extremos de la cadena. Casi siempre uno de los lados tendrá una placa doblada o abierta.",
+        "1) Coloca el eslabón dañado en el tronchacadenas y gira el husillo hasta expulsar por completo el pasador (pin). Repite si el eslabón siguiente también está torcido: el objetivo es que ambos extremos de la cadena terminen en un eslabón interior (el estrecho que lleva el rodillo dentro). 2) Pasa la cadena por su recorrido correcto por el cambio trasero (cuidado con pasarla por fuera de la pletina separadora de las roldanas). 3) Inserta una mitad del eslabón rápido en cada extremo estrecho y engánchalos entre sí. 4) Lleva el eslabón rápido al tramo superior de la cadena (entre el plato y el cassette), frena la rueda trasera con fuerza y pisa el pedal hacia abajo para que encaje con un clic seco."
+      ],
+      "bullets": [
+        "Para trabajar cómodo sin tensión del cambio, usa un trozo de alambre o brida sujetando los dos tramos mientras pones el eslabón.",
+        "Si tu cadena es direccional y el eslabón rápido lleva una flecha grabada, orienta la flecha en el sentido de avance de la cadena (hacia delante en el tramo superior).",
+        "Al perder un par de eslabones, evita cruzar la cadena al máximo (plato grande + piñón grande) hasta llegar a casa."
+      ]
+    },
+    {
+      "id": "por-que-no-reutilizar-pin-viejo",
+      "heading": "Por qué nunca debes volver a empujar el pasador viejo en cadenas de 10, 11 o 12v",
+      "level": 2,
+      "paragraphs": [
+        "En bicicletas antiguas de 6, 7 u 8 velocidades era habitual dejar el pasador a medio sacar sin expulsarlo del todo y volverlo a meter con el tronchacadenas. En cadenas modernas de 10, 11 y 12 velocidades, las placas laterales son finísimas y los pasadores vienen remachados de fábrica con un reborde microscópico.",
+        "Al expulsar ese pasador con el tronchacadenas, arrancas el remache y ensanchas el agujero de la placa. Si vuelves a empujar el mismo pasador dentro, ese eslabón quedará debilitado y volverá a abrirse en el siguiente repecho en el que te pongas de pie. Lleva siempre un eslabón rápido nuevo específico de repuesto."
+      ]
+    },
+    {
+      "id": "tabla-eslabon-rapido-velocidades",
+      "heading": "Tabla de compatibilidad de eslabones rápidos por velocidades y marca",
+      "level": 2,
+      "paragraphs": [
+        "El ancho exterior de las cadenas se estrecha conforme aumentan los piñones del cassette. Comprueba esta tabla antes de meter el eslabón rápido en tu bolsa de sillín."
+      ],
+      "table": {
+        "caption": "Compatibilidad de eslabones rápidos (Quick-Link / PowerLock / Missing Link)",
+        "headers": [
+          "Velocidades",
+          "Ancho cadena aprox.",
+          "Eslabón compatible",
+          "¿Reutilizable?"
+        ],
+        "rows": [
+          [
+            "6 / 7 / 8 velocidades",
+            "7,1 – 7,3 mm",
+            "KMC Missing Link 7/8v",
+            "Sí"
+          ],
+          [
+            "9 velocidades",
+            "6,6 mm",
+            "KMC 9v / SRAM PowerLink 9v",
+            "Sí"
+          ],
+          [
+            "10 velocidades",
+            "5,9 mm",
+            "KMC 10v / SRAM PowerLock 10v",
+            "KMC sí / SRAM no (1 uso)"
+          ],
+          [
+            "11 velocidades",
+            "5,5 mm",
+            "Shimano SM-CN900 / KMC 11v / SRAM 11v",
+            "Shimano/SRAM 1 uso; KMC reutilizable"
+          ],
+          [
+            "12 velocidades (MTB/Ruta)",
+            "5,25 mm",
+            "Shimano CN910 / SRAM Eagle / SRAM Flattop",
+            "Ojo: SRAM Road Flattop usa rodillo más grande (no mezclar)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "causas-rotura-cadena-como-evitarlas",
+      "heading": "Por qué se rompe una cadena y cómo evitarlo para siempre",
+      "level": 2,
+      "paragraphs": [
+        "Una cadena en buen estado casi nunca parte por pura fuerza de piernas: suele romperse por cambiar de plato o de piñón haciendo fuerza máxima de pie en una cuesta empinada (cruce brusco bajo carga), por llevar la cadena estirada más allá del 0,75 % con dientes afilados en el cassette, o por haber montado mal un pasador anteriormente.",
+        "Adopta la costumbre de anticipar el cambio un par de segundos antes de la rampa, alivia ligeramente la presión sobre los pedales durante el medio segundo que tarda la cadena en subir de piñón y mide el desgaste en casa con una galga cada 500 kilómetros."
+      ],
+      "callout": {
+        "label": "Emergencia extrema sin eslabón rápido",
+        "text": "Si rompes la cadena y olvidaste el eslabón rápido, puedes acortarla sacando el eslabón roto y uniendo los extremos con el pasador viejo sin sacarlo del todo (solo para rodar sentado con cadencia suave y desarrollo blando hasta casa)."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un eslabón rápido de 11 velocidades en una cadena de 12 velocidades?",
+      "answer": "No es recomendable salvo emergencia extrema para volver rodando muy despacio. El eslabón de 11v es ligeramente más ancho (5,5 mm frente a 5,25 mm) y puede rozar con los piñones vecinos de un cassette de 12 velocidades provocando saltos de cambio."
+    },
+    {
+      "question": "¿Cómo se abre en casa un eslabón rápido de 11 o 12 velocidades cuando toca limpiar?",
+      "answer": "Los eslabones modernos de 11 y 12v quedan cerrados a mucha presión. La forma limpia de abrirlos sin doblar la cadena es usar unos alicates específicos para eslabones rápidos (como los Park Tool MLP-1.2, cuestan unos 15 €)."
+    },
+    {
+      "question": "¿Sirve un eslabón rápido KMC o Shimano en una cadena SRAM de 12v de carretera?",
+      "answer": "Atención a esto: las cadenas SRAM AXS de carretera de 12 velocidades (tipo Flattop, planas por arriba) utilizan rodillos ligeramente más gruesos que las cadenas estándar de MTB o Shimano, por lo que requieren específicamente un eslabón rápido SRAM Flattop 12v."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "xiaomi-air-compressor-2-inflador-bicicleta-analisis"
+  ],
+  "wordCount": 1257,
+  "readTime": "6 min de lectura"
+}

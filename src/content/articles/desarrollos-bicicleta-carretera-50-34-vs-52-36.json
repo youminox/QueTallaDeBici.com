@@ -1,0 +1,201 @@
+{
+  "id": 227,
+  "slug": "desarrollos-bicicleta-carretera-50-34-vs-52-36",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Desarrollos de Carretera: Compact 50/34 vs 52/36 y Cassette 11-30 vs 11-34",
+  "metaDescription": "Tabla de metros avanzados por pedalada para subir puertos del 10–15 % con buena cadencia sin quedarte corto bajando.",
+  "primaryKeyword": "desarrollos bicicleta carretera 50 34 vs 52 36",
+  "secondaryKeywords": [
+    "desarrollos bicicleta carretera 50 34 vs 52 36 espana",
+    "desarrollos bicicleta carretera 50 34 vs 52 36 latinoamerica",
+    "guia practica desarrollos bicicleta carretera 50 34 vs 52 36"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Edge 540",
+    "Park Tool CC-4"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gran Fondo / Escalada",
+    "sizingStandard": "Compact 50/34T vs Semi-Compact 52/36T (BCD 110 mm)",
+    "compatibility": "Cambio caja corta (hasta 30T) vs caja media/GS (hasta 34T)",
+    "keyAlert": "Un desarrollo 34×34 te da una relación 1:1 (2,13 m por pedalada), ideal para subir rampas del 15% sin destruir las rodillas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El plato Compact 50/34 es la opción recomendada para el 80% de cicloturistas porque facilita mantener una cadencia saludable (75–85 rpm) en puertos largos y rampas de más del 10%, mientras que el 50×11 sigue permitiendo pedalear por encima de 55 km/h. El Semi-Compact 52/36 solo compensa si compites, ruedas habitualmente en pelotones rápidos a más de 40 km/h o montas un cassette 11-34 trasero para compensar en subida.",
+  "products": [
+    {
+      "name": "Garmin Edge 540",
+      "badge": "Control de cadencia y ClimbPro",
+      "bestFor": "Monitorizar tu cadencia en puertos y dosificar los cambios de desarrollo con ClimbPro",
+      "priceRange": "299 – 349 € / $",
+      "keySpecs": [
+        "Pantalla 2,6\" con visualización de porcentaje de pendiente y cadencia",
+        "ClimbPro libre que muestra rampas máximas por delante",
+        "Compatible con Shimano Di2 y SRAM AXS para ver marchas en pantalla",
+        "GNSS multibanda y hasta 26 horas de batería"
+      ],
+      "pros": [
+        "Te avisa de rampas del 12–15% antes de quedarte clavado con plato grande",
+        "Registra el historial de marchas usadas con grupos electrónicos",
+        "Autonomía excelente y botones físicos seguros"
+      ],
+      "cons": [
+        "Sin pantalla táctil",
+        "Requiere sensor de cadencia externo si no usas potenciómetro"
+      ],
+      "analysis": "Para aprovechar de verdad la elección entre un 50/34 y un 52/36 necesitas saber a qué cadencia subes. El Garmin Edge 540 combinado con un sensor de cadencia o potenciómetro muestra en tiempo real si caes por debajo de 65 rpm en rampas duras y anticipa el perfil exacto de cada puerto mediante ClimbPro.",
+      "queryES": "Garmin Edge 540 GPS",
+      "queryUS": "Garmin Edge 540 bike computer"
+    },
+    {
+      "name": "Park Tool CC-4",
+      "badge": "Mantenimiento de transmisión",
+      "bestFor": "Medir el desgaste real de la cadena al cambiar de cassette 11-30 a 11-34",
+      "priceRange": "15 – 22 € / $",
+      "keySpecs": [
+        "Galga de precisión cortada con láser para 5 a 12 velocidades",
+        "Mide desgaste en dos puntos: 0,5% y 0,75%",
+        "Compatible con cadenas SRAM T-Type y Shimano 12v",
+        "Acero endurecido de taller profesional"
+      ],
+      "pros": [
+        "Mucho más precisa que las galgas baratas de 2 puntos",
+        "Evita que una cadena estirada arruine un cassette nuevo 11-34",
+        "Dura toda la vida"
+      ],
+      "cons": [
+        "Precio superior a medidores genéricos",
+        "Solo mide desgaste (no incluye gancho sujetacadenas)"
+      ],
+      "analysis": "Al cambiar de cassette (por ejemplo, pasando de un 11-28 o 11-30 a un 11-34 para afrontar puertos duros), es obligatorio comprobar el estado de la cadena con una galga fiable como la Park Tool CC-4; montar un cassette nuevo con una cadena estirada más del 0,5% provoca saltos inmediatos bajo carga.",
+      "queryES": "Park Tool CC-4 medidor cadena",
+      "queryUS": "Park Tool CC-4 chain checker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-metros-avanzados-pedalada",
+      "heading": "Cómo calcular los metros por pedalada y entender las relaciones",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre platos 50/34 o 52/36 y cassettes 11-30 u 11-34 deja de ser cuestión de sensaciones cuando aplicas la fórmula mecánica exacta: Desarrollo (metros) = (Dientes del Plato / Dientes del Piñón) × Circunferencia de la rueda. Para una cubierta moderna de carretera 700×28c, la circunferencia real ronda los 2,136 metros.",
+        "Cuanto menor es la relación en subida, menos fuerza muscular instantánea deben ejercer tus cuádriceps y tendones rotulianos en cada golpe de pedal, permitiéndote mantener cadencias ágiles de 75 a 85 rpm donde el sistema cardiovascular trabaja de forma mucho más eficiente que atrancado a 55 rpm."
+      ],
+      "table": {
+        "caption": "Metros avanzados por pedalada (rueda 700×28c = 2,136 m) y velocidad a 90 rpm",
+        "headers": [
+          "Combinación Plato × Piñón",
+          "Relación (Ratio)",
+          "Metros por pedalada",
+          "Uso / Sensación real"
+        ],
+        "rows": [
+          [
+            "52 × 11 (Tope bajada)",
+            "4,73",
+            "10,10 m",
+            "54,5 km/h a 90 rpm (66 km/h a 110 rpm)"
+          ],
+          [
+            "50 × 11 (Tope bajada)",
+            "4,55",
+            "9,71 m",
+            "52,4 km/h a 90 rpm (64 km/h a 110 rpm)"
+          ],
+          [
+            "36 × 30 (Subida exigente)",
+            "1,20",
+            "2,56 m",
+            "Duro en rampas > 12% para aficionados"
+          ],
+          [
+            "34 × 30 (Compact clásico)",
+            "1,13",
+            "2,42 m",
+            "Equilibrado hasta puertos del 10–12%"
+          ],
+          [
+            "36 × 34 (Semi-compact suave)",
+            "1,06",
+            "2,26 m",
+            "Más suave que 34×30; muy versátil"
+          ],
+          [
+            "34 × 34 (Relación 1:1)",
+            "1,00",
+            "2,14 m",
+            "Molinillo cómodo para rampas del 14–18%"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compact-50-34-vs-semi-compact-52-36",
+      "heading": "Compact 50/34 frente a 52/36: la verdad sobre quedarse corto bajando",
+      "level": 2,
+      "paragraphs": [
+        "El argumento más repetido contra el plato Compact 50/34 es que 'te quedas sin desarrollo bajando'. Los números demuestran que eso solo ocurre si compites o bajas puertos a más de 65 km/h dando pedales: con un 50×11 a 105 rpm ya circulas a más de 61 km/h, velocidad a la que la inmensa mayoría de cicloturistas prefiere acoplarse aerodinámicamente sin pedalear.",
+        "La ventaja real del 52/36 en el día a día no está en las bajadas, sino en el llano rápido a 35–42 km/h y en los falsos llanos favorables, donde el plato de 52 dientes evita tener que bajar al piñón de 11 o 12 y te mantiene rodando en el centro del cassette (piñones de 15, 16 y 17 dientes) con una línea de cadena más recta y saltos de 1 en 1 diente."
+      ],
+      "bullets": [
+        "Elige 50/34 + 11-30 o 11-34 si tu FTP está por debajo de 3,5 W/kg o subes puertos duros con frecuencia.",
+        "Elige 52/36 + 11-34 si ruedas en grupos rápidos por terreno llano-ondulado pero quieres margen en montaña.",
+        "Elige 52/36 + 11-30 solo si compites o tienes un nivel muy alto en puertos de más del 10%."
+      ]
+    },
+    {
+      "id": "cassette-11-30-vs-11-34-compatibilidad",
+      "heading": "Cassette 11-30 vs 11-34: qué pasa con la longitud de la cadena y el cambio",
+      "level": 2,
+      "paragraphs": [
+        "Sorprende comprobar en la tabla anterior que un plato 36 combinado con un cassette 11-34 (ratio 1,06) ofrece un desarrollo más blando en subida que un plato Compact 34 con cassette 11-30 (ratio 1,13). Por eso las bicicletas modernas de 12 velocidades suelen combinar 52/36 con 11-34 o 50/34 con 11-34.",
+        "Sin embargo, pasar de un cassette 11-28/11-30 a un 11-34 requiere verificar dos compatibilidades mecánicas antes de comprar el cassette en Amazon: primero, que tu desviador trasero sea de caja media (GS en Shimano) capaz de abrazar un piñón grande de 34 dientes sin que la roldana superior choque contra él; segundo, deberás montar una cadena nueva 2 o 4 eslabones más larga para que no arranque la patilla si cruzas por error el plato grande con el piñón de 34."
+      ],
+      "callout": {
+        "label": "Regla de taller",
+        "text": "En transmisiones Shimano de 11 y 12 velocidades, tanto los platos 50/34 como los 52/36 comparten el mismo patrón asimétrico de 4 tornillos (BCD 110 mm), por lo que puedes cambiar platos sin sustituir las bielas completas, ajustando después la altura del desviador delantero unos 2–3 mm."
+      }
+    },
+    {
+      "id": "saltos-entre-pinones-cadencia",
+      "heading": "El coste oculto del 11-34: saltos entre piñones en llano",
+      "level": 2,
+      "paragraphs": [
+        "Nada es gratis en mecánica: para llegar desde el 11 hasta el 34 en 11 o 12 coronas, el cassette 11-34 sacrifica algunos saltos unitarios en la zona media respecto a un 11-28 o 11-30. Mientras un 11-30 suele escalar 11-12-13-14-15-16-17 en su zona más usada, un 11-34 salta antes de dos en dos dientes (11-12-13-14-15-17-19).",
+        "En bicicletas de 12 velocidades ese salto apenas se nota, pero en grupos de 10 u 11 velocidades los rodadores muy sensibles a mantener exactamente 90 rpm en llano prefieren el escalonado cerrado del 11-30."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo montar un cassette 11-34 con un cambio Shimano 105 o Ultegra de caja corta (SS)?",
+      "answer": "Oficialmente los cambios Shimano de caja corta (SS) de 11v están homologados hasta 30 dientes (28T en modelos más antiguos). Aunque en algunos cuadros con patilla larga llega a entrar un 32T ajustando el tornillo B-tension, para un 34T necesitas un cambio de caja media (GS) o un extensor de patilla."
+    },
+    {
+      "question": "¿Qué desarrollo es mejor si vivo en una zona con puertos de más del 12%?",
+      "answer": "Sin duda 50/34 delante y 11-32 o 11-34 detrás. En rampas sostenidas del 12–16% agradecerás la relación 1:1 (34×34) para seguir girando las piernas con fluidez y no sobrecargar las rodillas."
+    },
+    {
+      "question": "¿Es difícil cambiar de platos 52/36 a 50/34 en casa?",
+      "answer": "Es sencillo si ambos son de la misma generación Shimano (4 tornillos): solo necesitas una llave Torx T30 para los tornillos del plato, bajar unos 3 mm el desviador delantero y quitar un par de eslabones de la cadena si quedara demasiado larga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "medidas-cubiertas-bicicleta-etrto-pulgadas-francesa"
+  ],
+  "wordCount": 1268,
+  "readTime": "7 min de lectura"
+}

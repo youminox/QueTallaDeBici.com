@@ -1,0 +1,188 @@
+{
+  "id": 223,
+  "slug": "como-limpiar-casco-bicicleta-almohadillas-sin-danarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Cómo Limpiar tu Casco de Bicicleta y Quitar el Olor a Sudor Sin Dañar el EPS",
+  "metaDescription": "Qué jabones suaves usar en carcasa, correas y almohadillas y por qué los disolventes o el agua muy caliente debilitan la espuma protectora.",
+  "primaryKeyword": "como limpiar casco bicicleta almohadillas sin danarlo",
+  "secondaryKeywords": [
+    "como limpiar casco bicicleta almohadillas sin danarlo espana",
+    "como limpiar casco bicicleta almohadillas sin danarlo latinoamerica",
+    "guia practica como limpiar casco bicicleta almohadillas sin danarlo"
+  ],
+  "amazonBrandsModels": [
+    "Giro Agilis MIPS",
+    "Muc-Off Nano Tech"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana",
+    "sizingStandard": "Espuma interior EPS | Agua tibia (<35 °C) + jabón neutro",
+    "compatibility": "Carcasas In-Mold, sistemas MIPS y almohadillas con velcro",
+    "keyAlert": "Jamás metas el casco en el lavavajillas, uses alcohol, acetona o agua muy caliente: degradan el poliestireno EPS y anulan su capacidad de absorber golpes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar un casco de bicicleta sin dañar el poliestireno expandido (EPS), retira las almohadillas interiores y lávalas a mano con agua tibia y jabón neutro, y limpia la carcasa y las correas con un paño de microfibra humedecido en jabón suave (como champú infantil o detergente neutro). Deja secar siempre a la sombra al aire libre y evita disolventes, lejía, secadores de pelo o exposición directa al sol fuerte.",
+  "products": [
+    {
+      "name": "Muc-Off Nano Tech",
+      "badge": "Limpiador Seguro Casco",
+      "bestFor": "Limpiar la carcasa exterior, visera y correas tras rutas con barro y mosquitos",
+      "priceRange": "12 – 18 € / $ (1 litro)",
+      "keySpecs": [
+        "Fórmula biodegradable alcalina suave sin disolventes agresivos",
+        "Seguro sobre policarbonato, aluminio, fibra de carbono y EPS",
+        "Elimina barro seco, restos de insectos y sales de sudor",
+        "Pulverizador cómodo de 1 litro reutilizable"
+      ],
+      "pros": [
+        "No ataca los plásticos ni las láminas amarillas de los sistemas MIPS",
+        "Sirve tanto para lavar la bicicleta completa como la carcasa del casco",
+        "Deja acabado limpio sin película grasa"
+      ],
+      "cons": [
+        "Para las almohadillas que tocan la piel sigue siendo mejor usar jabón corporal neutro",
+        "Debe aclararse bien con agua tibia tras aplicarlo"
+      ],
+      "analysis": "Muchos productos desengrasantes de taller contienen disolventes cítricos o derivados del petróleo que resecan la carcasa de policarbonato del casco y agrietan la espuma EPS. El limpiador Muc-Off Nano Tech Bike Cleaner está formulado libre de ácidos y disolventes, por lo que permite pulverizar ligeramente la carcasa tras una ruta con barro, pasar una esponja suave y aclarar con agua tibia con total seguridad.",
+      "queryES": "Muc-Off Nano Tech limpiador bicicleta 1L",
+      "queryUS": "Muc-Off Nano Tech bike cleaner"
+    },
+    {
+      "name": "Giro Agilis MIPS",
+      "badge": "Almohadillas Lavables",
+      "bestFor": "Renovar casco antiguo (>5 años) por un modelo con almohadillas Coolfit reemplazables",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Almohadillas interiores Coolfit desmontables con tratamiento antimicrobiano",
+        "Sistema MIPS desmontable con cuidado y fácil de enjuagar",
+        "Carcasa In-Mold de policarbonato sellado",
+        "Repuestos oficiales de juegos de almohadillas disponibles en Amazon"
+      ],
+      "pros": [
+        "Al tener repuestos oficiales de almohadillas, el casco aguanta impecable años",
+        "Ventilación profunda de 32 canales fácil de secar tras el lavado",
+        "Protección MIPS certificada"
+      ],
+      "cons": [
+        "El plástico amarillo MIPS interno no debe forzarse al limpiar",
+        "Requiere secado a la sombra lejos de radiadores"
+      ],
+      "analysis": "Si tu casco actual tiene más de cinco años de uso intensivo, el sudor acumulado, los rayos UV y los pequeños golpes cotidianos ya han envejecido su espuma EPS. Modelos modernos como el Giro Agilis MIPS facilitan el mantenimiento gracias a sus almohadillas desmontables y repuestos económicos.",
+      "queryES": "Giro Agilis MIPS casco ciclismo",
+      "queryUS": "Giro Agilis MIPS cycling helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-eps-es-delicado",
+      "heading": "Por qué el poliestireno expandido (EPS) exige cuidados específicos",
+      "level": 2,
+      "paragraphs": [
+        "La pieza más importante de tu casco no es la carcasa exterior brillante, sino la espuma interior de poliestireno expandido (EPS). Su función es deformarse y comprimirse de forma controlada durante un impacto para absorber la energía antes de que llegue al cráneo.",
+        "El EPS es químicamente muy sensible a los disolventes derivados del petróleo, alcoholes fuertes, acetona, sprays repelentes de insectos con DEET y al calor por encima de 50–60 °C. Si aplicas un limpiador agresivo o metes el casco en el lavavajillas o en el coche al sol de agosto, las celdas internas de la espuma se endurecen o encogen de forma invisible, volviéndose quebradizas en caso de caída."
+      ]
+    },
+    {
+      "id": "paso-a-paso-limpiar-casco-correas",
+      "heading": "Protocolo en 4 pasos para limpiar carcasa, correas y almohadillas",
+      "level": 2,
+      "paragraphs": [
+        "Una limpieza mensual rápida (o cada 15 días en verano) elimina las sales minerales del sudor que pudren las costuras de las correas y evita irritaciones en la frente:"
+      ],
+      "bullets": [
+        "1. Desmonta las almohadillas interiores despegándolas suavemente de los velcros (haz una foto antes si tienen formas distintas para recordar su posición).",
+        "2. Lava las almohadillas a mano en un bol con agua tibia y unas gotas de champú suave o jabón neutro; apriétalas sin retorcerlas para no despegar la tela de la espuma.",
+        "3. Limpia la carcasa, las ranuras de ventilación y la lámina MIPS con un paño de microfibra húmedo y jabón suave, y aclara con agua tibia de grifo sin presión.",
+        "4. Sumerge las correas textiles (sin mojar demasiado la ruleta trasera si puedes evitarlo) en agua tibia jabonosa y frota suavemente para sacar las manchas blancas de sal."
+      ]
+    },
+    {
+      "id": "que-productos-evitar-siempre-en-casco",
+      "heading": "Qué productos y hábitos destruyen un casco antes de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Consulta esta tabla rápida antes de usar cualquier producto de limpieza doméstico sobre tu casco de ciclismo:"
+      ],
+      "table": {
+        "caption": "Productos permitidos vs prohibidos para limpiar un casco de bicicleta",
+        "headers": [
+          "Producto / Método",
+          "¿Seguro?",
+          "Efecto sobre el casco y EPS"
+        ],
+        "rows": [
+          [
+            "Agua tibia (<35 °C) + jabón neutro / champú",
+            "Sí (Ideal)",
+            "Limpia sales y grasa sin alterar plásticos ni adhesivos"
+          ],
+          [
+            "Limpiador bici sin disolventes (ej. Muc-Off)",
+            "Sí",
+            "Seguro para carcasa y correas aclarando después"
+          ],
+          [
+            "Bicarbonato en pasta suave (solo correas)",
+            "Sí (con cuidado)",
+            "Neutraliza el olor persistente en cintas textiles"
+          ],
+          [
+            "Alcohol, acetona, KH-7, amoníaco o lejía",
+            "PROHIBIDO",
+            "Disuelve el EPS, despega velcros y debilita correas"
+          ],
+          [
+            "Lavadora, lavavajillas o secador de pelo",
+            "PROHIBIDO",
+            "El calor deforma el EPS y rompe la carcasa In-Mold"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quitar-mal-olor-y-cuando-jubilar-casco",
+      "heading": "Cómo quitar el olor persistente y cuándo toca cambiar las almohadillas",
+      "level": 2,
+      "paragraphs": [
+        "Si el casco huele mal incluso después de lavarlo, el culpable casi siempre es una bacteria alojada en las almohadillas viejas o en la cinta de la barbilla. Deja las almohadillas en remojo 20 minutos en agua tibia con una cucharadita de bicarbonato sódico y aclara bien; si el olor vuelve en dos salidas, compra un juego de almohadillas de repuesto nuevas (cuestan unos 10–15 €).",
+        "Finalmente, recuerda dejar secar el casco boca arriba sobre una toalla en una habitación ventilada a la sombra. Nunca lo cuelgues al sol directo en un tendedero ni lo dejes dentro del maletero del coche en verano."
+      ],
+      "callout": {
+        "label": "Cuándo jubilar el casco",
+        "text": "Los fabricantes recomiendan sustituir el casco cada 3 a 5 años por degradación natural del EPS y plásticos frente a rayos UV y sudor, y de forma INMEDIATA tras cualquier caída en la que el casco haya tocado el suelo, aunque por fuera parezca intacto."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter las almohadillas del casco en la lavadora?",
+      "answer": "Es preferible lavarlas a mano en dos minutos porque el centrifugado y los velcros enganchados con otra ropa suelen despegar la tela superior de la esponja fina interior. Si las metes en lavadora, usa una bolsa de lavado para prendas delicadas, programa frío y sin centrifugado."
+    },
+    {
+      "question": "¿Se puede desmontar el plástico amarillo del sistema MIPS para limpiar por debajo?",
+      "answer": "Aunque técnicamente va sujeto con unos pequeños anclajes de goma elastomérica, no es necesario ni recomendable soltarlo cada vez que lavas el casco, ya que podrías romper los soportes finos. Basta con pasar agua tibia suave y un paño fino por las rendijas."
+    },
+    {
+      "question": "¿Cómo evitar que las gotas de sudor caigan a las gafas al subir puertos?",
+      "answer": "Además de mantener las almohadillas frontales limpias y sin saturación de sal, usar un pañuelo fino bajo el casco (sotocasco de verano) o una cinta frontal tipo Halo absorbe el sudor antes de que escurra hacia las lentes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "cuantos-lumenes-necesito-luz-bicicleta-ciudad-mtb"
+  ],
+  "wordCount": 1124,
+  "readTime": "6 min de lectura"
+}

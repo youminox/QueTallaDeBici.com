@@ -1,0 +1,193 @@
+{
+  "id": 124,
+  "slug": "pastillas-freno-organicas-resina-vs-metalicas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-mecanica-limpieza",
+  "title": "Pastillas de Freno Orgánicas (Resina) vs Metálicas (Sinterizadas): Cuál Elegir",
+  "metaDescription": "Comparamos potencia en frío, silencio, resistencia al barro/lluvia, calentamiento en bajadas largas y compatibilidad con discos 'Resin Pad Only'.",
+  "primaryKeyword": "pastillas freno organicas resina vs metalicas",
+  "secondaryKeywords": [
+    "pastillas freno organicas resina vs metalicas espana",
+    "pastillas freno organicas resina vs metalicas latinoamerica",
+    "guia practica pastillas freno organicas resina vs metalicas"
+  ],
+  "amazonBrandsModels": [
+    "Crankbrothers M19",
+    "Park Tool AWS-10"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB / Carretera / Gravel / E-Bike",
+    "sizingStandard": "Espesor mínimo seguro: 0,5–1,0 mm de compuesto",
+    "compatibility": "Verifica si el disco indica 'Resin Pad Only' antes de montar metálicas",
+    "keyAlert": "Nunca uses pastillas metálicas sobre discos estampados 'Resin Pad Only' (como Shimano SM-RT10/RT26/RT56): el acero blando del disco se desgastará y deformará rápido."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pastillas orgánicas (de resina) frenan mejor en frío, son mucho más silenciosas y cuidan los discos, siendo ideales para carretera seca, ciudad y XC ligero. Las pastillas metálicas (sinterizadas) aguantan muchísimo mejor el barro, la lluvia y el calor extremo en bajadas largas de enduro o e-bike, aunque son más ruidosas y desgastan antes el rotor. Como opción intermedia equilibrada destacan las semimetálicas.",
+  "products": [
+    {
+      "name": "Crankbrothers M19",
+      "badge": "Ajuste Rápido en Ruta",
+      "bestFor": "Centrar pinzas que rozan y apretar discos de 6 tornillos T25 en ruta",
+      "priceRange": "28 – 38 € / $",
+      "keySpecs": [
+        "19 herramientas incluyendo Torx T25 para tornillos de disco de freno",
+        "Llaves Hex 4 y 5 mm para centrar pinzas de freno y soltar pasadores",
+        "Acero de alta resistencia 6150 con funda metálica protectora",
+        "Tronchacadenas 8–12v y llaves de radios integradas"
+      ],
+      "pros": [
+        "Permite reajustar una pinza que roza tras cambiar pastillas en mitad de una ruta",
+        "Incluye la llave T25 imprescindible para discos de 6 tornillos",
+        "Compacta y con garantía de por vida"
+      ],
+      "cons": [
+        "No sustituye a unos alicates de punta fina para doblar el pasador de chaveta",
+        "No sirve para discos Centerlock (requieren llave de cassette)"
+      ],
+      "analysis": "Al cambiar de pastillas orgánicas a metálicas (o viceversa) en casa o en una marcha de varios días, es muy habitual tener que re-centrar la pinza sobre el disco porque las pastillas nuevas tienen mayor grosor. La Crankbrothers M19 reúne las llaves Hex de 4 y 5 mm necesarias para soltar los tornillos de la pinza y la Torx T25 de los discos en un formato de bolsillo.",
+      "queryES": "Crankbrothers M19 multiherramienta bicicleta",
+      "queryUS": "Crankbrothers M19 multi tool"
+    },
+    {
+      "name": "Park Tool AWS-10",
+      "badge": "Llave Plegable Taller",
+      "bestFor": "Mantenimiento limpio en casa de pinzas de freno, pasadores y manetas",
+      "priceRange": "15 – 22 € / $",
+      "keySpecs": [
+        "Juego plegable con llaves hexagonales de 1.5, 2, 2.5, 3, 4, 5 y 6 mm",
+        "Mango compuesto ergonómico más resistente que el acero estampado",
+        "Puntas biseladas de acero industrial de alta dureza",
+        "Tamaño perfecto para la caja de herramientas doméstica"
+      ],
+      "pros": [
+        "Incluye la llave de 2 y 2,5 mm necesaria para tornillos de alcance y pasadores roscados",
+        "Mayor palanca y precisión que una multiherramienta diminuta",
+        "Precio muy económico con calidad profesional Park Tool"
+      ],
+      "cons": [
+        "No incluye llave Torx T25 (requiere el modelo TWS-2 aparte)",
+        "Algo más voluminosa para llevar en el maillot"
+      ],
+      "analysis": "Los pasadores roscados que sujetan las pastillas dentro de pinzas Shimano XT, SRAM o Magura suelen utilizar cabezas hexagonales pequeñas de 2,5 o 3 mm que se redondean fácilmente con llaves baratas. La Park Tool AWS-10 ofrece medidas exactas de acero endurecido para sacar pastillas y centrar pinzas sin dañar los tornillos.",
+      "queryES": "Park Tool AWS-10 juego llaves allen",
+      "queryUS": "Park Tool AWS-10 fold up hex wrench set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-composicion-organicas-vs-metalicas",
+      "heading": "Qué lleva dentro cada pastilla y cómo afecta a tu frenada",
+      "level": 2,
+      "paragraphs": [
+        "Las pastillas orgánicas (llamadas comúnmente de resina) combinan fibras orgánicas —como kevlar, vidrio, carbono o caucho— unidas mediante una resina sintética. Al ser un compuesto más blando, muerden el disco con mucha rapidez desde el primer toque de maneta incluso en frío, generando muy poco ruido y provocando un desgaste mínimo sobre el disco.",
+        "Las pastillas metálicas (sinterizadas) están fabricadas fusionando partículas de cobre, hierro y otros metales a altísima presión y temperatura. Ese compuesto duro necesita coger un poco de temperatura para dar su 100 % de potencia, pero a cambio no cristaliza en bajadas largas de montaña, resiste el barro abrasivo sin desintegrarse en un día y ofrece una vida útil mucho mayor."
+      ]
+    },
+    {
+      "id": "comparativa-rendimiento-silencio-lluvia",
+      "heading": "Comparativa directa: silencio, lluvia, calor y duración",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el compuesto incorrecto para tu clima o disciplina puede convertir una bajada en un concierto de chirridos o dejarte sin freno por fatiga térmica (fading). Esta tabla resume el comportamiento real de los tres compuestos principales del mercado:"
+      ],
+      "table": {
+        "caption": "Orgánicas (Resina) vs Semimetálicas vs Metálicas (Sinterizadas)",
+        "headers": [
+          "Criterio",
+          "Orgánicas (Resina)",
+          "Semimetálicas",
+          "Metálicas (Sinterizadas)"
+        ],
+        "rows": [
+          [
+            "Mordida en frío",
+            "Excelente (inmediata)",
+            "Muy buena",
+            "Media (mejora al calentarse)"
+          ],
+          [
+            "Silencio en seco",
+            "Muy silenciosas",
+            "Silenciosas",
+            "Pueden chillar en frío/humedad"
+          ],
+          [
+            "Resistencia barro / lluvia",
+            "Baja (se gastan rápido)",
+            "Media-Alta",
+            "Excelente"
+          ],
+          [
+            "Aguante calor (bajadas largas)",
+            "Limitado (riesgo cristalizar)",
+            "Bueno",
+            "Sobresaliente (>400 °C)"
+          ],
+          [
+            "Desgaste del disco",
+            "Muy bajo",
+            "Moderado",
+            "Alto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alerta-discos-resin-pad-only",
+      "heading": "Cuidado con los discos grabados 'Resin Pad Only'",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar unas pastillas sinterizadas metálicas por internet, agáchate y mira el brazo metálico de tus discos de freno. Muchos rotores de gama de entrada y media-baja de Shimano (como los modelos SM-RT10, SM-RT26, SM-RT30 o SM-RT54/56) llevan grabada la advertencia 'RESIN PAD ONLY'.",
+        "Esos discos están estampados en acero más blando y con un tratamiento térmico pensado exclusivamente para fibras orgánicas. Si montas pastillas metálicas duras sobre ellos, las pastillas lijarán el disco a toda velocidad creando surcos profundos, vibraciones y riesgo de alabeo por calor. Para usar pastillas metálicas necesitas discos compatibles (en Shimano, a partir de SM-RT64 / RT66 o superiores)."
+      ],
+      "callout": {
+        "label": "Truco del rodaje (Bedding-in)",
+        "text": "Al estrenar pastillas nuevas, no salgas directo a bajar un puerto frenando continuo. Acelera a unos 25 km/h en llano y frena progresivamente casi hasta parar 10 veces con cada freno por separado: así transfieres una capa uniforme de compuesto al disco y duplicas la potencia."
+      }
+    },
+    {
+      "id": "cuando-cambiar-pastillas-y-truco-mixto",
+      "heading": "Cuándo cambiarlas y la combinación mixta favorita en MTB y E-Bike",
+      "level": 2,
+      "paragraphs": [
+        "Revisa el grosor del material de fricción mirando desde arriba por la ranura de la pinza con una linterna. Cuando quede menos de 0,8–1,0 mm de compuesto (aproximadamente el grosor de una tarjeta bancaria) antes de llegar a la placa metálica trasera, cámbialas de inmediato para no rayar el disco.",
+        "Un truco muy extendido entre mecánicos de MTB y e-bikes consiste en combinar compuestos: poner pastilla orgánica delante (para tener mordida instantánea y tacto suave en la rueda que dirige) y pastilla metálica o semimetálica detrás (que suele arrastrar más tiempo en bajadas largas y recibe más barro de la rueda trasera)."
+      ],
+      "bullets": [
+        "Limpia el disco con alcohol isopropílico (nunca con desengrasante de cadena ni WD-40) cada vez que montes pastillas nuevas.",
+        "Empuja los pistones hacia atrás suavemente con un desmontable de plástico antes de sacar las pastillas viejas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis pastillas nuevas chirrían mucho aunque el disco esté limpio?",
+      "answer": "Suele ocurrir por dos motivos: falta de rodaje inicial (bedding-in) o contaminación accidental con una gota de aceite o grasa de las manos al montarlas. Si se han contaminado con aceite de cadena o líquido de frenos, las pastillas orgánicas absorben el aceite y normalmente hay que sustituirlas."
+    },
+    {
+      "question": "¿Qué son las pastillas con aletas de refrigeración (Ice-Tech)?",
+      "answer": "Son pastillas compatibles con pinzas Shimano de gama media-alta que incorporan un pequeño radiador de aluminio en la parte superior para disipar el calor más rápido en descensos largos de carretera o enduro. Existen tanto en compuesto orgánico como metálico."
+    },
+    {
+      "question": "¿Puedo usar pastillas metálicas en bicicleta eléctrica urbana?",
+      "answer": "Si tus discos lo permiten (no ponen 'Resin Pad Only') y haces trayectos con lluvia o muchas cuestas, las metálicas o semimetálicas duran mucho más en e-bikes de 25 kg. Si solo ruedas en ciudad llana y seca, las orgánicas serán más silenciosas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-llaves-dinamometricas-bicicleta-carbono",
+    "mejores-multiherramientas-caballetes-mecanica-bicicleta",
+    "tabla-pares-apriete-nm-bicicleta-carbono",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio"
+  ],
+  "wordCount": 1126,
+  "readTime": "6 min de lectura"
+}

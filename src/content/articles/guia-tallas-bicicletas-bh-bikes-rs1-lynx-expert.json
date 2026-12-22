@@ -1,0 +1,194 @@
+{
+  "id": 231,
+  "slug": "guia-tallas-bicicletas-bh-bikes-rs1-lynx-expert",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas BH Bikes: Equivalencias SM, MD, LA y XL en Ruta y MTB",
+  "metaDescription": "Guía oficial interpretada de tallas BH (RS1, Ultralight, Lynx Race y Expert) con consejos para ciclistas entre SM y MD.",
+  "primaryKeyword": "guia tallas bicicletas bh bikes rs1 lynx expert",
+  "secondaryKeywords": [
+    "guia tallas bicicletas bh bikes rs1 lynx expert espana",
+    "guia tallas bicicletas bh bikes rs1 lynx expert latinoamerica",
+    "guia practica guia tallas bicicletas bh bikes rs1 lynx expert"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Varia RTL515",
+    "Selle Italia SLR Boost Superflow"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera (RS1/Ultralight) / MTB XC (Lynx/Expert)",
+    "sizingStandard": "Tallas BH: XS, SM, MD, LA, XL (Ruta y MTB)",
+    "compatibility": "Ajuste fino por Reach, Stack y potencia ACR integrada",
+    "keyAlert": "En las BH Lynx Race y RS1 con cableado interno ACR, cambiar de longitud de potencia es más costoso que en bicis externas; acierta la talla a la primera."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "BH Bikes utiliza una nomenclatura propia de dos letras (XS, SM, MD, LA, XL) tanto en carretera (RS1, Ultralight, Aerolight) como en montaña (Lynx Race, Expert, Ultimate). Como referencia central, la talla MD cubre aproximadamente entre 1,68 y 1,79 m en carretera y entre 1,67 y 1,78 m en MTB, mientras que la SM se sitúa por debajo de 1,70 m y la LA arranca a partir de 1,77–1,78 m.",
+  "products": [
+    {
+      "name": "Garmin Varia RTL515",
+      "badge": "Seguridad para BH RS1/Ultralight",
+      "bestFor": "Ciclistas de carretera en BH RS1 o Ultralight que buscan máxima visibilidad y alerta trasera",
+      "priceRange": "155 – 199 € / $",
+      "keySpecs": [
+        "Compatible con tijas aero en forma de D de BH RS1 mediante adaptador incluido",
+        "Alcance de radar Doppler hasta 140 metros",
+        "Luz trasera de 65 lúmenes con modo pelotón",
+        "Autonomía hasta 16 horas"
+      ],
+      "pros": [
+        "Incluye goma adaptadora en V específica para tijas perfiladas tipo RS1",
+        "Avisa de coches rápidos en puertos y carreteras secundarias",
+        "Emparejamiento instantáneo con cualquier GPS"
+      ],
+      "cons": [
+        "Carga micro-USB",
+        "Precio superior frente a radares genéricos"
+      ],
+      "analysis": "Quienes estrenan una BH RS1 con tija perfilada aero suelen tener problemas con luces traseras redondas que se giran. El Garmin Varia RTL515 incluye en la caja un adaptador en forma de D que abraza con firmeza la tija de la RS1, aportando además detección activa de tráfico hasta 140 metros.",
+      "queryES": "Garmin Varia RTL515",
+      "queryUS": "Garmin Varia RTL515 rearview radar"
+    },
+    {
+      "name": "Selle Italia SLR Boost Superflow",
+      "badge": "Mejora biomecánica directa",
+      "bestFor": "Afinar el retroceso y confort pélvico en BH Lynx Race, Expert o RS1",
+      "priceRange": "115 – 145 € / $",
+      "keySpecs": [
+        "Longitud corta de 248 mm para facilitar acoplamiento",
+        "Abertura central Superflow antiprostática",
+        "Disponible en tallas S3 (130 mm) y L3 (145 mm)",
+        "Raíles estándar de 7 mm compatibles con nuez BH"
+      ],
+      "pros": [
+        "Permite ganar unos milímetros de margen en el ajuste longitudinal si estás entre SM y MD",
+        "Alivia la presión perineal en rutas de gran fondo",
+        "Peso ligero alrededor de 208 g"
+      ],
+      "cons": [
+        "Acolchado firme pensado para usar con culote",
+        "Requiere nivelado cuidadoso"
+      ],
+      "analysis": "Si tras elegir tu talla BH entre SM y MD necesitas afinar el alcance al manillar en 10 mm o mejorar el apoyo isquiático, el Selle Italia SLR Boost Superflow ofrece un diseño de punta corta muy versátil tanto para la postura deportiva de la RS1 como para las subidas técnicas en la Lynx Race.",
+      "queryES": "Selle Italia SLR Boost Superflow",
+      "queryUS": "Selle Italia SLR Boost Superflow"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nomenclatura-tallas-bh-sm-md-la",
+      "heading": "Cómo interpretar las tallas BH (XS, SM, MD, LA, XL) sin confusiones",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de marcas que usan números en centímetros (52, 54, 56) o letras simples (S, M, L), BH Bikes emplea siglas de dos letras: XS (Extra Small), SM (Small), MD (Medium), LA (Large) y XL (Extra Large). Esta nomenclatura unificada aparece en prácticamente todo su catálogo actual, aunque las estaturas recomendadas varían ligeramente entre carretera y montaña.",
+        "Un detalle importante de las bicicletas BH modernas es su tendencia a geometrías compactas con slooping pronunciado en el tubo superior. Esto significa que una talla MD de BH suele tener un tubo de sillín algo más corto que una 54 tradicional, dejando más tija fuera para mejorar la absorción vertical."
+      ],
+      "table": {
+        "caption": "Tabla orientativa oficial BH Bikes: Carretera (RS1 / Ultralight) y MTB (Lynx Race / Expert)",
+        "headers": [
+          "Talla BH",
+          "Carretera (RS1 / Ultralight)",
+          "MTB XC (Lynx Race / Expert)",
+          "Equivalencia aprox."
+        ],
+        "rows": [
+          [
+            "XS",
+            "1,50 – 1,62 m",
+            "— (No en todos los modelos)",
+            "47–49 cm / 15\""
+          ],
+          [
+            "SM",
+            "1,60 – 1,70 m",
+            "1,55 – 1,69 m",
+            "50–52 cm / S (16\")"
+          ],
+          [
+            "MD",
+            "1,68 – 1,79 m",
+            "1,67 – 1,78 m",
+            "53–54 cm / M (17,5\")"
+          ],
+          [
+            "LA",
+            "1,77 – 1,88 m",
+            "1,76 – 1,88 m",
+            "55–56 cm / L (19\")"
+          ],
+          [
+            "XL",
+            "1,86 – 1,98 m",
+            "1,85 – 1,98 m",
+            "58–60 cm / XL (21\")"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geometria-bh-rs1-vs-ultralight",
+      "heading": "Diferencia de ajuste entre la BH RS1 (Gran Fondo Aero) y la Ultralight",
+      "level": 2,
+      "paragraphs": [
+        "Aunque compartan las mismas etiquetas SM, MD y LA, la BH RS1 y la BH Ultralight están pensadas para posturas distintas. La RS1 combina estética aerodinámica con una pipa de dirección algo más alta (mayor Stack) y un Reach moderado, permitiendo ir cómodo durante cinco horas sin forzar las cervicales.",
+        "La Ultralight es una escaladora pura con un frontal más bajo y agresivo. Si mides 1,78 m (solapamiento exacto entre MD y LA), en una RS1 puedes optar por la MD para mantener una bicicleta ágil con potencia de 100 mm, mientras que en una Ultralight alguien con poca flexibilidad lumbar agradecerá probar la LA para ganar altura frontal natural sin apilar demasiados espaciadores."
+      ],
+      "bullets": [
+        "BH RS1: geometría Endurance-Aero muy agradecida para la mayoría de cicloturistas.",
+        "BH Lynx Race (Doble XC): tubo horizontal algo más largo pensado para potencias cortas de 60–70 mm.",
+        "BH Expert (Rígida aluminio): posición equilibrada ideal para iniciación y maratones."
+      ]
+    },
+    {
+      "id": "que-hacer-entre-sm-y-md-o-md-y-la",
+      "heading": "Cómo decidir si estás justo entre SM y MD (o entre MD y LA)",
+      "level": 2,
+      "paragraphs": [
+        "Si tu estatura cae en la zona de solapamiento (1,68–1,70 m entre SM y MD, o 1,77–1,79 m entre MD y LA), la medida que desempata siempre es tu entrepierna descalzo. Multiplica tu entrepierna en cm × 0,885 para obtener tu altura de sillín exacta.",
+        "En bicicletas actuales de BH con cableado totalmente interno por la dirección (sistema ACR), cambiar la potencia tras la compra implica desmontar latiguillos hidráulicos o purgar frenos. Por eso, si tienes torso corto y piernas largas, suele ser más seguro elegir la talla inferior (SM o MD); si tienes torso largo y poca flexibilidad, la superior te evitará ir encogido."
+      ],
+      "callout": {
+        "label": "Regla rápida en BH Lynx Race",
+        "text": "Si dudas entre MD y LA midiendo 1,78 m en una BH Lynx Race de 29\", ten en cuenta que la MD monta de serie potencia de 60–70 mm; si vas justo de alcance, la MD es mucho más fácil de mover en senderos ratoneros."
+      }
+    },
+    {
+      "id": "tija-telescopica-y-longitud-biela",
+      "heading": "Longitud de bielas y tija telescópica según talla BH",
+      "level": 2,
+      "paragraphs": [
+        "En los montajes de serie de BH Bikes, las tallas XS y SM suelen equipar bielas de 170 mm y manillares de 400 mm en carretera, mientras que las tallas MD pasan a bielas de 172,5 mm (175 mm en MTB) y manillares de 420 mm, y las LA/XL montan bielas de 175 mm. Si compras la talla SM en una Lynx Race y quieres instalar tija telescópica, confirma la inserción máxima disponible en el cuadro para elegir entre 100 mm o 125 mm de recorrido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué talla numérica equivale una BH talla MD en carretera?",
+      "answer": "En términos geométricos (Reach y Stack), una talla MD de BH RS1 o Ultralight equivale aproximadamente a una talla 53–54 estándar de marcas como Trek, Orbea o Specialized."
+    },
+    {
+      "question": "¿Qué talla BH elijo si mido 1,75 m y 82 cm de entrepierna?",
+      "answer": "Con 1,75 m y 82 cm de entrepierna eres talla MD de libro tanto en carretera (RS1, Ultralight) como en montaña (Lynx Race, Expert). Estás justo en el centro óptimo de la tabla sin necesidad de modificar potencia."
+    },
+    {
+      "question": "¿Las BH Expert y Ultimate tallan igual que la Lynx Race?",
+      "answer": "Comparten prácticamente el mismo rango de estaturas por talla (SM, MD, LA, XL), aunque la Lynx Race y la Ultimate tienen un enfoque más deportivo (Reach ligeramente mayor) que la Expert de aluminio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "mejores-sillines-bicicleta-antiprostaticos-comodos"
+  ],
+  "wordCount": 1156,
+  "readTime": "6 min de lectura"
+}

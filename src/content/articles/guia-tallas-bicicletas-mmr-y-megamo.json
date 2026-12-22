@@ -1,0 +1,235 @@
+{
+  "id": 259,
+  "slug": "guia-tallas-bicicletas-mmr-y-megamo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Guía de Tallas MMR y Megamo: Rakish, Kenta, Factory y Jakar",
+  "metaDescription": "Tablas de tallas y geometrías comparadas de los fabricantes españoles MMR y Megamo para MTB XC, carretera y gravel.",
+  "primaryKeyword": "guia tallas bicicletas mmr y megamo",
+  "secondaryKeywords": [
+    "guia tallas bicicletas mmr y megamo espana",
+    "guia tallas bicicletas mmr y megamo latinoamerica",
+    "guia practica guia tallas bicicletas mmr y megamo"
+  ],
+  "amazonBrandsModels": [
+    "Shimano PD-M520",
+    "iGPSPORT BSC200"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB XC (Rakish/Kenta/Factory) / Gravel (Jakar) / Carretera",
+    "sizingStandard": "MMR (S/M/L/XL) vs Megamo (XS/S/M/L/XL)",
+    "compatibility": "Tijas 31,6 mm (MMR Rakish) / 27,2 mm (Megamo Jakar)",
+    "keyAlert": "La Megamo Jakar de gravel talla algo larga de Reach; si estás entre dos tallas, baja una talla para evitar ir muy estirado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto MMR como Megamo utilizan tallaje alfabético (S, M, L, XL) en MTB y gravel, con ligeras diferencias de geometría: en MMR (Rakish, Kenta, Woki) la talla M cubre entre 1,68 y 1,78 m y la L de 1,77 a 1,88 m. En Megamo (Factory, Track, Jakar), la M suele abarcar de 1,69 a 1,80 m, aunque su gravel Jakar presenta un tubo horizontal largo que aconseja bajar de talla en caso de duda.",
+  "products": [
+    {
+      "name": "Shimano PD-M520",
+      "badge": "Pedal todoterreno XC/Gravel",
+      "bestFor": "Equipar tu nueva MMR Rakish o Megamo Jakar con pedales SPD indestructibles",
+      "priceRange": "35 – 48 € / $",
+      "keySpecs": [
+        "Sistema SPD de doble cara con evacuación abierta de barro",
+        "Eje de acero cromoly sellado de mínimo mantenimiento",
+        "Tensión de desenganche regulable por cada lado",
+        "Incluye juego de calas Shimano SM-SH51"
+      ],
+      "pros": [
+        "Duran miles de kilómetros sin coger holgura en los rodamientos",
+        "Precio muy económico para su fiabilidad mecánica",
+        "Válidos tanto para MTB XC como para gravel"
+      ],
+      "cons": [
+        "No incluyen plataforma ancha si sueles rodar descalado",
+        "Peso de 380 g el par, algo superior a gamas XT"
+      ],
+      "analysis": "La mayoría de bicicletas nuevas de MMR y Megamo se entregan sin pedales de serie. El Shimano PD-M520 es el compañero más fiable para estrenar tanto una bici de XC como una gravel Jakar: resiste golpes contra piedras, evacua el barro con facilidad y permite regular la dureza del muelle a tu gusto.",
+      "queryES": "shimano pd m520 pedales mtb",
+      "queryUS": "shimano pd-m520 spd pedals"
+    },
+    {
+      "name": "iGPSPORT BSC200",
+      "badge": "GPS económico para estrenar bici",
+      "bestFor": "Seguir tracks de gravel o MTB sin gastar 300 € en un ciclocomputador",
+      "priceRange": "65 – 85 € / $",
+      "keySpecs": [
+        "Pantalla de 2,5 pulgadas de alto contraste con navegación por línea GPX",
+        "Conectividad ANT+ y Bluetooth para sensores de cadencia y pulso",
+        "Autonomía de 30 horas y carga rápida USB-C",
+        "Compatible con Strava, Komoot y TrainingPeaks"
+      ],
+      "pros": [
+        "Fácil carga de rutas GPX desde la app móvil en segundos",
+        "Muy ligero (67 g) y robusto para manillares de montaña",
+        "Precio imbatible con puerto USB-C moderno"
+      ],
+      "cons": [
+        "Sin mapa topográfico completo a color de calles",
+        "No tiene pantalla táctil (manejo por botones)"
+      ],
+      "analysis": "Si acabas de invertir en una MMR o Megamo, el iGPSPORT BSC200 completa el manillar por menos de 80 euros permitiéndote seguir tracks GPX de Wikiloc o Strava y registrar velocidad, desnivel y cadencia con total precisión.",
+      "queryES": "igpsport bsc200 ciclocomputador",
+      "queryUS": "igpsport bsc200 gps bike computer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tallaje-mmr-y-megamo",
+      "heading": "Cómo tallan realmente MMR y Megamo frente a marcas internacionales",
+      "level": 2,
+      "paragraphs": [
+        "Las marcas españolas MMR (Asturias) y Megamo (Girona) han ganado enorme cuota de mercado gracias a sus montajes equilibrados en carbono y aluminio. Sin embargo, al comparar sus cuadros conviene entender cómo miden sus tallas: mientras que MMR utiliza una progresión bastante clásica centrada en su filosofía G1/G2/G3 (desde geometría competición hasta gran fondo), Megamo tiende a hacer bicicletas ligeramente más largas de Reach en sus modelos recientes de gravel y maratón.",
+        "Esto significa que medir únicamente la altura total puede llevar a error si tienes las piernas largas y el torso corto. Antes de reservar tu bicicleta, comprueba siempre tu longitud de entrepierna y compárala con el Stack y el Reach del modelo concreto."
+      ],
+      "bullets": [
+        "MMR Rakish / Kenta (XC): geometría G3 racing, pipa baja y Reach medio-largo.",
+        "MMR Woki / Akira: geometría más erguida y cómoda para iniciación y rutas largas.",
+        "Megamo Factory / Track: cuadro deportivo ágil, con tallaje M muy estándar (1,69–1,80 m).",
+        "Megamo Jakar (Gravel): tubo superior largo de serie con potencia corta de 80–90 mm."
+      ]
+    },
+    {
+      "id": "tabla-tallas-mmr-mtb-y-carretera",
+      "heading": "Tabla de tallas MMR: Rakish, Kenta, Woki, Adrenaline y Grand Tour",
+      "level": 2,
+      "paragraphs": [
+        "En la tabla siguiente tienes las equivalencias orientativas oficiales de MMR tanto para su gama de montaña XC como para sus bicicletas de carretera (Adrenaline, Grand Tour)."
+      ],
+      "table": {
+        "caption": "Guía de tallas orientativa para bicicletas MMR (MTB y Carretera)",
+        "headers": [
+          "Talla MMR",
+          "Estatura MTB (Rakish / Kenta / Woki)",
+          "Estatura Carretera (Adrenaline / GT)",
+          "Entrepierna aprox."
+        ],
+        "rows": [
+          [
+            "XS",
+            "Hasta 164 cm (según modelo)",
+            "155 – 164 cm",
+            "70 – 75 cm"
+          ],
+          [
+            "S",
+            "160 – 170 cm",
+            "163 – 171 cm",
+            "74 – 80 cm"
+          ],
+          [
+            "M",
+            "168 – 178 cm",
+            "170 – 179 cm",
+            "79 – 85 cm"
+          ],
+          [
+            "L",
+            "177 – 188 cm",
+            "178 – 187 cm",
+            "84 – 90 cm"
+          ],
+          [
+            "XL",
+            "187 – 198 cm",
+            "186 – 196 cm",
+            "89 – 95 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tabla-tallas-megamo-mtb-y-jakar",
+      "heading": "Tabla de tallas Megamo: Factory, Track, Natural y Gravel Jakar",
+      "level": 2,
+      "paragraphs": [
+        "Megamo ofrece un escalonado muy claro de XS a XL en sus gamas principales. Presta especial atención a la Megamo Jakar: muchos ciclistas de 1,78 m que normalmente usan una L en MTB encajan mucho mejor en una talla M de Jakar para no sobrecargar cervicales en rutas de gravel."
+      ],
+      "table": {
+        "caption": "Guía de tallas orientativa para bicicletas Megamo (MTB y Gravel)",
+        "headers": [
+          "Talla Megamo",
+          "Estatura MTB (Factory / Track / Natural)",
+          "Estatura Gravel (Jakar / West)",
+          "Entrepierna aprox."
+        ],
+        "rows": [
+          [
+            "XS",
+            "152 – 162 cm",
+            "155 – 165 cm",
+            "69 – 75 cm"
+          ],
+          [
+            "S",
+            "160 – 171 cm",
+            "164 – 173 cm",
+            "74 – 80 cm"
+          ],
+          [
+            "M",
+            "169 – 180 cm",
+            "172 – 182 cm",
+            "79 – 86 cm"
+          ],
+          [
+            "L",
+            "179 – 190 cm",
+            "181 – 190 cm",
+            "85 – 91 cm"
+          ],
+          [
+            "XL",
+            "189 – 200 cm",
+            "189 – 198 cm",
+            "90 – 96 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-decidir-entre-dos-tallas-mmr-megamo",
+      "heading": "Qué talla elegir si estás justo en el límite (1,70 m o 1,79 m)",
+      "level": 2,
+      "paragraphs": [
+        "Si mides exactamente 1,78–1,79 m, caerás en la frontera entre M y L en ambas marcas. En MTB XC de competición (MMR Rakish o Megamo Factory), bajar a la talla M te dará un cuadro más nervioso, fácil de meter en senderos revirados y algo más ligero, pudiendo compensar el alcance poniendo una potencia de 90 mm o retrasando ligeramente el sillín.",
+        "Por el contrario, si buscas estabilidad en pistas rápidas, tienes las piernas largas (entrepierna superior a 85 cm) o priorizas llevar menos diferencia de altura entre sillín y manillar, la talla L te ofrecerá una pipa de dirección más alta y confortable para la espalda."
+      ],
+      "callout": {
+        "label": "Ojo con el manillar integrado",
+        "text": "Algunos montajes superiores de MMR Kenta o Megamo Track incluyen cockpit integrado de carbono (potencia + manillar de una sola pieza). En esos modelos no podrás cambiar la longitud de potencia por 30 euros, así que asegúrate al 100 % de acertar el Reach antes de comprar."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué talla de Megamo Jakar necesito si mido 1,76 m?",
+      "answer": "Con 1,76 m tu talla ideal en la Megamo Jakar es la M (172–182 cm). Su cuadro tiene un Reach generoso pensado para usar con potencias cortas, por lo que la talla L te quedaría demasiado larga."
+    },
+    {
+      "question": "¿La MMR Rakish talla igual que la MMR Woki?",
+      "answer": "Comparten rangos de estatura muy similares por talla (S, M, L, XL), pero la Rakish tiene una postura más baja y alargada hacia adelante (geometría XC racing), mientras que la Woki te deja algo más erguido."
+    },
+    {
+      "question": "¿Puedo montar tija telescópica en cualquier talla de MMR o Megamo?",
+      "answer": "Sí, tanto las MMR Rakish/Kenta como las Megamo Factory/Track admiten tija telescópica con cableado interno (normalmente de 31,6 mm en MMR y 30,9 o 31,6 mm según modelo en Megamo)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "como-elegir-talla-bicicleta-electrica-ebike"
+  ],
+  "wordCount": 1123,
+  "readTime": "6 min de lectura"
+}

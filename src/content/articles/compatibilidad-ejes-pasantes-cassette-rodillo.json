@@ -1,0 +1,209 @@
+{
+  "id": 53,
+  "slug": "compatibilidad-ejes-pasantes-cassette-rodillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Compatibilidad de Ejes Pasantes (12x142 / 12x148) y Cassettes en Rodillos Direct Drive",
+  "metaDescription": "Guía imprescindible antes de comprar un rodillo de transmisión directa: cierre rápido QR, eje pasante, núcleo Shimano HG vs SRAM XDR y arandelas.",
+  "primaryKeyword": "compatibilidad ejes pasantes cassette rodillo",
+  "secondaryKeywords": [
+    "compatibilidad ejes pasantes cassette rodillo espana",
+    "compatibilidad ejes pasantes cassette rodillo latinoamerica",
+    "guia practica compatibilidad ejes pasantes cassette rodillo"
+  ],
+  "amazonBrandsModels": [
+    "Wahoo KICKR Core",
+    "Elite Suito-T"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera Disco / Gravel / MTB Boost",
+    "sizingStandard": "QR 130/135 mm | Eje 12x142 mm | Boost 12x148 mm",
+    "compatibility": "Núcleo Shimano HG (8–12v) vs SRAM XDR vs Micro Spline",
+    "keyAlert": "Nunca montes un cassette Shimano de 8, 9 o 10 velocidades en un núcleo de 11v sin colocar su arandela espaciadora de 1,85 mm."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar tu bicicleta en un rodillo Direct Drive debes verificar dos compatibilidades: el ancho del eje trasero (cierre rápido QR de 130/135 mm o eje pasante de 12x142 / 12x148 mm Boost mediante sus casquillos adaptadores) y el tipo de núcleo para tu cassette. Casi todos los rodillos incluyen núcleo Shimano HG de 11v; si usas SRAM AXS de 12v o Shimano MTB Micro Spline, necesitarás comprar un núcleo específico aparte.",
+  "products": [
+    {
+      "name": "Wahoo KICKR Core",
+      "badge": "Amplia compatibilidad de serie",
+      "bestFor": "Ciclistas con bicis de carretera disco (12x142), MTB Boost (12x148) o zapata (QR)",
+      "priceRange": "490 – 599 € / $",
+      "keySpecs": [
+        "Adaptadores incluidos para QR 130/135 y ejes pasantes 12x142 / 12x148",
+        "Núcleo Shimano/SRAM HG de 8 a 11 velocidades (y 12v HG carretera) de serie",
+        "Opción de adquirir núcleo SRAM XDR o Campagnolo por separado",
+        "Distancia libre para pinzas de freno de disco flat-mount y post-mount"
+      ],
+      "pros": [
+        "Incluye todos los casquillos laterales necesarios en la caja",
+        "Despeje generoso para cuadros de disco modernos sin roces",
+        "Arandela espaciadora de 1,8 mm incluida para cassettes de 8/9/10v"
+      ],
+      "cons": [
+        "No incluye núcleo Micro Spline ni XDR de fábrica",
+        "Algunos cuadros muy concretos (como ciertos modelos Cervélo/Trek antiguos) requieren revisar kit de adaptación"
+      ],
+      "analysis": "El Wahoo KICKR Core destaca por ofrecer una compatibilidad física muy bien resuelta nada más abrir la caja. Incluye los casquillos reversibles tanto para cuadros clásicos de cierre rápido (130 mm carretera y 135 mm MTB) como para los estándares actuales de eje pasante de 12 mm (142 mm carretera/gravel y 148 mm MTB Boost). Su núcleo estándar Shimano HG acepta cassettes Shimano y SRAM de 8, 9, 10 y 11 velocidades, además de los cassettes Shimano 105/Ultegra/Dura-Ace de 12 velocidades de carretera, simplificando el montaje en la inmensa mayoría de bicicletas.",
+      "queryES": "Wahoo KICKR Core rodillo",
+      "queryUS": "Wahoo KICKR Core direct drive trainer"
+    },
+    {
+      "name": "Elite Suito-T",
+      "badge": "Diseño estrecho y muy compatible",
+      "bestFor": "Usuarios que buscan un rodillo plegable compatible con patillas largas de cambio",
+      "priceRange": "480 – 560 € / $",
+      "keySpecs": [
+        "Compatible con QR 130/135 y ejes pasantes 12x142 (12x148 con adaptador)",
+        "Cuerpo estilizado apto para cambios traseros de caja larga (MTB/Gravel)",
+        "Núcleo Shimano HG 9/10/11v de serie (versiones XDR y Micro Spline opcionales)",
+        "Patas plegables de perfil muy compacto"
+      ],
+      "pros": [
+        "Excelente despeje inferior para cambios de 12v con piñones grandes",
+        "Viene premontado y listo para usar en minutos",
+        "Muy fácil de guardar en espacios reducidos"
+      ],
+      "cons": [
+        "El adaptador para MTB Boost 12x148 se vende aparte en algunas ediciones",
+        "La versión Suito-T no incluye cassette en la caja"
+      ],
+      "analysis": "El Elite Suito-T es la variante sin cassette incluido del conocido Suito, pensada para quienes prefieren montar exactamente el mismo desarrollo de su bicicleta. Su carrocería estrecha resulta muy práctica en bicicletas de gravel o montaña equipadas con cambios traseros de patilla larga y piñones de 42 a 51 dientes, evitando que la roldana inferior toque el suelo o el cuerpo del rodillo. Solo debes asegurarte antes de comprar si tu bicicleta trasera lleva estándar Boost 12x148 mm, ya que en ciertos lotes el kit adaptador Boost de Elite se adquiere por separado.",
+      "queryES": "Elite Suito-T rodillo bicicleta",
+      "queryUS": "Elite Suito-T smart trainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estandares-ejes-traseros",
+      "heading": "1. Cómo identificar el eje trasero de tu bicicleta",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir un rodillo de transmisión directa, mira cómo se sujeta tu rueda trasera al cuadro. Si lleva una varilla fina de 5 mm con una palanca abatible y una tuerca en el extremo opuesto, tienes un cierre rápido tradicional (QR). Las bicicletas de carretera con frenos de zapata miden 130 mm de ancho interno entre punteras, mientras que las MTB antiguas de cierre rápido miden 135 mm.",
+        "Si tu bicicleta tiene frenos de disco modernos (carretera, gravel o MTB), casi con total seguridad utiliza un eje pasante (Thru-Axle) grueso de 12 mm de diámetro que se enrosca directamente en la puntera derecha del cuadro con una llave Allen o palanca fija. En carretera y gravel el ancho estándar es 12x142 mm; en bicicletas de montaña modernas el estándar mayoritario es Boost 12x148 mm."
+      ],
+      "bullets": [
+        "Carretera zapatas: Cierre rápido QR 5x130 mm.",
+        "Carretera disco y Gravel: Eje pasante 12x142 mm.",
+        "MTB moderna: Eje pasante Boost 12x148 mm (o 12x142 mm en cuadros anteriores a 2017)."
+      ]
+    },
+    {
+      "id": "nucleos-y-cassettes",
+      "heading": "2. Núcleo del rodillo: Shimano HG, SRAM XDR, Micro Spline y Campagnolo",
+      "level": 2,
+      "paragraphs": [
+        "El núcleo es la pieza estriada del rodillo donde se desliza el cassette. Prácticamente todos los rodillos Direct Drive vienen de fábrica con un núcleo Shimano HG (Hyperglide) de 11 velocidades de carretera, que es el estándar más universal del mercado.",
+        "Sin embargo, las transmisiones de 12 velocidades han dividido los estándares. Si tu bicicleta monta SRAM AXS de 12 velocidades (Force, Rival, Red o Eagle), su cassette utiliza un núcleo SRAM XDR o XD más corto y roscado. Si usas Shimano MTB de 12 velocidades (SLX, XT, XTR) con piñón pequeño de 10 dientes, necesitas un núcleo Micro Spline. En ambos casos, deberás comprar el núcleo específico de la marca de tu rodillo (Wahoo, Elite o Tacx) y sustituirlo con una llave Allen o fija en cinco minutos."
+      ],
+      "callout": {
+        "label": "Excepción importante de 12v",
+        "text": "Los grupos Shimano de carretera de 12 velocidades (105 Di2, Ultegra y Dura-Ace R8100/R9200) SÍ son compatibles con el núcleo Shimano HG de 11v que trae el rodillo de serie."
+      }
+    },
+    {
+      "id": "tabla-compatibilidad-ejes-cassettes",
+      "heading": "Tabla maestra de compatibilidad: ejes, núcleos y arandelas",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla de referencia rápida para comprobar qué adaptador lateral, qué núcleo y qué espaciador de cassette necesitas según la transmisión y año de tu bicicleta."
+      ],
+      "table": {
+        "caption": "Guía rápida de compatibilidad entre bicicleta y rodillo Direct Drive",
+        "headers": [
+          "Tipo de transmisión / bicicleta",
+          "Eje habitual",
+          "Núcleo necesario",
+          "Arandela espaciadora"
+        ],
+        "rows": [
+          [
+            "Carretera 8 / 9 / 10 velocidades",
+            "QR 130 mm o 12x142",
+            "Shimano HG (de serie)",
+            "Sí: 1,85 mm detrás del cassette"
+          ],
+          [
+            "Carretera Shimano / SRAM 11v",
+            "QR 130 mm o 12x142",
+            "Shimano HG (de serie)",
+            "No (salvo cassettes MTB 11v: 1,85 mm)"
+          ],
+          [
+            "Carretera Shimano 12v (105/Ultegra/DA)",
+            "12x142 mm",
+            "Shimano HG (de serie)",
+            "No"
+          ],
+          [
+            "SRAM AXS 12v (Rival / Force / Red)",
+            "12x142 mm",
+            "SRAM XDR (opcional)",
+            "No (1,85 mm solo si montas cassette XD MTB)"
+          ],
+          [
+            "MTB Shimano 12v (piñón 10T)",
+            "Boost 12x148 mm",
+            "Micro Spline (opcional)",
+            "No"
+          ],
+          [
+            "MTB SRAM NX / SX Eagle 12v",
+            "Boost 12x148 mm",
+            "Shimano HG (de serie)",
+            "Sí: 1,85 mm detrás del cassette"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-truco-de-la-arandela",
+      "heading": "3. Por qué falla el cambio si olvidas la arandela espaciadora",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos de montaje más frecuentes al estrenar un rodillo ocurre al instalar un cassette de 8, 9 o 10 velocidades —o un cassette de MTB de 11 velocidades— sobre el núcleo de 11v de carretera del rodillo sin colocar primero la arandela metálica de 1,85 mm que suele venir en la bolsa de accesorios.",
+        "Si omites esa arandela, la tuerca de cierre del cassette hará tope con la rosca del núcleo antes de presionar los piñones, dejando todo el cassette con holgura lateral y provocando saltos constantes de cadena. Coloca siempre el espaciador al fondo del núcleo antes de introducir el piñón más grande y aprieta la tapa a 40 Nm con extractor de cassette y llave de cadena."
+      ]
+    },
+    {
+      "id": "frenos-disco-y-cadena",
+      "heading": "4. Cuidados con frenos de disco y desgaste de cadena",
+      "level": 2,
+      "paragraphs": [
+        "Al retirar tu rueda trasera para subir la bicicleta al rodillo, la pinza del freno de disco trasero queda vacía. Para evitar que un toque accidental en la maneta cierre los pistones hidráulicos y te obligue a separarlos con un desmontable, introduce siempre una cuña separadora de plástico (pad spacer) entre las pastillas antes de empezar a pedalear.",
+        "Por último, si montas un cassette nuevo en el rodillo mientras tu cadena lleva más de 3.000 km de uso en la calle, es probable que la cadena salte en los piñones pequeños bajo carga. Comprueba el estiramiento de la cadena con un medidor (0,5% o 0,75%) o utiliza en el rodillo un cassette con un desgaste similar al de tu rueda trasera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cassette de 10 velocidades en un rodillo si mi bici es de 11 velocidades?",
+      "answer": "No es recomendable. Aunque la cadena de 11 velocidades entra en los piñones, el espaciado entre coronas de un cassette de 10v es distinto al de 11v, por lo que el cambio nunca sincronizará fino en todas las marchas y provocará ruidos y saltos. Instala siempre un cassette con el mismo número de velocidades que tu maneta."
+    },
+    {
+      "question": "¿Tengo que quitar el eje pasante de mi rueda trasera para usarlo en el rodillo?",
+      "answer": "Sí. En un rodillo Direct Drive con cuadro de eje pasante, retiras la rueda trasera y utilizas exactamente el mismo eje pasante original de tu bicicleta para atravesar el cuadro y enroscarlo a través de los adaptadores del rodillo."
+    },
+    {
+      "question": "¿Qué herramientas necesito para montar el cassette en el rodillo?",
+      "answer": "Para instalar el cassette en un rodillo nuevo únicamente necesitas un extractor de cassette compatible (tipo Shimano HG) y una llave fija o carraca para apretar la tapa a 40 Nm. La llave de cadena solo te hará falta cuando quieras desmontar el cassette en el futuro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "cuando-cambiar-cadena-bicicleta-desgaste-05-075"
+  ],
+  "wordCount": 1457,
+  "readTime": "7 min de lectura"
+}

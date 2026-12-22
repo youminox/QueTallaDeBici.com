@@ -1,0 +1,193 @@
+{
+  "id": 36,
+  "slug": "entre-dos-tallas-bicicleta-cual-elegir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "¿Estoy Entre Dos Tallas de Bicicleta? Guía Definitiva para Acertar",
+  "metaDescription": "Descubre cuándo conviene comprar la talla más pequeña y cuándo la grande según tu flexibilidad, índice Ape Index, modalidad y ajustes de potencia.",
+  "primaryKeyword": "entre dos tallas bicicleta cual elegir",
+  "secondaryKeywords": [
+    "entre dos tallas bicicleta cual elegir espana",
+    "entre dos tallas bicicleta cual elegir latinoamerica",
+    "guia practica entre dos tallas bicicleta cual elegir"
+  ],
+  "amazonBrandsModels": [
+    "Satori UP2+ Regulable",
+    "Ritchey Comp 4-Axis"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Urbana",
+    "sizingStandard": "Envergadura (Ape Index) + Flexibilidad lumbar + Modalidad",
+    "compatibility": "Ajustable mediante potencia (±10–20 mm) y tija con o sin retroceso",
+    "keyAlert": "Una bicicleta ligeramente pequeña se puede agrandar con potencia y tija; una bicicleta grande casi nunca se puede acortar con comodidad."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si estás entre dos tallas de bicicleta, la regla general recomienda elegir la talla más pequeña si buscas agilidad, tienes brazos cortos o buena flexibilidad, porque es fácil alargarla con una potencia 10–20 mm mayor. En cambio, elige la talla más grande si tienes poca flexibilidad lumbar, buscas máxima estabilidad en MTB/gravel o tienes brazos largos (Ape Index positivo) y quieres el manillar más alto sin acumular espaciadores.",
+  "products": [
+    {
+      "name": "Satori UP2+ Regulable",
+      "badge": "Solución si compraste talla justa",
+      "bestFor": "Elevar el manillar en bicis urbanas, trekking o e-bikes si el Stack quedó bajo",
+      "priceRange": "28 – 38 € / $",
+      "keySpecs": [
+        "Ángulo regulable desde -10° hasta +60° para variar altura y alcance",
+        "Disponible en longitudes de 90 mm y 110 mm para manillares de 31,8 mm",
+        "Fabricada en aluminio forjado resistente",
+        "Permite corregir molestias cervicales sin cambiar de bicicleta"
+      ],
+      "pros": [
+        "Transforma una postura demasiado agresiva en una posición erguida al instante",
+        "Muy útil en bicicletas urbanas o de cicloturismo compartido"
+      ],
+      "cons": [
+        "Más pesada que una potencia fija y no apta para MTB agresivo o saltos"
+      ],
+      "analysis": "Cuando dudas entre dos tallas y eliges la pequeña en una bicicleta urbana, híbrida o de cicloturismo, el único riesgo real es que la pipa de dirección sea más baja de lo deseado y te obligue a doblar demasiado el cuello. La potencia regulable Satori UP2+ resuelve ese problema permitiendo inclinar el manillar hacia arriba hasta 60 grados, elevando varios centímetros la altura efectiva de los puños.",
+      "queryES": "Satori UP2 potencia regulable bicicleta",
+      "queryUS": "Satori UP2 adjustable bike stem"
+    },
+    {
+      "name": "Ritchey Comp 4-Axis",
+      "badge": "Ajuste deportivo preciso",
+      "bestFor": "Adaptar el alcance en bicis de carretera, gravel o MTB XC (±10 a ±20 mm)",
+      "priceRange": "32 – 45 € / $",
+      "keySpecs": [
+        "Aluminio 6061 con longitudes de 60 a 130 mm",
+        "Inclinación reversible de ±6° o ±17°",
+        "Peso ligero (~128 g) y alta rigidez torsional"
+      ],
+      "pros": [
+        "Permite alargar una talla pequeña o acortar ligeramente una grande sin perder estética",
+        "Apta para uso exigente en carretera y montaña"
+      ],
+      "cons": [
+        "Para variar más de 20 mm conviene revisar si el manejo de la dirección cambia"
+      ],
+      "analysis": "En carretera, gravel o MTB de rendimiento, la forma más limpia de afinar una talla intermedia es sustituir la potencia de serie. Si compraste la talla inferior y notas las rodillas cerca del manillar al ponerte de pie, pasar a una Ritchey Comp 4-Axis de 10 o 20 mm más de longitud te dará el espacio exacto sin penalizar el reparto de pesos.",
+      "queryES": "Ritchey Comp 4-Axis potencia bicicleta",
+      "queryUS": "Ritchey Comp 4-Axis bike stem"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-una-bici-pequena-es-mas-facil-de-adaptar",
+      "heading": "La regla clásica del taller: por qué es más fácil agrandar una bici pequeña",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los biomecánicos y mecánicos experimentados coinciden en un principio práctico cuando estás justo en la frontera entre dos tallas: ante la duda, inclínate por la talla inferior, salvo que sufras rigidez lumbar severa. La razón es puramente física: una bicicleta ligeramente corta se puede ajustar sacando un par de centímetros más de tija (siempre dentro de la marca de seguridad) y montando una potencia 10 o 20 mm más larga.",
+        "En cambio, si compras una bicicleta demasiado grande, te enfrentas a dos muros imposibles de sortear: primero, la altura del tubo horizontal puede impedirte apoyar los pies en el suelo con seguridad; segundo, si pones una potencia ultracorta (por debajo de 70 mm en carretera) para llegar al manillar, la dirección se vuelve nerviosa e imprecisa en bajadas rápidas."
+      ]
+    },
+    {
+      "id": "indice-ape-index-envergadura-vs-estatura",
+      "heading": "Tu índice Ape Index (envergadura de brazos) como factor decisivo",
+      "level": 2,
+      "paragraphs": [
+        "Además de la entrepierna, existe una medida antropométrica sencilla que desempata cualquier duda entre dos tallas: el Ape Index. Ponte de pie con la espalda contra la pared y extiende ambos brazos en cruz completamente horizontales. Mide la distancia de punta a punta de tus dedos corazón (tu envergadura) y réstale tu estatura total.",
+        "Si tu envergadura supera tu estatura en más de 3–5 cm (Ape Index positivo), tus brazos largos agradecerán el Reach extra de la talla superior. Si tu envergadura es menor que tu estatura (Ape Index negativo), te sentirás mucho más cómodo sobre la talla inferior sin tener que estirar los hombros hacia delante."
+      ],
+      "bullets": [
+        "Ape Index positivo (+3 cm o más): favorece elegir la talla grande.",
+        "Ape Index neutro (-2 a +2 cm): decide según flexibilidad y modalidad.",
+        "Ape Index negativo (-3 cm o menos): favorece claramente la talla pequeña."
+      ]
+    },
+    {
+      "id": "flexibilidad-y-altura-de-manillar",
+      "heading": "Flexibilidad lumbar y altura de manillar: cuándo SÍ elegir la talla grande",
+      "level": 2,
+      "paragraphs": [
+        "El único gran peligro de elegir la talla pequeña en carretera o gravel es la diferencia de altura entre el sillín y el manillar (drop). Como la talla pequeña tiene un tubo de dirección más corto (menos Stack), al subir el sillín a tu altura exacta de entrepierna el manillar quedará proporcionalmente más bajo respecto al asiento.",
+        "Si eres un ciclista con poca flexibilidad de isquiotibiales o historial de molestias lumbares y cervicales, ese manillar bajo te obligará a forzar el cuello. En ese caso concreto, elegir la talla superior te regala entre 15 y 25 mm extra de Stack delantero para rodar más erguido, y puedes compensar la longitud extra usando una potencia 10 mm más corta."
+      ],
+      "callout": {
+        "label": "Prueba rápida de flexibilidad",
+        "text": "De pie con las piernas rectas, intenta tocarte la punta de los pies. Si te quedas a más de 10 cm del suelo por rigidez en la espalda baja o isquios, valora seriamente la talla superior (con potencia corta) o un cuadro gran fondo."
+      }
+    },
+    {
+      "id": "decision-segun-modalidad-carretera-mtb-gravel",
+      "heading": "Qué cambia según la modalidad: Carretera vs. MTB vs. Gravel",
+      "level": 2,
+      "paragraphs": [
+        "El comportamiento dinámico de cada disciplina también inclina la balanza cuando estás entre dos tallas. En bicicleta de carretera, los cuadros más compactos son ligeramente más ligeros, rígidos en arrancadas y ágiles en descensos técnicos de puerto, por lo que suele preferirse la talla pequeña.",
+        "En bicicleta de montaña (MTB Trail/Enduro) y gravel de aventura, ocurre a menudo lo contrario: una talla ligeramente mayor aporta una distancia entre ejes más larga que da mucha más estabilidad y confianza al bajar por senderos rotos, piedra suelta o pistas rápidas cargadas con bolsas."
+      ],
+      "table": {
+        "caption": "Matriz rápida de decisión cuando estás entre dos tallas",
+        "headers": [
+          "Tu perfil / Disciplina",
+          "Talla recomendada",
+          "Ajuste típico posterior"
+        ],
+        "rows": [
+          [
+            "Carretera deportiva + buena flexibilidad",
+            "Talla pequeña",
+            "Potencia +10 mm si hace falta"
+          ],
+          [
+            "Carretera recreativa + poca flexibilidad",
+            "Talla grande",
+            "Potencia -10 mm (80–90 mm)"
+          ],
+          [
+            "MTB XC competición / senderos ratoneros",
+            "Talla pequeña",
+            "Tija recta o potencia +10 mm"
+          ],
+          [
+            "MTB Trail / Enduro / Gravel estable",
+            "Talla grande",
+            "Potencia corta (35–50 mm MTB / 70–80 mm Gravel)"
+          ],
+          [
+            "Urbana / Paseo / E-Bike pesada",
+            "Talla pequeña",
+            "Mejor altura de paso y control en parado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "margen-real-de-ajuste-tija-y-potencia",
+      "heading": "Márgenes seguros de ajuste antes de arruinar la bicicleta",
+      "level": 2,
+      "paragraphs": [
+        "Para saber si una talla intermedia es adaptable sin perder el equilibrio de la bici, respeta estos límites mecánicos: en el sillín, nunca desplaces los raíles hacia delante o atrás para «acercarte» al manillar (el retroceso del sillín sirve solo para alinear la rodilla con el pedal). Toda la corrección de alcance debe hacerse en el cockpit.",
+        "En carretera o gravel puedes moverte con seguridad con potencias entre 80 mm y 120 mm y hasta 30 mm de espaciadores bajo la potencia. Si tus cálculos te piden una potencia de 60 mm o montar una torre de 50 mm de arandelas, esa talla de cuadro no es la tuya."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo adelantar el sillín a tope si me compré una talla demasiado grande?",
+      "answer": "No es recomendable. Adelantar el sillín en exceso altera la posición de tu rodilla respecto al eje del pedal y traslada demasiado peso corporal hacia las manos y muñecas, provocando hormigueo palmar y sobrecarga en cuádriceps. El alcance debe ajustarse cambiando la potencia."
+    },
+    {
+      "question": "Mido justo el límite superior de la talla M (por ejemplo, 1,78 m). ¿Voy a M o a L?",
+      "answer": "Mide tu entrepierna y tu envergadura (Ape Index) antes de decidir. Si tienes piernas cortas y torso largo, la L suele encajar mejor en longitud; si tienes piernas largas y torso corto, la M evitará que vayas demasiado estirado hasta el manillar."
+    },
+    {
+      "question": "¿Qué pasa si saco la tija del sillín por encima de la marca de inserción mínima?",
+      "answer": "Es muy peligroso: el tubo vertical del cuadro pierde el apoyo interno suficiente y puede fisurarse o partirse en la zona de la soldadura o el carbono con un bache, además de invalidar la garantía del fabricante. Si necesitas sacar tanto la tija, necesitas la talla superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas"
+  ],
+  "wordCount": 1354,
+  "readTime": "7 min de lectura"
+}

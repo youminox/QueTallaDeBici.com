@@ -1,0 +1,195 @@
+{
+  "id": 178,
+  "slug": "grados-impermeabilidad-ipx4-ipx6-ip68-luces-bici",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "luces-visibilidad-seguridad",
+  "title": "Qué Significan IPX4, IPX6 e IP68 en Luces y Accesorios de Ciclismo",
+  "metaDescription": "Nivel real de protección frente a salpicaduras, lluvia torrencial y lavados para que tus luces no mueran en la primera tormenta.",
+  "primaryKeyword": "grados impermeabilidad ipx4 ipx6 ip68 luces bici",
+  "secondaryKeywords": [
+    "grados impermeabilidad ipx4 ipx6 ip68 luces bici espana",
+    "grados impermeabilidad ipx4 ipx6 ip68 luces bici latinoamerica",
+    "guia practica grados impermeabilidad ipx4 ipx6 ip68 luces bici"
+  ],
+  "amazonBrandsModels": [
+    "Fenix BC26R",
+    "Lezyne Strip Drive Pro 400+"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Urbana / Carretera / MTB / Bikepacking",
+    "sizingStandard": "Primer dígito: Polvo (0–6) | Segundo dígito: Agua (0–9)",
+    "compatibility": "Mínimo lluvia ligera: IPX4 | Lluvia fuerte: IPX6 / IP67",
+    "keyAlert": "Ninguna luz IPX4 o IPX6 soporta chorros de agua a presión en gasolineras; retira siempre luces y GPS antes de lavar la bici."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El código IP (Ingress Protection) mide la resistencia de tus luces y GPS al polvo (primer dígito, o 'X' si no se probó) y al agua (segundo dígito). IPX4 resiste salpicaduras ligeras y lluvia fina ocasional; IPX6 soporta aguaceros intensos y chorros directos de agua desde la rueda; e IP67/IP68 garantiza sellado total contra polvo y sumersión accidental en charcos profundos.",
+  "products": [
+    {
+      "name": "Fenix BC26R",
+      "badge": "Blindaje IP68 para todo clima",
+      "bestFor": "Ciclistas de MTB nocturno, gravel y clima lluvioso extremo",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Certificación IP68 real (polvo total + sumersión hasta 2 metros)",
+        "Potencia máxima de 1.600 lúmenes con batería reemplazable 21700",
+        "Cuerpo de aluminio anodizado resistente a impactos de 1,5 m",
+        "Carga rápida USB-C con tapón de goma sellado"
+      ],
+      "pros": [
+        "Estanqueidad real garantizada incluso en tormentas y vadeos",
+        "Construcción metálica muy robusta frente a caídas y barro",
+        "Batería intercambiable para rutas nocturnas de varias horas"
+      ],
+      "cons": [
+        "Haz de luz simétrico no homologado StVZO (requiere apuntar ligeramente abajo en ciudad)",
+        "Peso algo superior a focos plásticos urbanos"
+      ],
+      "analysis": "La Fenix BC26R es un ejemplo excelente de cómo una certificación IP68 real marca la diferencia en fiabilidad a largo plazo. Mientras que muchos focos económicos de Amazon prometen resistencia al agua con simples juntas de plástico mal ajustadas que condensan humedad en el lente tras el primer chaparrón, Fenix sella la rosca trasera y el puerto USB-C con juntas tóricas de goma gruesas y cuerpo metálico mecanizado, resistiendo lluvia continua, barro húmedo y polvo fino de pistas de tierra.",
+      "queryES": "Fenix BC26R luz bicicleta",
+      "queryUS": "Fenix BC26R bike light"
+    },
+    {
+      "name": "Lezyne Strip Drive Pro 400+",
+      "badge": "Trasera IPX7 contra agua de rueda",
+      "bestFor": "Ciclistas de carretera y ciudad que ruedan con asfalto mojado sin guardabarros",
+      "priceRange": "48 – 62 € / $",
+      "keySpecs": [
+        "Certificación IPX7 (sumersión temporal hasta 1 metro durante 30 min)",
+        "Hasta 400 lúmenes en modo diurno Flash",
+        "Puerto de carga USB-C resistente al agua",
+        "Autonomía máxima de hasta 80 horas en modo económico"
+      ],
+      "pros": [
+        "Soporta el chorro constante de agua sucia que lanza la rueda trasera",
+        "Visibilidad lateral de 270 grados",
+        "Compatible con tijas redondas y tijas aero perfiladas"
+      ],
+      "cons": [
+        "La goma de sujeción debe revisarse tras años de exposición al sol",
+        "No incluye cable USB-C en algunas cajas"
+      ],
+      "analysis": "La luz trasera instalada en la tija del sillín sufre mucha más agua que el foco delantero si no llevas guardabarros, porque recibe directamente el espray continuo de la rueda trasera. La Lezyne Strip Drive Pro 400+ cuenta con certificación IPX7 real y un tapón USB-C sellado a presión que evita que el agua sucia entre por la base y sulfate la placa electrónica tras un par de salidas invernales.",
+      "queryES": "Lezyne Strip Drive Pro 400 luz trasera",
+      "queryUS": "Lezyne Strip Drive Pro 400+ rear light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-codigo-ip",
+      "heading": "Cómo descifrar las siglas IP: el primer y el segundo dígito",
+      "level": 2,
+      "paragraphs": [
+        "El estándar internacional IEC 60529 define el grado de protección de cualquier carcasa electrónica mediante las letras 'IP' seguidas de dos números. El primer dígito (del 0 al 6) indica la protección frente a partículas sólidas como polvo y arena. Cuando un fabricante coloca una 'X' en ese primer lugar (por ejemplo, IPX4 o IPX7), significa simplemente que el dispositivo no ha pasado pruebas de laboratorio oficiales contra polvo, no que sea frágil.",
+        "El segundo dígito (del 0 al 9) es el que realmente te interesa en ciclismo: mide la resistencia al agua dulce en distintas condiciones de presión y tiempo. Subir de un IPX4 a un IPX6 o IPX7 no es un detalle menor; cambia por completo la vida útil de la placa base si te sorprende una tormenta lejos de casa."
+      ],
+      "bullets": [
+        "IPX0 – IPX3: inadecuados para ciclismo exterior; solo soportan rocío leve.",
+        "IPX4: salpicaduras desde cualquier ángulo (lluvia suave y asfalto húmedo).",
+        "IPX5 / IPX6: chorros de agua a presión media/alta (lluvia intensa y espray de rueda).",
+        "IPX7 / IP68: inmersión temporal o continua (tormentas severas y caídas a charcos)."
+      ]
+    },
+    {
+      "id": "tabla-grados-ip-ciclismo",
+      "heading": "Tabla práctica de grados IP en luces y ciclocomputadores",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla traduce las pruebas oficiales de laboratorio a situaciones reales que ocurren encima de la bicicleta."
+      ],
+      "table": {
+        "caption": "Equivalencia entre certificación IP y uso real en bicicleta",
+        "headers": [
+          "Grado IP",
+          "Protección contra polvo",
+          "Protección contra agua",
+          "Recomendado para..."
+        ],
+        "rows": [
+          [
+            "IPX4",
+            "No testado",
+            "Salpicaduras ligeras",
+            "Uso urbano ocasional y buen tiempo"
+          ],
+          [
+            "IPX5",
+            "No testado",
+            "Chorro fino de agua (6,3 mm)",
+            "Carretera con lluvia ligera-media"
+          ],
+          [
+            "IPX6",
+            "No testado",
+            "Chorro potente (12,5 mm)",
+            "Lluvia fuerte y luz trasera sin guardabarros"
+          ],
+          [
+            "IPX7",
+            "No testado",
+            "Inmersión 1 m / 30 min",
+            "Ciclocomputadores GPS y luces todo clima"
+          ],
+          [
+            "IP67 / IP68",
+            "Sellado total contra polvo",
+            "Inmersión 1–2 m / 30+ min",
+            "MTB extremo, gravel polvoriento y tormentas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "punto-debil-puerto-usb",
+      "heading": "El verdadero punto débil de las luces: el puerto de carga USB",
+      "level": 2,
+      "paragraphs": [
+        "El 80% de las luces recargables que dejan de funcionar tras una salida con lluvia no fallan por el cristal delantero, sino por la entrada de agua y barro a través del puerto Micro-USB o USB-C. Incluso una luz con certificación IPX6 perderá toda su estanqueidad si olvidas cerrar bien la lengüeta de goma tras cargarla.",
+        "Al comprar una luz nueva, fíjate en el grosor del tapón de goma y en cómo encaja en el chasis. Además, recuerda limpiar siempre los restos de barro seco alrededor del puerto antes de abrir la tapa para cargar la batería, evitando que la humedad entre al interior."
+      ],
+      "callout": {
+        "label": "Regla de oro tras rodar bajo lluvia",
+        "text": "Si tu luz IPX4 se ha mojado mucho, no la pongas a cargar inmediatamente: abre el tapón USB y déjala secar unas horas en un lugar ventilado antes de enchufar el cable."
+      }
+    },
+    {
+      "id": "agua-presion-y-garantia",
+      "heading": "Por qué IP68 no significa 'resistente a la pistola de lavado'",
+      "level": 2,
+      "paragraphs": [
+        "Muchos ciclistas creen que un ciclocomputador IPX7 o una luz IP68 resisten sin problemas un lavado con lanza a presión en la gasolinera. Esto es un error frecuente: las pruebas IP67 e IP68 miden presión estática bajo el agua, no chorros de agua a 100 bares de presión (esa prueba corresponde al grado especial IPX9K).",
+        "El chorro directo de una hidrolimpiadora supera fácilmente las juntas de goma y mete agua a presión dentro de la pantalla o la batería. Retira siempre las luces y el GPS del manillar antes de lavar la bicicleta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una luz IPX4 aguanta una ruta de dos horas bajo lluvia fuerte?",
+      "answer": "Es arriesgado. IPX4 está certificado únicamente frente a salpicaduras suaves durante unos minutos. Si ruedas dos horas bajo lluvia constante —especialmente en una luz trasera que recibe el agua directa de la rueda—, es muy probable que acabe entrando humedad."
+    },
+    {
+      "question": "¿Qué grado IP tienen los ciclocomputadores Garmin y Wahoo?",
+      "answer": "La gran mayoría de ciclocomputadores GPS modernos (Garmin Edge 540, 840, 1040, Explore 2 y Wahoo Elemnt Roam/Bolt) cuentan con certificación IPX7, lo que les permite soportar lluvia torrencial continua e incluso caídas accidentales en charcos profundos."
+    },
+    {
+      "question": "¿El agua salada del sudor o carreteras con sal en invierno daña las luces IPX6?",
+      "answer": "La certificación IP se realiza con agua dulce limpia. El sudor o el agua con sal de carreteras tratadas contra heladas son corrosivos para gomas y conectores USB expuestos, por lo que conviene enjuagar suavemente la luz cerrada con agua limpia del grifo y secarla tras rodar en esas condiciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-bicicleta-potentes-recargables-usb",
+    "magicshine-evo-1700-luz-delantera-antideslumbrante-analisis",
+    "cuantos-lumenes-necesito-luz-bicicleta-ciudad-mtb",
+    "mejores-bicicletas-plegables-urbanas-ligeras"
+  ],
+  "wordCount": 1154,
+  "readTime": "6 min de lectura"
+}

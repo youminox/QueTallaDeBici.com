@@ -1,0 +1,181 @@
+{
+  "id": 277,
+  "slug": "que-es-modo-erg-rodillo-inteligente-como-usarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Qué es el Modo ERG en Rodillos Inteligentes y Cómo Evitar el 'Muro de la Muerte'",
+  "metaDescription": "Cómo el rodillo regula automáticamente la resistencia a tus vatios objetivo, qué plato elegir en ERG y cuándo conviene desactivarlo.",
+  "primaryKeyword": "que es modo erg rodillo inteligente como usarlo",
+  "secondaryKeywords": [
+    "que es modo erg rodillo inteligente como usarlo espana",
+    "que es modo erg rodillo inteligente como usarlo latinoamerica",
+    "guia practica que es modo erg rodillo inteligente como usarlo"
+  ],
+  "amazonBrandsModels": [
+    "Wahoo KICKR Core",
+    "Garmin Tacx Flux 2 Smart"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Entrenamiento Indoor / Zwift / TrainerRoad",
+    "sizingStandard": "Potencia (W) = Fuerza (Par) × Cadencia (RPM)",
+    "compatibility": "Todos los rodillos interactivos ANT+ FE-C / FTMS",
+    "keyAlert": "En modo ERG NO cambies de marchas al subir o bajar vatios; mantén una cadencia constante y deja que el rodillo ajuste la dureza."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo ERG (Ergómetro) es una función de los rodillos inteligentes interactivos que fija automáticamente la resistencia para que generes exactamente los vatios objetivo de tu entrenamiento, sin importar la marcha que lleves ni tu cadencia. Si pedaleas más rápido, el rodillo suaviza la resistencia; si bajas de cadencia, la endurece. Para evitar quedarte clavado en el 'muro de la muerte', mantén la cadencia viva antes de cada serie y usa plato pequeño.",
+  "products": [
+    {
+      "name": "Wahoo KICKR Core",
+      "badge": "Referencia en suavidad en modo ERG",
+      "bestFor": "Ciclistas que siguen entrenamientos estructurados de series en Zwift, TrainerRoad o Rouvy",
+      "priceRange": "490 – 599 € / $",
+      "keySpecs": [
+        "Control interactivo ERG mediante ANT+ FE-C y Bluetooth FTMS",
+        "Función ERG Power Smoothing opcional para gráficas limpias",
+        "Respuesta rápida de 1–2 segundos al cambio de bloque",
+        "Volante de inercia de 5,4 kg muy estable"
+      ],
+      "pros": [
+        "Transiciones suaves entre bloques de recuperación y series intensas",
+        "Auto-calibración constante para clavar los vatios objetivo",
+        "Muy silencioso usando plato pequeño y cadena recta"
+      ],
+      "cons": [
+        "Si activas ERG Power Smoothing en la app, la gráfica parece más plana de lo real",
+        "Requiere toma de corriente eléctrica"
+      ],
+      "analysis": "El Wahoo KICKR Core es uno de los rodillos más apreciados para entrenar por intervalos en modo ERG gracias a la rapidez y progresividad con la que su freno electromagnético adapta la resistencia al empezar un bloque duro. A diferencia de rodillos básicos que pegan un tirón brusco al pasar de 120 W a 300 W, el KICKR Core aplica el incremento en unos dos segundos permitiendo ajustar la cadencia sin bloquear las rodillas.",
+      "queryES": "Wahoo KICKR Core rodillo",
+      "queryUS": "Wahoo KICKR Core smart trainer"
+    },
+    {
+      "name": "Garmin Tacx Flux 2 Smart",
+      "badge": "Volante pesado ideal para fuerza en ERG",
+      "bestFor": "Sesiones estructuradas de baja cadencia (50–60 rpm) y series de umbral",
+      "priceRange": "590 – 690 € / $",
+      "keySpecs": [
+        "Volante de 7,6 kg con alta inercia en cadencias bajas",
+        "Resistencia máxima de 2.000 W en modo ERG o simulación",
+        "Precisión de ±2,5% compatible con Garmin, Zwift y Tacx App",
+        "Estabilidad extrema de 23,6 kg de peso"
+      ],
+      "pros": [
+        "Sensación muy fluida al hacer series de fuerza-resistencia a 55 rpm",
+        "No cabecea al acelerar fuerte antes de una serie anaeróbica",
+        "Compatible con cassettes grandes de gravel y MTB"
+      ],
+      "cons": [
+        "A velocidades de volante muy altas (plato grande) genera algo más de zumbido",
+        "No es plegable"
+      ],
+      "analysis": "El Garmin Tacx Flux 2 Smart brilla especialmente en entrenamientos en modo ERG que incluyen bloques de fuerza a baja cadencia (60 rpm) gracias a su volante de inercia de 7,6 kg. Como recomendación práctica, en este rodillo se nota claramente la ventaja de usar el plato pequeño en modo ERG: el volante gira más lento, reduce el ruido mecánico y el freno magnético regula la potencia con mayor precisión.",
+      "queryES": "Garmin Tacx Flux 2 Smart rodillo",
+      "queryUS": "Garmin Tacx Flux 2 Smart trainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-matematicamente-erg",
+      "heading": "La física del modo ERG: por qué NO debes cambiar de marcha",
+      "level": 2,
+      "paragraphs": [
+        "En la carretera, la potencia que produces depende de dos factores: la fuerza que aplicas al pedal (par) y la velocidad a la que giras las bielas (cadencia). Si cambias a un piñón más pequeño, la bicicleta avanza más rápido y generas más vatios si mantienes la cadencia. En modo ERG ocurre lo contrario: tú le dices al rodillo 'quiero hacer exactamente 220 vatios durante 10 minutos', y el rodillo se encarga de variar la resistencia magnética continuamente para mantenerte clavado en 220 W.",
+        "Por eso, si cambias de marcha en modo ERG buscando ir más suave, el rodillo detectará que la rueda gira más despacio y endurecerá al instante la resistencia para compensar y seguir exigiéndote 220 W. La regla de oro en ERG es dejar la bicicleta en una marcha cómoda con la cadena recta y concentrarte únicamente en mantener constante tu cadencia (habitualmente entre 85 y 95 rpm)."
+      ],
+      "bullets": [
+        "Si subes tu cadencia de 85 a 100 rpm en ERG: el rodillo afloja la resistencia para mantener los mismos vatios.",
+        "Si bajas tu cadencia de 85 a 65 rpm en ERG: el rodillo endurece los pedales para compensar."
+      ]
+    },
+    {
+      "id": "espiral-de-la-muerte-erg",
+      "heading": "Qué es la 'espiral de la muerte' (Muro de la Muerte) y cómo salir de ella",
+      "level": 2,
+      "paragraphs": [
+        "El fenómeno más famoso y temido del modo ERG ocurre en los últimos minutos de una serie exigente (por ejemplo, 300 W al final de un bloque de VO2max). Cuando las piernas empiezan a fatigarse, tu cadencia cae de forma natural de 90 rpm a 70 rpm. Como el rodillo está programado para exigirte 300 W sin importar tu cadencia, al girar más lento multiplica la dureza del pedal.",
+        "Esa resistencia extra hace que te cueste aún más mover las bielas, por lo que tu cadencia cae a 55 rpm, y el rodillo endurece todavía más hasta que la bici se bloquea por completo y no puedes dar ni media pedalada más. Eso es la espiral de la muerte. Para evitarla, si notas que la cadencia empieza a caer por debajo de 75 rpm, haz un pequeño esfuerzo de 3 segundos para volver a 90 rpm (o ponte de pie un par de segundos); en cuanto sube la cadencia, el rodillo suelta presión al instante y vuelve a ser llevadero."
+      ],
+      "callout": {
+        "label": "Cómo desbloquear el rodillo si ya te quedaste clavado",
+        "text": "Si te paras por completo en medio de una serie en ERG, deja de pedalear 3–5 segundos. Zwift o TrainerRoad pausarán automáticamente el modo ERG hasta que vuelvas a rodar por encima de 60 rpm."
+      }
+    },
+    {
+      "id": "tabla-plato-pequeno-vs-grande-erg",
+      "heading": "Plato pequeño vs plato grande en modo ERG: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el modo ERG clava los vatios objetivo con cualquier plato, elegir entre plato pequeño o plato grande cambia el ruido, la inercia y la respuesta del rodillo."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas de entrenar en modo ERG con plato pequeño vs plato grande",
+        "headers": [
+          "Aspecto",
+          "Plato pequeño + piñón medio (34×17)",
+          "Plato grande + piñón medio (50×17)"
+        ],
+        "rows": [
+          [
+            "Velocidad del volante",
+            "Baja (menor inercia)",
+            "Alta (mayor inercia)"
+          ],
+          [
+            "Nivel de ruido",
+            "Muy silencioso (ideal pisos)",
+            "Más zumbido de transmisión"
+          ],
+          [
+            "Precisión en vatios bajos (< 150 W)",
+            "Excelente (evita suelo de resistencia)",
+            "Peor (puede superar la resistencia mínima)"
+          ],
+          [
+            "Sensación en recuperaciones",
+            "Más ligera y ágil",
+            "Más pesada, similar a rodar en llano"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-desactivar-modo-erg",
+      "heading": "Cuándo conviene desactivar el modo ERG",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el modo ERG es fantástico para entrenamientos estructurados de zona 2, Sweet Spot y umbral (donde solo quieres pedalear sin mirar la pantalla y cumplir cada vatio prescrito), hay tres situaciones en las que conviene desactivarlo: en test FTP de 20 minutos o rampa libre donde debes regular tu propio esfuerzo máximo; en sprints cortos explosivos de 10 a 15 segundos (el rodillo tarda 2 segundos en reaccionar y no te deja acelerar libremente); y en carreras virtuales de Zwift, donde el modo ERG está deshabilitado por reglamento para simular el terreno real."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en modo ERG no alcanzo los vatios rápidos en un sprint de 10 segundos?",
+      "answer": "Los rodillos electromagnéticos necesitan entre 1,5 y 3 segundos para ajustar el freno magnético ante un salto de 150 W a 700 W. En sprints muy cortos (microintervalos de 10–15 s), es mejor desactivar el modo ERG y cambiar tú mismo al plato grande."
+    },
+    {
+      "question": "¿Qué hago si en la recuperación a 100 W el rodillo sigue yendo duro?",
+      "answer": "Esto suele pasar si estás usando el plato grande con un piñón pequeño: la velocidad del volante supera la resistencia mínima que el rodillo puede ofrecer. Cambia al plato pequeño para que el rodillo pueda bajar sin problema hasta 80–100 W."
+    },
+    {
+      "question": "¿Debo subir la cadencia justo antes de que empiece una serie en ERG?",
+      "answer": "Sí, es el mejor truco: 3 segundos antes de que termine la recuperación y empiece el bloque duro, acelera tu cadencia a 95–100 rpm. Así entras en la serie con el volante lanzado y evitas que el golpe inicial de resistencia te frene."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "cuando-cambiar-casco-bicicleta-caducidad"
+  ],
+  "wordCount": 1251,
+  "readTime": "6 min de lectura"
+}

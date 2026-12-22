@@ -1,0 +1,252 @@
+{
+  "id": 164,
+  "slug": "selle-royal-respiro-sillin-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Selle Royal Respiro (Athletic, Moderate, Relaxed): Análisis y Cuál Elegir",
+  "metaDescription": "Explicamos las tres versiones por ángulo de espalda (45°, 60° y 90°) del sillín ventilado Selle Royal Respiro en Amazon.",
+  "primaryKeyword": "selle royal respiro sillin analisis",
+  "secondaryKeywords": [
+    "selle royal respiro sillin analisis espana",
+    "selle royal respiro sillin analisis latinoamerica",
+    "comparativa selle royal respiro sillin analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Selle Royal Respiro Athletic",
+    "Selle Royal Respiro Moderate",
+    "Selle Royal Respiro Relaxed"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Urbana / Trekking / Cicloturismo / E-Bike",
+    "sizingStandard": "Athletic 45° (163 mm) / Moderate 60° (182 mm) / Relaxed 90° (227 mm)",
+    "compatibility": "Raíles acero 7 mm + Clip ICS trasero / Acolchado Royalgel",
+    "keyAlert": "No elijas la versión Relaxed (227 mm) si pedaleas en una bici deportiva o híbrida inclinada: sus alas anchas rozarán tus muslos en cada pedalada."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Selle Royal Respiro es el sillín cómodo más vendido de Amazon para uso urbano, trekking y e-bikes gracias a su canal central de ventilación (reduce sudoración y presión perineal), su relleno Royalgel de alta absorción y su cubierta reflectante Cool Xsenium que no arde al sol. La clave para acertar al comprarlo es elegir entre Athletic (45°), Moderate (60°) o Relaxed (90°) según la inclinación de tu espalda en la bici.",
+  "comparisonTable": {
+    "caption": "Comparativa de las tres versiones del Selle Royal Respiro en Amazon",
+    "headers": [
+      "Versión Respiro",
+      "Ángulo de espalda",
+      "Dimensiones (L × An)",
+      "Peso aprox.",
+      "Suspensión trasera",
+      "Bicicleta ideal"
+    ],
+    "rows": [
+      [
+        "Respiro Athletic",
+        "45° (deportivo)",
+        "279 × 163 mm",
+        "429 g",
+        "No (raíles rígidos)",
+        "Híbrida rápida, gravel paseo, MTB suave"
+      ],
+      [
+        "Respiro Moderate",
+        "60° (intermedio)",
+        "277 × 182 mm",
+        "495–535 g",
+        "Elastómeros integrados",
+        "Trekking, e-bike urbana, ciudad mixta"
+      ],
+      [
+        "Respiro Relaxed",
+        "90° (erguido)",
+        "256 × 227 mm",
+        "725–825 g",
+        "Elastómeros dobles",
+        "Bici holandesa, cruiser, paseo vertical"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Selle Royal Respiro Moderate",
+      "badge": "Más polivalente (60°)",
+      "bestFor": "Bicicletas urbanas, trekking y eléctricas con el manillar ligeramente por encima del sillín",
+      "priceRange": "48 – 64 € / 55 – 70 $",
+      "keySpecs": [
+        "Diseñado para postura intermedia de 60° (dimensiones 277 × 182 mm)",
+        "Canal central abierto con rejilla inferior de ventilación activa",
+        "Relleno Royalgel que reduce picos de presión hasta un 40 % frente a espumas normales",
+        "Elastómeros amortiguadores traseros y cubierta Cool Xsenium resistente al calor solar"
+      ],
+      "pros": [
+        "Equilibrio perfecto entre comodidad mullida sin culotte y libertad para pedalear fluido",
+        "El canal central ventila de verdad en verano y alivia la presión en la zona blanda",
+        "Resiste la lluvia y el sol aparcado en la calle sin agrietarse ni quemar al sentarse"
+      ],
+      "cons": [
+        "Con ~500 gramos no es un sillín ligero para bicicletas deportivas",
+        "Disponible en versiones Man/Woman en lotes antiguos (hoy unificado por ancho de postura)"
+      ],
+      "analysis": "El Selle Royal Respiro Moderate es la versión que encaja con el 70 % de ciclistas urbanos y usuarios de bicicletas eléctricas de paseo o trekking. Con 182 mm de anchura trasera y dos elastómeros bajo los raíles, absorbe adoquines, juntas de carril bici y pequeños baches sin transmitir golpes secos a la zona lumbar. Su gran hallazgo práctico es el canal de ventilación abierto de lado a lado en la base: al pedalear entra aire fresco por debajo y evita la incómoda acumulación de calor y sudor en verano. Además, la cubierta Cool Xsenium refleja parte de la radiación solar si dejas la bicicleta atada al sol, manteniendo la superficie hasta 25 °C más fresca que un sillín de vinilo negro convencional.",
+      "queryES": "selle royal respiro moderate",
+      "queryUS": "selle royal respiro moderate saddle"
+    },
+    {
+      "name": "Selle Royal Respiro Athletic",
+      "badge": "Postura deportiva (45°)",
+      "bestFor": "Híbridas rápidas, MTB recreativas o bicis de fitness donde vas inclinado hacia delante",
+      "priceRange": "45 – 60 € / 50 – 65 $",
+      "keySpecs": [
+        "Perfil estilizado de 279 × 163 mm para inclinación de torso de 45 grados",
+        "Peso contenido dentro de la gama (~429 gramos) sin elastómeros traseros pesados",
+        "Mismo relleno Royalgel, canal de ventilación y cubierta Cool Xsenium",
+        "Protectores laterales anti-rozaduras para apoyar la bici contra paredes"
+      ],
+      "pros": [
+        "Su ancho de 163 mm permite pedalear con cadencia alta sin rozar la cara interna del muslo",
+        "Mucho más cómodo que los sillines finos de serie en bicicletas híbridas o MTB de acceso",
+        "Totalmente impermeable (Royal Vacuum) para rutas bajo lluvia"
+      ],
+      "cons": [
+        "Menos mullido para paseos muy lentos y erguidos sin badana que la versión Moderate",
+        "No incluye los elastómeros amortiguadores traseros de sus hermanos mayores"
+      ],
+      "analysis": "El Selle Royal Respiro Athletic es la elección obligatoria si tu bicicleta tiene el manillar a la altura del sillín o ligeramente por debajo (como una MTB de paseo, una híbrida deportiva tipo Schwinn Discover con potencia baja o una bici de fitness). Al reducir el ancho a 163 mm y prescindir de los elastómeros rebotantes, ofrece una base firme para pedalear kilómetros a buen ritmo sin que las alas anchas te rocen los muslos.",
+      "queryES": "selle royal respiro athletic",
+      "queryUS": "selle royal respiro athletic saddle"
+    },
+    {
+      "name": "Selle Royal Respiro Relaxed",
+      "badge": "Máximo confort (90°)",
+      "bestFor": "Bicicletas holandesas, cruiser y eléctricas urbanas donde vas completamente erguido",
+      "priceRange": "50 – 68 € / 58 – 75 $",
+      "keySpecs": [
+        "Plataforma extra ancha de 256 × 227 mm para postura vertical de 90 grados",
+        "Doble elastómero trasero de gran absorción y relleno grueso Royalgel",
+        "Canal central ventilado y sistema de anclaje trasero ICS para luz/bolsa",
+        "Peso aproximado de 725–825 gramos"
+      ],
+      "pros": [
+        "Sensación de sillón anatómico ideal para ir con vaqueros o ropa de trabajo",
+        "Absorbe casi todo el peso del torso vertical sin clavar los isquiones",
+        "Muy estable en bicicletas de cuadro bajo (step-thru) como la Moma E-26.2"
+      ],
+      "cons": [
+        "Demasiado ancho (227 mm) si te inclinas hacia delante al pedalear rápido",
+        "Bastante pesado (~750 g) para bicicletas ligeras"
+      ],
+      "analysis": "El Selle Royal Respiro Relaxed está diseñado exclusivamente para bicicletas donde tu espalda forma prácticamente un ángulo recto de 90 grados respecto al suelo y tus manos apenas soportan peso sobre un manillar curvado hacia atrás. En ese escenario concreto, sus 227 mm reparten el peso corporal sobre una superficie enorme y sus elastómeros hacen las veces de mini suspensión.",
+      "queryES": "selle royal respiro relaxed",
+      "queryUS": "selle royal respiro relaxed saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-saber-si-eres-45-60-o-90-grados",
+      "heading": "Cómo saber tu ángulo de postura (45°, 60° o 90°) antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar un sillín cómodo en Amazon es asumir que 'más ancho y más blando siempre es mejor'. En biomecánica ciclista, la anchura ideal del sillín depende directamente de cuánto inclinas la pelvis hacia delante: cuando vas muy erguido (90°), apoyas la parte más ancha y posterior de los isquiones; conforme inclinas el torso hacia el manillar (60° o 45°), la pelvis rota hacia delante y el peso se traslada a las ramas isquiopubianas, más estrechas.",
+        "Si montas un Respiro Relaxed de 227 mm en una bicicleta híbrida o MTB donde vas inclinado a 45°, el borde lateral ancho del sillín golpeará constantemente tus muslos en cada pedalada y provocará rozaduras dolorosas en menos de media hora. Mira simplemente dónde queda tu manillar respecto al sillín para acertar a la primera."
+      ],
+      "table": {
+        "caption": "Guía visual rápida para elegir tu Selle Royal Respiro",
+        "headers": [
+          "Altura manillar vs sillín",
+          "Ángulo de espalda",
+          "Versión Respiro correcta",
+          "Ejemplos de bicicleta"
+        ],
+        "rows": [
+          [
+            "Manillar igual o más bajo que sillín",
+            "45° (Athletic)",
+            "Respiro Athletic (163 mm)",
+            "MTB recreativa, híbrida rápida, fitness"
+          ],
+          [
+            "Manillar 3–8 cm por encima del sillín",
+            "60° (Moderate)",
+            "Respiro Moderate (182 mm)",
+            "Trekking, urbana moderna, e-bike mixta"
+          ],
+          [
+            "Manillar muy alto curvado hacia atrás",
+            "90° (Relaxed)",
+            "Respiro Relaxed (227 mm)",
+            "Bici holandesa, cruiser, paseo erguido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnologia-royalgel-ventilacion-cool-xsenium",
+      "heading": "Qué aporta realmente el Royalgel, el canal ventilado y el Cool Xsenium",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las fundas de gel baratas o los sillines de espuma blanda que se hunden por completo hasta tocar la carcasa dura tras dos meses de uso, el Royalgel es una matriz tridimensional de poliuretano que no envejece ni se aplasta de forma permanente. Distribuye la presión hacia los lados y reduce hasta un 40 % los picos de presión sobre los huesos isquiáticos.",
+        "A ello se suman dos detalles pensados para la calle real: el canal central perforado con rejilla inferior permite que el aire circule mientras pedaleas, reduciendo la sudoración en días de 30 °C, y la tecnología sellada Royal Vacuum impide que entre agua por las costuras si llueve, evitando que el sillín te moje los pantalones al día siguiente."
+      ],
+      "callout": {
+        "label": "Sistema ICS integrado en la parte trasera",
+        "text": "Todos los Selle Royal Respiro incluyen bajo la cola una pequeña tapa extraíble con el sistema de clip integrado (ICS): permite encajar en un clic bolsas de sillín o luces traseras compatibles de Selle Royal sin usar velcros."
+      }
+    },
+    {
+      "id": "compatibilidad-railes-y-ajuste-inclinacion",
+      "heading": "Compatibilidad de raíles, montaje y ajuste de inclinación",
+      "level": 2,
+      "paragraphs": [
+        "Las tres versiones del Selle Royal Respiro utilizan raíles tubulares estándar de acero de 7 mm con escala graduada milimétrica en los laterales, por lo que son compatibles al 100 % con cualquier tija de sillín moderna de aluminio, acero o carbono con nuez estándar de uno o dos tornillos.",
+        "Al instalarlo, utiliza un nivel de burbuja (o la app de nivel del móvil sobre una tabla rígida apoyada de punta a cola) para dejarlo completamente horizontal a 0 grados. Si montas la versión Moderate o Relaxed en una bicicleta muy erguida y notas que resbalas ligeramente hacia delante al frenar, puedes elevar apenas 1 grado la punta para anclar mejor los isquiones."
+      ],
+      "bullets": [
+        "Raíles universales de 7 mm redondos (no válidos únicamente para tijas antiguas de vela sin nuez si no compras nuez aparte).",
+        "Par de apriete recomendado en la nuez de la tija: 6–8 Nm.",
+        "Protectores laterales integrados que evitan que la cubierta se rasgue al apoyar la bici."
+      ]
+    },
+    {
+      "id": "veredicto-selle-royal-respiro",
+      "heading": "Veredicto: para quién es el Selle Royal Respiro y cuándo elegir un sillín deportivo",
+      "level": 2,
+      "paragraphs": [
+        "El Selle Royal Respiro (especialmente en versión Moderate de 60° o Athletic de 45°) es la mejor actualización de confort por menos de 60 € en Amazon si usas la bicicleta para ir a trabajar sin culotte, haces cicloturismo tranquilo o sufres el sillín duro de fábrica de una bicicleta eléctrica urbana.",
+        "Por el contrario, si haces rutas deportivas de carretera o gravel de más de 3 horas con culotte de badana, un sillín de 450–500 gramos con gel grueso acabará generando más fricción interna y pérdida de eficiencia que un sillín firme anatómico como el Selle Italia SLR Boost o el Brooks Cambium C17."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu Selle Royal Respiro en Amazon sin equivocarte de versión",
+    "paragraphs": [
+      "Al buscar el Selle Royal Respiro en Amazon verás que coexisten las tres denominaciones (Athletic, Moderate, Relaxed) y, en algunos vendedores, referencias antiguas divididas en Hombre y Mujer. Hoy en día el criterio más fiable es fijarse en los milímetros de anchura publicados en la ficha: 163 mm para Athletic, 182 mm para Moderate y 227 mm para Relaxed.",
+      "Si dudas entre Athletic y Moderate porque tu bicicleta híbrida tiene el manillar aproximadamente a la misma altura que el sillín, pregúntate cuánto tiempo pasas pedaleando seguido: para salidas rápidas y deportivas con ropa técnica elige el Athletic (163 mm); para trayectos relajados en vaqueros o e-bike urbana elige el Moderate (182 mm)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El canal central abierto del Selle Royal Respiro deja pasar agua si el suelo está mojado?",
+      "answer": "La abertura central cuenta con una rejilla inferior de ventilación diseñada para dejar pasar el aire pero frenar salpicaduras directas; no obstante, si ruedas bajo lluvia intensa sin guardabarros trasero, la rueda puede proyectar agua hacia arriba, por lo que en uso urbano invernal conviene llevar guardabarros."
+    },
+    {
+      "question": "¿Sirve el Selle Royal Respiro para una bicicleta estática o de spinning en casa?",
+      "answer": "Sí, siempre que tu bicicleta estática utilice una tija con abrazadera estándar para raíles de 7 mm (como la mayoría de bicis de spinning y estáticas modernas). Para estáticas con postura erguida suele funcionar muy bien la versión Moderate."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el Selle Royal Respiro y el Selle Royal Freeway o Lookin?",
+      "answer": "El Respiro añade específicamente el canal central de ventilación abierta y la cubierta reflectante solar Cool Xsenium, lo que lo hace notablemente más fresco en verano y alivia mejor la presión perineal que el Freeway (espuma estándar) o el Lookin (gel con ventana cerrada)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "normativa-luces-bicicleta-espana-dgt-parpadeante"
+  ],
+  "wordCount": 1780,
+  "readTime": "9 min de lectura"
+}

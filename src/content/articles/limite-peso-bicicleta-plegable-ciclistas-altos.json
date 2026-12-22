@@ -1,0 +1,183 @@
+{
+  "id": 251,
+  "slug": "limite-peso-bicicleta-plegable-ciclistas-altos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Bicicletas Plegables para Ciclistas Altos (>1,85 m) o +100 kg: Qué Revisar",
+  "metaDescription": "Longitud real de tija telescópica, resistencia de la bisagra central y límites de carga homologados en plegables de aluminio y acero.",
+  "primaryKeyword": "limite peso bicicleta plegable ciclistas altos",
+  "secondaryKeywords": [
+    "limite peso bicicleta plegable ciclistas altos espana",
+    "limite peso bicicleta plegable ciclistas altos latinoamerica",
+    "guia practica limite peso bicicleta plegable ciclistas altos"
+  ],
+  "amazonBrandsModels": [
+    "Dahon Mariner D8",
+    "Brooks England B17"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Bicicleta Plegable Urbana / Intermodal",
+    "sizingStandard": "Peso máx. ciclista típico: 100–105 kg | Tija extra-larga: 580–650 mm",
+    "compatibility": "Cuadros de aluminio hidroformado o acero cromoly con bisagra forjada",
+    "keyAlert": "Nunca excedas la marca límite de extracción de una tija extralarga de 580 mm: el brazo de palanca de un ciclista alto puede fisurar el tubo del sillín."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de bicicletas plegables comerciales tienen un límite máximo homologado de 100 a 105 kg (incluyendo mochila) y una estatura recomendada hasta 1,85–1,90 m. Si mides más de 1,85 m o pesas más de 100 kg, verifica tres puntos críticos: que monte tija de sillín de 580 a 650 mm (o telescópica), manillar regulable en altura con potencia telescópica y bisagra central forjada con doble bloqueo (como en Dahon o Tern), evitando modelos baratos de cierre simple.",
+  "products": [
+    {
+      "name": "Dahon Mariner D8 Bicicleta Plegable 20\"",
+      "badge": "Referencia robusta hasta 105 kg y 1,93 m",
+      "bestFor": "Ciclistas altos (hasta 1,93 m) que buscan una plegable ligera y resistente a la corrosión.",
+      "priceRange": "650 – 790 € / $",
+      "keySpecs": [
+        "Cuadro de aluminio Dalloy Sonus con bisagra forjada Lattice",
+        "Tija de sillín extralarga de 580 mm y potencia telescópica regulable",
+        "Rango de estatura oficial del fabricante: 1,42 m a 1,93 m",
+        "Peso máximo recomendado de ciclista + carga: 105 kg"
+      ],
+      "pros": [
+        "Bisagra central rígida sin crujidos bajo ciclistas corpulentos",
+        "Acabado marino resistente a lluvia y humedad costera"
+      ],
+      "cons": [
+        "Si superas 1,94 m necesitarás añadir una tija extendida de 650 mm o sillín alto"
+      ],
+      "analysis": "La Dahon Mariner D8 es uno de los pocos modelos de 20 pulgadas que declara de forma transparente un rango útil real hasta 1,93 m de estatura y 105 kg de peso máximo. Su tija de 33,9 × 580 mm ofrece suficiente diámetro para no flexar en exceso con ciclistas altos, y su potencia telescópica permite subir el manillar para no ir encogido.",
+      "queryES": "Dahon Mariner D8 bicicleta plegable",
+      "queryUS": "Dahon Mariner D8 folding bike"
+    },
+    {
+      "name": "Brooks England B17 Sillín de Cuero",
+      "badge": "Confort extra para ciclistas pesados",
+      "bestFor": "Ciclistas de +95 kg en bicicletas plegables que sufren hundimiento rápido en sillines de espuma.",
+      "priceRange": "95 – 120 € / $",
+      "keySpecs": [
+        "Piel curtida vegetal de 5 mm de espesor que se amolda a tus isquiones",
+        "Chasis de acero negro resistente sin plásticos frágiles",
+        "Ancho generoso de 175 mm ideal para postura erguida urbana",
+        "Tornillo frontal de tensión para reajustar la firmeza con los años"
+      ],
+      "pros": [
+        "No se deforma ni pierde soporte con ciclistas de más de 100 kg",
+        "Gana unos milímetros extra de altura útil frente a sillines planos finos"
+      ],
+      "cons": [
+        "Requiere funda impermeable si aparcas bajo lluvia y 300 km de adaptación inicial"
+      ],
+      "analysis": "En una bicicleta plegable con postura erguida, los ciclistas de más de 95-100 kg aplastan en pocos meses la espuma blanda de los sillines de serie, terminando sentados sobre la base plástica. El Brooks B17 de cuero tensado soporta cargas altas sin perder elasticidad y reparte el peso de forma uniforme durante años.",
+      "queryES": "Brooks B17 sillin cuero",
+      "queryUS": "Brooks England B17 leather saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limite-peso-homologado-plegables",
+      "heading": "Por qué casi todas las plegables marcan 100-105 kg de límite (y qué pasa si lo superas)",
+      "level": 2,
+      "paragraphs": [
+        "El límite de peso máximo declarado por fabricantes como Dahon, Tern o Brompton (habitualmente 100, 105 o 110 kg sumando ciclista y mochila) responde a las pruebas de fatiga de la norma ISO 4210 sobre dos puntos críticos: la bisagra central del cuadro y la tija extralarga del sillín.",
+        "A diferencia de una bicicleta convencional con triángulo cerrado rígido, una plegable concentra todo el esfuerzo de flexión en un único tubo horizontal partido por una bisagra y en una tija de aluminio de casi 60 centímetros que actúa como una enorme palanca. Superar de forma habitual el límite de peso rodando por baches o bajando bordillos sentado acelera la aparición de holguras en el cierre central o grietas en el tubo del sillín."
+      ]
+    },
+    {
+      "id": "tija-extralarga-y-altura-manillar",
+      "heading": "Checklist para ciclistas altos (>1,85 m): longitud de tija y alcance",
+      "level": 2,
+      "paragraphs": [
+        "Si mides más de 1,85 m, el primer problema no es solo el peso, sino lograr la extensión correcta de rodilla (entrepierna × 0,885) sin sacar la tija por encima de la marca de seguridad. Muchas plegables baratas de supermercado montan tijas cortas de 450-500 mm válidas solo hasta 1,75 m de estatura.",
+        "Para rodar cómodo por encima de 1,85 m, asegúrate de que la tija mida al menos 580 o 600 mm (como las estándar de 33,9 mm de Dahon y Tern) o busca modelos compatibles con tija telescópica de doble tramo. Igualmente importante es que la potencia del manillar sea regulable en altura para evitar ir excesivamente agachado sobre un cuadro corto."
+      ],
+      "bullets": [
+        "Mide tu entrepierna × 0,885 y compáralo con la distancia máxima pedalier-sillín declarada.",
+        "Evita bicicletas plegables de rueda de 14\" o 16\" si mides más de 1,85 m: la geometría queda demasiado corta.",
+        "Valora ruedas de 20\" o 24\" (como Tern Node o Dahon Briza) para mayor estabilidad."
+      ]
+    },
+    {
+      "id": "tabla-plegables-peso-estatura",
+      "heading": "Tabla de referencia: límites reales de carga y estatura en plegables",
+      "level": 2,
+      "paragraphs": [
+        "Compara los rangos oficiales de estatura y carga máxima habitual según el tipo de construcción de la bicicleta plegable."
+      ],
+      "table": {
+        "caption": "Límites de estatura y peso máximo recomendado según categoría de bicicleta plegable",
+        "headers": [
+          "Categoría / Rueda",
+          "Estatura máx. cómoda",
+          "Peso máx. total (ciclista + carga)",
+          "Punto crítico a vigilar"
+        ],
+        "rows": [
+          [
+            "Plegable barata 16\"/20\" (< 300 €)",
+            "1,75 – 1,80 m",
+            "85 – 95 kg",
+            "Tija corta y bisagra sencilla propensa a holguras"
+          ],
+          [
+            "Plegable aluminio calidad 20\" (Dahon/Tern)",
+            "1,90 – 1,93 m",
+            "105 kg",
+            "Usar tija de 580 mm respetando marca MIN INSERT"
+          ],
+          [
+            "Brompton (Acero + Tija Telescópica)",
+            "1,98 m (con tija telescópica)",
+            "110 kg",
+            "Pedir versión Extended o Telescopic Seatpost"
+          ],
+          [
+            "Plegable reforzada rueda 24\" / 26\"",
+            "1,95 – 2,00 m",
+            "110 – 120 kg",
+            "Menos compacta en maletero, pero mucho más estable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "habitos-proteger-bisagra-y-radios",
+      "heading": "4 hábitos para alargar la vida de una plegable si pesas más de 95 kg",
+      "level": 2,
+      "paragraphs": [
+        "Si estás cerca o ligeramente por encima de los 100 kg y ya tienes una bicicleta plegable, puedes reducir muchísimo el estrés mecánico adoptando hábitos sencillos: levanta ligeramente los glúteos del sillín al pasar por baches, vías de tranvía o adoquines para que tus piernas absorban el golpe en lugar de la tija; revisa cada mes el apriete del cierre de la bisagra central; y mantén los neumáticos hinchados cerca del máximo recomendado en el flanco para evitar llantazos en ruedas pequeñas de 20 pulgadas."
+      ],
+      "callout": {
+        "label": "Alternativa si superas los 115 kg",
+        "text": "Si pesas más de 115 kg y no necesitas plegarla a diario para subir al metro, una bicicleta urbana rígida de rueda 26\" o 28\" con cuadro cerrado de aluminio o acero soporta cargas de 130-140 kg sin sufrir fatiga en bisagras."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El límite de 105 kg incluye el peso de la propia bicicleta?",
+      "answer": "No, salvo que el manual indique «peso bruto total», el límite de 105 kg suele referirse al peso máximo del ciclista más el equipaje (mochila o alforjas). En caso de duda, consulta el manual del fabricante para confirmar si es Max Rider Weight."
+    },
+    {
+      "question": "¿Puedo poner una tija de sillín de carbono más larga en mi bicicleta plegable?",
+      "answer": "Es muy desaconsejable en plegables económicas porque los tubos de asiento de 33,9 mm sufren mucha palanca y las tijas de carbono baratas de esa medida pueden agrietarse al apretar el cierre rápido cada día al plegar la bici. Mejor usa aluminio reforzado."
+    },
+    {
+      "question": "¿Las ruedas de 20 pulgadas aguantan bien a un ciclista de 105 kg?",
+      "answer": "Curiosamente, una rueda pequeña de 20 pulgadas con 28 o 32 radios es estructuralmente más rígida y resistente lateralmente que una rueda grande de 28 pulgadas. Solo exige vigilar la presión del aire para evitar pinchazos por pellizco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "moma-bikes-gtt-29-analisis-opiniones"
+  ],
+  "wordCount": 1173,
+  "readTime": "6 min de lectura"
+}

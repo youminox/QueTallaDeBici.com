@@ -1,0 +1,246 @@
+{
+  "id": 202,
+  "slug": "mejores-bicicletas-electricas-hitway-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Mejores Bicicletas Eléctricas Hitway en Amazon: BK5, BK6, BK15 y BK27",
+  "metaDescription": "Desglosamos toda la gama de e-bikes Hitway vendidas en Amazon: urbana, plegable, fat-bike y MTB para saber qué modelo encaja con tu ruta.",
+  "primaryKeyword": "mejores bicicletas electricas hitway modelos",
+  "secondaryKeywords": [
+    "mejores bicicletas electricas hitway modelos espana",
+    "mejores bicicletas electricas hitway modelos latinoamerica",
+    "comparativa mejores bicicletas electricas hitway modelos amazon"
+  ],
+  "amazonBrandsModels": [
+    "Hitway BK5",
+    "Hitway BK6S",
+    "Hitway BK15",
+    "Hitway BK27"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Urbana Plegable / Fat-Bike / MTB Eléctrica",
+    "sizingStandard": "Talla única ajustable (1,55 m – 1,90 m según modelo y tija)",
+    "compatibility": "EPAC UE 250 W / 25 km/h · Baterías extraíbles 36V / 48V",
+    "keyAlert": "La nomenclatura de Hitway cambia radicalmente de rueda y formato entre modelos: BK5 es 16\" urbana, BK6S es 20\" Fat, y BK15/BK27 son de cuadro completo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Hitway en Amazon, la Hitway BK5 es la mejor opción económica y compacta para trayectos urbanos cortos y maletero pequeño. Si buscas plegable de 20 pulgadas más cómoda sobre baches y con 7 marchas, elige la Hitway BK6S. Para rutas mixtas por pistas de tierra sin necesidad de plegar la bici, las Hitway BK15 (26\") y BK27 (27,5\"/29\") ofrecen mayor estabilidad y autonomía.",
+  "comparisonTable": {
+    "caption": "Comparativa de los cuatro modelos clave de bicicletas eléctricas Hitway en Amazon",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Rueda",
+      "Batería",
+      "Marchas",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Hitway BK5",
+        "Plegable compacta",
+        "16\"",
+        "36 V 8,4 Ah (302 Wh)",
+        "1 velocidad (Single)",
+        "21,5 kg"
+      ],
+      [
+        "Hitway BK6S",
+        "Plegable Fat-Tire",
+        "20\" × 3.0 / 4.0",
+        "36 V 11,2 Ah (403 Wh)",
+        "Shimano 7v",
+        "26,5 kg"
+      ],
+      [
+        "Hitway BK15",
+        "MTB rígida urbana/pista",
+        "26\" × 2.1",
+        "36 V 12 Ah (432 Wh)",
+        "Shimano 7v",
+        "24,5 kg"
+      ],
+      [
+        "Hitway BK27",
+        "MTB / Trekking cuadro alto",
+        "27,5\" / 28\"",
+        "36 V 12–15 Ah",
+        "Shimano 7v",
+        "25,0 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hitway BK5",
+      "badge": "Más compacta y económica",
+      "bestFor": "Desplazamientos urbanos de 5 a 15 km diarios y guardado en pisos o maleteros pequeños",
+      "priceRange": "540 – 650 € / $",
+      "keySpecs": [
+        "Ruedas de 16 pulgadas con cuadro plegable de acero al carbono",
+        "Motor 250 W EPAC y batería extraíble de 36 V 8,4 Ah (302 Wh)",
+        "Transmisión single-speed (sin cambio trasero)",
+        "Frenos de disco mecánicos, portabultos y guardabarros incluidos"
+      ],
+      "pros": [
+        "La Hitway más barata y fácil de guardar en espacio reducido",
+        "Sin cambio de marchas que se desajuste o rompa en el metro/maletero",
+        "Batería desmontable con llave para cargar cómodamente en casa"
+      ],
+      "cons": [
+        "Al no tener marchas, en cuestas muy empinadas exige pedalear fuerte",
+        "Rueda de 16\" transmite más los baches que una 20\" o 26\""
+      ],
+      "analysis": "La Hitway BK5 es la puerta de entrada más popular de la marca en Amazon España y Europa. Su tamaño contenido de 16 pulgadas la hace ideal para recorrer los últimos 5 kilómetros entre la estación de cercanías y el trabajo o moverse por barrios llanos con carril bici. Al prescindir de desviador trasero, resulta muy sencilla de mantener. Sin embargo, sus 302 Wh de batería y la ausencia de marchas limitan su uso a terrenos urbanos moderados y distancias de 35–45 km por carga.",
+      "queryES": "Hitway BK5 bicicleta electrica plegable",
+      "queryUS": "Hitway BK5 folding electric bike"
+    },
+    {
+      "name": "Hitway BK6S",
+      "badge": "Plegable todoterreno 20\"",
+      "bestFor": "Quienes necesitan plegado para el coche pero ruedan por adoquines, grava o cuestas",
+      "priceRange": "720 – 850 € / $",
+      "keySpecs": [
+        "Neumáticos anchos de 20\" × 3.0 pulgadas con horquilla delantera con suspensión",
+        "Cambio Shimano de 7 velocidades",
+        "Batería extraíble de 36 V 11,2 Ah (403 Wh)",
+        "Cuadro plegable con paso bajo (step-through) cómodo para subir y bajar"
+      ],
+      "pros": [
+        "Neumáticos de 3 pulgadas que absorben muy bien adoquines y pistas de tierra",
+        "Cambio de 7 velocidades que sí permite afrontar cuestas duras y pedalear rápido",
+        "Cuadro bajo muy accesible para distintas estaturas (1,58 a 1,88 m)"
+      ],
+      "cons": [
+        "Pesa unos 26,5 kg: demasiado pesada para subir escaleras a diario",
+        "Plegada ocupa bastante volumen en comparación con la BK5"
+      ],
+      "analysis": "La Hitway BK6S corrige las dos limitaciones de la BK5: añade un cambio Shimano de 7 velocidades y sustituye las ruedas pequeñas de 16\" por neumáticos anchos de 20\" × 3.0\" acompañados de suspensión delantera. El resultado es una bici plegable mucho más estable y cómoda sobre asfalto roto, vías verdes y caminos rurales. Su cuadro abierto sin barra alta facilita subir con ropa de calle. Por su peso (~26,5 kg) está pensada para guardarla en garaje, ascensor o maletero de coche amplio más que para cargarla a pulso.",
+      "queryES": "Hitway BK6S bicicleta electrica plegable",
+      "queryUS": "Hitway BK6S folding electric bike"
+    },
+    {
+      "name": "Hitway BK15",
+      "badge": "MTB eléctrica 26\"",
+      "bestFor": "Pistas forestales, vías verdes y trayectos mixtos sin necesidad de plegado",
+      "priceRange": "750 – 890 € / $",
+      "keySpecs": [
+        "Ruedas de 26 × 2.1 pulgadas con cuadro rígido MTB de aluminio/acero",
+        "Batería integrada extraíble de 36 V 12 Ah (432 Wh)",
+        "Horquilla delantera con suspensión y cambio Shimano 7 velocidades",
+        "Frenos de disco mecánicos de 160 mm y pantalla LCD multifunción"
+      ],
+      "pros": [
+        "Estabilidad y geometría de bicicleta de montaña tradicional mucho más natural",
+        "Mayor autonomía real (50–70 km) gracias a los 432 Wh",
+        "Batería semicamuflada en el tubo diagonal con mejor reparto de pesos"
+      ],
+      "cons": [
+        "No es plegable (requiere trastero, garaje o ascensor grande)",
+        "Frenos mecánicos correctos pero exigibles en descensos largos de tierra"
+      ],
+      "analysis": "Si no necesitas plegar la bicicleta para meterla en el tren o en el maletero, la Hitway BK15 ofrece una experiencia de conducción muy superior a cualquier plegable. Sus ruedas de 26 pulgadas superan raíces, bordillos y baches con naturalidad, y la batería de 432 Wh integrada en el tubo inferior centra el peso entre ambas ruedas, haciendo que la dirección sea predecible y estable incluso a 25 km/h sobre grava compacta.",
+      "queryES": "Hitway BK15 bicicleta electrica montana",
+      "queryUS": "Hitway BK15 electric mountain bike"
+    },
+    {
+      "name": "Hitway BK27",
+      "badge": "Mejor para ciclistas altos",
+      "bestFor": "Rutas largas de trekking, caminos rurales y usuarios de más de 1,75 m",
+      "priceRange": "800 – 960 € / $",
+      "keySpecs": [
+        "Ruedas grandes de 27,5\" o 28\" según edición",
+        "Batería de 36 V 12–15 Ah con buena autonomía para rutas de fin de semana",
+        "Transmisión Shimano de 7 velocidades y horquilla con suspensión",
+        "Guardabarros, luz LED conectada y portabultos trasero en muchas variantes"
+      ],
+      "pros": [
+        "La Hitway con mejor postura y desarrollo para ciclistas de 1,75 a 1,92 m",
+        "Rueda grande que mantiene la inercia en pistas llanas y carretera",
+        "Estética híbrida trekking muy polivalente"
+      ],
+      "cons": [
+        "Poco manejable para personas por debajo de 1,65 m",
+        "Peso en torno a 25 kg en orden de marcha"
+      ],
+      "analysis": "La Hitway BK27 es la opción más madura de la marca para quienes buscan una bicicleta eléctrica convencional de rueda grande (27,5\" o 28\" según versión de catálogo) capaz de cubrir rutas de 50–80 km por vías verdes y carreteras secundarias. Su geometría resulta mucho más agradecida para ciclistas altos (> 1,78 m) que los modelos plegables de 16\" o 20\", evitando la sensación de llevar las rodillas altas.",
+      "queryES": "Hitway BK27 bicicleta electrica",
+      "queryUS": "Hitway BK27 electric bike"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-entender-gama-hitway",
+      "heading": "Cómo entender la gama Hitway sin confundirse de modelo en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Hitway comercializa decenas de referencias muy parecidas en Amazon, pero su catálogo real se divide claramente en dos familias: bicicletas plegables urbanas (BK5, BK6S) y bicicletas de cuadro rígido completo tipo MTB/trekking (BK15, BK27). Elegir una plegable si no vas a plegarla nunca añade peso en las bisagras y reduce la estabilidad por el tamaño de rueda.",
+        "Todos los modelos vendidos oficialmente en Amazon España cumplen la normativa EPAC (motor de 250 W nominales y corte de asistencia a 25 km/h), aunque conviene comprobar siempre el título del vendedor para asegurarse de que no se trata de una versión sin limitador destinada a otro mercado."
+      ],
+      "callout": {
+        "label": "Revisión obligatoria al recibirla",
+        "text": "Todas las Hitway llegan premontadas al 85 %: revisa el apriete de la potencia, centra las pinzas de freno de disco mecánicas y carga la batería al 100 % antes de la primera salida."
+      }
+    },
+    {
+      "id": "autonomia-real-baterias-hitway",
+      "heading": "Autonomía real de las baterías Hitway (302 Wh vs 432 Wh)",
+      "level": 2,
+      "paragraphs": [
+        "En las fichas de Amazon es habitual leer autonomías máximas de 70 a 90 km, pero esa cifra se mide en llano con un ciclista de 65 kg en el nivel de asistencia 1. En condiciones reales de ciudad con semáforos, alguna cuesta y nivel de asistencia 2–3, calcula aproximadamente 1 km por cada 7–8 Wh de batería.",
+        "Así, la Hitway BK5 (302 Wh) entrega unos 35–42 km reales; la BK6S (403 Wh) ronda 48–58 km; y las BK15/BK27 (432–540 Wh) se mueven cómodamente entre 55 y 75 km por carga."
+      ],
+      "bullets": [
+        "Usa el nivel 1–2 en llano para estirar la autonomía y sube al 3–5 solo en cuestas.",
+        "Mantén las cubiertas bien hinchadas (3,0–3,5 bar en urbana; 2,0–2,4 bar en fat/MTB) para no gastar batería extra."
+      ]
+    },
+    {
+      "id": "tallas-y-estatura-recomendada",
+      "heading": "Qué Hitway elegir según tu estatura y espacio de guardado",
+      "level": 2,
+      "paragraphs": [
+        "Al ser bicicletas de talla única, la altura mínima y máxima de usuario cambia según el diámetro de rueda. Si mides entre 1,55 m y 1,70 m, la BK5 y la BK6S de cuadro bajo ofrecen la mayor confianza al apoyar los pies en los semáforos.",
+        "Si superas el 1,78 m, las ruedas grandes de la BK15 (26\") y especialmente la BK27 (27,5\"/28\") proporcionan una postura mucho más natural y ergonómica para pedalear sin sobrecargar las rodillas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido para elegir tu Hitway en Amazon",
+    "paragraphs": [
+      "Si necesitas meter la bici en el maletero del coche o en un piso pequeño y tu ciudad es mayormente llana, la Hitway BK5 es la compra más barata y práctica. Si quieres plegado pero con marchas de 7 velocidades, suspensión y cubiertas anchas para adoquines o cuestas, da el salto a la Hitway BK6S.",
+      "Si dispones de garaje o trastero y buscas una bicicleta eléctrica estable para rutas de fin de semana por pistas y carretera secundaria, elige la Hitway BK15 (si buscas 26\" manejable) o la Hitway BK27 (si mides más de 1,75 m)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las bicicletas eléctricas Hitway cumplen la normativa DGT en España?",
+      "answer": "Sí, las versiones europeas vendidas en Amazon España montan motor de 250 W limitado a 25 km/h con sensor de pedaleo (EPAC), por lo que circulan legalmente como bicicletas convencionales sin matrícula ni seguro obligatorio."
+    },
+    {
+      "question": "¿Se puede extraer la batería para cargarla dentro de casa?",
+      "answer": "Sí, los cuatro modelos (BK5, BK6S, BK15 y BK27) cuentan con batería extraíble asegurada con llave para que puedas dejar la bici en el garaje y subir solo la batería al enchufe de casa."
+    },
+    {
+      "question": "¿Qué mantenimiento básico necesitan tras los primeros 200 kilómetros?",
+      "answer": "Al llevar frenos de disco mecánicos por cable, es normal que tras las primeras salidas el cable se estire ligeramente: basta girar media vuelta el tensor de la maneta o ajustar la pinza. También conviene revisar la presión de las ruedas cada dos semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "pro-bike-tool-llave-dinamometrica-analisis"
+  ],
+  "wordCount": 1549,
+  "readTime": "8 min de lectura"
+}

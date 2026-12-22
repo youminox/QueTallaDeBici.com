@@ -1,0 +1,214 @@
+{
+  "id": 151,
+  "slug": "engwe-ep-2-pro-bicicleta-electrica-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Engwe EP-2 Pro: Análisis Técnico, Normativa 250W y Opiniones",
+  "metaDescription": "Análisis de la fat-bike eléctrica plegable Engwe EP-2 Pro: versión europea 250W vs americana, peso, altura mínima recomendada y alternativas.",
+  "primaryKeyword": "engwe ep 2 pro bicicleta electrica analisis",
+  "secondaryKeywords": [
+    "engwe ep 2 pro bicicleta electrica analisis espana",
+    "engwe ep 2 pro bicicleta electrica analisis latinoamerica",
+    "comparativa engwe ep 2 pro bicicleta electrica analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Engwe EP-2 Pro",
+    "Hitway BK6S",
+    "Fiido M1 Pro"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "E-Bike Plegable Fat-Tire (Urbana / Pistas)",
+    "sizingStandard": "Talla única (162–195 cm) · Ruedas 20×4.0\" · Peso ~30 kg",
+    "compatibility": "Versión UE 250 W / 25 km/h (EPAC) vs Versión US 750 W",
+    "keyAlert": "Comprueba siempre en la ficha de Amazon que el motor sea de 250 W sin acelerador activo si vas a circular por vías públicas en España o la UE."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Engwe EP-2 Pro es una bicicleta eléctrica plegable con ruedas anchas de 20×4,0 pulgadas orientada a quien busca estabilidad en asfalto roto, pistas de tierra y gran autonomía (48 V / 13 Ah), asumiendo un peso elevado cercano a los 30 kg. Para circular legalmente como bicicleta en España y Europa debes adquirir su versión homologada de 250 W limitada a 25 km/h; frente a rivales como la Hitway BK6S o la Fiido M1 Pro destaca por su robustez general y buena capacidad de carga.",
+  "comparisonTable": {
+    "caption": "Engwe EP-2 Pro frente a sus principales rivales fat-bike plegables en Amazon",
+    "headers": [
+      "Modelo",
+      "Motor (UE / US)",
+      "Batería",
+      "Peso aprox.",
+      "Estatura recomendada"
+    ],
+    "rows": [
+      [
+        "Engwe EP-2 Pro",
+        "250 W (UE) / 750 W (US)",
+        "48 V 13 Ah (624 Wh)",
+        "30 kg",
+        "162 – 195 cm"
+      ],
+      [
+        "Hitway BK6S",
+        "250 W (UE)",
+        "48 V 11,2 Ah (537 Wh)",
+        "27 kg",
+        "160 – 190 cm"
+      ],
+      [
+        "Fiido M1 Pro",
+        "250 W (UE) / 500 W (US)",
+        "48 V 12,8 Ah (614 Wh)",
+        "26,8 kg",
+        "160 – 195 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Engwe EP-2 Pro",
+      "badge": "Modelo protagonista analizado",
+      "bestFor": "Desplazamientos mixtos ciudad-campo, autocaravanas y ciclistas entre 1,62 y 1,95 m",
+      "priceRange": "950 – 1.100 € / $",
+      "keySpecs": [
+        "Cuadro plegable de aluminio con batería integrada extraíble de 48 V 13 Ah (624 Wh)",
+        "Neumáticos Fat-Tire de 20×4,0 pulgadas con horquilla delantera con bloqueo",
+        "Transmisión Shimano Tourney de 7 velocidades y frenos de disco mecánicos de 160 mm",
+        "Portabultos trasero integrado, guardabarros metálicos y luz LED delantera/trasera"
+      ],
+      "pros": [
+        "Estabilidad sobresaliente sobre adoquines, baches, arena compacta y vías verdes",
+        "Batería de 624 Wh con autonomía real de 50–80 km según nivel de asistencia",
+        "Tija larga y potencia regulable que se adaptan bien a estaturas altas hasta 1,95 m"
+      ],
+      "cons": [
+        "Peso cercano a 30 kg que dificulta subirla por escaleras sin ascensor",
+        "Frenos de disco mecánicos de serie algo justos para su inercia (requieren ajuste periódico)"
+      ],
+      "analysis": "La Engwe EP-2 Pro se ha convertido en una de las bicicletas eléctricas plegables más populares de Amazon por una razón sencilla: ofrece sensaciones de bicicleta grande en un formato que cabe en el maletero de un coche familiar o en el garaje de una autocaravana. Sus neumáticos de 4 pulgadas actúan como un colchón natural frente a bordillos, raíles de tranvía y pistas de grava, trabajando junto a la horquilla delantera con suspensión. Su punto crítico es el peso: con 30 kg en báscula, el plegado sirve para guardarla o transportarla en vehículo, pero no para subir tres pisos a pulso todos los días ni para entrar cómodamente en metro en hora punta. En cuanto a ergonomía, su barra de acceso relativamente baja y la amplia regulación de tija y manillar permiten pedalear con comodidad desde 1,62 m hasta 1,95 m, aunque personas por debajo de 1,60 m pueden notar el manillar algo alto y lejano.",
+      "queryES": "Engwe EP-2 Pro bicicleta electrica 250W",
+      "queryUS": "Engwe EP-2 Pro folding electric bike"
+    },
+    {
+      "name": "Hitway BK6S",
+      "badge": "Alternativa económica más ligera",
+      "bestFor": "Quienes buscan estética fat-bike plegable ahorrando unos euros y 3 kg de peso",
+      "priceRange": "750 – 880 € / $",
+      "keySpecs": [
+        "Motor trasero de 250 W homologado EPAC limitado a 25 km/h",
+        "Batería extraíble de 48 V 11,2 Ah (537 Wh) con llave de seguridad",
+        "Ruedas de 20×4,0 pulgadas con llantas de radios convencionales",
+        "Peso aproximado de 27 kg y transmisión Shimano de 7 marchas"
+      ],
+      "pros": [
+        "Precio habitualmente 150–200 €/$ inferior a la Engwe EP-2 Pro",
+        "Tres kilos más manejable al plegar y cargar en el maletero",
+        "Cumple normativa europea de 250 W sin complicaciones"
+      ],
+      "cons": [
+        "Batería de menor capacidad (537 Wh frente a 624 Wh)",
+        "Acabados de soldaduras y pantalla LCD algo más básicos"
+      ],
+      "analysis": "La Hitway BK6S es la rival directa por precio si te atrae el concepto fat-bike plegable pero no quieres pasar de los 900 €/$. Ahorra unos tres kilos frente a la Engwe EP-2 Pro y equipa llantas tradicionales de radios en lugar de aleación de magnesio, lo que facilita reparar o centrar una rueda en cualquier taller de barrio. Su batería de 11,2 Ah ofrece algo menos de autonomía en recorridos con desnivel, pero para trayectos urbanos diarios de 15–25 km cumple con solvencia.",
+      "queryES": "Hitway BK6S bicicleta electrica plegable",
+      "queryUS": "Hitway folding fat tire electric bike"
+    },
+    {
+      "name": "Fiido M1 Pro",
+      "badge": "Alternativa con doble suspensión",
+      "bestFor": "Uso más campero en pistas bacheadas gracias a su amortiguador trasero",
+      "priceRange": "950 – 1.150 € / $",
+      "keySpecs": [
+        "Doble suspensión (horquilla delantera + amortiguador trasero de muelle)",
+        "Batería de 48 V 12,8 Ah integrada dentro del tubo principal",
+        "Neumáticos de 20×4,0 pulgadas con taco mixto off-road",
+        "Peso contenido para su categoría (~26,8 kg)"
+      ],
+      "pros": [
+        "Amortiguador trasero real que mejora el confort en caminos rotos",
+        "Más ligera que la Engwe pese a llevar doble suspensión",
+        "Estética integrada con batería oculta en el cuadro"
+      ],
+      "cons": [
+        "No incluye portabultos ni guardabarros completos de serie en todas las versiones",
+        "La versión internacional puede superar los 250 W: verifica la etiqueta EPAC"
+      ],
+      "analysis": "Si tu intención es usar la bicicleta principalmente fuera del asfalto, la Fiido M1 Pro añade un amortiguador trasero real que la Engwe EP-2 Pro no tiene. Ese extra se nota al rodar por pistas con piedras sueltas o raíces, manteniendo unos 3 kilos menos en la báscula. A cambio, la Engwe viene más equipada de fábrica para ciudad y cicloturismo ligero al incluir portabultos trasero robusto y guardabarros metálicos envolventes.",
+      "queryES": "Fiido M1 Pro bicicleta electrica",
+      "queryUS": "Fiido M1 Pro folding fat tire ebike"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-250w-espana-ue-vs-america",
+      "heading": "Versión europea de 250W frente a versión americana de 750W: ojo a la legalidad",
+      "level": 2,
+      "paragraphs": [
+        "Este es el punto más importante antes de comprar una Engwe EP-2 Pro. La marca fabrica dos variantes externas casi idénticas: la versión estadounidense/internacional de 750 W con acelerador de puño activo y velocidad hasta 45 km/h, y la versión europea EPAC de 250 W con asistencia únicamente al pedaleo cortada a 25 km/h.",
+        "En España y el resto de la Unión Europea, circular por vía pública con una bicicleta de 750 W o acelerador independiente sin matricularse como ciclomotor L1e-B supone circular sin permiso ni seguro obligatorio, con riesgo de multa e inmovilización. En Estados Unidos, en cambio, 750 W con corte a 20 mph (32 km/h) encaja dentro de la normativa Class 2. Asegúrate siempre de elegir la variante 250 W EPAC si compras para España."
+      ],
+      "callout": {
+        "label": "Verificación en Amazon",
+        "text": "Antes de finalizar el pedido, revisa en el título y descripción que especifique explícitamente '250W' y '25 km/h' según normativa europea EN 15194."
+      }
+    },
+    {
+      "id": "talla-unica-altura-minima-ergonomia",
+      "heading": "Talla única, altura mínima recomendada y postura de pedaleo",
+      "level": 2,
+      "paragraphs": [
+        "Como ocurre en casi todas las bicicletas plegables, la Engwe EP-2 Pro se vende en talla única. Gracias a su tija telescópica larga y al manillar regulable en altura, cubre un rango amplio de ciclistas entre 1,62 m y 1,95 m. Para estaturas de 1,75 m a 1,85 m la postura queda erguida y cómoda, ideal para controlar el tráfico urbano.",
+        "Si mides menos de 1,60 m debes tener precaución: la altura mínima del sillín desde el suelo ronda los 84 cm y el ancho de la rueda trasera más el cuadro plegable obligan a separar algo las piernas al detenerse. Además, con 175 mm de longitud de biela estándar y sensor de cadencia (no de par), conviene llevar el sillín bien ajustado con tu entrepierna para no sobrecargar las rodillas cuando pedaleas sin asistencia."
+      ]
+    },
+    {
+      "id": "rendimiento-real-autonomia-frenos",
+      "heading": "Autonomía real de la batería de 624 Wh y comportamiento de frenos",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes suelen anunciar cifras optimistas de hasta 120 km en modo PAS 1 sobre terreno llano. En condiciones reales de uso mixto (ciudad con semáforos, alguna cuesta y nivel de asistencia 2 o 3 sobre 5), la batería de 48 V y 13 Ah (624 Wh) ofrece de forma realista entre 50 y 75 km por carga, una cifra muy buena gracias a su capacidad generosa.",
+        "El apartado más mejorable del montaje son los frenos de disco mecánicos de 160 mm. Cumplen en llano, pero en bajadas largas con un conjunto que supera los 105 kg sumando bici y ciclista, exigen apretar la maneta con fuerza y tensar el cable cada pocas semanas. Muchos propietarios terminan actualizando las pinzas a discos hidráulicos o semihidráulicos para ganar tacto con un solo dedo."
+      ]
+    },
+    {
+      "id": "veredicto-para-quien-si-y-no",
+      "heading": "Veredicto final: para quién sí es la Engwe EP-2 Pro (y para quién no)",
+      "level": 2,
+      "paragraphs": [
+        "La Engwe EP-2 Pro es una compra acertada si buscas una bicicleta eléctrica robusta para trayectos por carreteras secundarias, caminos de tierra, zonas rurales o para llevar en autocaravana, donde el peso de 30 kg no sea un impedimento diario y valores la estabilidad de las ruedas de 4 pulgadas.",
+        "Por el contrario, si vives en un cuarto piso sin ascensor, necesitas combinar tren de cercanías cada mañana o buscas agilidad ligera por carriles bici estrechos, te conviene descartar las fat-bikes plegables y apostar por una plegable urbana de rueda de 16 o 20 pulgadas estrecha por debajo de 18 kg."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar tu bicicleta eléctrica plegable fat-tire",
+    "paragraphs": [
+      "El primer filtro es legal y geográfico: confirma la potencia homologada en tu país (250 W EPAC en España y UE; hasta 750 W en gran parte de EE. UU.). El segundo filtro es logístico: mide el maletero de tu coche (plegada la Engwe EP-2 Pro mide unos 99 × 55 × 76 cm) y asegúrate de no tener que cargarla a pulso por escaleras.",
+      "Si el peso y la autonomía de 624 Wh encajan con tu rutina y quieres portabultos y guardabarros de serie, la Engwe EP-2 Pro es la más equilibrada. Si prefieres gastar menos sacrificando algo de batería, mira la Hitway BK6S; y si vas a hacer principalmente caminos muy bacheados, la doble suspensión de la Fiido M1 Pro aporta un plus de comodidad trasera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura mínima recomendada para la Engwe EP-2 Pro?",
+      "answer": "Se recomienda a partir de 1,62 m de estatura aproximadamente para poder apoyar la punta de ambos pies con seguridad al detenerte y llegar cómodamente al manillar sin ir demasiado estirado."
+    },
+    {
+      "question": "¿Cuánto pesa exactamente la Engwe EP-2 Pro y cabe en un maletero?",
+      "answer": "Pesa alrededor de 30 kg con la batería montada (unos 26,5 kg si retiras la batería para cargarla). Plegada ocupa aproximadamente 99 × 55 × 76 cm, por lo que cabe en el maletero de la mayoría de SUV, rancheras y coches compactos abatiendo un asiento."
+    },
+    {
+      "question": "¿Es legal la Engwe EP-2 Pro en España?",
+      "answer": "Únicamente la versión europea EPAC con motor limitado a 250 W, asistencia al pedaleo hasta 25 km/h y sin acelerador independiente activo. La versión americana de 750 W no puede circular legalmente por vías públicas españolas como bicicleta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "como-medir-isquiones-casa-elegir-ancho-sillin"
+  ],
+  "wordCount": 1688,
+  "readTime": "9 min de lectura"
+}

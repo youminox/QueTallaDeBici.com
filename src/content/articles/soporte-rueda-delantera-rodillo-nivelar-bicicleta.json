@@ -1,0 +1,169 @@
+{
+  "id": 309,
+  "slug": "soporte-rueda-delantera-rodillo-nivelar-bicicleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Por Qué Necesitas Nivelar la Rueda Delantera en el Rodillo (Evita Dolor de Manos)",
+  "metaDescription": "Cómo un desnivel de 3 cm desplaza tu peso hacia el manillar y modifica el ángulo efectivo del sillín en sesiones indoor largas.",
+  "primaryKeyword": "soporte rueda delantera rodillo nivelar bicicleta",
+  "secondaryKeywords": [
+    "soporte rueda delantera rodillo nivelar bicicleta espana",
+    "soporte rueda delantera rodillo nivelar bicicleta latinoamerica",
+    "guia practica soporte rueda delantera rodillo nivelar bicicleta"
+  ],
+  "amazonBrandsModels": [
+    "Elite Suito-T",
+    "Elite Training Mat"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Rodillo Indoor / Zwift / Entrenamiento en casa",
+    "sizingStandard": "Altura típica de calzo: 20–45 mm según rodillo | Nivelación 0° entre ejes",
+    "compatibility": "Compatible con cubiertas de carretera (23–32c), gravel y MTB 29\"",
+    "keyAlert": "Aunque algunos rodillos direct-drive como el Tacx Neo 2T ya incluyen peana delantera, muchos otros (y todos los de rulos/rueda) dejan la bici caída hacia delante si no colocas un calzo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Necesitas nivelar la rueda delantera en el rodillo porque, al elevar la rueda trasera sobre el soporte, una bicicleta sin calzo delantero queda inclinada hacia abajo unos 2 a 4 centímetros. Ese desnivel desplaza tu centro de gravedad hacia el manillar cargando muñecas y trapecios, y altera el ángulo efectivo del sillín aumentando la presión perineal en sesiones indoor de más de 45 minutos.",
+  "products": [
+    {
+      "name": "Elite Suito-T Rodillo Direct-Drive (incluye soporte delantero)",
+      "badge": "Incluye calzo nivelador en la caja",
+      "bestFor": "Quienes buscan un rodillo de transmisión directa compacto que ya viene con peana delantera",
+      "priceRange": "460 – 560 € / $",
+      "keySpecs": [
+        "Transmisión directa hasta 1.900 W y 15 % de pendiente simulada",
+        "Incluye soporte Travel Block para nivelar la rueda delantera en la caja",
+        "Diseño plegable ultradelgado de patas anchas estables",
+        "Compatible con Zwift, Rouvy y ejes QR o 12x142 mm"
+      ],
+      "pros": [
+        "No tienes que comprar el soporte de rueda delantera por separado",
+        "Nivelación exacta calculada de fábrica para su altura de eje trasero"
+      ],
+      "cons": [
+        "Versión Suito-T se vende sin cassette instalado"
+      ],
+      "analysis": "Muchos ciclistas compran un rodillo de transmisión directa asumiendo que la altura del eje trasero coincide con la de la rueda montada en el suelo, pero suele haber entre 1,5 y 3 cm de diferencia. Modelos como el Elite Suito-T solucionan esto incluyendo de serie un bloque nivelador de goma antideslizante calibrado exactamente para dejar ambos ejes a nivel cero.",
+      "queryES": "Elite Suito-T rodillo bicicleta",
+      "queryUS": "Elite Suito-T smart trainer"
+    },
+    {
+      "name": "Elite Training Mat Alfombrilla de Rodillo",
+      "badge": "Base antideslizante y antirruido",
+      "bestFor": "Proteger el parqué del sudor, amortiguar vibraciones y evitar que el soporte delantero resbale",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Goma EVA de alta densidad resistente a sudor corrosivo y presión",
+        "Superficie texturizada antideslizante para rodillo y soporte delantero",
+        "Aísla vibraciones de baja frecuencia hacia el piso inferior"
+      ],
+      "pros": [
+        "Evita que el calzo delantero se desplace al ponerte de pie en sprints",
+        "Protege tarima y alfombras frente al goteo continuo de sudor"
+      ],
+      "cons": [
+        "Al principio tiene ligero olor a goma nueva que desaparece en unos días"
+      ],
+      "analysis": "Colocar el soporte delantero directamente sobre un suelo liso de tarima o baldosa hace que la rueda se deslice hacia delante en cuanto aprietas fuerte. Una alfombrilla específica como la Elite Training Mat fija el conjunto y absorbe las vibraciones transmitidas a los vecinos.",
+      "queryES": "Elite Training Mat alfombrilla rodillo",
+      "queryUS": "Elite training mat indoor cycling"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-pasa-en-tu-cuerpo-con-3-cm-de-desnivel",
+      "heading": "Qué ocurre en tu cuerpo cuando hay 3 cm de desnivel hacia delante",
+      "level": 2,
+      "paragraphs": [
+        "Cuando montas la bicicleta en un rodillo —especialmente en rodillos clásicos de rueda trasera o en algunos modelos de transmisión directa sin peana—, el eje trasero suele quedar entre 2 y 4 centímetros más alto que cuando la rueda apoya en el suelo. Aunque a simple vista parezca insignificante, esa inclinación negativa equivalente a bajar continuamente una pendiente del 2-3 % arruina tu ajuste biomecánico.",
+        "Al caer el cuadro hacia delante, todo tu tronco se desliza progresivamente hacia la punta del sillín y tus manos tienen que frenar ese desplazamiento sobre las manetas. El resultado tras 45 minutos en Zwift es entumecimiento en los dedos, sobrecarga en cervicales y dolor perineal por apoyar en la nariz del sillín en lugar de sobre los isquiones."
+      ]
+    },
+    {
+      "id": "como-nivelar-exactamente-en-casa",
+      "heading": "Cómo comprobar y nivelar tu bicicleta al milímetro en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "No des por hecho que un bloque genérico de plástico deja tu bicicleta exactamente plana: depende del diámetro de tu cubierta delantera (una 29\" de MTB es mucho más alta que una 700x25c de carretera) y de la altura concreta de tu rodillo.",
+        "Para clavar la nivelación, coloca la bicicleta montada en el rodillo sobre la alfombrilla y mide con un metro la distancia vertical desde el suelo hasta el centro del eje de la rueda trasera (la tuerca o cierre rápido). Luego mide la distancia desde el suelo hasta el centro del eje de la rueda delantera. La diferencia exacta en milímetros entre ambas medidas es el grosor del calzo o soporte que debes poner bajo la rueda delantera."
+      ],
+      "table": {
+        "caption": "Efectos del desnivel delantero en rodillo y solución recomendada",
+        "headers": [
+          "Diferencia de altura (Trasera vs Delantera)",
+          "Efecto biomecánico",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "0 mm (ejes nivelados)",
+            "Postura neutra idéntica a rodar en llano en carretera",
+            "Configuración óptima para sesiones de resistencia y umbral"
+          ],
+          [
+            "-20 a -40 mm delante (sin calzo)",
+            "Bici picada abajo: sobrecarga de manos, muñecas y perineo",
+            "Colocar soporte delantero o libro rígido del grosor exacto"
+          ],
+          [
+            "+15 a +30 mm delante (calzo muy alto)",
+            "Simula ligera subida (2-3 %); descarga las manos en sesiones largas",
+            "Útil solo de forma intencionada en bloques de escalada"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Truco para sesiones muy largas",
+        "text": "Como en el rodillo no existe la inercia del viento que sostiene parte de tu torso en carretera, muchos ciclistas colocan la rueda delantera apenas 1 cm más alta que la trasera: esa mínima elevación descarga las manos sin alterar la pedalada."
+      }
+    },
+    {
+      "id": "soporte-fijo-vs-giratorio-en-rodillo",
+      "heading": "Soporte delantero fijo frente a soporte giratorio (con dirección libre)",
+      "level": 2,
+      "paragraphs": [
+        "Además de igualar la altura, un buen soporte de rueda delantera cumple una segunda función: estabilizar el manillar para que la rueda no se gire bruscamente cuando te pones de pie a esprintar o te sueltas de manos para coger el bidón.",
+        "Los calzos fijos convencionales (de goma o plástico ancho con canal para carretera y MTB) bloquean la dirección recta de forma firme y segura. Los soportes giratorios o dinámicos (como el Rizer de Elite) permiten cierto movimiento, pero si buscas sencillez y estabilidad al mejor precio, un calzo fijo de 12-18 € cumple a la perfección."
+      ]
+    },
+    {
+      "id": "alternativas-caseras-seguras-y-que-evitar",
+      "heading": "Alternativas provisionales seguras (y qué no debes usar nunca)",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de estrenar rodillo y aún no te ha llegado el soporte delantero, puedes nivelar temporalmente la bici con una tabla de madera plana o un libro grueso de tapa dura que no resbale sobre la alfombrilla.",
+        "Lo que nunca debes usar son toallas dobladas, cojines o cajas de cartón huecas: se aplastan de forma desigual, permiten que la rueda gire de golpe y pueden provocar una caída lateral dentro de casa si te pones de pie."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Wahoo KICKR CORE o Tacx Neo 2T necesitan soporte delantero?",
+      "answer": "El Garmin Tacx Neo 2T incluye el soporte delantero en la caja. El Wahoo KICKR CORE está diseñado para quedar prácticamente nivelado con ruedas de carretera 700c sin necesidad de bloque, aunque con ruedas de MTB o gravel muy anchas conviene medir ambos ejes para comprobar si hay 1-2 cm de diferencia."
+    },
+    {
+      "question": "¿Sirve el mismo soporte de rueda delantera para carretera y MTB?",
+      "answer": "La mayoría de soportes modernos (como el Elite Travel Block o Tacx Skyliner) tienen un canal escalonado en forma de 'V' o doble huella que admite tanto cubiertas estrechas de carretera (23-28 mm) como cubiertas anchas de MTB (hasta 2,35 pulgadas)."
+    },
+    {
+      "question": "¿Puedo usar el soporte delantero en una bici sobre rodillo de rulos?",
+      "answer": "No. En un rodillo de tres rulos la rueda delantera apoya y gira libremente sobre el rulo frontal al mantener el equilibrio; nunca se utiliza calzo fijo en rulos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "moma-bikes-gtt-29-analisis-opiniones"
+  ],
+  "wordCount": 1129,
+  "readTime": "6 min de lectura"
+}

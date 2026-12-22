@@ -1,0 +1,237 @@
+{
+  "id": 72,
+  "slug": "mejores-bicicletas-montana-menos-400-euros",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Mejores Bicicletas de Montaña por Menos de 400 €/$ en Amazon",
+  "metaDescription": "Qué bicicletas MTB económicas en Amazon merecen realmente la pena por cuadro de aluminio, cambio Shimano y tallaje real por debajo de 400 €.",
+  "primaryKeyword": "mejores bicicletas montana menos 400 euros",
+  "secondaryKeywords": [
+    "mejores bicicletas montana menos 400 euros espana",
+    "mejores bicicletas montana menos 400 euros latinoamerica",
+    "comparativa mejores bicicletas montana menos 400 euros amazon"
+  ],
+  "amazonBrandsModels": [
+    "Moma Bikes Hit 29",
+    "Hiland Gamille 26",
+    "Schwinn High Timber",
+    "Moma Bikes Equinox"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB Recreativo / Pistas / Vías Verdes / Urbana",
+    "sizingStandard": "Entrepierna × 0,21\" (tallas S/M/L o 16\"–20\")",
+    "compatibility": "Ruedas 26\", 27,5\" o 29\" / Cambio Shimano Tourney 21v",
+    "keyAlert": "Por debajo de 400 € evita siempre bicicletas de doble suspensión pesadas de acero; prioriza cuadro rígido de aluminio (hardtail)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por menos de 400 €/$ en Amazon, la Moma Bikes Hit 29 destaca como la opción más completa para pistas y caminos gracias a su cuadro de aluminio 6061, frenos de disco hidráulicos y ruedas de 29 pulgadas. Si buscas una bici más compacta y manejable por debajo de 300 €, la Hiland Gamille 26 y la Schwinn High Timber ofrecen cuadros de aluminio fiables para paseos suaves y carriles bici.",
+  "comparisonTable": {
+    "caption": "Comparativa de bicicletas de montaña por menos de 400 €/$ en Amazon",
+    "headers": [
+      "Modelo",
+      "Rueda",
+      "Cuadro",
+      "Frenos",
+      "Cambio trasero",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Moma Bikes Hit 29",
+        "29\"",
+        "Aluminio 6061",
+        "Disco hidráulico",
+        "Shimano Tourney TX 21v",
+        "320 – 390 € / $"
+      ],
+      [
+        "Hiland Gamille 26",
+        "26\"",
+        "Aluminio",
+        "Disco mecánico",
+        "Shimano 21 velocidades",
+        "240 – 310 € / $"
+      ],
+      [
+        "Schwinn High Timber",
+        "26\" / 27,5\" / 29\"",
+        "Aluminio o Acero (según versión)",
+        "V-Brake o Disco mecánico",
+        "Shimano 21 velocidades",
+        "280 – 380 € / $"
+      ],
+      [
+        "Moma Bikes Equinox",
+        "29\" (Doble susp.)",
+        "Aluminio 6061",
+        "Disco hidráulico",
+        "Shimano TZ 21v",
+        "350 – 399 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Moma Bikes Hit 29",
+      "badge": "Mejor compra bajo 400 €",
+      "bestFor": "Adultos que buscan rodar por pistas de tierra, vías verdes y caminos rurales sin mantenimiento complejo.",
+      "priceRange": "320 – 390 € / $",
+      "keySpecs": [
+        "Cuadro rígido (hardtail) de aluminio 6061 en tallas M/L y L/XL",
+        "Frenos de disco hidráulicos delanteros y traseros de 160 mm",
+        "Transmisión Shimano Tourney TX de 21 velocidades (3×7)",
+        "Ruedas de 29 pulgadas con horquilla delantera Zoom con bloqueo"
+      ],
+      "pros": [
+        "Frenos de disco hidráulicos reales en esta franja de precio",
+        "Ruedas de 29\" que pasan baches y gravilla con mucha más facilidad",
+        "Horquilla con bloqueo para no desperdiciar energía en subidas de asfalto"
+      ],
+      "cons": [
+        "Peso algo elevado (~15 kg) frente a gamas de 700 €",
+        "El desviador delantero requiere un ajuste fino inicial tras el montaje"
+      ],
+      "analysis": "La Moma Bikes Hit 29 reúne dos especificaciones difíciles de encontrar juntas por debajo de los 400 euros en Amazon: cuadro de aluminio 6061 y frenos de disco hidráulicos. Frente a los frenos mecánicos por cable habituales en este presupuesto, el sistema hidráulico ofrece un tacto mucho más suave con dos dedos y compensa automáticamente el desgaste de las pastillas. Sus ruedas de 29 pulgadas superan raíces pequeñas, baches y grava suelta con mayor inercia que las antiguas de 26 pulgadas, mientras que el bloqueo de la horquilla delantera permite pedalear de pie en asfalto sin que la suspensión rebote. Disponible en tallas diferenciadas (M/L para 1,65-1,79 m y L/XL para más de 1,80 m), es la compra más equilibrada para iniciarse en MTB recreativo.",
+      "queryES": "Moma Bikes Hit 29 bicicleta montana",
+      "queryUS": "Moma Bikes Hit 29 mountain bike"
+    },
+    {
+      "name": "Hiland Gamille 26",
+      "badge": "Más económica y compacta",
+      "bestFor": "Ciclistas de 1,55 a 1,75 m, adolescentes y uso mixto urbano-parque con presupuesto ajustado.",
+      "priceRange": "240 – 310 € / $",
+      "keySpecs": [
+        "Cuadro de aluminio ligero con geometría compacta de acceso fácil",
+        "Ruedas de 26 pulgadas ágiles y fáciles de guardar en ascensores",
+        "Transmisión Shimano de 21 velocidades con mandos tipo gatillo",
+        "Frenos de disco mecánicos delanteros y traseros"
+      ],
+      "pros": [
+        "Precio muy contenido con cuadro de aluminio (no de acero pesado)",
+        "Fácil de maniobrar en ciudad y perfecta para estaturas medias/bajas"
+      ],
+      "cons": [
+        "Rueda de 26\" menos rodadora en pistas largas de tierra",
+        "Horquilla básica pensada solo para baches suaves, no para saltos"
+      ],
+      "analysis": "Si tu presupuesto ronda los 250-300 euros y buscas una bicicleta manejable para paseos de fin de semana, vías verdes o desplazamientos al instituto o trabajo, la Hiland Gamille 26 cumple sin artificios. Su cuadro de aluminio evita el lastre excesivo de las bicis baratas de acero y reduce el riesgo de corrosión si duerme en un patio cubierto. La rueda de 26 pulgadas acelera rápido desde parado en ciudad y cabe sin problemas en ascensores pequeños o portabicicletas compactos. Eso sí, sus frenos de disco mecánicos y su horquilla básica están pensados para caminos pisados y asfalto irregular, no para senderos técnicos con piedras sueltas.",
+      "queryES": "Hiland Gamille 26 bicicleta montana",
+      "queryUS": "Hiland Gamille 26 mountain bike"
+    },
+    {
+      "name": "Schwinn High Timber",
+      "badge": "Versatilidad de tallas y ruedas",
+      "bestFor": "Uso familiar, paseos por parques y usuarios que buscan recambios universales.",
+      "priceRange": "280 – 380 € / $",
+      "keySpecs": [
+        "Disponible en versiones de rueda 26\", 27,5\" y 29\" (en aluminio o acero)",
+        "Transmisión Shimano de 21 velocidades con cambios giratorios o gatillo",
+        "Frenos V-Brake lineales o disco mecánico según versión ALX/estándar",
+        "Tija de sillín con cierre rápido para compartir entre familiares"
+      ],
+      "pros": [
+        "Amplia oferta de tamaños de rueda para adaptarse a cada estatura",
+        "Postura erguida muy cómoda para paseos tranquilos"
+      ],
+      "cons": [
+        "Fíjate bien en la ficha de Amazon: compra la versión AL (Aluminio), no la de acero",
+        "Los frenos V-Brake de la versión base pierden eficacia bajo barro o lluvia"
+      ],
+      "analysis": "La Schwinn High Timber es un clásico de ventas en Amazon América y Europa por su fiabilidad sencilla para uso recreativo. Su punto fuerte es la variedad de configuraciones según altura del usuario (26, 27,5 y 29 pulgadas) y una geometría muy neutra que no obliga a tumbar demasiado la espalda. Antes de comprarla, revisa cuidadosamente el título del producto: elige la variante con cuadro de aluminio (AL) y frenos de disco frente a la variante básica de acero con frenos V-Brake si planeas pisar tierra húmeda con frecuencia.",
+      "queryES": "Schwinn High Timber bicicleta montana aluminio",
+      "queryUS": "Schwinn High Timber ALX mountain bike"
+    },
+    {
+      "name": "Moma Bikes Equinox",
+      "badge": "Doble suspensión recreativa",
+      "bestFor": "Quienes buscan estética de doble suspensión en caminos suaves sin superar los 400 €.",
+      "priceRange": "350 – 399 € / $",
+      "keySpecs": [
+        "Cuadro de aluminio 6061 con amortiguador trasero de muelle y horquilla Zoom",
+        "Frenos de disco hidráulicos delanteros y traseros",
+        "Ruedas de 29 pulgadas con llantas de doble pared",
+        "Transmisión Shimano de 21 velocidades"
+      ],
+      "pros": [
+        "Frenos hidráulicos y ruedas de 29\" en aluminio",
+        "Absorbe irregularidades traseras en caminos rurales muy bacheados"
+      ],
+      "cons": [
+        "El amortiguador de muelle trasero añade ~1,5 kg y resta eficacia al pedalear en subida",
+        "No es una bici de Enduro ni Descenso real"
+      ],
+      "analysis": "La Moma Bikes Equinox es una de las pocas bicicletas de doble suspensión por debajo de 400 euros que mantiene cuadro de aluminio 6061 y frenos de disco hidráulicos. Para paseos tranquilos por pistas de tierra rizadas donde quieras amortiguar golpes en el sillín, cumple su cometido. No obstante, desde un punto de vista puramente mecánico y de rendimiento, en esta franja de precio una bicicleta rígida como la Moma Hit 29 pesa menos, sube más rápido y tiene menos puntos de pivote que requieran mantenimiento.",
+      "queryES": "Moma Bikes Equinox 29 bicicleta",
+      "queryUS": "Moma Bikes Equinox 29 full suspension"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-bajo-400-euros",
+      "heading": "La regla de oro bajo 400 €: huye del acero y de la doble suspensión barata",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas una bicicleta de montaña económica en Amazon, el mercado está lleno de modelos llamativos con doble suspensión, llantas de aspas de plástico o cuadros de acero Hi-Ten por 220 euros. Comprar una de esas bicicletas suele ser un error frustrante: superan los 18 o 19 kilos de peso, el amortiguador trasero de muelle rebota sin control en cada pedalada y los pivotes cogen holgura en pocos meses.",
+        "Por debajo de 400 euros, prioriza siempre tres requisitos técnicos innegociables: cuadro rígido (hardtail) de aluminio 6061, llantas de aluminio de doble pared con radios convencionales y transmisión de marca contrastada (como Shimano Tourney o Altus). Esa combinación reduce el peso a unos 14-15 kg y garantiza que cualquier taller de barrio pueda ajustarla."
+      ],
+      "bullets": [
+        "Cuadro de aluminio 6061: más ligero e inmune al óxido frente al acero Hi-Ten.",
+        "Frenos hidráulicos (ej. Moma Hit 29): mucha mayor seguridad que discos mecánicos o V-Brake.",
+        "Ruedas 29\" para >1,70 m y 27,5\" o 26\" para estaturas más bajas."
+      ]
+    },
+    {
+      "id": "tallas-mtb-economicas-amazon",
+      "heading": "Cómo elegir tu talla en bicicletas MTB económicas de Amazon",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de marcas especializadas que ofrecen cinco tallas (XS, S, M, L, XL), muchas bicicletas económicas de Amazon se venden en talla única o en dos tallas (M/L y L/XL). Antes de hacer clic en comprar, mide tu entrepierna descalzo y multiplica por 0,21 para saber tus pulgadas ideales.",
+        "Si mides entre 1,65 m y 1,78 m, una talla M/L (17-18\") con rueda de 27,5\" o 29\" te encajará sin problemas. Si mides menos de 1,64 m, evita las bicis de 29\" de talla única porque el tubo horizontal quedará demasiado alto; opta por una rueda de 26\" o 27,5\" en talla S o M."
+      ],
+      "callout": {
+        "label": "Uso realista de una MTB de 350 €",
+        "text": "Estas bicicletas están diseñadas para pistas forestales, vías verdes, carriles bici y senderos sencillos. Si planeas hacer descensos con saltos o trialeras extremas, necesitarás horquillas de aire y ejes pasantes de gamas superiores (desde 700-900 €)."
+      }
+    },
+    {
+      "id": "puesta-a-punto-inicial",
+      "heading": "Puesta a punto obligatoria al sacarla de la caja",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna bicicleta enviada por mensajería llega lista para rodar al 100 % sin revisión previa. Al montar la rueda delantera, la potencia y los pedales, comprueba siempre la orientación de la horquilla (el puente de la horquilla y la pinza de freno van hacia delante/izquierda, nunca al revés).",
+        "Engrasa ligeramente la tija del sillín y las roscas de los pedales, hincha las cubiertas a unos 2,5–3,0 bares para pistas mixtas y prueba los frenos y todos los cambios en una calle tranquila antes de salir al campo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor una bici de 29 pulgadas o de 27,5 pulgadas por menos de 400 €?",
+      "answer": "Si mides más de 1,68 m, la rueda de 29 pulgadas rueda mejor sobre baches, mantiene la velocidad en pistas llanas y ofrece mayor estabilidad. Por debajo de 1,65 m, las ruedas de 26 o 27,5 pulgadas permiten bajar más el sillín y maniobrar con mayor agilidad."
+    },
+    {
+      "question": "¿Cuántos kilómetros aguanta una transmisión Shimano Tourney de 21 velocidades?",
+      "answer": "Con limpieza y lubricación básica de la cadena cada 150-200 km, un grupo Shimano Tourney funciona sin problemas durante miles de kilómetros en pistas y ciudad. Sus piñones y cadenas de 7 velocidades son además muy baratos de reemplazar cuando se desgasten."
+    },
+    {
+      "question": "¿Se puede llevar la bici a un taller local si la compro en Amazon?",
+      "answer": "Sí, cualquier taller de bicicletas realiza el montaje completo y ajuste fino de cambios y frenos por unos 25 a 45 € si no quieres hacerlo en casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "mejores-llaves-dinamometricas-bicicleta-carbono"
+  ],
+  "wordCount": 1595,
+  "readTime": "8 min de lectura"
+}

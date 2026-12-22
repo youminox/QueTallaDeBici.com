@@ -1,0 +1,217 @@
+{
+  "id": 267,
+  "slug": "look-keo-classic-3-pedales-carretera-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Look Keo Classic 3: Análisis de los Pedales de Ruta para Iniciarse",
+  "metaDescription": "Probamos los Look Keo Classic 3 en Amazon: rango de tensión 8-12 Nm, calas Keo Grip incluidas, peso de 280 g el par y comparativa con Shimano RS500.",
+  "primaryKeyword": "look keo classic 3 pedales carretera analisis",
+  "secondaryKeywords": [
+    "look keo classic 3 pedales carretera analisis espana",
+    "look keo classic 3 pedales carretera analisis latinoamerica",
+    "comparativa look keo classic 3 pedales carretera analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Look Keo Classic 3",
+    "Shimano PD-RS500",
+    "Look Keo 2 Max"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gran Fondo / Rodillo",
+    "sizingStandard": "Peso: 280 g el par (350 g con calas) / Tensión: 8–12 Nm",
+    "compatibility": "Zapatillas de ruta 3 tornillos / Calas Look Keo Grip grises (4,5°)",
+    "keyAlert": "Los Look Keo Classic 3 NO son compatibles con zapatillas de MTB de 2 tornillos ni con calas Shimano SPD-SL."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Look Keo Classic 3 son los pedales automáticos de carretera más recomendables para iniciarse en ruta sin gastar de más: pesan solo 280 gramos el par (más ligeros que su rival directo Shimano PD-RS500), ofrecen una tensión de muelle suave y regulable entre 8 y 12 Nm e incluyen de serie las calas Look Keo Grip antideslizantes con 4,5 grados de flotación lateral para proteger tus rodillas.",
+  "comparisonTable": {
+    "caption": "Look Keo Classic 3 frente a Shimano PD-RS500 y Look Keo 2 Max en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso el par",
+      "Tensión muelle",
+      "Superficie apoyo",
+      "Calas incluidas"
+    ],
+    "rows": [
+      [
+        "Look Keo Classic 3",
+        "280 g (350 g con calas)",
+        "8 a 12 Nm",
+        "400 mm² (Composite)",
+        "Keo Grip Grises (4,5°)"
+      ],
+      [
+        "Shimano PD-RS500",
+        "320 g (390 g con calas)",
+        "Ligera (Light Action)",
+        "Ancha (Resina + chapa)",
+        "SM-SH11 Amarillas (6°)"
+      ],
+      [
+        "Look Keo 2 Max",
+        "260 g (330 g con calas)",
+        "8 a 12 Nm",
+        "500 mm² (Acero inox)",
+        "Keo Grip Grises (4,5°)"
+      ],
+      [
+        "Shimano 105 PD-R7000",
+        "265 g",
+        "Media-Alta",
+        "Carbono + placa acero",
+        "SM-SH11 Amarillas (6°)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Look Keo Classic 3",
+      "badge": "Top iniciación carretera",
+      "bestFor": "Ciclistas que estrenan bici de carretera o cambian de pedales planos a calas de 3 tornillos",
+      "priceRange": "42 – 55 € / $",
+      "keySpecs": [
+        "Cuerpo de material composite ligero con eje de acero cromoly",
+        "Superficie de apoyo de 400 mm² (60 mm de anchura)",
+        "Tensión de liberación ajustable con llave Allen de 3 mm entre 8 y 12 Nm",
+        "Incluye calas Look Keo Grip grises (4,5° de libertad angular) y tornillería"
+      ],
+      "pros": [
+        "Más ligeros (280 g) que la mayoría de pedales de entrada de gama",
+        "Enganche nítido y desenganche suave al mínimo (8 Nm)",
+        "Calas Keo Grip incluidas con insertos de goma para no resbalar al caminar"
+      ],
+      "cons": [
+        "Sin placa metálica de acero inoxidable sobre el cuerpo (se marca antes con el uso)",
+        "Las calas Look se desgastan algo más rápido al caminar que las Shimano SPD-SL"
+      ],
+      "analysis": "Los Look Keo Classic 3 representan la puerta de entrada clásica al ciclismo de carretera. Con apenas 280 gramos el par y un precio habitual por debajo de 50 euros en Amazon, ofrecen un peso inferior incluso al de pedales que cuestan el doble en otras marcas. Su muelle regulable de 8 a 12 Nm permite empezar con una dureza muy amable para perder el miedo a los semáforos, e ir subiendo la retención conforme ganas confianza en los sprints. Además, el hecho de incluir de serie las calas grises Keo Grip (con base de goma antideslizante y 4,5 grados de flotación lateral) protege tus rodillas desde el primer kilómetro y evita patinazos peligrosos en suelos lisos de gasolineras o cafeterías.",
+      "queryES": "look keo classic 3 pedales carretera",
+      "queryUS": "look keo classic 3 road pedals"
+    },
+    {
+      "name": "Shimano PD-RS500",
+      "badge": "Más estable al caminar",
+      "bestFor": "Ciclistas principiantes que buscan máxima anchura de plataforma y calas Shimano duraderas",
+      "priceRange": "45 – 58 € / $",
+      "keySpecs": [
+        "Muelle Light Action de baja tensión inicial para descalar fácil",
+        "Plataforma extra ancha con placa superior metálica antidesgaste",
+        "Eje de acero sellado de bajísimo mantenimiento",
+        "Incluye calas Shimano SM-SH11 amarillas (6° de flotación)"
+      ],
+      "pros": [
+        "Calas amarillas con topes de goma anchos más cómodas para caminar",
+        "Rodamientos Shimano sellados prácticamente eternos sin ruidos",
+        "Mayor flotación inicial (6°) muy permisiva con la alineación de rodillas"
+      ],
+      "cons": [
+        "40 gramos más pesados (320 g) que los Look Keo Classic 3",
+        "Cuerpo algo más voluminoso"
+      ],
+      "analysis": "El Shimano PD-RS500 es el rival histórico del Look Keo Classic 3. Pesa 40 gramos más, pero ofrece unos rodamientos sellados prácticamente indestructibles y unas calas amarillas de 6 grados que aguantan mejor caminar por asfalto.",
+      "queryES": "shimano pd rs500 pedales carretera",
+      "queryUS": "shimano pd-rs500 road pedals"
+    },
+    {
+      "name": "Look Keo 2 Max",
+      "badge": "Hermano mayor duradero",
+      "bestFor": "Quienes hacen más de 5.000 km al año y quieren placa metálica de apoyo",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Superficie de apoyo ampliada a 500 mm² con placa de acero inoxidable",
+        "Peso de 260 g el par con eje sobredimensionado",
+        "Tensión regulable de 8 a 12 Nm",
+        "Incluye calas Look Keo Grip grises"
+      ],
+      "pros": [
+        "La placa de acero inoxidable evita el desgaste prematuro del cuerpo del pedal",
+        "Mayor estabilidad lateral bajo el metatarso en esfuerzos fuertes",
+        "20 gramos más ligero que el Classic 3"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Keo Classic 3",
+        "Para uso ocasional no se nota gran diferencia frente al Classic 3"
+      ],
+      "analysis": "El Look Keo 2 Max añade una placa de acero inoxidable sobre la zona de apoyo y amplía la superficie hasta 500 mm². Si sales tres o cuatro veces por semana todo el año, esa chapa metálica evita holguras y chirridos tras miles de kilómetros.",
+      "queryES": "look keo 2 max pedales",
+      "queryUS": "look keo 2 max pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-calas-look-grises-rojas-negras",
+      "heading": "Calas Look Keo: qué significan los colores gris (4,5°), rojo (9°) y negro (0°)",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar los Look Keo Classic 3 recibirás en la caja las calas grises Keo Grip. En el ecosistema Look, el color de la cala indica los grados de flotación lateral (el pequeño juego que permite girar el talón ligeramente sobre el pedal sin descalar).",
+        "Las calas grises ofrecen 4,5 grados de flotación y son el estándar ideal para el 90 % de ciclistas porque permiten que tu rodilla encuentre su ángulo natural al pedalear. Si sufres molestias rotulianas y necesitas más libertad, puedes comprar calas rojas de 9 grados; las calas negras de 0 grados bloquean el pie por completo y solo se recomiendan a profesionales tras un estudio biomecánico."
+      ],
+      "bullets": [
+        "Gris (incluidas): 4,5° de flotación — equilibrio perfecto para carretera.",
+        "Roja: 9° de flotación — máxima libertad articular para rodillas sensibles.",
+        "Negra: 0° fijas — uso competitivo sin margen de error en el ajuste."
+      ]
+    },
+    {
+      "id": "instalacion-y-ajuste-tension-8-12-nm",
+      "heading": "Cómo instalar los Look Keo Classic 3 y regular la tensión de 8 a 12 Nm",
+      "level": 2,
+      "paragraphs": [
+        "Para instalar los pedales en las bielas necesitarás una llave Allen de 8 mm (por la cara interior de la biela) o una llave fija de 15 mm según el lote, aplicando una gota de grasa en las roscas. Recuerda que el pedal derecho ('R') aprieta en sentido horario hacia adelante y el pedal izquierdo ('L') aprieta en sentido antihorario (también girando hacia la rueda delantera por arriba).",
+        "Antes de estrenarlos, gira el tornillo de ajuste trasero de cada pedal hacia el símbolo '-' hasta el tope suave (8 Nm). Cuando lleves unas semanas rodando y quieras que el pie quede más sujeto al esprintar, puedes apretar un par de vueltas hacia '+'."
+      ],
+      "callout": {
+        "label": "Evita los chirridos en los pedales Look",
+        "text": "Si tras unos meses bajo lluvia notas un leve chirrido rítmico entre la cala y el cuerpo de composite del pedal, limpia la base de la cala con un trapo húmedo y frota una pizca de cera seca o vela sobre el punto de apoyo plástico."
+      }
+    },
+    {
+      "id": "classic-3-vs-shimano-rs500-veredicto",
+      "heading": "Veredicto: cuándo elegir Look Keo Classic 3 frente a Shimano",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas el pedal de carretera más ligero y económico para estrenar bici de ruta o entrenar en rodillo (muchos potenciómetros de pedales como Favero Assioma usan precisamente el estándar Look Keo, lo que te permite usar las mismas zapatillas), los Look Keo Classic 3 son la compra perfecta.",
+        "Solo elegiría los Shimano PD-RS500 si ya tienes otras bicicletas con sistema Shimano SPD-SL o si sabes que vas a caminar bastante con las zapatillas de carretera en paradas de café."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué verificar antes de comprar los Look Keo Classic 3",
+    "paragraphs": [
+      "Asegúrate de que tus zapatillas de ciclismo tienen suela de carretera con 3 agujeros en triángulo en la punta. Si tus zapatillas son de MTB o spinning con 2 agujeros paralelos embutidos entre tacos, estos pedales no son compatibles.",
+      "Añade unos protectores de goma para calas (Keo Cover) de 8–10 euros en tu mochila si sueles caminar por escaleras o suelos de grava, así multiplicarás por tres la vida útil de las calas grises."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los Look Keo Classic 3 sirven para bicicletas de spinning o rodillos?",
+      "answer": "Sí, tienen rosca estándar de 9/16 pulgadas compatible con prácticamente todas las bicicletas de carretera, rodillos y bicicletas de ciclo indoor domésticas (siempre que uses zapatillas de 3 tornillos)."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre Look Keo Classic 3 y Look Keo Classic 3 Plus?",
+      "answer": "El Look Keo Classic 3 Plus añade una pequeña chapa de acero inoxidable en la zona central de apoyo del cuerpo del pedal para reducir el desgaste plástico y aportar algo más de rigidez."
+    },
+    {
+      "question": "¿Son compatibles las calas Look Keo con pedales Shimano SPD-SL?",
+      "answer": "No. Aunque visualmente se parecen (ambas usan 3 tornillos en la zapatilla), la forma de enganche es distinta y no encajan entre sí."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "como-elegir-talla-bicicleta-electrica-ebike"
+  ],
+  "wordCount": 1358,
+  "readTime": "7 min de lectura"
+}

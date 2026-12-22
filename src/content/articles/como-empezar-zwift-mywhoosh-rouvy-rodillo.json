@@ -1,0 +1,198 @@
+{
+  "id": 54,
+  "slug": "como-empezar-zwift-mywhoosh-rouvy-rodillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Cómo Configurar tu Rodillo en Zwift, MyWhoosh (Gratis) o Rouvy Paso a Paso",
+  "metaDescription": "Qué necesitas según tu rodillo sea inteligente o magnético clásico, conexión ANT+/Bluetooth y cómo evitar desconexiones en entrenamientos ERG.",
+  "primaryKeyword": "como empezar zwift mywhoosh rouvy rodillo",
+  "secondaryKeywords": [
+    "como empezar zwift mywhoosh rouvy rodillo espana",
+    "como empezar zwift mywhoosh rouvy rodillo latinoamerica",
+    "guia practica como empezar zwift mywhoosh rouvy rodillo"
+  ],
+  "amazonBrandsModels": [
+    "Wahoo KICKR Core",
+    "Garmin Speed & Cadence 2"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Ciclismo Indoor / Rodillo / Entrenamiento Virtual",
+    "sizingStandard": "ANT+ FE-C & Bluetooth FTMS · Ejes QR 130/135 mm o Thru-Axle 12×142/148 mm",
+    "compatibility": "PC, Mac, iPad, iPhone, Android y Apple TV (máx. 2 conexiones BLE simultáneas)",
+    "keyAlert": "Si entrenas con Zwift o MyWhoosh en portátil o PC sin Bluetooth estable, un pincho USB ANT+ con alargador elimina el 90 % de los microcortes."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para empezar en Zwift, MyWhoosh o Rouvy necesitas tres elementos: un rodillo compatible (inteligente interactivo para control automático de resistencia, o un rodillo clásico equipado con un sensor de velocidad/cadencia ANT+/BLE), un dispositivo con la app instalada (PC, tablet o móvil) y una buena ventilación. Conecta el rodillo vía Bluetooth FTMS o ANT+ FE-C directamente desde la pantalla de emparejamiento de la aplicación, calibra el spindown tras 10 minutos de calentamiento y selecciona tu ruta.",
+  "products": [
+    {
+      "name": "Wahoo KICKR Core",
+      "badge": "Rodillo inteligente de referencia",
+      "bestFor": "Ciclistas que buscan transmisión directa silenciosa, modo ERG preciso y compatibilidad total",
+      "priceRange": "499 – 599 € / $",
+      "keySpecs": [
+        "Volante de inercia de 5,4 kg y precisión de potencia ±2 %",
+        "Simulación de pendientes de hasta 16 % y 1.800 W máximos",
+        "Conectividad dual ANT+ FE-C y hasta 3 canales Bluetooth simultáneos",
+        "Compatible con Zwift Cog & Click o cassette de 8 a 12 velocidades"
+      ],
+      "pros": [
+        "Muy silencioso (~60 dB), ideal para pisos o apartamentos",
+        "Transición suave en modo ERG sin picos bruscos de resistencia",
+        "Incluye adaptadores para cierres rápidos QR y ejes pasantes 12×142 / 12×148"
+      ],
+      "cons": [
+        "No incluye cassette de piñones en la versión estándar (salvo pack Zwift One)",
+        "Requiere toma de corriente eléctrica para funcionar"
+      ],
+      "analysis": "El Wahoo KICKR Core es la forma más directa y fiable de disfrutar Zwift, MyWhoosh o Rouvy sin quebraderos de cabeza de compatibilidad. Al ser un rodillo de transmisión directa (desmontas la rueda trasera y montas la bicicleta sobre el propio cuerpo del rodillo), eliminas el desgaste de la cubierta trasera y los problemas de deslizamiento al esprintar. Su electrónica permite hasta tres conexiones Bluetooth paralelas, lo que facilita emparejar al mismo tiempo el Apple TV o iPad y una banda de pulso sin saturar canales.",
+      "queryES": "Wahoo KICKR Core rodillo bicicleta",
+      "queryUS": "Wahoo KICKR Core smart trainer"
+    },
+    {
+      "name": "Garmin Speed & Cadence 2",
+      "badge": "Imprescindible para rodillo clásico",
+      "bestFor": "Usuarios con rodillo magnético o de rulos sin electrónica que quieren usar Zwift o MyWhoosh",
+      "priceRange": "55 – 70 € / $",
+      "keySpecs": [
+        "Pack de sensor de velocidad (buje trasero) + sensor de cadencia (biela)",
+        "Doble protocolo ANT+ y Bluetooth Low Energy",
+        "Sin imanes externos, instalación con gomas en 2 minutos",
+        "Pila CR2032 reemplazable con hasta 1 año de autonomía"
+      ],
+      "pros": [
+        "Permite usar apps virtuales con cualquier rodillo mecánico económico",
+        "Medición fiable de zPower (potencia virtual estimada)",
+        "Reutilizables después en tus salidas exteriores de carretera o MTB"
+      ],
+      "cons": [
+        "No regula la dureza automáticamente en las subidas virtuales",
+        "La estimación de vatios depende de respetar siempre la misma presión del neumático"
+      ],
+      "analysis": "Si ya tienes un rodillo magnético tradicional o de rulos y no quieres invertir 500 € de entrada, el kit Garmin Speed & Cadence 2 es el puente perfecto para entrar en plataformas virtuales. Colocas el sensor de velocidad en el buje de la rueda trasera y el de cadencia en la biela izquierda. La aplicación lee la velocidad de giro de la rueda y, cruzándola con la curva de resistencia de tu modelo de rodillo, calcula la potencia virtual (zPower) para mover tu avatar. Tendrás que cambiar de marchas manualmente en tu bici cuando la pendiente suba, pero podrás completar entrenamientos estructurados y rodar en grupo desde el primer día.",
+      "queryES": "Garmin sensor velocidad y cadencia 2",
+      "queryUS": "Garmin Speed and Cadence Sensor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-hardware-segun-rodillo",
+      "heading": "Qué necesitas según tu rodillo sea inteligente o clásico",
+      "level": 2,
+      "paragraphs": [
+        "El error inicial más habitual es descargar Zwift o MyWhoosh pensando que el móvil detectará por arte de magia un rodillo magnético convencional. Solo los rodillos inteligentes interactivos (Smart Trainers) integran sensores de potencia y motor electromagnético interno capaces de enviar vatios a la pantalla y endurecer el pedaleo cuando la carretera virtual sube al 8 %.",
+        "Si tu rodillo es clásico (de resistencia magnética por cable al manillar, fluido o de tres rulos), no tiene transmisor inalámbrico. En ese caso necesitas añadir al menos un sensor de velocidad en el buje trasero compatible con Bluetooth o ANT+ para que la app estime tus vatios, o bien un potenciómetro instalado en las bielas o pedales de tu bicicleta."
+      ],
+      "table": {
+        "caption": "Comparativa de hardware necesario según tipo de rodillo y plataforma",
+        "headers": [
+          "Tipo de rodillo",
+          "Sensores extra necesarios",
+          "Control automático de pendiente",
+          "Precisión de vatios"
+        ],
+        "rows": [
+          [
+            "Smart Direct Drive (ej. KICKR Core)",
+            "Ninguno (solo banda pulso opcional)",
+            "Sí (vía ANT+ FE-C / BLE FTMS)",
+            "Alta (±1 % a ±2,5 %)"
+          ],
+          [
+            "Smart Wheel-On (ej. Tacx Flow)",
+            "Ninguno (requiere cubierta lisa)",
+            "Sí (hasta 6–10 % pendiente)",
+            "Media (±3 % a ±5 %)"
+          ],
+          [
+            "Rodillo magnético o fluido clásico",
+            "Sensor velocidad + cadencia ANT+/BLE",
+            "No (cambias dureza con tus marchas)",
+            "Estimada (zPower)"
+          ],
+          [
+            "Bicicleta estática / spinning básica",
+            "Sensores externos o pedales con potenciómetro",
+            "No (resistencia manual por ruleta)",
+            "Baja sin potenciómetro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "zwift-vs-mywhoosh-vs-rouvy",
+      "heading": "Zwift, MyWhoosh o Rouvy: qué plataforma elegir para empezar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las tres aplicaciones comparten la misma base técnica de conexión, ofrecen experiencias muy distintas según tu objetivo y presupuesto. Zwift sigue siendo el líder social con mundos ficticios en 3D, miles de ciclistas conectados a cualquier hora, carreras por categorías y planes de entrenamiento estructurados, con una cuota mensual en torno a 19,99 € / $.",
+        "MyWhoosh es la gran alternativa gratuita financiada desde Emiratos Árabes: ofrece gráficos muy detallados, entrenamientos estructurados y carreras semanales sin coste de suscripción, aunque exige un ordenador o tablet algo más potente (mínimo 8 GB de RAM recomendados). Rouvy, por su parte, sustituye los gráficos de videojuego por vídeo real grabado en puertos míticos como el Alpe d'Huez o el Stelvio con realidad aumentada."
+      ],
+      "bullets": [
+        "Zwift: mejor comunidad, eventos masivos 24/7 y compatibilidad hasta con Apple TV y ordenadores antiguos.",
+        "MyWhoosh: 100 % gratis, interfaz cuidada y excelente biblioteca de entrenamientos por zonas FTP.",
+        "Rouvy: ideal si preparas marchas cicloturistas reales y prefieres ver carreteras reales en vídeo HD."
+      ]
+    },
+    {
+      "id": "conexion-bluetooth-vs-ant-plus",
+      "heading": "Conexión Bluetooth vs ANT+: cómo evitar cortes y microdesconexiones",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios empiezan conectando por Bluetooth porque todos los portátiles, tablets y teléfonos lo traen integrado. Funciona bien si solo emparejas el rodillo y la banda de frecuencia cardíaca, pero debes tener cuidado con dos trampas: primero, el protocolo Bluetooth suele limitar a un único receptor por dispositivo (si tu móvil o el Garmin ya están conectados al rodillo en segundo plano, Zwift no lo encontrará).",
+        "Segundo, los dispositivos Apple TV tienen un límite estricto de 3 conexiones Bluetooth totales (una ya la ocupa el mando a distancia). Si sufres caídas de señal en medio de una serie, la solución profesional más barata es comprar un receptor USB ANT+ para tu PC o Mac junto a un cable alargador USB de 1,5 metros para dejar la antena justo debajo del eje pedalier."
+      ],
+      "callout": {
+        "label": "Truco anti-interferencias",
+        "text": "Desactiva el Bluetooth de tu reloj deportivo o ciclocomputador mientras configuras la app indoor para evitar que secuestren la señal del rodillo antes que el ordenador."
+      }
+    },
+    {
+      "id": "calibracion-spindown-y-modo-erg",
+      "heading": "Calibración Spindown y cómo usar bien el modo ERG",
+      "level": 2,
+      "paragraphs": [
+        "Antes de realizar tu primer test FTP o carrera, realiza una calibración (spindown). Pedalea suavemente durante 10 minutos para que los rodamientos y el volante de inercia alcancen temperatura de trabajo, abre la app del fabricante de tu rodillo (Wahoo, Tacx, Elite) o el icono de llave inglesa dentro de Zwift y acelera hasta que te pida dejar de pedalear hasta detenerse por completo.",
+        "Cuando hagas entrenamientos estructurados por intervalos, activa el modo ERG. En este modo el rodillo ignora la pendiente de la carretera virtual y ajusta la resistencia en tiempo real para que generes exactamente los vatios objetivos (por ejemplo, 220 W) sin importar si vas a 80 o 95 rpm. Si sientes que la cadencia cae por debajo de 60 rpm en un intervalo duro, no intentes cambiar de piñón: simplemente mantén una cadencia constante y evita frenar el pedaleo."
+      ]
+    },
+    {
+      "id": "ventilacion-alfombrilla-y-sudor",
+      "heading": "Ventilación y protección de la bicicleta frente al sudor",
+      "level": 2,
+      "paragraphs": [
+        "En exteriores, el viento relativo refrigera tu cuerpo de forma natural incluso en días templados; en una habitación cerrada sin corriente de aire, tu temperatura central sube rápido y puedes perder entre un 10 % y un 15 % de potencia sostenible a partir del minuto 25. Coloca un ventilador potente de suelo apuntando al torso y la cara antes que invertir en accesorios estéticos.",
+        "Además, el sudor salino es altamente corrosivo para los rodamientos de dirección de aluminio, los tornillos de la potencia y el manillar. Utiliza siempre una toalla sobre el manillar o un protector de cuadro antisudor y limpia la potencia con un paño húmedo al terminar cada sesión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar Zwift o MyWhoosh gratis?",
+      "answer": "MyWhoosh es completamente gratuito sin suscripción mensual, tanto en ordenador como en tablet o móvil, aunque requiere descargar los mapas previamente. Zwift ofrece una prueba gratuita limitada (normalmente 14 días o 25 km al mes tras el periodo inicial) antes de requerir suscripción mensual."
+    },
+    {
+      "question": "¿Se desgasta el cuadro de carbono al montarlo en un rodillo fijo?",
+      "answer": "Los cuadros de carbono actuales soportan sin problema el uso en rodillos de transmisión directa siempre que utilices los adaptadores de eje correctos y respetes el par de apriete del fabricante. Solo conviene evitar balances laterales violentos al esprintar de pie con la bicicleta anclada de forma rígida."
+    },
+    {
+      "question": "¿Qué cubierta necesito si uso un rodillo de rueda trasera (Wheel-On)?",
+      "answer": "Nunca uses una cubierta de MTB con tacos sobre un rodillo de fricción porque vibrará muchísimo y se desintegrará en pocas horas. Monta una cubierta específica de rodillo (color azul o rojo en compuesto duro) inflada a la presión recomendada, normalmente entre 7 y 8 bar (100–115 PSI)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "cera-seca-vs-aceite-lubricante-cadena-bicicleta"
+  ],
+  "wordCount": 1529,
+  "readTime": "8 min de lectura"
+}

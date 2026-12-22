@@ -1,0 +1,211 @@
+{
+  "id": 250,
+  "slug": "guia-tallas-bicicletas-bianchi-oltre-sprint-infinito",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas Bianchi: Equivalencia Exacta de Cuadros 47 a 61 cm",
+  "metaDescription": "Cómo elegir tu talla italiana en Bianchi Oltre, Sprint, Via Nirone e Infinito cruzando entrepierna, Stack y Reach.",
+  "primaryKeyword": "guia tallas bicicletas bianchi oltre sprint infinito",
+  "secondaryKeywords": [
+    "guia tallas bicicletas bianchi oltre sprint infinito espana",
+    "guia tallas bicicletas bianchi oltre sprint infinito latinoamerica",
+    "guia practica guia tallas bicicletas bianchi oltre sprint infinito"
+  ],
+  "amazonBrandsModels": [
+    "Continental Grand Prix 5000",
+    "Look Keo Classic 3"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera Aero / Competición / Gran Fondo",
+    "sizingStandard": "Tallaje numérico italiano Bianchi: 47, 50, 53, 55, 57, 59, 61 cm",
+    "compatibility": "Comparar Stack y Reach entre Oltre (racing), Sprint e Infinito (endurance)",
+    "keyAlert": "Una talla 55 de Bianchi no corresponde a un tubo vertical real de 55 cm; fíjate siempre en su tubo horizontal virtual, Stack y Reach."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Bianchi utiliza tallas numéricas tradicionales italianas (47, 50, 53, 55, 57, 59 y 61). Para elegir la correcta, cruza tu estatura y entrepierna con el modelo exacto: una talla 53 equivale habitualmente a una M pequeña (1,70–1,76 m) y una 55 a una M/L (1,76–1,82 m), pero la Infinito CV ofrece 15–20 mm más de altura delantera (Stack) que la Oltre o la Sprint en la misma talla.",
+  "products": [
+    {
+      "name": "Continental Grand Prix 5000 700×28c",
+      "badge": "Mejora directa para Bianchi de ruta",
+      "bestFor": "Exprimir la agilidad de cuadros Bianchi Oltre, Sprint e Infinito con mayor confort y agarre.",
+      "priceRange": "42 – 58 € / $",
+      "keySpecs": [
+        "Medida 700×28c (ETRTO 28-622) compatible con cuadros Bianchi disco modernos",
+        "Compuesto BlackChili y protección antipinchazos Vectran Breaker",
+        "Peso ligero de ~235 g en versión plegable",
+        "Disponible para cámara tradicional o versión S TR Tubeless"
+      ],
+      "pros": [
+        "Mejora drástica de rodadura y comodidad frente a cubiertas de serie básicas",
+        "Agarre sobresaliente en descensos de puertos técnicos"
+      ],
+      "cons": [
+        "En Bianchi antiguas de frenos de zapata (Via Nirone clásica) verifica si cabe 28 mm o solo 25 mm"
+      ],
+      "analysis": "Muchas Bianchi Sprint o Via Nirone 7 vienen montadas de serie con cubiertas de entrenamiento rígidas que restan parte del carácter vivo del cuadro. Cambiar a unas Continental Grand Prix 5000 de 28 mm (en cuadros de freno de disco modernos) reduce la resistencia a la rodadura y filtra mejor el asfalto rugoso.",
+      "queryES": "Continental Grand Prix 5000 700x28",
+      "queryUS": "Continental Grand Prix 5000 700x28"
+    },
+    {
+      "name": "Look Keo Classic 3 Pedales Carretera",
+      "badge": "Pedales ligeros para estrenar tu Bianchi",
+      "bestFor": "Ciclistas que montan pedales automáticos de ruta en su Bianchi Sprint, Via Nirone o Infinito.",
+      "priceRange": "42 – 55 € / $",
+      "keySpecs": [
+        "Cuerpo de composite ligero de 140 g por pedal (280 g el par)",
+        "Gran superficie de apoyo (400 mm²) con eje de acero cromoly",
+        "Tensión del muelle regulable de 8 a 12 Nm",
+        "Incluye calas Look Keo Grip grises de 4,5° de flotación"
+      ],
+      "pros": [
+        "Enganche suave y fiable ideal para gran fondo y salidas diarias",
+        "Calas grises antideslizantes incluidas en la caja"
+      ],
+      "cons": [
+        "Requieren zapatillas de carretera de 3 tornillos"
+      ],
+      "analysis": "Las bicicletas de carretera de gama media-alta como las Bianchi Sprint o Infinito se entregan sin pedales de fábrica. Los Look Keo Classic 3 combinan estética italiana, peso contenido y calas grises de 4,5° de flotación para cuidar tus rodillas desde el primer kilómetro.",
+      "queryES": "Look Keo Classic 3 pedales carretera",
+      "queryUS": "Look Keo Classic 3 road pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-talla-bianchi-numeros-italianos",
+      "heading": "Cómo funciona el tallaje numérico de Bianchi (47, 50, 53, 55, 57, 59, 61)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de marcas americanas que usan letras (XS, S, M, L, XL), Bianchi mantiene su histórica escala numérica italiana en siete saltos principales: 47, 50, 53, 55, 57, 59 y 61 (algunos modelos añaden talla 44 o 52/54 en ediciones específicas). Es fundamental entender que ese número es una denominación comercial basada en el tubo horizontal virtual (Effective Top Tube), no en la medida real del tubo vertical.",
+        "Por ejemplo, una Bianchi Oltre o Sprint en talla 55 tiene un tubo horizontal virtual de unos 550 mm, pero debido al sloping moderno su tubo vertical real mide unos 495-500 mm. Si mides una bicicleta antigua de acero de los años 90 y pides la misma cifra en una Bianchi actual sin mirar el Stack y Reach, es muy fácil equivocarse de talla."
+      ],
+      "bullets": [
+        "Talla 50 Bianchi ≈ S pequeña (tubo horizontal ~525 mm).",
+        "Talla 53 Bianchi ≈ S/M estándar (tubo horizontal ~535 mm).",
+        "Talla 55 Bianchi ≈ M/L estándar (tubo horizontal ~550 mm).",
+        "Talla 57 Bianchi ≈ L (tubo horizontal ~565 mm)."
+      ]
+    },
+    {
+      "id": "diferencias-oltre-sprint-infinito",
+      "heading": "Oltre, Sprint, Via Nirone e Infinito: misma talla, geometría muy distinta",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el número 55 en una Bianchi Oltre no coloca tu espalda en la misma postura que elegir el número 55 en una Bianchi Infinito. La gama Oltre (RC, Pro, Comp) y la Specialissima tienen geometría pura de competición: pipa de dirección más baja (menor Stack) y un Reach ligeramente más largo para llevar una postura aerodinámica y agresiva.",
+        "La Bianchi Sprint ocupa un punto intermedio deportivo accesible, mientras que la gama Infinito (CV / XE) y la Via Nirone 7 están diseñadas con geometría Gran Fondo / Endurance: ofrecen entre 15 y 22 mm más de altura delantera (Stack) y un Reach algo más corto en la misma talla nominal, descargando peso de cervicales, hombros y zona lumbar en rutas de más de cuatro horas."
+      ],
+      "callout": {
+        "label": "Si dudas entre dos tallas en Bianchi",
+        "text": "Si tu estatura cae justo entre la 53 y la 55 (alrededor de 1,75–1,76 m), elige la 53 si buscas postura racing con potencia de 110 mm, o la 55 si prefieres llevar menos espaciadores bajo la potencia y una pipa más alta."
+      }
+    },
+    {
+      "id": "tabla-equivalencia-tallas-bianchi",
+      "heading": "Tabla maestra de tallas Bianchi por estatura, entrepierna y Stack/Reach",
+      "level": 2,
+      "paragraphs": [
+        "Cruza tu estatura y tu entrepierna medida descalzo en la siguiente tabla orientativa válida para la gama moderna de carretera Bianchi (Oltre, Sprint, Infinito y Via Nirone)."
+      ],
+      "table": {
+        "caption": "Guía de tallas Bianchi (47 a 61) con equivalencia aproximada de Stack y Reach",
+        "headers": [
+          "Talla Bianchi",
+          "Estatura aprox.",
+          "Entrepierna aprox.",
+          "Tubo Horiz. Virtual",
+          "Carácter Sprint/Oltre vs Infinito"
+        ],
+        "rows": [
+          [
+            "47",
+            "1,56 – 1,64 m",
+            "71 – 75 cm",
+            "~510 – 515 mm",
+            "Reach ~375 mm | Stack ~500 (Oltre) / ~520 (Infinito)"
+          ],
+          [
+            "50",
+            "1,64 – 1,70 m",
+            "75 – 79 cm",
+            "~525 mm",
+            "Reach ~380 mm | Stack ~515 (Oltre) / ~535 (Infinito)"
+          ],
+          [
+            "53",
+            "1,70 – 1,76 m",
+            "79 – 82 cm",
+            "~535 mm",
+            "Reach ~385 mm | Stack ~530 (Oltre) / ~550 (Infinito)"
+          ],
+          [
+            "55",
+            "1,76 – 1,82 m",
+            "82 – 86 cm",
+            "~550 mm",
+            "Reach ~390 mm | Stack ~548 (Oltre) / ~570 (Infinito)"
+          ],
+          [
+            "57",
+            "1,82 – 1,88 m",
+            "86 – 89 cm",
+            "~565 mm",
+            "Reach ~395 mm | Stack ~565 (Oltre) / ~588 (Infinito)"
+          ],
+          [
+            "59",
+            "1,88 – 1,94 m",
+            "89 – 93 cm",
+            "~575 – 580 mm",
+            "Reach ~400 mm | Stack ~582 (Oltre) / ~605 (Infinito)"
+          ],
+          [
+            "61",
+            "> 1,94 m",
+            "> 93 cm",
+            "~590 mm",
+            "Reach ~405 mm | Stack ~600 (Oltre) / ~620 (Infinito)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "manillares-integrados-y-ajuste-potencia",
+      "heading": "Precaución en modelos con manillar integrado (Oltre Pro/RC): el coste de errar talla",
+      "level": 2,
+      "paragraphs": [
+        "En bicicletas clásicas con potencia separada (como Via Nirone, Sprint o Infinito XE), corregir 10 milímetros de alcance cuesta apenas 30 euros cambiando la potencia. Sin embargo, en las versiones tope de gama con cockpit integrado de carbono de una sola pieza, cambiar la longitud de la potencia implica sustituir todo el conjunto manillar-potencia (con un coste de varios cientos de euros y recableado hidráulico).",
+        "Por ello, antes de reservar una Bianchi con cockpit integrado, compara milímetro a milímetro el Stack y Reach de tu bicicleta actual cómoda frente a la ficha oficial de Bianchi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Mido 1,75 m y tengo 81 cm de entrepierna: talla 53 o talla 55 en Bianchi?",
+      "answer": "Con 1,75 m y 81 cm de entrepierna estás justo en el territorio ideal de la talla 53 de Bianchi (tanto en Sprint como en Oltre o Infinito). Solo deberías valorar la 55 si tienes poca flexibilidad lumbar y quieres la pipa de dirección más alta en una Sprint/Oltre sin montar muchos espaciadores."
+    },
+    {
+      "question": "¿La Bianchi Impulso (Gravel) talla igual que la Bianchi Sprint?",
+      "answer": "En nomenclatura numérica usa códigos parecidos (o XS/S/M/L según año de la Impulso Comp/Pro), pero la geometría gravel tiene un Reach más largo compensado con potencia más corta y un ángulo de dirección más relajado. Consulta siempre su tabla específica de Stack y Reach."
+    },
+    {
+      "question": "¿Qué longitud de bielas monta Bianchi en tallas 53 y 55?",
+      "answer": "De serie, Bianchi suele equipar bielas de 170 mm en tallas 47 y 50, bielas de 170 o 172,5 mm en talla 53 (según modelo y año), bielas de 172,5 mm en talla 55 y 57, y bielas de 175 mm en tallas 59 y 61."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "garmin-edge-540-ciclocomputador-gps-analisis"
+  ],
+  "wordCount": 1236,
+  "readTime": "6 min de lectura"
+}

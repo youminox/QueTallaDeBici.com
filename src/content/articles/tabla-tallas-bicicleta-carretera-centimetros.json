@@ -1,0 +1,224 @@
+{
+  "id": 83,
+  "slug": "tabla-tallas-bicicleta-carretera-centimetros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas de Bicicleta de Carretera (46 a 62 cm) por Entrepierna",
+  "metaDescription": "Cómo calcular tu talla numérica de bicicleta de ruta en centímetros y qué cambia entre geometrías Gran Fondo, escaladoras y Aero.",
+  "primaryKeyword": "tabla tallas bicicleta carretera centimetros",
+  "secondaryKeywords": [
+    "tabla tallas bicicleta carretera centimetros espana",
+    "tabla tallas bicicleta carretera centimetros latinoamerica",
+    "guia practica tabla tallas bicicleta carretera centimetros"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Edge 540",
+    "Continental Grand Prix 5000"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Ruta (Gran Fondo, Escaladora, Aero)",
+    "sizingStandard": "Entrepierna (cm) × 0,65 = Talla en cm (46–62 cm)",
+    "compatibility": "Comparar Stack & Reach efectivos de cada marca",
+    "keyAlert": "Una talla numérica (ej. 54) varía hasta 15 mm de largo real entre fabricantes como Trek, Specialized o Canyon."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular tu talla de bicicleta de carretera en centímetros, multiplica tu entrepierna descalzo por 0,65 (por ejemplo, 83 cm × 0,65 = 53,95 cm, equivalente a una talla 54 o M). En cuadros modernos con slooping, confirma siempre que el Stack y el Reach del fabricante se ajusten a tu flexibilidad lumbar y longitud de tronco.",
+  "products": [
+    {
+      "name": "Garmin Edge 540",
+      "badge": "Ciclocomputador de referencia en ruta",
+      "bestFor": "Controlar métricas de rendimiento y navegación en salidas de carretera",
+      "priceRange": "320 – 380 € / $",
+      "keySpecs": [
+        "Recepción GNSS multibanda de alta precisión en puertos y valles",
+        "ClimbPro sin ruta previa para gestionar pendientes en tiempo real",
+        "Autonomía de hasta 26 horas en uso exigente y carga solar opcional",
+        "Botones físicos completos con interfaz optimizada para ruta"
+      ],
+      "pros": [
+        "Precisión satelital sobresaliente en carreteras de montaña",
+        "Navegación cartográfica completa con recalculo rápido",
+        "Compatible con radares traseros, luces inteligentes y potenciómetros"
+      ],
+      "cons": [
+        "Pantalla no táctil (a diferencia del Edge 840)",
+        "Curva de aprendizaje inicial por la cantidad de menús"
+      ],
+      "analysis": "Una vez acertada la talla de tu bicicleta de carretera, el Garmin Edge 540 es el compañero ideal para exprimir rutas largas y puertos de montaña sin perderte. Su función ClimbPro muestra el perfil exacto de cada ascensión que tienes por delante incluso cuando no has cargado un track previo, permitiéndote dosificar el esfuerzo según el porcentaje real de la rampa. Con botones físicos laterales fáciles de accionar en bajadas rápidas o con guantes de invierno, ofrece una fiabilidad absoluta y se integra en segundos con soportes adelantados de manillar.",
+      "queryES": "Garmin Edge 540 ciclocomputador",
+      "queryUS": "Garmin Edge 540 GPS bike computer"
+    },
+    {
+      "name": "Continental Grand Prix 5000",
+      "badge": "Cubierta estándar de carretera",
+      "bestFor": "Mejorar agarre, rodadura y comodidad en anchos de 28 mm o 30 mm",
+      "priceRange": "42 – 55 € / $ (unidad)",
+      "keySpecs": [
+        "Compuesto BlackChili con carcasa Vectran Breaker antipinchazos",
+        "Anchos disponibles de 25, 28, 30 y 32 mm (versión cubierta o Tubeless)",
+        "Tecnología Active Comfort para absorber vibraciones del asfalto",
+        "Peso aproximado de 235 g en medida 700×28c"
+      ],
+      "pros": [
+        "Equilibrio excepcional entre baja resistencia a la rodadura y agarre en mojado",
+        "El paso a 28 o 30 mm añade confort postural sin lastrar",
+        "Alta durabilidad de la banda de rodadura frente a cubiertas de competición puras"
+      ],
+      "cons": [
+        "La versión Tubeless (S TR) requiere algo más de maña al talonar",
+        "Precio superior a cubiertas de entrenamiento básico"
+      ],
+      "analysis": "Incluso con la talla de cuadro perfecta, rodar con cubiertas estrechas de 23 mm a presiones excesivas castiga las muñecas y la zona lumbar en tiradas largas. Las Continental Grand Prix 5000 en 28 o 30 mm permiten bajar la presión entre 1 y 1,5 bares manteniendo una velocidad de rodadura excelente gracias al compuesto BlackChili. Si tu cuadro de carretera admite al menos 28 mm de paso de rueda, cambiar a estas cubiertas o llantas mejora la estabilidad en curva y reduce el cansancio postural tras tres horas sobre el sillín.",
+      "queryES": "Continental Grand Prix 5000 700x28",
+      "queryUS": "Continental Grand Prix 5000 700x28 tire"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-tallas-carretera-46-62-cm",
+      "heading": "Tabla completa de tallas de bicicleta de carretera (46 a 62 cm)",
+      "level": 2,
+      "paragraphs": [
+        "El tallaje clásico de ruta utiliza centímetros pares desde la talla 46 hasta la 62, haciendo referencia originalmente a la longitud del tubo vertical desde el centro del eje de pedalier hasta el centro o extremo del tubo horizontal. Hoy muchas marcas combinan este número con letras (XXS a XXL), pero la escala numérica sigue siendo la referencia universal para comparar bicicletas de carretera.",
+        "En la siguiente tabla tienes la correspondencia general entre talla numérica, equivalencia en letras, estatura total y longitud de entrepierna para cuadros de carretera estándar."
+      ],
+      "table": {
+        "caption": "Tabla orientativa de tallas de bicicleta de carretera en centímetros",
+        "headers": [
+          "Talla (cm)",
+          "Equivalencia",
+          "Estatura recomendada",
+          "Entrepierna aprox.",
+          "Potencia habitual de serie"
+        ],
+        "rows": [
+          [
+            "46 – 48 cm",
+            "XXS / XS",
+            "152 – 163 cm",
+            "70 – 75 cm",
+            "80 mm"
+          ],
+          [
+            "50 cm",
+            "XS / S",
+            "163 – 169 cm",
+            "75 – 78 cm",
+            "90 mm"
+          ],
+          [
+            "52 cm",
+            "S",
+            "169 – 174 cm",
+            "78 – 81 cm",
+            "90 – 100 mm"
+          ],
+          [
+            "54 cm",
+            "M",
+            "174 – 180 cm",
+            "81 – 84 cm",
+            "100 mm"
+          ],
+          [
+            "56 cm",
+            "M / L",
+            "180 – 185 cm",
+            "84 – 87 cm",
+            "100 – 110 mm"
+          ],
+          [
+            "58 cm",
+            "L",
+            "185 – 191 cm",
+            "87 – 90 cm",
+            "110 mm"
+          ],
+          [
+            "60 – 62 cm",
+            "XL / XXL",
+            "191 – 202 cm",
+            "90 – 96 cm",
+            "110 – 120 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "formula-065-entrepierna-carretera",
+      "heading": "La fórmula del 0,65: cómo calcular tu talla de ruta paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener una cifra precisa más allá de la estatura, mide tu entrepierna descalzo apoyando la espalda contra una pared y sujetando un libro firme entre las piernas hasta simular la presión del sillín. Multiplica esa longitud en centímetros por 0,65.",
+        "Por ejemplo, si tu entrepierna mide 82 cm: 82 × 0,65 = 53,3 cm. En ese caso te situarías entre una 52 y una 54. Conviene recordar que esta fórmula nació en la época de los cuadros horizontales clásicos (sin caída en el tubo superior), por lo que en cuadros modernos con slooping el tubo vertical real suele ser más corto que la talla nominal marcada en la pegatina."
+      ],
+      "bullets": [
+        "Entrepierna (cm) × 0,65 = Talla teórica en centímetros.",
+        "Entrepierna (cm) × 0,885 = Altura orientativa del sillín desde el centro del pedalier.",
+        "Si el resultado acaba en número impar (ej. 55 cm), evalúa tu flexibilidad antes de subir a 56 o bajar a 54."
+      ]
+    },
+    {
+      "id": "diferencias-gran-fondo-escaladora-aero",
+      "heading": "Qué cambia entre geometrías Gran Fondo, escaladoras y Aero",
+      "level": 2,
+      "paragraphs": [
+        "Dos bicicletas marcadas ambas como talla 54 pueden exigir una postura completamente distinta según su enfoque. Las bicicletas Gran Fondo (Endurance) cuentan con una pipa de dirección más alta (mayor Stack) y un tubo horizontal algo más corto (menor Reach), colocando el torso más erguido para aguantar cinco o seis horas sin sobrecargar cervicales ni lumbares.",
+        "En el extremo opuesto, las bicicletas Aero y de competición pura reducen la altura de la pipa y alargan el Reach para bajar el centro de gravedad y mejorar la aerodinámica. Un ciclista con poca flexibilidad de isquiotibiales que encaja perfectamente en una 54 Gran Fondo puede verse obligado a llevar cuatro centímetros de espaciadores bajo la potencia si compra una 54 Aero."
+      ],
+      "callout": {
+        "label": "Regla de comparación entre marcas",
+        "text": "Olvida el número comercial de la talla al comparar dos modelos distintos; abre sus tablas de geometría y compara directamente las casillas de Stack y Reach en milímetros."
+      }
+    },
+    {
+      "id": "stack-y-reach-medidas-definitivas",
+      "heading": "Stack y Reach: las dos cotas que sustituyen a la talla tradicional",
+      "level": 2,
+      "paragraphs": [
+        "El Stack mide la distancia vertical desde el centro del eje de pedalier hasta el borde superior central del tubo de dirección, mientras que el Reach mide la distancia horizontal entre esos mismos dos puntos. Al usar el pedalier como origen de coordenadas, ambas cifras eliminan el engaño óptico producido por la inclinación del tubo horizontal o del tubo de sillín.",
+        "Si ya tienes una bicicleta en la que vas cómodo durante horas, medir su Stack y Reach actuales te da una plantilla exacta para elegir tu próxima bici de cualquier marca. Una diferencia de ±10 mm en Reach se corrige fácilmente cambiando la potencia, y ±15 mm en Stack se ajustan mediante anillos espaciadores."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-elegir-talla-carretera",
+      "heading": "Errores frecuentes al elegir talla en bicicleta de carretera",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual es comprar una talla más grande guiándose por la estética de llevar el manillar alto sin espaciadores, o confiando en el consejo de conocidos que ruedan en otra modalidad. Un cuadro de carretera demasiado largo obliga a bloquear los codos, deslizar la pelvis hacia la punta del sillín y generar adormecimiento perineal o dolor entre los omóplatos tras la primera hora.",
+        "Cuando dudes entre dos tallas numéricas (por ejemplo 52 frente a 54), los biomecánicos suelen recomendar la talla menor si tienes una flexibilidad media-alta o buscas agilidad en descensos, ya que siempre puedes montar una potencia de 110 mm y sacar 1,5 cm más la tija. Solo conviene subir a la talla mayor si tienes las piernas muy largas respecto al tronco y la talla pequeña te obligaría a llevar una torre excesiva de espaciadores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué talla de bicicleta de carretera es para 1,75 m?",
+      "answer": "Con 1,75 m de estatura la talla estándar es una 54 (o talla M en letras) si tu entrepierna ronda los 81–84 cm. Si tienes piernas cortas (78–79 cm) o buscas una postura más ágil y deportiva, una 52 con potencia de 100–110 mm suele encajar mejor."
+    },
+    {
+      "question": "¿Por qué en Canyon o marcas directas mi talla sale distinta?",
+      "answer": "Marcas de venta directa como Canyon utilizan su propio sistema (por ejemplo, su talla S equivale a una 52–54 tradicional de otras firmas). Por eso es imprescindible introducir tu altura y entrepierna en su calculadora o comparar las cifras reales de Stack y Reach."
+    },
+    {
+      "question": "¿Se puede arreglar una bicicleta de carretera que queda una talla grande?",
+      "answer": "Si la diferencia es de una sola talla (unos 15–20 mm de longitud), se puede mitigar montando una potencia 20 mm más corta y un manillar compacto (compact) de menor alcance. Si es dos tallas mayor, el manejo se volverá torpe y conviene cambiar de cuadro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "elite-suito-t-rodillo-inteligente-analisis"
+  ],
+  "wordCount": 1469,
+  "readTime": "7 min de lectura"
+}

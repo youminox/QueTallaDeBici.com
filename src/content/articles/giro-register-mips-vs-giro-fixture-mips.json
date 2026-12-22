@@ -1,0 +1,211 @@
+{
+  "id": 286,
+  "slug": "giro-register-mips-vs-giro-fixture-mips",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Giro Register MIPS II vs Giro Fixture MIPS II: Diferencias Reales",
+  "metaDescription": "¿Cuál elegir por menos de 70 €? Comparamos uso en carretera/ciudad frente a MTB/trail, cobertura trasera, visera y ventilación.",
+  "primaryKeyword": "giro register mips vs giro fixture mips",
+  "secondaryKeywords": [
+    "giro register mips vs giro fixture mips espana",
+    "giro register mips vs giro fixture mips latinoamerica",
+    "comparativa giro register mips vs giro fixture mips amazon"
+  ],
+  "amazonBrandsModels": [
+    "Giro Register MIPS II",
+    "Giro Fixture MIPS II"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Urbana / Carretera recreativa (Register) vs MTB / Trail (Fixture)",
+    "sizingStandard": "Universal Fit (54–61 cm) + versión XL (58–65 cm)",
+    "compatibility": "Sistema MIPS Evolve Core integrado / Roc Loc Sport",
+    "keyAlert": "La generación II de ambos modelos mejora la ventilación y reduce el volumen lateral, manteniendo talla única Universal Fit (54–61 cm) y opción XL."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Giro Register MIPS II y el Giro Fixture MIPS II comparten precio (~60–70 €), talla Universal Fit (54–61 cm) y el sistema de retención Roc Loc Sport MIPS, pero están pensados para bicicletas distintas. El Register II es más ligero y ventilado con visera corta desmontable para ciudad, carretera recreativa y vías verdes; el Fixture II ofrece mayor cobertura en la nuca, visera larga tipo MTB y estética trail.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Giro Register MIPS II vs Giro Fixture MIPS II",
+    "headers": [
+      "Característica",
+      "Giro Register MIPS II",
+      "Giro Fixture MIPS II"
+    ],
+    "rows": [
+      [
+        "Disciplina recomendada",
+        "Urbana / Fitness / Carretera / Gravel suave",
+        "MTB / Trail / E-MTB / Senderos"
+      ],
+      [
+        "Talla estándar / XL",
+        "Universal (54–61 cm) / XL (58–65 cm)",
+        "Universal (54–61 cm) / XL (58–65 cm)"
+      ],
+      [
+        "Sistema rotacional",
+        "MIPS Evolve Core (Roc Loc Sport)",
+        "MIPS Evolve Core (Roc Loc Sport)"
+      ],
+      [
+        "Ventilaciones",
+        "19 aberturas (flujo más directo)",
+        "16 aberturas amplias"
+      ],
+      [
+        "Cobertura occipital (nuca)",
+        "Media (clásica de carretera/urbana)",
+        "Profunda (baja más hacia la nuca)"
+      ],
+      [
+        "Visera",
+        "Corta Snap-Fit 2 extraíble (queda liso)",
+        "Larga Snap-Fit 2 desmontable tipo MTB"
+      ],
+      [
+        "Peso aproximado (CE)",
+        "~280 g",
+        "~310–330 g"
+      ],
+      [
+        "Precio habitual Amazon",
+        "55 – 72 € / 60 – 75 $",
+        "58 – 75 € / 65 – 79 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Giro Register MIPS II",
+      "badge": "Más ligero y versátil",
+      "bestFor": "Desplazamientos urbanos, vías verdes, bicicletas híbridas y carretera recreativa",
+      "priceRange": "55 – 72 € / 60 – 75 $",
+      "keySpecs": [
+        "Construcción In-Mold con calota de policarbonato Hardbody y EPS",
+        "Sistema MIPS Evolve Core integrado en la retención Roc Loc Sport",
+        "19 aberturas de ventilación con canales internos profundos y detalles reflectantes",
+        "Visera corta Snap-Fit 2 extraíble para estética limpia de carretera o urbana"
+      ],
+      "pros": [
+        "Unos 30–40 gramos más ligero en la cabeza y perfil más estilizado",
+        "Al quitar la visera corta parece un casco de carretera/gravel puro",
+        "Muy buena ventilación frontal en verano y detalles reflectantes traseros"
+      ],
+      "cons": [
+        "Menor cobertura trasera en la nuca que el Fixture si haces bajadas MTB rotas",
+        "Algunas cabezas de 54 cm muy estrechas pueden notar la talla Universal algo ancha lateralmente"
+      ],
+      "analysis": "El Giro Register MIPS II es el casco de entrada más inteligente de Amazon si utilizas la bicicleta principalmente por asfalto, carril bici, paseos de gravel suave o desplazamientos diarios al trabajo. Frente a la primera generación, el Register II reduce el perfil lateral para evitar el efecto 'champiñón' y mejora las 19 tomas de aire frontales. Su gran baza frente al Fixture es la polivalencia estética: trae una visera corta desmontable mediante anclaje Snap-Fit 2 que protege del sol bajo en ciudad, pero si la retiras en dos segundos deja un casco limpio con líneas deportivas de carretera. Al incorporar MIPS Evolve Core dentro de la propia cuna Roc Loc Sport y detalles reflectantes en la parte posterior, ofrece un nivel de seguridad muy superior a cualquier casco genérico de supermercado por apenas 60–70 €.",
+      "queryES": "giro register mips ii",
+      "queryUS": "giro register mips ii helmet"
+    },
+    {
+      "name": "Giro Fixture MIPS II",
+      "badge": "Rey MTB calidad-precio",
+      "bestFor": "Ciclistas de montaña, pistas forestales, trail ligero y e-MTB",
+      "priceRange": "58 – 75 € / 65 – 79 $",
+      "keySpecs": [
+        "Diseño de MTB con cobertura trasera extendida para proteger la zona occipital",
+        "Sistema MIPS Evolve Core integrado con ajuste trasero Roc Loc Sport",
+        "16 aberturas de ventilación de gran tamaño y almohadillas de secado rápido",
+        "Visera larga Snap-Fit 2 desmontable y talla Universal Fit (54–61 cm) + opción XL"
+      ],
+      "pros": [
+        "Mayor protección trasera en la base del cráneo ante caídas en senderos de tierra o piedra",
+        "Visera larga muy práctica para parar ramas bajas, lluvia fina y sol frontal",
+        "Una de las mejores puntuaciones relación seguridad-precio del laboratorio Virginia Tech"
+      ],
+      "cons": [
+        "Unos 35 gramos más pesado y algo más voluminoso sobre la cabeza que el Register II",
+        "Si le quitas la visera para usarlo en carretera, su silueta trasera sigue viéndose más ancha"
+      ],
+      "analysis": "El Giro Fixture MIPS II es desde hace años el casco de montaña económico más recomendado de Amazon, y su segunda generación pule exactamente lo que pedían los usuarios: un diseño más afilado, menos peso y mejor flujo de aire en las 16 aberturas. Su diferencia clave frente al Register II está en la parte trasera: la calota desciende varios centímetros más por detrás para envolver el hueso occipital, una zona crítica en caídas de MTB donde la bicicleta patina hacia delante o pierdes apoyo en una trialera. Además, su visera larga Snap-Fit 2 es mucho más eficaz bloqueando el sol de frente al salir de zonas boscosas y protegiendo los ojos del barro proyectado o pequeñas ramas.",
+      "queryES": "giro fixture mips ii",
+      "queryUS": "giro fixture mips ii helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cobertura-craneal-y-diseno-register-vs-fixture",
+      "heading": "Cobertura trasera, visera y estética: en qué se diferencian realmente",
+      "level": 2,
+      "paragraphs": [
+        "Si pones ambos cascos uno al lado del otro sobre una mesa, notarás que comparten prácticamente la misma base tecnológica: ambos usan construcción In-Mold con policarbonato fundido al EPS, el mismo sistema de retención Roc Loc Sport MIPS y las mismas correas ajustables. La diferencia física está en el molde superior y trasero.",
+        "El Register MIPS II tiene una silueta más redondeada y recogida en la nuca, con 19 aberturas alargadas y una visera corta discreta. El Fixture MIPS II alarga la calota hacia atrás y hacia abajo en la zona occipital y monta una visera más larga y angulosa propia del MTB moderno. En postura muy inclinada de carretera, la parte trasera baja del Fixture y su visera larga pueden restar algo de campo visual al mirar arriba; en postura erguida de MTB, esa cobertura extra aporta tranquilidad."
+      ]
+    },
+    {
+      "id": "talla-universal-fit-54-61-y-version-xl",
+      "heading": "Cómo funciona la talla Universal Fit (54–61 cm) y cuándo comprar la XL",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del Giro Agilis MIPS que se fabrica en tallas S, M y L separadas, tanto el Register II como el Fixture II utilizan la estrategia Universal Fit (54 a 61 cm) para abaratar costes de producción y simplificar la compra online. El amplio rango de la ruleta trasera Roc Loc Sport logra adaptar el perímetro a la mayoría de adultos con un solo molde.",
+        "Sin embargo, conviene ser realista con los extremos: si tu cabeza mide exactamente 54–55 cm, la carcasa exterior puede quedarte ligeramente ancha estéticamente (aunque bien sujeta por dentro); y si mides 60–61 cm y en invierno llevas gorro térmico debajo, irás muy justo. Para perímetros de 58 a 65 cm, Giro comercializa la versión específica XL de ambos modelos en Amazon."
+      ],
+      "callout": {
+        "label": "Diferencia con el Giro Agilis MIPS",
+        "text": "Si tu presupuesto sube unos 20–25 € hasta los 85–90 €, el Giro Agilis MIPS ofrece tres tallas reales (S/M/L) más ajustadas estéticamente, mejor ventilación Wind Tunnel (32 tomas) y correas más finas."
+      }
+    },
+    {
+      "id": "seguridad-mips-evolve-y-ventilacion",
+      "heading": "Seguridad MIPS Evolve Core, ventilación en verano y peso real",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos integran el sistema MIPS Evolve Core directamente unido al sistema de ajuste Roc Loc Sport. En caso de impacto en ángulo contra el suelo, la lámina interna permite un ligero deslizamiento omnidireccional de 10–15 mm que reduce la aceleración rotacional transmitida al cerebro.",
+        "En días calurosos de verano, el Giro Register MIPS II ventila algo mejor en llano gracias a sus 19 canales ligeramente más estrechos y profundos que aceleran el paso del aire, además de ahorrar unos 35 gramos sobre las cervicales. El Fixture II prioriza la robustez y cobertura de montaña manteniendo un flujo muy digno en subidas lentas."
+      ],
+      "bullets": [
+        "Certificación europea CE EN 1078 y versión americana CPSC según tienda.",
+        "Almohadillas internas de secado rápido extraíbles para lavar a mano.",
+        "Compatible con coleta o pelo largo gracias al hueco entre la ruleta trasera y la carcasa."
+      ]
+    },
+    {
+      "id": "veredicto-register-vs-fixture",
+      "heading": "Veredicto: ¿Giro Register MIPS II o Giro Fixture MIPS II?",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Giro Register MIPS II si tienes una bicicleta híbrida, urbana, eléctrica de paseo o carretera de iniciación, o si alternas asfalto con pistas fáciles de grava y quieres poder quitar la visera para lucir un casco más estilizado, fresco y ligero en tus salidas.",
+        "Elige el Giro Fixture MIPS II si sales principalmente por montaña (MTB XC, trail o e-MTB), agradeces una visera larga desmontable frente al sol bajo y ramas del sendero, y priorizas la máxima cobertura trasera en la nuca por menos de 75 € con seguridad MIPS."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en la ficha de Amazon antes de comprar un Giro Register o Fixture",
+    "paragraphs": [
+      "En Amazon siguen conviviendo lotes antiguos de la primera generación (sin el 'II' en el nombre) junto a los nuevos Register MIPS II y Fixture MIPS II, así como versiones sin MIPS más baratas por unos 40–45 €. Verifica siempre que el título incluya las siglas 'MIPS' y, a ser posible, la generación 'II' para llevarte la ventilación mejorada y el diseño más compacto.",
+      "Mide siempre tu perímetro craneal con una cinta métrica por encima de las cejas antes de pedir: si estás por debajo de 54 cm busca una talla S específica (como el Giro Agilis S o casco Youth); si superas los 60 cm, busca directamente la etiqueta 'XL (58–65 cm)' en la ficha del producto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede quitar la visera del Giro Fixture MIPS II para usarlo en carretera?",
+      "answer": "Sí, la visera Snap-Fit 2 del Fixture II es desmontable tirando con cuidado de los anclajes laterales. Sin embargo, al quitarla quedan visibles los pequeños orificios de encaje y la forma trasera sigue siendo de MTB, mientras que el Register II queda mucho más disimulado y limpio sin visera."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el Giro Fixture MIPS original y el Fixture MIPS II?",
+      "answer": "El Fixture MIPS II actualiza la estética con líneas más modernas y menos volumen lateral, rediseña las 16 tomas de aire para mejorar la ventilación e integra el nuevo sistema MIPS Evolve Core con almohadillas de secado más rápido."
+    },
+    {
+      "question": "¿Son igual de seguros el Register II y el Fixture II en pruebas de impacto?",
+      "answer": "Ambos cumplen las mismas certificaciones legales (EN 1078 / CPSC) e integran idéntica tecnología MIPS Evolve Core. La única ventaja extra del Fixture II en montaña es su mayor cobertura física hacia abajo en la zona de la nuca frente a caídas hacia atrás."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "cera-seca-vs-aceite-lubricante-cadena-bicicleta"
+  ],
+  "wordCount": 1616,
+  "readTime": "8 min de lectura"
+}

@@ -1,0 +1,200 @@
+{
+  "id": 265,
+  "slug": "giro-agilis-mips-vs-poc-omne-air-mips",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Giro Agilis MIPS vs POC Omne Air MIPS: ¿Qué Casco Polivalente Elegir?",
+  "metaDescription": "Duelo directo entre los dos cascos MIPS de gama media más populares en Amazon: ventilación, peso, horma redonda vs ovalada y precio.",
+  "primaryKeyword": "giro agilis mips vs poc omne air mips",
+  "secondaryKeywords": [
+    "giro agilis mips vs poc omne air mips espana",
+    "giro agilis mips vs poc omne air mips latinoamerica",
+    "comparativa giro agilis mips vs poc omne air mips amazon"
+  ],
+  "amazonBrandsModels": [
+    "Giro Agilis MIPS",
+    "POC Omne Air MIPS"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / Urbana Deportiva",
+    "sizingStandard": "Giro (51–55 / 55–59 / 59–63 cm) vs POC (50–56 / 54–59 / 56–61 cm)",
+    "compatibility": "Protección MIPS / Certificación CE EN 1078 & CPSC",
+    "keyAlert": "Si tienes cabeza ancha o redonda en las sienes, el POC Omne Air MIPS resulta más cómodo; en cráneo ovalado, el Giro Agilis MIPS ventila y ajusta mejor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Giro Agilis MIPS gana en relación calidad-precio (~95 €), ventilación gracias a sus 32 canales Wind Tunnel y calificación de 5 estrellas en Virginia Tech, siendo ideal para cráneos ovalados estándar. El POC Omne Air MIPS (~145 €) destaca por una estética más minimalista sin efecto champiñón, un sistema MIPS Integra invisible, mejor ajuste para cráneos más redondos/anchos y un puerto frontal muy seguro para sujetar gafas.",
+  "comparisonTable": {
+    "caption": "Duelo parámetro a parámetro: Giro Agilis MIPS vs POC Omne Air MIPS",
+    "headers": [
+      "Característica",
+      "Giro Agilis MIPS",
+      "POC Omne Air MIPS"
+    ],
+    "rows": [
+      [
+        "Precio habitual Amazon",
+        "85 – 110 € / $",
+        "135 – 170 € / $"
+      ],
+      [
+        "Sistema rotacional",
+        "MIPS Evolve integrado con Roc Loc 5.5",
+        "MIPS Integra (invisible bajo almohadillas)"
+      ],
+      [
+        "Ventilación",
+        "32 aberturas Wind Tunnel (Muy alta)",
+        "10–12 aberturas amplias (Media-Alta)"
+      ],
+      [
+        "Horma interior",
+        "Ovalada estándar (algo estrecha en sienes)",
+        "Más redondeada y generosa en laterales"
+      ],
+      [
+        "Peso real (Talla M)",
+        "~280 gramos",
+        "~330 gramos"
+      ],
+      [
+        "Tallaje M",
+        "55 – 59 cm",
+        "54 – 59 cm"
+      ],
+      [
+        "Puerto para gafas",
+        "No dedicado",
+        "Sí (Eye Garage frontal de alta fricción)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Giro Agilis MIPS",
+      "badge": "Ganador calidad-precio",
+      "bestFor": "Ciclistas de carretera y gravel que buscan máxima ventilación y ligereza por ~95 €",
+      "priceRange": "85 – 110 € / $",
+      "keySpecs": [
+        "32 canales de ventilación con canalización interna Wind Tunnel",
+        "Sistema de retención Roc Loc 5.5 MIPS con ajuste vertical de 3 posiciones",
+        "Calificación máxima de 5 estrellas en el Helmet Lab de Virginia Tech",
+        "Peso contenido de ~280 g en talla M"
+      ],
+      "pros": [
+        "Cuesta entre 45 y 60 euros menos que el POC Omne Air MIPS",
+        "50 gramos más ligero y notablemente más fresco en puertos de verano",
+        "Carcasa Hardbody inferior completa que resiste roces al apoyarlo"
+      ],
+      "cons": [
+        "Estética más tradicional con muchas aberturas pequeñas",
+        "Puede apretar en los laterales si tienes el cráneo ancho/redondo"
+      ],
+      "analysis": "El Giro Agilis MIPS es difícil de batir en el rango de los 100 euros. Al integrar la lámina MIPS directamente con el sistema de ajuste Roc Loc 5.5, el casco se siente muy sólido en la cabeza sin ruidos ni crujidos, y sus 32 aberturas mueven mucho más aire a baja velocidad que el POC. Además, sus 280 gramos lo acercan al peso de cascos de gama alta que cuestan el doble, manteniendo una carcasa inferior de policarbonato envolvente que evita que el poliestireno EPS se marque con el uso diario. Su único punto débil frente al POC es la ausencia de un hueco específico con goma para sujetar gafas y una horma ligeramente más estrecha sobre las sienes.",
+      "queryES": "giro agilis mips casco",
+      "queryUS": "giro agilis mips helmet"
+    },
+    {
+      "name": "POC Omne Air MIPS",
+      "badge": "Ganador diseño y horma ancha",
+      "bestFor": "Ciclistas urbanos, gravel o ruta que priorizan estética limpia, horma cómoda y puerto de gafas",
+      "priceRange": "135 – 170 € / $",
+      "keySpecs": [
+        "Sistema MIPS Integra oculto dentro de las almohadillas",
+        "Carcasa envolvente 360 grados con acabado mate minimalista",
+        "Eye Garage frontal integrado para sujetar gafas con firmeza",
+        "Rango solapado de tallas (S: 50–56 / M: 54–59 / L: 56–61 cm)"
+      ],
+      "pros": [
+        "Estética escandinava limpia que sienta bien tanto en bici de ruta como urbana",
+        "Horma más redondeada que alivia la presión lateral en cráneos anchos",
+        "Ajuste muy cómodo compatible con patillas de gafas gruesas"
+      ],
+      "cons": [
+        "Unos 50 gramos más pesado (~330 g) y menos ventilado a baja velocidad",
+        "Precio entre un 40 % y un 50 % superior al Giro Agilis MIPS"
+      ],
+      "analysis": "El POC Omne Air MIPS compite en una liga estética y ergonómica distinta. En lugar de decenas de rejillas pequeñas, apuesta por grandes entradas de aire longitudinales y un perfil muy estilizado que queda pegado a la cabeza sin crear efecto 'champiñón'. Al incorporar MIPS Integra (sustituyendo la lámina amarilla clásica por una capa integrada bajo las almohadillas), la sensación al ponérselo es extremadamente limpia y cómoda. Su interior ligeramente más ancho en las sienes lo convierte en el salvavidas para quienes sienten dolor lateral con cascos de Giro o Abus, y su Eye Garage frontal sujeta las gafas sin que vibren en caminos de grava.",
+      "queryES": "poc omne air mips casco",
+      "queryUS": "poc omne air mips helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventilacion-y-peso-real-en-ruta",
+      "heading": "Ventilación y peso: dónde se notan esos 50 gramos y 32 canales",
+      "level": 2,
+      "paragraphs": [
+        "En salidas llanas a 30 km/h ambos cascos ofrecen una refrigeración suficiente porque el viento entra con fuerza por las tomas frontales. La diferencia real aparece cuando la pendiente sube al 8 % en julio y tu velocidad cae a 12 km/h: ahí los 32 canales de ventilación del Giro Agilis MIPS permiten que el calor escape hacia arriba con mucha más rapidez que las tomas menos numerosas del POC Omne Air MIPS.",
+        "En báscula, los ~280 gramos del Giro frente a los ~330 gramos del POC suponen una diferencia ligera pero perceptible tras cuatro horas de ruta en la musculatura del cuello."
+      ]
+    },
+    {
+      "id": "horma-ovalada-vs-redonda-clave-eleccion",
+      "heading": "Horma ovalada frente a redonda: el factor decisivo que casi nadie mira",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del precio o el color, el motivo principal para elegir uno u otro es la forma de tu cráneo. Giro diseña sus cascos pensando en un cráneo ovalado estándar (más largo de frente a nuca que ancho de sien a sien). Si tienes la cabeza redondeada o ancha, una talla M de Giro Agilis puede apretarte en los laterales mientras te sobra hueco en la frente.",
+        "El POC Omne Air MIPS tiene una cavidad interna algo más ancha en los laterales y ofrece un solapamiento generoso entre tallas (54–59 cm en M y 56–61 cm en L), adaptándose de maravilla a cabezas más anchas o al uso con gorra ciclista debajo."
+      ],
+      "callout": {
+        "label": "Compatibilidad con gafas de patilla recta",
+        "text": "El POC Omne Air MIPS cuenta con dos inserciones de goma específicas en las aberturas frontales (Eye Garage) para aparcar las gafas en subidas largas. En el Giro Agilis las gafas también se pueden meter por las rejillas, pero sin goma antideslizante."
+      }
+    },
+    {
+      "id": "seguridad-mips-evolve-vs-integra",
+      "heading": "Seguridad real: MIPS Evolve (Giro) frente a MIPS Integra (POC)",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos protegen frente a impactos rotacionales oblicuos, aunque con distinta generación de MIPS. El Giro Agilis MIPS utiliza la lámina deslizante integrada con la cuna Roc Loc 5.5 y cuenta con la máxima puntuación de 5 estrellas en los ensayos independientes de Virginia Tech. El POC Omne Air MIPS estrena MIPS Integra, más discreto visualmente y silencioso, manteniendo un nivel de seguridad sobresaliente con su carcasa EPS de densidad optimizada."
+      ]
+    },
+    {
+      "id": "veredicto-duelo-agilis-vs-omne-air",
+      "heading": "Veredicto final: ¿Giro Agilis MIPS o POC Omne Air MIPS?",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Giro Agilis MIPS si buscas la mejor compra racional en Amazon: pagas ~50 euros menos, llevas 50 gramos menos en la cabeza, disfrutas de mejor ventilación en verano y tienes 5 estrellas certificadas en Virginia Tech.",
+        "Elige el POC Omne Air MIPS si los cascos estrechos suelen apretarte en las sienes, si te encanta la estética limpia sin plástico amarillo a la vista o si usas mucho el casco tanto para gravel/ruta como para desplazamientos urbanos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu talla al comprar Giro o POC",
+    "paragraphs": [
+      "Mide tu contorno craneal 2 cm sobre las cejas. Si mides 55–58 cm y tienes cráneo ovalado, la talla M de Giro Agilis MIPS (55–59 cm) te irá como un guante. Si mides 58,5–59 cm, ten precaución con el límite superior de la M.",
+      "En POC Omne Air MIPS la talla M cubre de 54 a 59 cm y la L de 56 a 61 cm; si estás en 57–58 cm y usas sotocasco térmico en invierno o tienes cabeza muy ancha, la L te dará un margen comodísimo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de los dos cascos hace menos efecto 'champiñón' o seta?",
+      "answer": "El POC Omne Air MIPS tiene un perfil lateral algo más contenido y liso que disimula muy bien el volumen, aunque el Giro Agilis MIPS también es bastante compacto comparado con cascos económicos."
+    },
+    {
+      "question": "¿Se nota la lámina amarilla del MIPS en el Giro Agilis al ponérselo?",
+      "answer": "Al ir unida al sistema Roc Loc 5.5, no se mueve suelta ni engancha el pelo al ponerte el casco, aunque desde abajo sí se percibe el borde fino amarillo del MIPS frente al diseño oculto del POC."
+    },
+    {
+      "question": "¿Sirven ambos modelos para Gravel o MTB ligero?",
+      "answer": "Sí, ambos son excelentes para Gravel y XC ligero. Ninguno trae visera desmontable de serie, por lo que si buscas visera para senderos de montaña con sol bajo deberías mirar versiones específicas de MTB como Fox Speedframe o Giro Fixture."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "entre-dos-tallas-bicicleta-cual-elegir"
+  ],
+  "wordCount": 1346,
+  "readTime": "7 min de lectura"
+}

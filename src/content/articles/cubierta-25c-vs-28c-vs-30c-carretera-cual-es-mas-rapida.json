@@ -1,0 +1,184 @@
+{
+  "id": 189,
+  "slug": "cubierta-25c-vs-28c-vs-30c-carretera-cual-es-mas-rapida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Cubiertas 25c vs 28c vs 30c en Carretera: Por Qué Más Ancho Rueda Más Rápido",
+  "metaDescription": "Explicación física de la menor deformación de carcasa en asfalto real, mayor agarre en curva y confort superior bajando la presión.",
+  "primaryKeyword": "cubierta 25c vs 28c vs 30c carretera cual es mas rapida",
+  "secondaryKeywords": [
+    "cubierta 25c vs 28c vs 30c carretera cual es mas rapida espana",
+    "cubierta 25c vs 28c vs 30c carretera cual es mas rapida latinoamerica",
+    "guia practica cubierta 25c vs 28c vs 30c carretera cual es mas rapida"
+  ],
+  "amazonBrandsModels": [
+    "Continental Grand Prix 5000",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gran Fondo / Competición",
+    "sizingStandard": "ETRTO 25-622 (25c), 28-622 (28c), 30-622 (30c) | Llantas internas 17–23 mm",
+    "compatibility": "28c y 30c requieren paso libre suficiente en cuadro/horquilla (habitual en bicis de disco)",
+    "keyAlert": "No montes una cubierta de 28c o 30c si luego la inflas a 8 bar (115 PSI): para que ruede más rápido que una 25c debes bajar la presión a 65-78 PSI según tu peso."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En carreteras reales fuera de un velódromo liso, las cubiertas de 28c y 30c ruedan igual o más rápido que las clásicas de 25c, además de ofrecer mayor agarre en curva, menor riesgo de pinchazo y mucho más confort. La física lo explica por la menor pérdida de energía por histéresis (huella más corta y ancha) y la absorción de microbaches al rodar con menor presión.",
+  "products": [
+    {
+      "name": "Continental Grand Prix 5000 (25c / 28c / 30c / 32c)",
+      "badge": "Estándar de velocidad en carretera",
+      "bestFor": "Comprobar la mejora real al pasar de 25c a 28c o 30c manteniendo el mismo compuesto tope de gama",
+      "priceRange": "42 – 58 € / $ (unidad)",
+      "keySpecs": [
+        "Disponible en 25-622, 28-622, 30-622 y 32-622",
+        "Compuesto BlackChili de bajísima resistencia a la rodadura",
+        "Refuerzo antipinchazos Vectran Breaker sin endurecer la carcasa",
+        "Versiones para cámara convencional y Tubeless Ready (S TR)"
+      ],
+      "pros": [
+        "Referencia en pruebas independientes de resistencia a la rodadura",
+        "Agarre espectacular en descensos rápidos y asfalto húmedo"
+      ],
+      "cons": [
+        "Precio superior al de cubiertas básicas de entrenamiento"
+      ],
+      "analysis": "La Continental Grand Prix 5000 es la cubierta ideal para dar el salto a 28c o 30c sin sacrificar ni un gramo de prestaciones. Gracias a su carcasa flexible y al compuesto BlackChili, la diferencia de peso entre la versión de 25c y la de 28c es de apenas 15-20 gramos por rueda, totalmente imperceptible subiendo puertos y ampliamente compensada por la menor pérdida de vatios en asfalto rugoso.",
+      "queryES": "Continental Grand Prix 5000 700x28c",
+      "queryUS": "Continental Grand Prix 5000 700x28c"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Imprescindible para bajar presión",
+      "bestFor": "Calibrar con exactitud los 65-75 PSI que piden las cubiertas de 28c y 30c sin pasarse",
+      "priceRange": "42 – 55 € / $",
+      "keySpecs": [
+        "Lectura digital precisa ±1 PSI hasta 150 PSI",
+        "Parada automática al llegar a la presión seleccionada",
+        "Batería USB-C portátil"
+      ],
+      "pros": [
+        "Evita hinchar de más por costumbre al pasar a cubiertas anchas",
+        "Muy cómodo para revisar ambas ruedas en 30 segundos antes de salir"
+      ],
+      "cons": [
+        "No sirve para talonar cubiertas tubeless nuevas desde cero"
+      ],
+      "analysis": "El error más habitual al cambiar de 25c a 28c o 30c es seguir inflando a 8 bares por costumbre. Un compresor digital portátil como el Xiaomi 2 te permite clavar 72 PSI delante y 75 PSI detrás con precisión repetible para aprovechar de verdad las ventajas físicas de una cubierta ancha.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-de-la-huella-histeresis-y-perdida-de-energia",
+      "heading": "La física real: por qué una cubierta ancha tiene menos resistencia a la rodadura",
+      "level": 2,
+      "paragraphs": [
+        "Intuitivamente parece lógico pensar que una goma más estrecha toca menos el suelo y frena menos, pero la física de los neumáticos funciona de otro modo. A una misma presión de inflado, el área total de contacto (en cm²) de una cubierta de 25c y una de 30c es exactamente la misma: simplemente iguala el peso que soporta dividido entre la presión.",
+        "Lo que cambia es la forma de esa huella. Una cubierta estrecha de 25c forma una elipse larga y fina, obligando a los flancos a doblarse mucho en sentido longitudinal al girar; esa deformación constante genera fricción interna en la goma (histéresis) que roba vatios. Una cubierta de 28c o 30c, en cambio, apoya con una huella más corta y ancha, reduciendo la flexión vertical de la carcasa y permitiendo además rodar a menor presión para absorber las rugosidades del asfalto sin hacer rebotar toda la bicicleta hacia arriba."
+      ]
+    },
+    {
+      "id": "comparativa-25c-vs-28c-vs-30c",
+      "heading": "Comparativa directa: 25c frente a 28c frente a 30c en carretera",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en el pelotón profesional del WorldTour, donde cada vatio y cada gramo se miden en túnel de viento, las cubiertas de 23c desaparecieron hace años y las de 25c han quedado relegadas casi únicamente a etapas de montaña con bicis antiguas o cronos muy específicas. Hoy el estándar absoluto de competición oscila entre 28c y 30c (e incluso 32c en clásicas de adoquines)."
+      ],
+      "table": {
+        "caption": "Comparativa práctica entre cubiertas de carretera 25c, 28c y 30c (ciclista de 75 kg)",
+        "headers": [
+          "Parámetro",
+          "700x25c (25-622)",
+          "700x28c (28-622)",
+          "700x30c (30-622)"
+        ],
+        "rows": [
+          [
+            "Presión óptima aprox. (75 kg)",
+            "85 – 92 PSI (5,9 – 6,3 bar)",
+            "70 – 78 PSI (4,8 – 5,4 bar)",
+            "62 – 70 PSI (4,3 – 4,8 bar)"
+          ],
+          [
+            "Peso típico (gama alta)",
+            "215 – 225 g",
+            "235 – 250 g",
+            "255 – 275 g"
+          ],
+          [
+            "Velocidad en asfalto real",
+            "Rápida en asfalto perfecto",
+            "Más rápida en asfalto normal/roto",
+            "Igual o más rápida en carreteras secundarias"
+          ],
+          [
+            "Agarre en curva y mojado",
+            "Bueno",
+            "Muy alto",
+            "Excelente (máxima confianza)"
+          ],
+          [
+            "Confort en rutas de +4 h",
+            "Seco y rebotón",
+            "Equilibrado",
+            "Sobresaliente, absorbe grietas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-del-105-aerodinamica-y-ancho-de-llanta",
+      "heading": "El factor aerodinámico y la 'regla del 105 %' con tu llanta",
+      "level": 2,
+      "paragraphs": [
+        "El único punto donde una cubierta muy ancha puede perder 1 o 2 vatios a 45 km/h frente a una estrecha es en la aerodinámica si la montas sobre una llanta antigua estrecha. Según la conocida regla aerodinámica del 105 %, para que el flujo de aire rodee limpiamente la rueda sin turbulencias, el ancho externo de tu llanta debe ser al menos un 5 % mayor que el ancho real de la cubierta inflada.",
+        "Las llantas modernas de disco tienen anchos externos de 28 a 31 mm, por lo que casan a la perfección con cubiertas de 28c. Si tienes una bicicleta clásica con puentes de freno y llanta estrecha de 21-23 mm externos, 25c o 26c sigue siendo la opción más aerodinámica y la que cabe sin rozar en el puente de freno."
+      ],
+      "callout": {
+        "label": "Comprueba el paso libre de tu cuadro",
+        "text": "Antes de pasar de 25c a 28c o 30c, mide el espacio libre actual entre tu cubierta y la horquilla, el puente de freno y el tubo vertical. Necesitas dejar al menos 4 mm libres por cada lado."
+      }
+    },
+    {
+      "id": "cual-elegir-segun-tu-bicicleta",
+      "heading": "Cuál elegir según tu bicicleta y tipo de carreteras",
+      "level": 2,
+      "paragraphs": [
+        "Si tu bicicleta tiene frenos de disco modernos (comprada en los últimos 5 años), 28c es hoy el punto dulce indiscutible para carretera rápida: combina aceleración ágil, aerodinámica limpia y un confort que te permite llegar más fresco al último puerto del día.",
+        "Da el salto a 30c (o incluso 32c) si ruedas habitualmente por carreteras secundarias con asfalto botoso, grietas, tramos húmedos o si priorizas comodidad en marchas gran fondo de más de 150 km. Reserva el 25c únicamente para cuadros antiguos con puentes de freno donde no entra más goma."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se nota mucho el peso extra de pasar de 25c a 28c o 30c subiendo puertos?",
+      "answer": "En absoluto. Pasar de 25c a 28c en un mismo modelo de cubierta suma apenas 20 gramos por rueda (40 gramos en total), lo equivalente a dar dos sorbos de agua del bidón. En cambio, la reducción de fatiga muscular y el ahorro por menor rebote en asfalto rugoso compensan sobradamente esos gramos."
+    },
+    {
+      "question": "¿Pinchan más las cubiertas de 28c y 30c que las de 25c?",
+      "answer": "Al contrario: al llevar mayor volumen de aire y trabajar a menor presión, la goma se adapta mejor sobre pequeñas piedras o aristas en lugar de clavárselas de golpe, reduciendo tanto los cortes como los pinchazos por pellizco contra la llanta si ajustas bien la presión."
+    },
+    {
+      "question": "¿Cabe una cubierta de 28c en una bici antigua con frenos de zapata?",
+      "answer": "Depende del cuadro y de los puentes de freno. Muchos puentes Shimano 105/Ultegra de las series R7000/R8000 sí admiten hasta 28c reales, pero cuadros más antiguos (2012-2016) suelen rozar en la horquilla o en las vainas traseras con 28c. Mide antes el espacio libre con una llave Allen de 4 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+    "mejores-luces-bicicleta-potentes-recargables-usb"
+  ],
+  "wordCount": 1203,
+  "readTime": "6 min de lectura"
+}

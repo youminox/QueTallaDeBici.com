@@ -1,0 +1,201 @@
+{
+  "id": 302,
+  "slug": "igpsport-bsc200-vs-igpsport-bsc300",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "iGPSPORT BSC200 vs BSC300: Diferencias Reales en Mapas y Pantalla",
+  "metaDescription": "¿Merece la pena dar el salto del BSC200 al BSC300? Analizamos navegación breadcrumb frente a mapas a color, autonomía y precio en Amazon.",
+  "primaryKeyword": "igpsport bsc200 vs igpsport bsc300",
+  "secondaryKeywords": [
+    "igpsport bsc200 vs igpsport bsc300 espana",
+    "igpsport bsc200 vs igpsport bsc300 latinoamerica",
+    "comparativa igpsport bsc200 vs igpsport bsc300 amazon"
+  ],
+  "amazonBrandsModels": [
+    "iGPSPORT BSC200",
+    "iGPSPORT BSC300"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB XC",
+    "sizingStandard": "BSC200: 2,5\" monocromo sin mapas | BSC300: 2,4\" a color con mapas base offline",
+    "compatibility": "ANT+ y Bluetooth: sensores de pulso, cadencia, potenciómetro, rodillos y radar trasero Varia/L508",
+    "keyAlert": "Ambos modelos comparten carga USB-C y soporte estándar de cuarto de vuelta tipo Garmin, pero ninguno tiene pantalla táctil: se manejan con 6 botones físicos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia decisiva entre el iGPSPORT BSC200 y el BSC300 está en la pantalla y la navegación. El BSC200 (unos 70 €) monta pantalla monocroma de 2,5\" con seguimiento de ruta mediante línea negra sobre fondo blanco (breadcrumb) y 30 horas de batería. El BSC300 (unos 115-130 €) añade pantalla a color de 2,4\", mapas topográficos completos preinstalados, avisos giro a giro más claros y 20 horas de autonomía.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica parámetro por parámetro: iGPSPORT BSC200 vs BSC300",
+    "headers": [
+      "Especificación",
+      "iGPSPORT BSC200",
+      "iGPSPORT BSC300"
+    ],
+    "rows": [
+      [
+        "Pantalla",
+        "2,5\" monocromo alto contraste",
+        "2,4\" LCD a color transflectiva"
+      ],
+      [
+        "Navegación",
+        "Línea de puntos (Breadcrumb) sin mapa",
+        "Mapas a color completos offline (8 GB)"
+      ],
+      [
+        "Autonomía real",
+        "Hasta 30 horas",
+        "Hasta 20 horas"
+      ],
+      [
+        "Peso y grosor",
+        "67 g | 14,5 mm",
+        "67 g | 14,1 mm"
+      ],
+      [
+        "Sensores y Radar",
+        "ANT+ / BLE + Radar trasero",
+        "ANT+ / BLE + Radar trasero + Di2"
+      ],
+      [
+        "Carga y memoria",
+        "USB-C | 400 horas de rutas",
+        "USB-C | 8 GB (mapas + rutas)"
+      ],
+      [
+        "Precio aprox. Amazon",
+        "65 – 79 € / $",
+        "115 – 135 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "iGPSPORT BSC200",
+      "badge": "Campeón calidad-precio",
+      "bestFor": "Ciclistas de carretera que entrenan por carreteras conocidas o siguen tracks puntuales sin necesitar mapas",
+      "priceRange": "65 – 79 € / $",
+      "keySpecs": [
+        "Pantalla de 2,5 pulgadas blanco y negro legible bajo sol directo",
+        "Autonomía sobresaliente de hasta 30 horas con carga USB-C",
+        "Compatible con potenciómetros, pulso, cadencia y radar trasero ANT+",
+        "Navegación básica por línea de migas de pan (GPX desde la app)"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que el BSC300 ofreciendo las mismas métricas de entrenamiento",
+        "30 horas de batería real que permiten olvidarse del cargador durante semanas",
+        "Soporte completo para radar trasero tipo Garmin Varia a precio de entrada"
+      ],
+      "cons": [
+        "Sin mapa base de calles ni caminos: en cruces complejos de ciudad o MTB puedes dudar qué desvío tomar",
+        "Pantalla en blanco y negro más sobria que la del BSC300"
+      ],
+      "analysis": "El iGPSPORT BSC200 es posiblemente el ciclocomputador GPS más completo del mercado por debajo de los 80 euros. Su diseño fino de 67 gramos, puerto USB-C y compatibilidad total con sensores ANT+ (incluidos potenciómetros y radares traseros de tráfico) dejan en evidencia a rivales mucho más caros. Si sales casi siempre por tus carreteras habituales o puertos conocidos y solo quieres ver velocidad, pulso, pendiente, vatios y grabar tus rutas automáticamente en Strava, el BSC200 te da exactamente los mismos datos que un GPS de 300 €. Incluso permite cargar un track GPX y seguir la línea en pantalla, aunque sin calles dibujadas alrededor.",
+      "queryES": "iGPSPORT BSC200 ciclocomputador GPS",
+      "queryUS": "iGPSPORT BSC200 bike computer"
+    },
+    {
+      "name": "iGPSPORT BSC300",
+      "badge": "Mejor con mapas a color",
+      "bestFor": "Ciclistas de gravel, MTB o exploradores de carretera que descargan rutas nuevas cada fin de semana",
+      "priceRange": "115 – 135 € / $",
+      "keySpecs": [
+        "Pantalla a color de 2,4 pulgadas con mapas base offline preinstalados (8 GB)",
+        "Chip GNSS de 5 constelaciones (GPS, Beidou, Glonass, Galileo, QZSS)",
+        "Avisos gráficos de giro y compatibilidad con cambios electrónicos Di2/eTap",
+        "Autonomía de hasta 20 horas con carga rápida USB-C"
+      ],
+      "pros": [
+        "Mapas reales a color para distinguir carreteras, caminos y cruces en Y sin perderte",
+        "Gráficas en color de zonas de pulso, potencia y perfil de altimetría",
+        "Cuesta menos de la mitad que un Garmin Edge 540"
+      ],
+      "cons": [
+        "No recalcula la ruta automáticamente si te desvías del track (avisa de desvío para que vuelvas)",
+        "La pantalla es ligeramente más pequeña (2,4\" vs 2,5\") y dura 10 horas menos de batería"
+      ],
+      "analysis": "El iGPSPORT BSC300 toma la sólida base de hardware del BSC200 y le añade los dos elementos que más se echan en falta al explorar zonas nuevas: una pantalla a color vibrante y memoria interna de 8 GB con mapas cartográficos reales. En gravel o MTB, donde dos pistas paralelas salen juntas con un ángulo de 15 grados, ver el mapa dibujado debajo de la línea de tu ruta elimina las dudas al instante. Además, el color mejora mucho la lectura rápida de tus zonas de frecuencia cardíaca y el perfil de los puertos que te quedan por subir.",
+      "queryES": "iGPSPORT BSC300 ciclocomputador GPS",
+      "queryUS": "iGPSPORT BSC300 bike computer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "navegacion-breadcrumb-vs-mapas-a-color",
+      "heading": "Navegación breadcrumb (BSC200) frente a mapas a color offline (BSC300)",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la diferencia que justifica los 45-50 euros de salto entre ambos modelos. En el iGPSPORT BSC200 puedes cargar un archivo GPX desde tu móvil en segundos y verás una línea negra sobre un fondo completamente blanco que indica hacia dónde va el camino. En carreteras secundarias claras funciona bien, pero si entras en una rotonda con cinco salidas o en un cruce de senderos en el bosque, no ves qué hay alrededor de esa línea.",
+        "El iGPSPORT BSC300 dibuja carreteras, calles, ríos y caminos de tierra en color debajo de tu ruta, además de mostrar avisos de giro anticipados con mayor claridad visual. Eso sí, ten presente que ninguno de los dos tiene recálculo automático tipo navegador de coche: si te sales del camino, ambos pitan para avisarte de 'fuera de ruta' y debes mirar la pantalla para volver al trazado."
+      ]
+    },
+    {
+      "id": "pantalla-legibilidad-y-autonomia-real",
+      "heading": "Visibilidad bajo el sol y autonomía real: 30 horas vs 20 horas",
+      "level": 2,
+      "paragraphs": [
+        "Paradójicamente, la pantalla monocroma del BSC200 (2,5 pulgadas) ofrece un contraste brutal a pleno sol de mediodía sin necesidad de subir la retroiluminación, y al consumir poquísima energía estira la batería hasta unas impresionantes 30 horas reales. Si sales tres días a la semana, lo cargas una vez al mes.",
+        "El BSC300 reduce ligeramente la diagonal a 2,4 pulgadas para mantener el mismo chasis compacto y gana color transflectivo muy nítido, aunque la gestión de mapas y el color sitúan su autonomía real en torno a las 18-20 horas. Sigue siendo más que suficiente para cualquier ruta larga de un día o varios días seguidos sin enchufe."
+      ]
+    },
+    {
+      "id": "sensores-radar-y-app-igpsport",
+      "heading": "Sensores ANT+, radar trasero y aplicación móvil iGPSPORT",
+      "level": 2,
+      "paragraphs": [
+        "En conectividad y entrenamiento ambos están empatados a un nivel altísimo para su precio. Tanto el BSC200 como el BSC300 emparejan sin problemas bandas pectorales, sensores de cadencia/velocidad, potenciómetros de biela o pedal, rodillos inteligentes indoor y radares traseros de tráfico como el Garmin Varia RTL515 o el Magene L508.",
+        "Los dos se configuran de forma muy cómoda desde la app iGPSPORT en el teléfono (elegir campos de datos por pantalla en lugar de hacerlo botón a botón en el GPS es un alivio) y sincronizan automáticamente tus salidas con Strava, Komoot o TrainingPeaks nada más llegar a casa."
+      ],
+      "callout": {
+        "label": "Compatibilidad de soportes",
+        "text": "Tanto el BSC200 como el BSC300 utilizan el anclaje estándar de cuarto de vuelta de Garmin. Puedes montarlos en cualquier soporte adelantado de manillar que ya tengas en tu bicicleta."
+      }
+    },
+    {
+      "id": "veredicto-cual-comprar-bsc200-o-bsc300",
+      "heading": "Veredicto final: ¿cuál comprar en Amazon según tus rutas?",
+      "level": 2,
+      "paragraphs": [
+        "Compra el iGPSPORT BSC200 si ruedas el 90 % del tiempo por carreteras que ya conoces, priorizas gastar lo menos posible (65-75 €) o valoras tener 30 horas de batería sin preocuparte por mapas. Para entrenar con pulso, cadencia, vatios y Strava es imbatible.",
+        "Compra el iGPSPORT BSC300 si haces gravel, MTB o te gusta descargar rutas nuevas de Wikiloc o Komoot cada fin de semana. Ver el mapa a color bajo el track evita paradas constantes para sacar el móvil del maillot y hace que los 45 € extra se amorticen en la primera salida por terreno desconocido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar tu iGPSPORT en Amazon",
+    "paragraphs": [
+      "Comprueba en la ficha del producto si compras únicamente el ciclocomputador (unidad principal + soporte básico de gomas) o el pack con soporte adelantado y sensores de cadencia/pulso. Si ya tienes banda cardíaca ANT+, compra solo la unidad central y ahorra dinero.",
+      "Si eliges el BSC300, ten en cuenta que los mapas de tu país o región se descargan gratis desde la aplicación iGPSPORT por Wi-Fi/cable antes de tu primera ruta; dedícale diez minutos en casa el día que llegue la caja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Tienen pantalla táctil el iGPSPORT BSC200 o el BSC300?",
+      "answer": "No. Ambos modelos se controlan exclusivamente mediante 6 botones físicos laterales (3 a cada lado). En ciclismo con lluvia, sudor o guantes largos de invierno, los botones físicos suelen ser incluso más fiables que una pantalla táctil económica."
+    },
+    {
+      "question": "¿Es compatible el iGPSPORT BSC200/300 con el radar Garmin Varia?",
+      "answer": "Sí, ambos son compatibles por ANT+ con radares traseros como el Garmin Varia RTL515, Bryton Gardia R300L o Magene L508. Verás la barra lateral con los vehículos acercándose y escucharás las alertas sonoras en el propio GPS."
+    },
+    {
+      "question": "¿Se ven bien las rutas de Strava o Komoot en el BSC300?",
+      "answer": "Sí. Puedes vincular tu cuenta de Strava o Komoot en la app iGPSPORT o importar cualquier archivo GPX con un clic para enviarlo por Bluetooth al BSC300 y seguirlo sobre el mapa a color."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "mejores-infladores-electricos-bombas-bicicleta"
+  ],
+  "wordCount": 1407,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,201 @@
+{
+  "id": 296,
+  "slug": "shimano-pd-m520-vs-shimano-pd-m540",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "pedales-calas-zapatillas",
+  "title": "Shimano PD-M520 vs Shimano PD-M540: ¿Merece la Pena la Diferencia?",
+  "metaDescription": "Comparamos peso, herramienta de mantenimiento (tuerca plástica vs llave Allen 8 mm), durabilidad del eje y precio real en Amazon.",
+  "primaryKeyword": "shimano pd m520 vs shimano pd m540",
+  "secondaryKeywords": [
+    "shimano pd m520 vs shimano pd m540 espana",
+    "shimano pd m520 vs shimano pd m540 latinoamerica",
+    "comparativa shimano pd m520 vs shimano pd m540 amazon"
+  ],
+  "amazonBrandsModels": [
+    "Shimano PD-M520",
+    "Shimano PD-M540"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "MTB XC / Gravel / Ciclocross / Spinning",
+    "sizingStandard": "Rosca 9/16\" · Cala Shimano SPD SM-SH51 incluida · Factor Q ~55 mm",
+    "compatibility": "Zapatillas MTB/Gravel de 2 tornillos · Llave Allen 8 mm (M540) o 15 mm/6 mm (M520)",
+    "keyAlert": "La diferencia mecánica real entre ambos no es el enganche (es idéntico), sino la facilidad para desmontar y engrasar el eje."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El enganche, la evacuación del barro y la durabilidad de los rodamientos son prácticamente idénticos en ambos pedales. El Shimano PD-M520 es la compra más racional para el 90 % de ciclistas porque cuesta unos 20–25 € menos y dura miles de kilómetros. El Shimano PD-M540 solo merece la pena si haces tu propio mantenimiento de eje (lleva tuerca metálica fácil de abrir sin herramienta especial TL-PD40) o quieres ahorrar 28 gramos en la báscula.",
+  "comparisonTable": {
+    "caption": "Shimano PD-M520 vs Shimano PD-M540: comparativa técnica real",
+    "headers": [
+      "Especificación",
+      "Shimano PD-M520",
+      "Shimano PD-M540"
+    ],
+    "rows": [
+      [
+        "Peso real del par",
+        "380 g",
+        "352 g (-28 g)"
+      ],
+      [
+        "Montaje en biela",
+        "Llave fija 15 mm o Allen 6 mm",
+        "Solo Allen 8 mm (más limpio)"
+      ],
+      [
+        "Tuerca de acceso al eje",
+        "Plástica estriada (requiere útil TL-PD40)",
+        "Metálica hexagonal (llave fija 17 mm)"
+      ],
+      [
+        "Mecanismo de cala SPD",
+        "Doble cara con tensión regulable",
+        "Idéntico al M520 y XT"
+      ],
+      [
+        "Calas incluidas",
+        "Shimano SM-SH51 (negras)",
+        "Shimano SM-SH51 (negras)"
+      ],
+      [
+        "Precio habitual Amazon",
+        "32 – 42 € / $",
+        "52 – 65 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shimano PD-M520",
+      "badge": "Rey calidad-precio",
+      "bestFor": "MTB XC, gravel, cicloturismo y spinning donde buscas durabilidad eterna al menor precio",
+      "priceRange": "32 – 42 € / $",
+      "keySpecs": [
+        "Cuerpo compacto de aluminio con diseño abierto evacua-barro",
+        "Doble cara automática SPD con tornillo regulador de dureza en cada cara",
+        "Eje de acero cromoly con rodamientos de bolas y conos sellados",
+        "Incluye calas Shimano SM-SH51 de liberación lateral única"
+      ],
+      "pros": [
+        "Prácticamente indestructible: es habitual superar 15.000 km sin tocar el eje",
+        "Cuesta casi la mitad que unos XT y funciona igual al encalar y desencalar",
+        "Compatible tanto con llave plana de 15 mm como con Allen de 6 mm"
+      ],
+      "cons": [
+        "Para abrir el cartucho del eje necesitas el adaptador plástico Shimano TL-PD40",
+        "Pesa 28 gramos más que el M540"
+      ],
+      "analysis": "El Shimano PD-M520 es probablemente el componente con mejor relación calidad-durabilidad de toda la historia del ciclismo de montaña. Por unos 35 € recibes exactamente el mismo mecanismo de muelle de acero y diseño abierto para evacuar barro que montan los pedales de gama superior de la marca japonesa. Tanto el tacto del clic al enganchar la cala como el rango de regulación de dureza son idénticos. Su único compromiso para bajar el precio respecto al M540 está en la tuerca del eje: es de plástico duro estriado y exige una herramienta barata específica (TL-PD40) si algún día quieres desmontarlo para limpiar la grasa vieja. En la práctica, el sellado es tan bueno que la mayoría de usuarios los usan durante años sin abrirlos jamás.",
+      "queryES": "Shimano PD-M520 pedales MTB",
+      "queryUS": "Shimano PD-M520 SPD pedals"
+    },
+    {
+      "name": "Shimano PD-M540",
+      "badge": "Mantenimiento más fácil",
+      "bestFor": "Ciclistas que ruedan mucho bajo barro/lluvia y engrasan sus pedales en casa",
+      "priceRange": "52 – 65 € / $",
+      "keySpecs": [
+        "Peso reducido de 352 g el par gracias a eje y cuerpo aligerados",
+        "Tuerca de bloqueo metálica hexagonal para desmontar con llave fija de 17 mm",
+        "Montaje limpio exclusivo con llave Allen de 8 mm por detrás de la biela",
+        "Mismo mecanismo SPD y calas SM-SH51 incluidas"
+      ],
+      "pros": [
+        "Mantenimiento del eje sencillísimo en 5 minutos sin herramientas especiales",
+        "28 gramos más ligeros y perfil del eje ligeramente más estilizado",
+        "Acabado metálico más cuidado resistente al paso del tiempo"
+      ],
+      "cons": [
+        "Solo se instala con llave Allen de 8 mm (asegúrate de tenerla en casa)",
+        "Cuesta unos 20 € más por una mejora que no se nota al pedalear"
+      ],
+      "analysis": "El Shimano PD-M540 es la puerta de entrada a la arquitectura moderna de ejes Shimano (compartida con el Deore XT PD-M8100). A simple vista parece casi idéntico al M520, pero cambia dos piezas clave: elimina las muescas de llave plana de 15 mm dejando un eje más estilizado que se monta únicamente con Allen de 8 mm, y sustituye el casquillo plástico de acceso al eje por una tuerca metálica hexagonal estándar. Si vives en el norte de España o ruedas por barro constante y te gusta abrir los pedales una vez al año para meter grasa nueva y dejarlos suaves como el primer día, el M540 amortiza esos 20 € extra.",
+      "queryES": "Shimano PD-M540 pedales MTB",
+      "queryUS": "Shimano PD-M540 SPD pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tacto-y-barro",
+      "heading": "Tacto al encalar y evacuación de barro: ¿hay diferencia real en ruta?",
+      "level": 2,
+      "paragraphs": [
+        "Si te vendan los ojos y pruebas primero una bicicleta con Shimano PD-M520 y luego otra con PD-M540, es imposible distinguir cuál llevas bajo las zapatillas. Ambos comparten el mismo cuerpo de anclaje abierto, la misma altura de plataforma y los mismos muelles de tensión regulable.",
+        "La evacuación de barro y arenilla al pisar con fuerza sobre la cala SPD funciona exactamente igual en los dos modelos. La diferencia está únicamente en el peso (28 gramos el par, imperceptible en marcha) y en la construcción interna del casquillo del eje."
+      ],
+      "callout": {
+        "label": "Calas incluidas vs SH56",
+        "text": "Ambos modelos incluyen calas negras SM-SH51 (desencalan girando el talón hacia fuera). Si eres principiante y quieres desencalar en cualquier dirección, compra aparte calas plateadas SM-SH56 (~12 €)."
+      }
+    },
+    {
+      "id": "tuerca-plastica-vs-tuerca-metalica",
+      "heading": "Mantenimiento del eje: tuerca plástica TL-PD40 vs llave de 17 mm",
+      "level": 2,
+      "paragraphs": [
+        "Aquí reside la verdadera razón por la que existe el PD-M540. Con el paso de 5.000–8.000 km bajo lluvia o lavados frecuentes, la grasa interna de los rodamientos de conos y bolas se oscurece y aparece un ligero juego lateral en el eje.",
+        "En el PD-M540 basta sujetar el eje y girar la tuerca metálica con una llave plana estándar de 17 mm para sacar el eje, limpiar las bolitas, meter grasa nueva y volver a cerrar en cinco minutos. En el PD-M520 necesitas la pequeña herramienta estriada Shimano TL-PD40 (que cuesta unos 4–5 €) para no morder los dientes de plástico."
+      ]
+    },
+    {
+      "id": "herramienta-montaje-en-biela",
+      "heading": "Ojo a la herramienta para instalarlos en tus bielas",
+      "level": 2,
+      "paragraphs": [
+        "El Shimano PD-M520 ofrece doble opción de montaje: puedes usar una llave plana clásica de 15 mm por fuera o una llave Allen de 6 mm por la parte trasera de la biela (muchas multiherramientas básicas traen Allen de 6 mm). El PD-M540 elimina las caras planas de 15 mm para ahorrar peso y exige obligatoriamente una llave Allen de 8 mm.",
+        "Antes de pedir el M540 en Amazon, comprueba que tienes una Allen de 8 mm larga en tu caja de herramientas, ya que la fuerza necesaria para apretar o soltar unos pedales requiere buena palanca."
+      ],
+      "bullets": [
+        "PD-M520: se monta con llave fija de 15 mm o Allen de 6 mm.",
+        "PD-M540: se monta exclusivamente con llave Allen de 8 mm.",
+        "Recuerda: el pedal izquierdo (L) rosca en sentido antihorario."
+      ]
+    },
+    {
+      "id": "veredicto-m520-vs-m540",
+      "heading": "Veredicto final: ¿Shimano PD-M520 o Shimano PD-M540?",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas tu primer juego de pedales automáticos SPD para MTB, gravel o rodillo/spinning y quieres gastar lo justo en un producto probado a prueba de bombas, compra el Shimano PD-M520. Con los 20–25 € que ahorras puedes comprarte unas calas multidireccionales SM-SH56 o unos calcetines técnicos.",
+        "Compra el Shimano PD-M540 si eres mecánico meticuloso que engrasa sus pedales cada temporada, si valoras la estética más limpia del eje sin muescas de 15 mm o si encuentras una oferta puntual en Amazon que los deje por debajo de 48 €."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre PD-M520, PD-M540 y gamas superiores",
+    "paragraphs": [
+      "En la gama SPD de Shimano, el salto del PD-M520 al PD-M540 te da facilidad de mantenimiento y 28 gramos menos, pero no mayor superficie de apoyo. Si buscas más estabilidad lateral bajo zapatillas blandas de trail o gravel, mira más bien unos Shimano PD-ME700 (con jaula alrededor) o unos Deore XT PD-M8100.",
+      "Para el uso estándar de XC, gravel y ciudad con zapatillas SPD rígidas, tanto el M520 como el M540 ofrecen exactamente la misma fiabilidad legendaria."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las mismas calas para el Shimano PD-M520 y el PD-M540?",
+      "answer": "Sí, ambos utilizan el estándar Shimano SPD de 2 tornillos y son 100 % compatibles tanto con las calas SM-SH51 incluidas como con las calas SM-SH56 de liberación multidireccional."
+    },
+    {
+      "question": "¿Puedo usar los Shimano PD-M520 en una bicicleta de spinning o rodillo?",
+      "answer": "Sí, son el estándar más utilizado en bicicletas de ciclo indoor y rodillos domésticos. Su resistencia al sudor y facilidad de enganche los hacen ideales para entrenar en casa."
+    },
+    {
+      "question": "¿Qué hago si los pedales están demasiado duros para sacar el pie?",
+      "answer": "Usa una llave Allen de 3 mm en los pequeños tornillos situados en ambas caras de cada pedal y gíralos hacia el símbolo '-' (sentido antihorario) hasta dejar el muelle al mínimo mientras te acostumbras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "suntour-sp12-ncx-tija-suspension-analisis"
+  ],
+  "wordCount": 1355,
+  "readTime": "7 min de lectura"
+}

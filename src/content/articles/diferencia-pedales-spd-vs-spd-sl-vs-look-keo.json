@@ -1,0 +1,195 @@
+{
+  "id": 114,
+  "slug": "diferencia-pedales-spd-vs-spd-sl-vs-look-keo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-calas-zapatillas",
+  "title": "SPD (2 Tornillos) vs SPD-SL y Look Keo (3 Tornillos): Qué Sistema Elegir",
+  "metaDescription": "Comparamos facilidad para caminar, superficie de apoyo, peso y compatibilidad de zapatillas entre los tres estándares dominantes.",
+  "primaryKeyword": "diferencia pedales spd vs spd sl vs look keo",
+  "secondaryKeywords": [
+    "diferencia pedales spd vs spd sl vs look keo espana",
+    "diferencia pedales spd vs spd sl vs look keo latinoamerica",
+    "guia practica diferencia pedales spd vs spd sl vs look keo"
+  ],
+  "amazonBrandsModels": [
+    "Shimano PD-M520",
+    "Shimano PD-RS500"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Ciclo indoor",
+    "sizingStandard": "2 tornillos (SPD) vs 3 tornillos en triángulo (SPD-SL y Look Keo)",
+    "compatibility": "Las calas SPD-SL y Look Keo NO son intercambiables entre sí aunque ambas usen 3 tornillos",
+    "keyAlert": "Mira primero la suela de tus zapatillas antes de comprar pedales: unas zapatillas de MTB de 2 agujeros no admiten calas de carretera de 3 tornillos sin adaptadores incómodos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sistema SPD de 2 tornillos es la mejor elección para MTB, gravel, ciudad y principiantes en carretera que buscan caminar con comodidad y enganchar por ambas caras del pedal. Los sistemas de 3 tornillos (Shimano SPD-SL y Look Keo) están diseñados exclusivamente para carretera pura: ofrecen una plataforma mucho más ancha, menos peso y mayor estabilidad en rutas largas, pero dificultan caminar al llevar la cala plástica expuesta.",
+  "products": [
+    {
+      "name": "Shimano PD-M520 (Sistema SPD 2 Tornillos)",
+      "badge": "Referencia SPD todo uso",
+      "bestFor": "MTB, gravel, cicloturismo, spinning y ciclistas de carretera que priorizan caminar cómodos",
+      "priceRange": "32 – 42 € / $",
+      "keySpecs": [
+        "Enganche por ambas caras con regulación de tensión independiente",
+        "Cala metálica SM-SH51 incluida (compatible con zapatillas de 2 tornillos)",
+        "Peso de 380 g el par con eje sellado de cromoly",
+        "Evacuación abierta para barro y tierra"
+      ],
+      "pros": [
+        "Permite caminar con normalidad gracias a que la cala queda oculta entre los tacos",
+        "Durabilidad casi infinita con mantenimiento mínimo",
+        "Muy fácil de calar sin mirar al tener mecanismo en ambas caras"
+      ],
+      "cons": [
+        "Superficie de contacto menor que un pedal de carretera puro",
+        "Algo más pesado que los pedales de 3 tornillos"
+      ],
+      "analysis": "Los Shimano PD-M520 encarnan todas las virtudes del estándar SPD de 2 tornillos. Su cala de acero dura miles de kilómetros sin desgastarse aunque camines sobre grava o escaleras, y el enganche por las dos caras convierte cada arranque en un gesto natural. Es el sistema que eligen tanto los usuarios de MTB y gravel como muchísimos cicloturistas de carretera que prefieren no patinar en las paradas de café.",
+      "queryES": "Shimano PD-M520 pedales SPD",
+      "queryUS": "Shimano PD-M520 SPD pedals"
+    },
+    {
+      "name": "Shimano PD-RS500 (Sistema SPD-SL 3 Tornillos)",
+      "badge": "Iniciación carretera SPD-SL",
+      "bestFor": "Ciclistas que se estrenan en carretera pura buscando plataforma ancha y desenganche suave",
+      "priceRange": "42 – 55 € / $",
+      "keySpecs": [
+        "Sistema SPD-SL de 3 tornillos con plataforma amplia de aluminio",
+        "Muelle de tensión más blando pensado específicamente para principiantes",
+        "Incluye calas amarillas SM-SH11 con 6° de flotación angular",
+        "Peso real de 320 g el par"
+      ],
+      "pros": [
+        "Entrada y salida mucho más suaves que en gamas altas 105 o Ultegra",
+        "Gran superficie de apoyo que evita dolores en la planta del pie",
+        "Calas Shimano con tacos protectores más duraderos que las Look"
+      ],
+      "cons": [
+        "Solo engancha por una cara",
+        "Caminar con calas SPD-SL requiere cuidado sobre suelos lisos"
+      ],
+      "analysis": "Los Shimano PD-RS500 son la puerta de entrada ideal al sistema de 3 tornillos en carretera. Frente a unos 105 o Ultegra con muelles más duros, el RS500 suaviza la fuerza necesaria para calar y descalar manteniendo exactamente la misma plataforma ancha y estable de apoyo bajo el metatarso.",
+      "queryES": "Shimano PD-RS500 pedales carretera",
+      "queryUS": "Shimano PD-RS500 road pedals"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-2-tornillos-vs-3-tornillos",
+      "heading": "Arquitectura del sistema: 2 tornillos (SPD) frente a 3 tornillos (SPD-SL y Look Keo)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque desde fuera todos parecen simplemente 'pedales automáticos', la diferencia física entre ambos mundos es radical. El estándar Shimano SPD (Shimano Pedaling Dynamics) utiliza una pequeña cala metálica fijada con dos tornillos paralelos en una ranura central de la suela. Las zapatillas compatibles rodean esa cala con tacos de goma altos, de manera que al caminar apoyas la goma en el suelo y el metal apenas toca.",
+        "Por el contrario, tanto Shimano SPD-SL como Look Keo utilizan una cala triangular grande de polímero fijada con tres tornillos sobre una suela completamente lisa y rígida. Al quedar la cala sobresaliendo por debajo de la zapatilla, caminar resulta torpe y resbaladizo, pero sobre la bicicleta ofrecen una base de apoyo enorme que reparte la presión de pedalada sin crear puntos calientes en rutas largas."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-spd-spdsl-look-keo",
+      "heading": "Tabla comparativa directa: SPD vs Shimano SPD-SL vs Look Keo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos ciclistas dudan también entre los dos sistemas de carretera pura (Shimano SPD-SL y Look Keo). Aunque ambos comparten el patrón de 3 agujeros en la zapatilla, sus calas son totalmente incompatibles entre sí y presentan matices importantes en peso, durabilidad y sensación de enganche."
+      ],
+      "table": {
+        "caption": "Comparativa de los tres estándares dominantes de pedales automáticos",
+        "headers": [
+          "Criterio",
+          "Shimano SPD (2 tornillos)",
+          "Shimano SPD-SL (3 tornillos)",
+          "Look Keo (3 tornillos)"
+        ],
+        "rows": [
+          [
+            "Disciplina ideal",
+            "MTB, Gravel, Urbana, Cicloturismo",
+            "Carretera pura y Gran Fondo",
+            "Carretera pura y competición"
+          ],
+          [
+            "Facilidad para caminar",
+            "Excelente (cala embutida en tacos)",
+            "Baja (cala expuesta con gomas)",
+            "Baja (desgaste rápido si caminas mucho)"
+          ],
+          [
+            "Caras de enganche",
+            "2 caras (o mixto plataforma)",
+            "1 cara",
+            "1 cara"
+          ],
+          [
+            "Superficie de apoyo",
+            "Compacta (exige suela rígida)",
+            "Muy ancha (máxima estabilidad)",
+            "Ancha (ligeramente menor que SPD-SL)"
+          ],
+          [
+            "Durabilidad de la cala",
+            "Muy alta (acero, 5.000+ km)",
+            "Media (plástico, 2.500–4.000 km)",
+            "Media-Baja (1.500–3.000 km)"
+          ],
+          [
+            "Opciones de flotación (float)",
+            "4° – 6° (SH51 / SH56)",
+            "0° (roja), 2° (azul), 6° (amarilla)",
+            "0° (negra), 4,5° (gris), 9° (roja)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "spd-sl-vs-look-keo-en-carretera",
+      "heading": "Shimano SPD-SL frente a Look Keo: cuál elegir en bicicleta de carretera",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del ciclismo de carretera, Shimano SPD-SL suele ofrecer una plataforma ligeramente más ancha y baja (menor altura de pila sobre el eje) y unas calas amarillas más resistentes cuando pisas el suelo en paradas. Además, su mecanismo de enganche produce un 'clac' seco muy nítido que confirma al instante que el pie está bloqueado.",
+        "Look Keo, por su parte, suele ser algo más ligero a igualdad de precio (los Keo Classic 3 rondan los 280 g frente a los 320 g de unos PD-RS500) y ofrece la cala roja de 9 grados de libertad angular, una bendición si tienes problemas de rodilla que requieren mucha libertad de rotación del talón. También es el estándar más extendido en potenciómetros de pedal económicos como los Favero Assioma."
+      ],
+      "callout": {
+        "label": "Compatibilidad de zapatillas",
+        "text": "Si todavía no has comprado zapatillas, existen modelos de carretera recreativa con suela perforada tanto para 2 como para 3 tornillos, pero casi todas las zapatillas de gama media y alta son exclusivas de uno de los dos mundos."
+      }
+    },
+    {
+      "id": "cuando-usar-spd-en-carretera",
+      "heading": "¿Es un error usar pedales SPD de MTB en una bicicleta de carretera?",
+      "level": 2,
+      "paragraphs": [
+        "En absoluto. Existe cierto prejuicio estético en grupetas puristas, pero usar pedales SPD de 2 tornillos en carretera es una decisión sumamente inteligente si paras a menudo en cafeterías con suelos resbaladizos, haces cicloturismo con alforjas, vives en un piso sin ascensor y debes bajar escaleras con las zapatillas puestas, o simplemente compartes las mismas zapatillas entre tu bici de carretera y la de gravel o spinning.",
+        "El único requisito para evitar molestias en la planta del pie tras más de tres horas con pedales SPD en carretera es combinarlos con unas zapatillas de suela de carbono o nailon muy rígido para que la fuerza se reparta por toda la zapatilla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner calas Look Keo en unos pedales Shimano SPD-SL?",
+      "answer": "No. Aunque ambos sistemas se atornillan con 3 tornillos en la misma disposición triangular de la zapatilla, la geometría y el grosor de la cala son distintos. Si intentas forzar una cala Look en un pedal Shimano (o viceversa) no enganchará o se quedará peligrosamente atascada."
+    },
+    {
+      "question": "¿Qué color de cala debo elegir para empezar en carretera?",
+      "answer": "Elige siempre calas con flotación media: las amarillas (6°) en Shimano SPD-SL o las grises (4,5°) en Look Keo. Nunca empieces con calas fijas de 0° (rojas en Shimano o negras en Look), ya que impiden cualquier microajuste natural del pie y provocan tendinitis de rodilla con facilidad."
+    },
+    {
+      "question": "¿Qué sistema usan las bicicletas de spinning de los gimnasios?",
+      "answer": "La práctica totalidad de bicicletas de ciclo indoor comerciales utilizan pedales compatibles con el sistema Shimano SPD de 2 tornillos (normalmente mixtos con rastral por una cara y SPD por la otra). Si compras zapatillas de 2 tornillos te servirán tanto para la calle como para el gimnasio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-automaticos-mixtos-mtb-carretera",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon",
+    "como-elegir-talla-zapatillas-ciclismo-cm-horma",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar"
+  ],
+  "wordCount": 1215,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,175 @@
+{
+  "id": 92,
+  "slug": "dolor-lumbar-bicicleta-causas-ajustes-postura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Dolor Lumbar al Montar en Bicicleta: 5 Errores de Talla y Postura",
+  "metaDescription": "Por qué un cuadro demasiado largo, un sillín excesivamente alto o un manillar demasiado bajo sobrecargan tus lumbares y cómo corregirlo.",
+  "primaryKeyword": "dolor lumbar bicicleta causas ajustes postura",
+  "secondaryKeywords": [
+    "dolor lumbar bicicleta causas ajustes postura espana",
+    "dolor lumbar bicicleta causas ajustes postura latinoamerica",
+    "guia practica dolor lumbar bicicleta causas ajustes postura"
+  ],
+  "amazonBrandsModels": [
+    "SR Suntour SP12 NCX",
+    "Satori UP2+ Regulable"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Biomecánica Ciclista / Carretera / MTB / Gravel / Urbana",
+    "sizingStandard": "Ángulo de tronco óptimo 35°–55° según flexibilidad y modalidad",
+    "compatibility": "Ajustes en sillín (altura/inclinación), potencia y absorción trasera",
+    "keyAlert": "Si el dolor lumbar aparece a partir de la primera hora, revisa antes la altura del sillín y el alcance al manillar que el propio acolchado del asiento."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El dolor lumbar en bicicleta casi nunca se debe a que el ciclismo sea lesivo para la espalda, sino a cinco desajustes mecánicos frecuentes: sillín demasiado alto (que obliga a balancear la pelvis en cada pedalada), cuadro o potencia demasiado largos (exceso de Reach), manillar demasiado bajo respecto a tu flexibilidad, punta del sillín inclinada hacia arriba o falta de absorción en terrenos bacheados.",
+  "products": [
+    {
+      "name": "SR Suntour SP12 NCX",
+      "badge": "Absorción lumbar en baches",
+      "bestFor": "Ciclistas urbanos, de trekking o e-bikes rígidas que sufren impactos secos en la espalda baja",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Sistema de paralelogramo articulado con 50 mm de recorrido real",
+        "Muelle interno con precarga regulable según peso corporal",
+        "Disponible en 27,2 mm, 30,9 mm y 31,6 mm de diámetro",
+        "Mantiene constante la distancia al pedal durante la compresión"
+      ],
+      "pros": [
+        "Elimina los golpes secos de adoquines, juntas de asfalto y baches",
+        "Evita que los discos lumbares absorban la rigidez del cuadro trasero"
+      ],
+      "cons": [
+        "Añade unos 800 g de peso y requiere 110 mm libres de tija expuesta"
+      ],
+      "analysis": "Cuando ruedas por asfalto roto, vías verdes o ciudad sobre un cuadro rígido de aluminio, cada bache inesperado sube directo desde la rueda trasera hasta las vértebras L4-L5. La tija con suspensión SR Suntour SP12 NCX utiliza un paralelogramo que se mueve hacia atrás y abajo siguiendo la dirección del impacto, suavizando notablemente la fatiga lumbar sin alterar tu altura de pedaleo.",
+      "queryES": "SR Suntour SP12 NCX tija suspension",
+      "queryUS": "SR Suntour SP12 NCX suspension seatpost"
+    },
+    {
+      "name": "Satori UP2+ Regulable",
+      "badge": "Corrección rápida de Stack",
+      "bestFor": "Elevar el manillar y acortar el alcance en bicis urbanas, híbridas o trekking",
+      "priceRange": "28 – 38 € / $",
+      "keySpecs": [
+        "Inclinación ajustable de -10° a +60° con escala graduada",
+        "Aluminio forjado compatible con manillares de 31,8 mm",
+        "Longitudes de 90 mm y 110 mm para horquillas de 1-1/8\"",
+        "Doble tornillo de seguridad en el pivote de articulación"
+      ],
+      "pros": [
+        "Permite probar distintas alturas de manillar hasta eliminar la tensión lumbar",
+        "Instalación sencilla en 10 minutos con llave Allen"
+      ],
+      "cons": [
+        "Diseñada para uso urbano, paseo y trekking; no apta para MTB técnico"
+      ],
+      "analysis": "Si tu bicicleta te obliga a ir demasiado agachado y el tubo de la horquilla ya está cortado al ras sin margen para añadir espaciadores, una potencia regulable como la Satori UP2+ es la solución más económica y reversible. Subir el manillar entre 2 y 4 centímetros reduce la flexión de la zona lumbar y reparte el peso de forma más natural.",
+      "queryES": "Satori UP2 potencia regulable bicicleta",
+      "queryUS": "Satori UP2 adjustable bike stem"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-1-sillin-demasiado-alto-balanceo-pelvico",
+      "heading": "Error 1: Sillín demasiado alto y balanceo constante de la pelvis",
+      "level": 2,
+      "paragraphs": [
+        "Es la causa más frecuente y silenciosa de lumbalgia ciclista. Cuando llevas el sillín aunque sea 1 o 1,5 centímetros por encima de tu altura óptima (entrepierna × 0,885), tu pierna no llega cómoda al punto más bajo del pedal. Para compensarlo de forma inconsciente, tu cadera bascula de izquierda a derecha en cada pedalada.",
+        "Multiplica ese micro-movimiento lateral por 5.000 pedaladas en una hora de ruta: la musculatura lumbar profunda (cuadrado lumbar) y los ligamentos sacroilíacos terminan completamente fatigados e inflamados. Bajar el sillín en tramos de 3 a 5 mm suele producir un alivio inmediato en la siguiente salida."
+      ]
+    },
+    {
+      "id": "error-2-alcance-excesivo-reach-largo",
+      "heading": "Error 2: Cuadro grande o potencia demasiado larga (exceso de Reach)",
+      "level": 2,
+      "paragraphs": [
+        "Si el manillar queda demasiado lejos de tu tronco, tienes que estirar los brazos por completo y redondear o hiperextender la espalda baja para llegar a los puños o las manetas. Esta postura mantiene los músculos erectores de la columna en tensión isométrica continua sin descanso.",
+        "En carretera, el síntoma clásico es tener que agarrar constantemente el manillar por la parte plana central en lugar de ir cómodo sobre las escaladoras de los frenos. Acortar la potencia 10 o 20 mm (por ejemplo, pasar de 110 mm a 90 mm) descarga al instante los hombros y relaja la zona lumbar."
+      ]
+    },
+    {
+      "id": "error-3-manillar-demasiado-bajo-respecto-flexibilidad",
+      "heading": "Error 3: Diferencia sillín-manillar (drop) excesiva para tu flexibilidad",
+      "level": 2,
+      "paragraphs": [
+        "Copiar la estética agresiva de los ciclistas profesionales con diez centímetros de diferencia entre el sillín y el manillar es una receta segura para el dolor lumbar si trabajas ocho horas sentado y tienes los isquiotibiales acortados.",
+        "Cuando los músculos posteriores del muslo tiran de la pelvis hacia atrás, ésta no puede rotar hacia delante con naturalidad y obliga a que toda la flexión recaiga sobre las vértebras lumbares. Subir el manillar añadiendo espaciadores o invirtiendo la potencia hacia arriba (+6° o +17°) reduce esa tensión de forma inmediata."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido: síntoma lumbar vs. ajuste mecánico prioritario",
+        "headers": [
+          "Cuándo aparece el dolor",
+          "Causa biomecánica probable",
+          "Corrección recomendada"
+        ],
+        "rows": [
+          [
+            "Dolor en un solo lado / cadera",
+            "Sillín demasiado alto o dismetría",
+            "Bajar sillín 4–6 mm y revisar calas"
+          ],
+          [
+            "Tensión difusa tras 45–60 min",
+            "Alcance (Reach) demasiado largo",
+            "Potencia 10–20 mm más corta"
+          ],
+          [
+            "Rigidez al subir puertos sentado",
+            "Sillín inclinado hacia arriba / poco Stack",
+            "Nivelar sillín (0° a -2°) o subir manillar"
+          ],
+          [
+            "Pinchazo tras pasar por baches",
+            "Exceso de presión en neumáticos / rigidez",
+            "Bajar presión 0,5 bar o usar tija con suspensión"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "error-4-inclinacion-sillin-y-desarrollo-duro",
+      "heading": "Error 4 y 5: Sillín mal nivelado y abusar de desarrollos duros a baja cadencia",
+      "level": 2,
+      "paragraphs": [
+        "Una inclinación incorrecta del sillín cambia por completo la postura pélvica. Si la punta apunta hacia arriba (+2° o más), empuja la pelvis en retroversión y fuerza a la zona lumbar a arquearse en exceso. Lo ideal es partir completamente plano (0° medido con nivel sobre los dos tercios centrales) o inclinar la punta muy ligeramente hacia abajo (-1° a -2°) para facilitar una rotación pélvica neutra.",
+        "Por último, muchos dolores lumbares aparecen al subir puertos atrancados con desarrollos demasiado duros por debajo de 60 rpm: al hacer fuerza máxima tirando del manillar, la espalda actúa como palanca. Entrenar con una cadencia más ágil (75–90 rpm) reduce drásticamente el par de torsión sobre las vértebras."
+      ],
+      "callout": {
+        "label": "Regla de precaución",
+        "text": "Haz siempre un único ajuste cada vez (por ejemplo, primero baja el sillín 4 mm y pruébalo dos salidas) y mide todo antes de tocar nada para poder volver atrás si no mejora."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto debo inclinar hacia abajo la punta del sillín si me duele la lumbar?",
+      "answer": "Como máximo entre -1° y -2°. Si inclinas el sillín más de 3° hacia abajo empezarás a escurrirte hacia delante y tendrás que empujar continuamente con los brazos para no caerte, lo que trasladará la sobrecarga a las muñecas, codos y cervicales."
+    },
+    {
+      "question": "¿Es malo montar en bicicleta si tengo una protrusión o hernia discal lumbar?",
+      "answer": "El ciclismo en posición moderadamente erguida (sin impactos como los de correr) suele ser bien tolerado e incluso recomendado tras la fase aguda, siempre con visto bueno médico. Evita posiciones aero extremas, cuida la altura del sillín y usa cubiertas anchas a menor presión para filtrar vibraciones."
+    },
+    {
+      "question": "¿Un sillín más blando y ancho quita el dolor lumbar?",
+      "answer": "No necesariamente. Si el dolor viene de ir demasiado estirado o alto, un sillín muy blando puede incluso empeorarlo porque te hundes en la espuma y la pelvis pierde estabilidad lateral. Primero corrige altura y alcance; luego valora el ancho correcto de isquiones o una tija con suspensión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "calcular-autonomia-real-bateria-wh-ebike"
+  ],
+  "wordCount": 1142,
+  "readTime": "6 min de lectura"
+}

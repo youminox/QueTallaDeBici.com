@@ -1,0 +1,200 @@
+{
+  "id": 262,
+  "slug": "subir-bicicleta-plegable-metro-tren-avion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Normas para Llevar Bicicleta Plegable en Metro, Tren (Renfe/Cercanías) y Bus",
+  "metaDescription": "Medidas máximas plegadas, uso obligatorio de funda protectora y consejos prácticos para combinar bicicleta y transporte público a diario.",
+  "primaryKeyword": "subir bicicleta plegable metro tren avion",
+  "secondaryKeywords": [
+    "subir bicicleta plegable metro tren avion espana",
+    "subir bicicleta plegable metro tren avion latinoamerica",
+    "guia practica subir bicicleta plegable metro tren avion"
+  ],
+  "amazonBrandsModels": [
+    "Zizzo Liberte",
+    "Dahon Mariner D8"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Movilidad Multimodal / Plegables 16\"–20\"",
+    "sizingStandard": "Límite habitual AVE/Larga Distancia: 180 cm (L+A+F) / Metro: sin restricción horaria plegada",
+    "compatibility": "Funda ligera de transporte obligatoria en AVE, Media Distancia y buses",
+    "keyAlert": "Una bicicleta plegable doblada y metida en funda suele contar como equipaje de mano en trenes de alta velocidad, sin pagar suplemento."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bicicletas plegables disfrutan de una enorme ventaja legal frente a las convencionales: una vez dobladas suelen considerarse bulto de equipaje de mano. En Metro de Madrid, Barcelona y principales metros de Latinoamérica puedes subirlas a cualquier hora sin límite horario (a diferencia de las bicis rígidas). En trenes Renfe AVE, Avlo, Ouigo e Iryo viajan gratis si van plegadas dentro de una funda y no superan los límites de dimensiones (habitualmente 180 cm sumando largo + ancho + alto).",
+  "products": [
+    {
+      "name": "Zizzo Liberte",
+      "badge": "Ultraligera para escaleras",
+      "bestFor": "Subir y bajar a diario en metro, cercanías y trenes sin ascensor",
+      "priceRange": "430 – 500 € / $",
+      "keySpecs": [
+        "Peso real de apenas 10,4 kg en aluminio",
+        "Dimensiones plegadas de 68 × 78 × 31 cm (177 cm sumados)",
+        "Imán de cierre que mantiene el cuadro bloqueado al caminar",
+        "Transmisión Shimano Altus 8v con ruedas de 20\""
+      ],
+      "pros": [
+        "Cumple por debajo de 180 cm totales (L+A+F) en la mayoría de trenes",
+        "Muy fácil de levantar a pulso con una mano en andenes y tornos",
+        "Ocupa poquísimo espacio en el portaequipajes superior o entre asientos"
+      ],
+      "cons": [
+        "No incluye funda de transporte de serie",
+        "Ruedas de 20\" algo mayores plegadas que una Brompton de 16\""
+      ],
+      "analysis": "Si tu rutina diaria implica subir la bicicleta por las escaleras del metro o colocarla en las estanterías de un tren de media distancia, el peso lo es todo. Con 10,4 kg y unas dimensiones plegadas de 177 cm totales, la Zizzo Liberte entra dentro del margen de equipaje de mano de Renfe AVE sin necesidad de desmontar pedales ni ruedas.",
+      "queryES": "zizzo liberte bicicleta plegable",
+      "queryUS": "zizzo liberte folding bike"
+    },
+    {
+      "name": "Dahon Mariner D8",
+      "badge": "Clásica de 20\" con extras",
+      "bestFor": "Combinar cercanías o metro con trayectos urbanos incluso bajo lluvia",
+      "priceRange": "650 – 800 € / $",
+      "keySpecs": [
+        "Plegado compacto de 65 × 79 × 32 cm en 15 segundos",
+        "Peso aproximado de 12,4 kg con guardabarros y portabultos",
+        "Componentes resistentes a la corrosión para días húmedos",
+        "Transmisión Shimano 8 velocidades"
+      ],
+      "pros": [
+        "Incluye guardabarros para no manchar la ropa antes de entrar al tren",
+        "Plegado muy sólido con imán Magnetix",
+        "Compatible con fundas estándar de 20 pulgadas"
+      ],
+      "cons": [
+        "2 kilos más pesada que la Zizzo Liberte al subir escaleras",
+        "Precio más elevado"
+      ],
+      "analysis": "La Dahon Mariner D8 es un estándar en movilidad multimodal gracias a sus guardabarros de serie y su plegado rápido Magnetix, ideal para que la cadena y las ruedas mojadas no manchen ni tu abrigo ni la funda al subir al vagón.",
+      "queryES": "dahon mariner d8 bicicleta plegable",
+      "queryUS": "dahon mariner d8 folding bike"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-metro-y-cercanias-espana-latam",
+      "heading": "Metro y Cercanías: por qué la bicicleta plegable entra sin restricciones",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que las bicicletas convencionales de rueda 28\" o 29\" suelen estar vetadas en horas punta en casi todos los metros (como Metro de Madrid o Metro de Ciudad de México) y limitadas a un máximo de 1–2 bicicletas por vagón, las bicicletas plegables completamente dobladas se equiparan a una maleta o carrito de la compra.",
+        "Tanto en Metro de Madrid, TMB Barcelona, Metrovalencia o Metro de Bilbao, como en Metro de Santiago, Subte de Buenos Aires, Metro de Medellín o Metro de CDMX, puedes acceder con tu bicicleta plegable a cualquier hora del día, siempre que la pliegues antes de pasar los tornos de validación y no obstaculices las puertas de emergencia ni ensucies a otros viajeros."
+      ],
+      "bullets": [
+        "Pliega la bicicleta siempre antes de cruzar los tornos de entrada.",
+        "Sitúate en los espacios reservados para sillas/equipaje o en las plataformas junto a las puertas sin bloquear el paso.",
+        "En autobuses urbanos (EMT Madrid, TMB, Transantiago), la bicicleta debe ir obligatoriamente plegada y preferiblemente dentro de su funda."
+      ]
+    },
+    {
+      "id": "tabla-normativa-transporte-publico",
+      "heading": "Tabla resumen de normas: Metro, Cercanías, AVE, Autobús y Avión",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un billete de tren de larga distancia o subir a un autobús interurbano, comprueba la regla de dimensiones y si necesitas funda protectora."
+      ],
+      "table": {
+        "caption": "Requisitos habituales para bicicletas plegables en transporte público",
+        "headers": [
+          "Medio de transporte",
+          "¿Permite hora punta?",
+          "¿Funda obligatoria?",
+          "Límite de medidas / Coste"
+        ],
+        "rows": [
+          [
+            "Metro (Madrid, BCN, LatAm)",
+            "Sí (plegada)",
+            "Recomendada (no obligatoria)",
+            "Sin coste adicional"
+          ],
+          [
+            "Cercanías / Rodalies",
+            "Sí (plegada)",
+            "No obligatoria",
+            "Gratis; situarse en zona habilitada"
+          ],
+          [
+            "Renfe AVE / Larga Distancia",
+            "Sí",
+            "Sí (obligatoria dentro de funda)",
+            "Máx. 180 cm (L+A+F) gratis; si excede, consultar tarifa"
+          ],
+          [
+            "Ouigo / Iryo / Avlo",
+            "Sí",
+            "Sí (en funda cerrada)",
+            "Ouigo: hasta 120×90 cm; Iryo: equipaje especial si >85×55×35"
+          ],
+          [
+            "Autobús largo recorrido (ALSA)",
+            "Sí",
+            "Sí (en funda o caja en bodega)",
+            "Suele tener suplemento de 5–10 € por bici en bodega"
+          ],
+          [
+            "Avión (vuelos comerciales)",
+            "Solo facturada",
+            "Maleta rígida o caja obligatoria",
+            "Equipaje deportivo (35–75 € por trayecto; e-bikes prohibidas)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-funda-ligera-trenes-y-buses",
+      "heading": "El truco de la funda ultraligera para evitar problemas con revisores",
+      "level": 2,
+      "paragraphs": [
+        "Aunque tu bicicleta plegable mida menos de 180 centímetros sumando sus tres dimensiones, los reglamentos de Renfe AVE, Avlo, Media Distancia y compañías de autobuses exigen de forma explícita que la bicicleta vaya introducida dentro de una funda cerrada para no manchar tapicerías ni maletas ajenas con la grasa de la cadena.",
+        "La solución más práctica es llevar siempre enrollada bajo el sillín una funda de nailon ripstop ultraligera (pesan apenas 250–350 gramos y cuestan entre 15 y 25 € en Amazon). En menos de veinte segundos cubres la bici plegada antes de subir al vagón y ningún revisor podrá ponerte pegas."
+      ],
+      "callout": {
+        "label": "Alerta con bicicletas eléctricas en tren y avión",
+        "text": "En avión está terminantemente prohibido facturar baterías de litio de bicicletas eléctricas (>100–160 Wh) tanto en bodega como en cabina. Además, algunos metros y cercanías han aplicado restricciones temporales a patinetes eléctricos; verifica si tu ciudad mantiene exentas a las e-bikes pedelec certificadas."
+      }
+    },
+    {
+      "id": "viajar-en-avion-con-bicicleta-plegable",
+      "heading": "Viajar en avión con una plegable: maleta rígida vs equipaje especial",
+      "level": 2,
+      "paragraphs": [
+        "Una bicicleta plegable convencional (sin batería) de 16\" o 20\" tiene una ventaja enorme en aeropuertos: muchas veces cabe dentro de una maleta rígida estándar grande de 29–32 pulgadas (como las clásicas Samsonite o maletas específicas B&W) pesando menos de 20–23 kg en total.",
+        "De ese modo puedes facturarla como equipaje normal ahorrándote las tasas de equipaje deportivo especial (que en aerolíneas tradicionales y low-cost oscilan entre 45 y 90 euros por trayecto), además de proteger el cambio trasero y las bisagras frente a los golpes de carga en pista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo subir una bicicleta eléctrica plegable al metro o al AVE?",
+      "answer": "En la mayoría de redes de metro y trenes Renfe las bicicletas eléctricas pedelec homologadas (25 km/h) siguen admitiéndose plegadas, aunque conviene revisar la normativa local vigente por si hubiera restricciones específicas a vehículos con batería en tu ciudad."
+    },
+    {
+      "question": "¿Cabe una bicicleta plegable de 20 pulgadas en el límite de 180 cm de AVE?",
+      "answer": "Justo al límite. Modelos compactos como la Zizzo Liberte (68+78+31 = 177 cm) o la Dahon Mariner (65+79+32 = 176 cm) cumplen los 180 cm sumando largo, alto y ancho, especialmente si bajas la tija del sillín al máximo."
+    },
+    {
+      "question": "¿Hace falta desmontar los pedales para meterla en el tren?",
+      "answer": "Si tu bicicleta tiene pedales plegables de serie (como la mayoría de Zizzo, Dahon o Moma), basta con doblarlos hacia adentro. Si llevas pedales fijos anchos, es muy recomendable cambiarlos por pedales extraíbles o plegables para no golpear piernas ajenas en el pasillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "como-calcular-talla-bicicleta-altura-entrepierna"
+  ],
+  "wordCount": 1156,
+  "readTime": "6 min de lectura"
+}

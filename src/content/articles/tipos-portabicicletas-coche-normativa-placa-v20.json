@@ -1,0 +1,173 @@
+{
+  "id": 222,
+  "slug": "tipos-portabicicletas-coche-normativa-placa-v20",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bombas-cubiertas-antirrobos",
+  "title": "Portabicicletas de Techo, Portón o Bola: Normativa DGT y Placa V20",
+  "metaDescription": "Cuándo es obligatoria la señal V20, límites de carga en bola para e-bikes y cómo sujetar bicicletas con cuadro de carbono sin dañarlo.",
+  "primaryKeyword": "tipos portabicicletas coche normativa placa v20",
+  "secondaryKeywords": [
+    "tipos portabicicletas coche normativa placa v20 espana",
+    "tipos portabicicletas coche normativa placa v20 latinoamerica",
+    "guia practica tipos portabicicletas coche normativa placa v20"
+  ],
+  "amazonBrandsModels": [
+    "Thule ProRide 598",
+    "Thule EasyFold XT"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / E-Bike / Viajes en Coche",
+    "sizingStandard": "Techo (hasta 20 kg/bici) vs Bola (hasta 30 kg/bici)",
+    "compatibility": "Placa V20 obligatoria trasera | Duplicado matrícula y luces si tapa",
+    "keyAlert": "Nunca sujetes un cuadro de fibra de carbono con la pinza rígida del portabicicletas sin un protector de presión o adaptador limitador de par."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El portabicicletas de bola de remolque es el más cómodo, aerodinámico y el único seguro para transportar bicicletas eléctricas pesadas (22–28 kg por unidad), aunque exige bola instalada y señal V20. El portabicicletas de techo (como el Thule ProRide 598) es la mejor opción económica para bicis de carretera o MTB ligeras sin necesidad de placa V20. Los de portón trasero son válidos pero requieren cuidar mucho que no tapen matrícula ni pilotos.",
+  "products": [
+    {
+      "name": "Thule ProRide 598",
+      "badge": "Referencia de Techo",
+      "bestFor": "Bicicletas de carretera, gravel o MTB hasta 20 kg sobre barras de techo",
+      "priceRange": "135 – 165 € / $",
+      "keySpecs": [
+        "Soporte de techo vertical con brazo limitador de par integrado",
+        "Capacidad máxima de 20 kg por bicicleta (válido para MTB y ruta, no e-bikes)",
+        "Correas diagonales para ruedas de hasta 3\" (admite 5\" con adaptador)",
+        "Cerradura antirrobo para la bicicleta y para las barras de techo"
+      ],
+      "pros": [
+        "Su dial limitador hace clic al alcanzar la presión segura, protegiendo cuadros",
+        "No tapa luces ni matrícula del coche y no exige placa V20",
+        "Deja el maletero del coche 100 % libre en todo momento"
+      ],
+      "cons": [
+        "Aumenta el consumo de combustible en autopista y la altura total en parkings",
+        "Requiere tener barras de techo instaladas y levantar la bici a pulso"
+      ],
+      "analysis": "El Thule ProRide 598 es el portabicicletas de techo más vendido de Europa porque facilita cargar la bici con una sola mano: apoyas el cuadro en la pinza inferior automática y giras el pomo a la altura del techo para fijar el brazo sin esfuerzo. Si llevas cuadro de carbono, conviene añadir el accesorio Thule Carbon Frame Protector (una pieza de goma blanda que reparte la presión de la mordaza).",
+      "queryES": "Thule ProRide 598 portabicicletas techo",
+      "queryUS": "Thule ProRide 598 roof bike rack"
+    },
+    {
+      "name": "Thule EasyFold XT",
+      "badge": "Rey de Bola / E-Bikes",
+      "bestFor": "Transportar 2 o 3 bicicletas incluidas e-bikes pesadas con plegado en maletero",
+      "priceRange": "650 – 790 € / $",
+      "keySpecs": [
+        "Portabicicletas de plataforma para bola de remolque (versión 2 o 3 bicis)",
+        "Soporta hasta 30 kg por carril (60 kg carga total en versión 2 bicis)",
+        "Plegado completo en forma de maleta con asas para guardar en el coche",
+        "Sistema basculante con pedal para abrir el maletero con las bicis cargadas"
+      ],
+      "pros": [
+        "El pomo AcuTight avisa con clic cuando alcanzas el par seguro para carbono",
+        "Carga cómoda a la altura de la cintura (admite rampa opcional para e-bikes)",
+        "Mínimo impacto en el consumo de combustible comparado con el techo"
+      ],
+      "cons": [
+        "Precio elevado y exige tener bola de enganche homologada en el vehículo",
+        "Obligatorio colocar la señal V20 detrás en España"
+      ],
+      "analysis": "Si viajas con bicicletas eléctricas de 24 kilos o dos bicicletas de carbono de gama alta, el Thule EasyFold XT sobre bola de remolque es la inversión más segura. Su plataforma ancha admite distancias entre ejes largas y cubiertas anchas, bascula con el pie para acceder al equipaje y se pliega en segundos para guardarlo dentro del propio maletero al llegar a la ruta.",
+      "queryES": "Thule EasyFold XT portabicicletas bola",
+      "queryUS": "Thule EasyFold XT hitch bike rack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-techo-porton-bola",
+      "heading": "Techo, portón trasero o bola de remolque: ventajas y límites",
+      "level": 2,
+      "paragraphs": [
+        "Cada sistema de transporte tiene un límite físico y legal distinto. El de techo es el más económico si ya tienes barras transversales y te permite abrir el maletero sin obstáculos, pero eleva el consumo entre un 10 % y un 15 % en autovía y te obliga a recordar la altura extra al entrar en garajes o peajes.",
+        "El de portón trasero (sujeto con correas a la puerta del maletero) es barato y no requiere bola, pero apoya peso sobre la chapa o alerones plásticos del coche, suele tapar la matrícula y exige desmontar las bicis para abrir el maletero. El de bola de remolque es el estándar más estable, silencioso y apto para e-bikes pesadas."
+      ],
+      "table": {
+        "caption": "Comparativa de tipos de portabicicletas para coche",
+        "headers": [
+          "Tipo",
+          "Carga máx. / bici",
+          "¿Válido para e-bikes?",
+          "¿Exige placa V20?",
+          "Apto para carbono"
+        ],
+        "rows": [
+          [
+            "Techo (horquilla o cuadro)",
+            "17 – 20 kg",
+            "No (salvo sin batería <20 kg)",
+            "No",
+            "Sí (con protector o sujeción a horquilla)"
+          ],
+          [
+            "Portón trasero",
+            "15 kg (30–45 kg total)",
+            "No recomendado",
+            "Sí (obligatoria)",
+            "Con cuidado (suelen rozar cuadros)"
+          ],
+          [
+            "Bola de remolque",
+            "25 – 30 kg (60 kg total)",
+            "Sí (ideal)",
+            "Sí (obligatoria)",
+            "Sí (con pomo limitador de par)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "normativa-dgt-placa-v20-espana",
+      "heading": "Normativa DGT en España: cuándo poner la placa V20 y cuántas hacen falta",
+      "level": 2,
+      "paragraphs": [
+        "En España, cualquier carga que sobresalga por la parte trasera de un vehículo —incluidos los portabicicletas de bola y de portón— debe señalizarse obligatoriamente con la placa V20 homologada (cuadrado de 50 x 50 cm con franjas rojas y blancas diagonales). Circular sin ella conlleva multa de 80 € (o 200 € si compromete la visibilidad).",
+        "Atención a dos detalles legales clave: si las bicicletas sobresalen lateralmente por el ancho total del coche contando los espejos retrovisores (algo imposible legalmente si exceden el ancho máximo con espejos, pero frecuente si sobresalen del ancho de la carrocería sin espejos), deben colocarse DOS placas V20 formando una 'V' invertida en cada extremo. Además, si el portabicicletas tapa las luces o la matrícula del coche (como pasa casi siempre en portón y bola), el soporte debe llevar puente de luces propio y duplicado de matrícula iluminado."
+      ]
+    },
+    {
+      "id": "proteger-cuadro-carbono-al-transportar",
+      "heading": "Cómo evitar fisurar un cuadro de carbono en el portabicicletas",
+      "level": 2,
+      "paragraphs": [
+        "Los tubos de un cuadro de carbono están diseñados para soportar cargas longitudinales, no la presión concentrada de una pinza metálica apretada a mano mientras el coche vibra a 120 km/h.",
+        "Si transportas una bicicleta de carbono, utiliza portabicicletas de techo que sujeten por el eje de la rueda delantera o la propia rueda (como el Thule UpRide o modelos de horquilla), o bien usa plataformas de bola con brazo de goma blanda, limitador de par AcuTight y un protector de espuma/goma alrededor del tubo."
+      ],
+      "callout": {
+        "label": "Regla para e-bikes en coche",
+        "text": "Antes de subir una bicicleta eléctrica a cualquier portabicicletas, quita siempre la batería y la pantalla extraíble y guárdalas dentro del coche: ahorras 3–4 kg de peso muerto en el soporte y las proteges de golpes, polvo y lluvia."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo atar la placa V20 con bridas de plástico sobre las ruedas de la bicicleta?",
+      "answer": "Sí, es la forma más habitual siempre que quede bien firme con al menos 4 bridas gruesas o pulpos elásticos para que no vibre ni se desprenda en autopista, y colocando un trozo de espuma entre la placa metálica y el cuadro para no rayar la pintura."
+    },
+    {
+      "question": "¿La señal V20 de plástico homologada sirve igual que la de aluminio?",
+      "answer": "Sí, siempre que cumpla la homologación oficial (reflectante de 50x50 cm). De hecho, las versiones homologadas de plástico ABS o aluminio con borde de goma evitan cortar o arañar los cuadros de carbono."
+    },
+    {
+      "question": "¿Qué ocurre en Latinoamérica o Estados Unidos con la placa V20?",
+      "answer": "La placa V20 es una norma específica de España (DGT). En Estados Unidos y la mayoría de países de Latinoamérica no se exige la placa V20, pero sí es obligatorio que las luces de freno, intermitentes y la matrícula sigan siendo visibles o cuenten con duplicado en el soporte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-infladores-electricos-bombas-bicicleta",
+    "mejores-candados-antirrobo-bicicleta-alta-seguridad",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar",
+    "diferencia-calas-shimano-sh51-vs-sh56"
+  ],
+  "wordCount": 1147,
+  "readTime": "6 min de lectura"
+}

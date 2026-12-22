@@ -1,0 +1,218 @@
+{
+  "id": 196,
+  "slug": "poc-omne-air-mips-casco-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cascos-gafas-proteccion",
+  "title": "POC Omne Air MIPS: Análisis de Seguridad, Tallaje y Opiniones",
+  "metaDescription": "Evaluamos el casco polivalente POC Omne Air MIPS para carretera, gravel y ciudad: diseño minimalista, tallas S/M/L y comparativa con Giro Agilis.",
+  "primaryKeyword": "poc omne air mips casco analisis",
+  "secondaryKeywords": [
+    "poc omne air mips casco analisis espana",
+    "poc omne air mips casco analisis latinoamerica",
+    "comparativa poc omne air mips casco analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "POC Omne Air MIPS",
+    "Giro Agilis MIPS",
+    "POC Ventral Air MIPS"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / Urbana Premium",
+    "sizingStandard": "S (50–56 cm) · M (54–59 cm) · L (56–61 cm)",
+    "compatibility": "MIPS Integra integrado + Garaje para gafas + Ajuste 360°",
+    "keyAlert": "La horma de POC es ligeramente más estrecha en las sienes que la de Giro; si estás en el límite superior de 56 cm o 59 cm, sube de talla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El POC Omne Air MIPS es uno de los cascos más polivalentes y seguros del mercado para alternar carretera, gravel y desplazamientos urbanos con estética limpia. Destaca por su sistema MIPS Integra casi invisible, espuma EPS de mayor densidad en zonas críticas y un cómodo garaje para sujetar las gafas. Frente al Giro Agilis MIPS cuesta algo más y ventila ligeramente menos en verano extremo, pero ofrece acabados superiores y mayor cobertura lateral.",
+  "comparisonTable": {
+    "caption": "POC Omne Air MIPS frente a sus principales rivales en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso (talla M)",
+      "Sistema rotacional",
+      "Tallas",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "POC Omne Air MIPS",
+        "330 g",
+        "MIPS Integra",
+        "S (50-56), M (54-59), L (56-61)",
+        "Polivalente (Ruta / Gravel / Ciudad)"
+      ],
+      [
+        "Giro Agilis MIPS",
+        "280 g",
+        "MIPS Evolve Core",
+        "S (51-55), M (55-59), L (59-63)",
+        "Carretera / Gravel calidad-precio"
+      ],
+      [
+        "POC Ventral Air MIPS",
+        "250 g",
+        "MIPS Integra",
+        "S (50-56), M (54-59), L (56-61)",
+        "Carretera alto rendimiento / Calor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "POC Omne Air MIPS",
+      "badge": "Protagonista polivalente",
+      "bestFor": "Ciclistas de gravel, carretera y ciudad que buscan seguridad nórdica y estética discreta",
+      "priceRange": "130 – 170 € / $",
+      "keySpecs": [
+        "Protección rotacional MIPS Integra integrada sin jaula amarilla visible",
+        "Carcasa de policarbonato envolvente y núcleo EPS de densidad optimizada",
+        "Sistema de ajuste 360° con correas moldeadas directamente en el forro",
+        "Garaje delantero de alta fricción para sujetar gafas en subidas"
+      ],
+      "pros": [
+        "Diseño elegante y discreto sin estética agresiva de competición",
+        "Cobertura profunda en sienes y nuca con acabados premium",
+        "Garaje de gafas muy práctico que sujeta las patillas con firmeza"
+      ],
+      "cons": [
+        "Peso algo superior (~330 g en talla M) frente a cascos puros de carretera",
+        "Ventilación correcta pero menos fresca que el Ventral Air en puertos a 35 °C"
+      ],
+      "analysis": "El POC Omne Air MIPS ocupa el punto intermedio ideal dentro del catálogo de la firma sueca: toma la línea limpia del Octal y el Ventral, pero añade una carcasa algo más cerrada y robusta pensada para durar años tanto en rutas de gravel como en desplazamientos urbanos diarios. En lugar de montar la clásica lámina amarilla MIPS que a veces engancha el pelo o resta flujo de aire, utiliza MIPS Integra, cuyas almohadillas de baja fricción quedan integradas de forma limpia dentro del forro interno. Las correas nacen ancladas dentro del propio EPS, evitando hebillas aparatosas junto a las orejas. Su perfil delgado evita el temido 'efecto champiñón' sobre la cabeza, aunque conviene medir bien el perímetro craneal con cinta métrica: en cabezas muy anchas lateralmente, la talla M (54–59 cm) puede quedar justa a partir de 58 cm.",
+      "queryES": "POC Omne Air MIPS casco bicicleta",
+      "queryUS": "POC Omne Air MIPS bike helmet"
+    },
+    {
+      "name": "Giro Agilis MIPS",
+      "badge": "Alternativa económica",
+      "bestFor": "Ciclistas que buscan menor peso y mejor ventilación por debajo de 110 €",
+      "priceRange": "85 – 115 € / $",
+      "keySpecs": [
+        "32 aberturas de ventilación Wind Tunnel muy abiertas",
+        "Peso contenido de ~280 g en talla M",
+        "Sistema de retención Roc Loc 5.5 MIPS regulable en altura",
+        "Carcasa In-Mold con cobertura occipital extendida"
+      ],
+      "pros": [
+        "Más ligero (-50 g) y más económico que el POC Omne Air",
+        "Flujo de aire superior en climas muy calurosos",
+        "Dial trasero regulable en altura con gran precisión"
+      ],
+      "cons": [
+        "Acabados internos de correas más sencillos que POC",
+        "No incluye almohadillas de agarre específicas para gafas (garaje)"
+      ],
+      "analysis": "Si tu presupuesto ronda los 90–100 € o vives en zonas muy calurosas donde la ventilación manda sobre la estética minimalista, el Giro Agilis MIPS es el rival directo más sólido. Pesa unos 50 gramos menos que el Omne Air y canaliza más aire por la coronilla gracias a sus 32 aberturas. Su horma es ligeramente más amplia en la zona parietal, por lo que suele resultar más cómoda para cabezas redondeadas.",
+      "queryES": "Giro Agilis MIPS casco bicicleta",
+      "queryUS": "Giro Agilis MIPS road bike helmet"
+    },
+    {
+      "name": "POC Ventral Air MIPS",
+      "badge": "Hermano mayor de competición",
+      "bestFor": "Ciclistas de carretera exigentes que priorizan ligereza (250 g) y máxima ventilación",
+      "priceRange": "200 – 260 € / $",
+      "keySpecs": [
+        "Diseño aerodinámico Venturi con canales internos de refrigeración",
+        "Peso pluma de ~250 g en talla M",
+        "Tecnología MIPS Integra y garaje para gafas",
+        "Testado en túnel de viento por el equipo EF Pro Cycling"
+      ],
+      "pros": [
+        "Uno de los cascos mejor ventilados del pelotón profesional",
+        "80 gramos más ligero que el Omne Air MIPS",
+        "Estética pro con la misma filosofía de seguridad POC"
+      ],
+      "cons": [
+        "Precio notablemente más alto (casi el doble en muchas tallas)",
+        "Carcasa con más huecos abiertos, menos discreta para uso urbano"
+      ],
+      "analysis": "El POC Ventral Air MIPS es la evolución deportiva del Omne Air. Comparte el mismo sistema de tallaje y la integración limpia de MIPS Integra, pero recorta unos 80 gramos y abre grandes tomas frontales con efecto Venturi para evacuar el calor en subidas largas de verano. Si haces exclusivamente carretera deportiva con mucho desnivel y tu presupuesto lo permite, compensa el salto; si alternas ciudad y gravel, el Omne Air es más sufrido.",
+      "queryES": "POC Ventral Air MIPS casco",
+      "queryUS": "POC Ventral Air MIPS helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-tallaje-poc",
+      "heading": "Construcción, sistema MIPS Integra y guía exacta de tallas S, M y L",
+      "level": 2,
+      "paragraphs": [
+        "POC diseña sus cascos partiendo de la protección del hueso temporal y occipital: el Omne Air MIPS baja ligeramente más por detrás y por los laterales que un casco de carretera convencional, ofreciendo un extra de cobertura en caídas laterales sobre grava o asfalto.",
+        "Para acertar con la talla en Amazon sin devoluciones, mide el contorno de tu cabeza pasando una cinta métrica 2 cm por encima de las cejas y justo por encima de las orejas. La talla S cubre 50–56 cm, la M 54–59 cm y la L 56–61 cm. Al ser una horma algo estrecha en los laterales, si mides 55,5 cm o 58,5 cm y tienes cabeza ancha, te sentirás más cómodo subiendo a la talla superior."
+      ],
+      "callout": {
+        "label": "Detalle práctico",
+        "text": "El ajuste 360° de POC rodea toda la cabeza desde la frente hasta la nuca, evitando que la presión se concentre solo en dos puntos."
+      }
+    },
+    {
+      "id": "rendimiento-en-ruta-ventilacion-gafas",
+      "heading": "Rendimiento en marcha: ventilación, peso y garaje de gafas",
+      "level": 2,
+      "paragraphs": [
+        "Con alrededor de 330 gramos en talla M, el POC Omne Air MIPS no busca batir récords en la báscula frente a cascos ultraligeros de 220 g, pero sobre la cabeza se siente muy equilibrado gracias a su centro de gravedad bajo y a la ausencia de puntos duros.",
+        "Sus diez canales de ventilación cumplen con solvencia en primavera, otoño y mañanas de verano; únicamente en puertos largos por encima de 32 °C notarás menos corriente de aire que en un Ventral Air o un Giro Agilis. Como compensación, incluye dos almohadillas de goma en las aberturas frontales ('eye garage') que sujetan tus gafas de ciclismo firmemente cuando te las quitas en una subida."
+      ]
+    },
+    {
+      "id": "compatibilidad-y-mantenimiento",
+      "heading": "Correas, ajuste con coleta y mantenimiento del forro",
+      "level": 2,
+      "paragraphs": [
+        "Las correas del Omne Air MIPS utilizan divisores planos sencillos que quedan pegados a la mandíbula sin aletear con el viento lateral. El dial trasero deja espacio suficiente para pasar una coleta baja si llevas el pelo largo, aunque no tiene tantos clics verticales como el sistema Roc Loc de Giro.",
+        "Las almohadillas internas desmontables se lavan a mano con agua tibia y jabón neutro para eliminar las sales del sudor que degradan el velcro. Recuerda que ningún casco de EPS mantiene sus propiedades intactas indefinidamente: conviene sustituirlo tras cualquier golpe fuerte o pasados 4–5 años de uso intensivo bajo sol."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Veredicto: para quién sí es el POC Omne Air MIPS (y para quién no)",
+      "level": 2,
+      "paragraphs": [
+        "El POC Omne Air MIPS es la compra acertada si buscas un único casco elegante para usar entre semana en tus desplazamientos urbanos o en bicicleta eléctrica y los fines de semana en rutas de gravel o carretera sin parecer un corredor profesional.",
+        "En cambio, no es tu mejor opción si priorizas la ligereza extrema para competición de carretera o vives en zonas muy calurosas donde necesitas ventilación máxima (en ese caso mira el POC Ventral Air o el Giro Agilis), ni si practicas MTB trail agresivo en bosque cerrado donde agradecerías una visera frontal."
+      ],
+      "bullets": [
+        "Sí: estética limpia, MIPS integrado sin jaula amarilla, uso mixto carretera/gravel/urbano.",
+        "No: si buscas menos de 260 g o visera desmontable de montaña."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre POC Omne Air MIPS y sus alternativas en Amazon",
+    "paragraphs": [
+      "Si valoras el diseño escandinavo, la mayor cobertura lateral y el garaje de gafas para uso diario y gravel, el POC Omne Air MIPS justifica su precio frente a modelos básicos. Asegúrate de medir tu perímetro craneal antes de pedir y revisa las variaciones de precio según el color en Amazon, ya que los acabados mate negros o blancos suelen bajar de precio en ofertas puntuales.",
+      "Si buscas ahorrar 40–50 € manteniendo protección rotacional MIPS y ganando algo más de ventilación para el verano, el Giro Agilis MIPS sigue siendo el rival más racional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre el POC Omne Air Spin y el POC Omne Air MIPS?",
+      "answer": "El Omne Air Spin utilizaba las almohadillas de silicona propias de POC (tecnología SPIN) de generaciones anteriores. El modelo actual Omne Air MIPS sustituye ese sistema por la tecnología MIPS Integra certificada, más ligera y probada frente a impactos rotacionales."
+    },
+    {
+      "question": "¿Sirve el POC Omne Air MIPS para bicicleta de montaña (MTB)?",
+      "answer": "Sirve perfectamente para pistas forestales, XC ligero y gravel, ya que ofrece buena cobertura trasera. Sin embargo, al no llevar visera frontal contra ramas ni sol bajo, para trail o enduro técnico conviene más un casco específico de montaña como el POC Tectal o Giro Fixture."
+    },
+    {
+      "question": "¿Qué talla de POC Omne Air MIPS elijo si mi cabeza mide 56 cm?",
+      "answer": "Con 56 cm estás en el límite superior de la talla S (50–56 cm) y dentro de la M (54–59 cm). En POC es claramente recomendable elegir la talla M (54–59 cm) para tener margen de ajuste y comodidad si llevas gorra térmica en invierno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "brooks-b17-vs-brooks-cambium-c17"
+  ],
+  "wordCount": 1563,
+  "readTime": "8 min de lectura"
+}

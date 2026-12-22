@@ -1,0 +1,192 @@
+{
+  "id": 307,
+  "slug": "magicshine-evo-1700-vs-fenix-bc26r",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "luces-visibilidad-seguridad",
+  "title": "Magicshine EVO 1700 vs Fenix BC26R: ¿Corte Urbano o Foco MTB?",
+  "metaDescription": "Comparativa directa entre dos focos de aluminio top en Amazon: haz antideslumbrante con mando inalámbrico vs batería 21700 intercambiable y haz abierto.",
+  "primaryKeyword": "magicshine evo 1700 vs fenix bc26r",
+  "secondaryKeywords": [
+    "magicshine evo 1700 vs fenix bc26r espana",
+    "magicshine evo 1700 vs fenix bc26r latinoamerica",
+    "comparativa magicshine evo 1700 vs fenix bc26r amazon"
+  ],
+  "amazonBrandsModels": [
+    "Magicshine EVO 1700",
+    "Fenix BC26R"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Urbana / Gravel / MTB Nocturno",
+    "sizingStandard": "EVO 1700: Corte horizontal StVZO + largas | BC26R: Haz redondo 100° abierto 1.600 lm",
+    "compatibility": "Carga USB-C | EVO 1700 usa soporte GoPro bajo ciclocomputador; BC26R abrazadera rápida manillar",
+    "keyAlert": "No uses un foco abierto de MTB como el Fenix BC26R a máxima potencia en carretera o carril bici urbano sin inclinarlo bien abajo: deslumbra gravemente al tráfico de frente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Magicshine EVO 1700 y el Fenix BC26R ofrecen potencia similar (~1.600-1.700 lúmenes) en cuerpo de aluminio, pero están diseñados para terrenos opuestos. El Magicshine EVO 1700 brilla en carretera, gravel y ciudad gracias a su óptica de corte antideslumbrante, luz larga activable con mando inalámbrico y montaje limpio bajo el GPS. El Fenix BC26R domina en MTB nocturno gracias a su haz amplio de 100° que ilumina ramas altas y su batería 21700 extraíble.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Magicshine EVO 1700 vs Fenix BC26R",
+    "headers": [
+      "Especificación",
+      "Magicshine EVO 1700",
+      "Fenix BC26R"
+    ],
+    "rows": [
+      [
+        "Potencia máxima",
+        "1.700 lúmenes",
+        "1.600 lúmenes"
+      ],
+      [
+        "Tipo de haz óptico",
+        "Corte horizontal antideslumbrante + Largas",
+        "Haz abierto ancho de 100° sin corte superior"
+      ],
+      [
+        "Batería",
+        "4.000 mAh interna integrada (USB-C)",
+        "5.000 mAh 21700 extraíble (USB-C)"
+      ],
+      [
+        "Mando remoto",
+        "Sí (inalámbrico en manillar)",
+        "No (botón único superior)"
+      ],
+      [
+        "Montaje incluido",
+        "Soporte GoPro bajo ciclocomputador / frontal",
+        "Abrazadera rápida de manillar 22-35 mm"
+      ],
+      [
+        "Resistencia al agua",
+        "IPX6",
+        "IP68 (sumergible 2 m)"
+      ],
+      [
+        "Precio aprox. Amazon",
+        "85 – 105 € / $",
+        "75 – 95 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Magicshine EVO 1700",
+      "badge": "Rey de carretera y ciudad",
+      "bestFor": "Ciclistas de carretera, gravel y commuting que ruedan entre coches y quieren cortas/largas desde el puño",
+      "priceRange": "85 – 105 € / $",
+      "keySpecs": [
+        "Óptica de doble haz: cortas con corte horizontal limpio y largas de 1.700 lúmenes",
+        "Mando inalámbrico Bluetooth para cambiar de cortas a largas sin soltar el manillar",
+        "Montaje invertido tipo GoPro debajo del soporte adelantado del GPS",
+        "Batería de 4.000 mAh con carga USB-C e impermeabilidad IPX6"
+      ],
+      "pros": [
+        "No deslumbra a coches ni peatones en modo cortas, aprovechando toda la luz en el asfalto",
+        "Estética limpísima colgado debajo del Garmin o Wahoo sin ocupar espacio en el manillar",
+        "App móvil para personalizar modos y potencia exacta"
+      ],
+      "cons": [
+        "La batería interna no es intercambiable en mitad de una ruta ultramaratón",
+        "En senderos de MTB con ramas bajas, el corte superior oculta obstáculos por encima del manillar"
+      ],
+      "analysis": "El Magicshine EVO 1700 ha resuelto el mayor problema de los focos potentes en carretera y ciudad: o deslumbrabas a todo el mundo con un foco redondo de 1.500 lúmenes, o te quedabas corto de luz en bajadas oscuras con un foco urbano alemán de 400 lúmenes. El EVO 1700 combina ambos mundos con brillantez: en modo cortas proyecta una línea horizontal nítida por debajo del parabrisas de los coches, y cuando llegas a un puerto oscuro sin tráfico pulsas el botón del mando inalámbrico en el manillar para encender las largas de 1.700 lúmenes al instante. Además, su montaje invertido bajo el soporte adelantado del GPS deja el manillar despejado.",
+      "queryES": "Magicshine EVO 1700 luz bicicleta",
+      "queryUS": "Magicshine EVO 1700 bike light"
+    },
+    {
+      "name": "Fenix BC26R",
+      "badge": "Rey del MTB nocturno",
+      "bestFor": "Riders de MTB nocturno, trail y bikepacking largo que necesitan iluminar curvas cerradas y cambiar pilas",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Haz abierto de 100 grados y 1.600 lúmenes que inunda todo el sendero",
+        "Batería estándar 21700 de 5.000 mAh extraíble (puedes llevar una de repuesto)",
+        "Cuerpo monobloque de aluminio CNC con certificación extrema IP68",
+        "Soporte de liberación rápida en manillar con giro lateral"
+      ],
+      "pros": [
+        "Iluminación periférica brutal para ver curvas cerradas, raíces y ramas altas en el monte",
+        "Batería 21700 intercambiable en 10 segundos para rutas nocturnas de toda la noche",
+        "Construcción blindada IP68 indestructible frente a barro, golpes y lluvia torrencial"
+      ],
+      "cons": [
+        "Sin corte superior antideslumbrante: molesta a coches de frente si se usa alto en carretera",
+        "No incluye mando remoto inalámbrico y ocupa espacio sobre el manillar"
+      ],
+      "analysis": "El Fenix BC26R es una linterna táctica de grado profesional adaptada al manillar de montaña. Mientras el corte horizontal del Magicshine es perfecto para asfalto, en un sendero técnico de MTB necesitas ver las ramas que bajan a la altura del casco y el interior de las curvas cerradas de 180 grados. Ahí el haz abierto de 100° del BC26R es imbatible. Su otra gran ventaja estratégica es la batería 21700 reemplazable: si haces salidas nocturnas de 5 o 6 horas o brevets largas, llevas una segunda pila cargada en la mochila y duplicas la autonomía al instante.",
+      "queryES": "Fenix BC26R luz bicicleta",
+      "queryUS": "Fenix BC26R bike light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "corte-antideslumbrante-vs-haz-abierto-100-grados",
+      "heading": "Óptica de corte horizontal (EVO 1700) frente a haz abierto de 100° (BC26R)",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia fundamental entre estos dos focos no está en los lúmenes máximos, sino en dónde colocan esa luz. El Magicshine EVO 1700 utiliza un reflector superior que corta el haz verticalmente y concentra la energía sobre el pavimento en forma de trapecio ancho. Gracias a ello, a 600-800 lúmenes ilumina el asfalto igual de bien que un foco redondo de 1.500 lúmenes sin desperdiciar luz hacia las copas de los árboles ni cegar al coche que viene de cara.",
+        "El Fenix BC26R, en cambio, emite un cono circular muy amplio de 100 grados alrededor del eje central. En carreteras abiertas con tráfico te obliga a inclinarlo bastante hacia abajo para no recibir ráfagas de luces largas de los coches; pero en cuanto entras en un camino forestal o una trialera nocturna, esa luz periférica y superior es exactamente lo que te da seguridad para anticipar ramas, carteles y giros cerrados."
+      ]
+    },
+    {
+      "id": "bateria-integrada-vs-21700-extraible",
+      "heading": "Batería integrada de 4.000 mAh frente a pila 21700 intercambiable de 5.000 mAh",
+      "level": 2,
+      "paragraphs": [
+        "En autonomía nominal a potencias medias útiles (entre 600 y 800 lúmenes), ambos rinden de forma parecida: entre 3,5 y 4,5 horas reales de uso continuo. Sin embargo, su filosofía a largo plazo y en rutas largas es muy distinta.",
+        "El Fenix BC26R permite desenroscar el tapón trasero y sustituir la batería estándar 21700 (disponible por 12-15 € en Amazon) en diez segundos, tanto en mitad de una ruta nocturna como dentro de cuatro años cuando la pila original pierda capacidad. En el Magicshine EVO 1700 la batería va sellada internamente; ofrece una estanqueidad excelente y peso compacto, pero si se agota en ruta tendrás que conectarle un powerbank por USB-C."
+      ],
+      "callout": {
+        "label": "Montaje en manillares aero integrados",
+        "text": "Si tu bicicleta de carretera o gravel lleva manillar plano aero integrado de carbono, el Fenix BC26R no podrá sujetarse con su abrazadera redonda estándar. En ese caso, el Magicshine EVO 1700 bajo el soporte del GPS es la solución perfecta."
+      }
+    },
+    {
+      "id": "veredicto-cual-comprar-segun-tu-bici",
+      "heading": "Veredicto final: ¿Magicshine EVO 1700 o Fenix BC26R?",
+      "level": 2,
+      "paragraphs": [
+        "Compra el Magicshine EVO 1700 si tu terreno principal es la carretera, el gravel rápido o los carriles bici urbanos. Su corte antideslumbrante te evita problemas con el tráfico, el mando remoto para dar las largas es comodísimo y el soporte GoPro bajo el GPS deja el puesto de conducción limpio.",
+        "Compra el Fenix BC26R si haces MTB nocturno, rutas por bosque cerrado o ciclismo de ultradistancia donde valorarás la batería 21700 intercambiable, el haz ancho de 100° y la dureza IP68 a prueba de barro y golpes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Detalles clave antes de elegir entre ambos focos en Amazon",
+    "paragraphs": [
+      "Verifica primero cómo vas a sujetar el foco en tu manillar. Si ya tienes un soporte adelantado de aluminio o plástico para tu Garmin/Wahoo con rosca inferior tipo GoPro (o planeas comprarlo), el Magicshine EVO 1700 encaja directamente colgando debajo. Si prefieres poner y quitar la luz en dos segundos entre varias bicicletas distintas sin herramientas, la abrazadera rápida del Fenix BC26R es más práctica.",
+      "Ten en cuenta también el uso del mando inalámbrico: en el Magicshine EVO 1700 aporta una comodidad enorme al poder hacer ráfagas o cambiar a largas sin soltar el escalador en bajadas rápidas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar el Magicshine EVO 1700 montado por encima del manillar en lugar de debajo del GPS?",
+      "answer": "No es recomendable darle la vuelta al revés porque la óptica asimétrica de corte horizontal está diseñada para quedar colgada bajo el soporte: si la inviertes boca arriba, el corte se invierte y deslumbrarás hacia arriba. Debe ir siempre colgada bajo un soporte adelantado tipo GoPro."
+    },
+    {
+      "question": "¿Qué autonomía real tiene el Fenix BC26R a potencia media?",
+      "answer": "En el modo Alto de 600 lúmenes (suficiente para la mayoría de pistas y carreteras) alcanza unas 9,5 horas oficiales (en torno a 7-8 horas reales estables), y en modo Turbo de 1.600 lúmenes ofrece unas 3,5 horas."
+    },
+    {
+      "question": "¿Ambos focos se cargan con cable USB-C estándar?",
+      "answer": "Sí, tanto el Magicshine EVO 1700 como el Fenix BC26R incorporan puerto de carga USB-C moderno y resistente al agua con tapón de goma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-bicicleta-potentes-recargables-usb",
+    "magicshine-evo-1700-luz-delantera-antideslumbrante-analisis",
+    "cuantos-lumenes-necesito-luz-bicicleta-ciudad-mtb",
+    "mejores-infladores-electricos-bombas-bicicleta"
+  ],
+  "wordCount": 1343,
+  "readTime": "7 min de lectura"
+}

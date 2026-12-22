@@ -1,0 +1,175 @@
+{
+  "id": 297,
+  "slug": "como-calibrar-spindown-rodillo-inteligente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-entrenamiento-indoor",
+  "title": "Cómo Hacer la Calibración Spindown de tu Rodillo para Medir Vatios Reales",
+  "metaDescription": "Cada cuánto calibrar tras 10 minutos de calentamiento, presión recomendada en rueda trasera y qué rodillos se autocalibran solos.",
+  "primaryKeyword": "como calibrar spindown rodillo inteligente",
+  "secondaryKeywords": [
+    "como calibrar spindown rodillo inteligente espana",
+    "como calibrar spindown rodillo inteligente latinoamerica",
+    "guia practica como calibrar spindown rodillo inteligente"
+  ],
+  "amazonBrandsModels": [
+    "Wahoo KICKR Core",
+    "Garmin Tacx Neo 2T Smart"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Ciclismo Indoor / Rodillo Smart / Entrenamiento por Vatios",
+    "sizingStandard": "Calentamiento previo 10 min · Aceleración hasta ~35–40 km/h · Desaceleración libre",
+    "compatibility": "App oficial fabricante (Wahoo, Tacx, Elite) o Zwift / MyWhoosh",
+    "keyAlert": "Nunca hagas el spindown en frío nada más subirte a la bici: la fricción de la correa y los rodamientos varía hasta un 8 % antes de calentarse."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer la calibración spindown de un rodillo inteligente, pedalea primero 10 minutos a ritmo suave para que el volante de inercia alcance temperatura de trabajo. Después abre la app oficial del rodillo (Wahoo, Tacx o Elite) —asegurándote de cerrar Zwift antes—, inicia la prueba de calibración, acelera hasta alcanzar la velocidad indicada (normalmente 35–40 km/h) y deja de pedalear por completo hasta que la rueda o el volante se detenga.",
+  "products": [
+    {
+      "name": "Wahoo KICKR Core",
+      "badge": "Autocalibración por firmware",
+      "bestFor": "Ciclistas que buscan precisión ±2 % con calibración automática tras las últimas actualizaciones",
+      "priceRange": "499 – 599 € / $",
+      "keySpecs": [
+        "Transmisión directa con precisión de potencia de ±2 %",
+        "Firmware moderno con calibración automática en marcha (Auto-Spindown)",
+        "Volante de 5,4 kg y resistencia máxima de 1.800 W",
+        "Conectividad ANT+ FE-C y 3 canales Bluetooth"
+      ],
+      "pros": [
+        "Las versiones con firmware actualizado se autocalibran solas cada vez que dejas de pedalear",
+        "Mínima deriva térmica en sesiones largas de más de 1 hora",
+        "Muy silencioso y compatible con ejes QR y Thru-Axle"
+      ],
+      "cons": [
+        "Al instalarlo por primera vez o tras moverlo de habitación conviene hacer un spindown manual",
+        "No incluye cassette de piñones en la caja estándar"
+      ],
+      "analysis": "El Wahoo KICKR Core ilustra cómo han avanzado los rodillos de transmisión directa. Aunque tradicionalmente requería un spindown manual cada dos semanas desde la app Wahoo, las actualizaciones recientes de firmware incorporaron la calibración automática: cada vez que dejas de pedalear unos segundos durante el entrenamiento, el rodillo mide su propia fricción interna y recalibra los vatios en segundo plano.",
+      "queryES": "Wahoo KICKR Core rodillo bicicleta",
+      "queryUS": "Wahoo KICKR Core smart trainer"
+    },
+    {
+      "name": "Garmin Tacx Neo 2T Smart",
+      "badge": "Sin calibración necesaria",
+      "bestFor": "Ciclistas exigentes que no quieren calibrar nunca gracias al freno magnético directo sin correa",
+      "priceRange": "1.150 – 1.350 € / $",
+      "keySpecs": [
+        "Precisión de laboratorio de ±1 % sin necesidad de spindown manual",
+        "Motor electromagnético directo sin correas ni poleas internas",
+        "Simulación de pendientes de hasta 25 % y sensación de adoquines/grava",
+        "Funciona incluso desenchufado de la red eléctrica"
+      ],
+      "pros": [
+        "Cero mantenimiento ni calibraciones por temperatura o tensión de correa",
+        "El rodillo más silencioso del mercado al carecer de transmisión por correa",
+        "Ligera flexión lateral natural muy cómoda en sesiones largas"
+      ],
+      "cons": [
+        "Precio elevado (más del doble que un KICKR Core)",
+        "Peso superior a 21 kg al moverlo por casa"
+      ],
+      "analysis": "El Garmin Tacx Neo 2T Smart elimina por completo la calibración spindown de tu rutina. Al carecer de correa de transmisión y utilizar imanes permanentes directos sobre un volante virtual, no existen variaciones de fricción mecánica por temperatura ni por estiramiento de goma, manteniendo ±1 % de exactitud desde la primera pedalada.",
+      "queryES": "Garmin Tacx Neo 2T Smart rodillo",
+      "queryUS": "Garmin Tacx Neo 2T Smart trainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-necesario-spindown",
+      "heading": "Qué es exactamente el spindown y por qué cambian tus vatios sin él",
+      "level": 2,
+      "paragraphs": [
+        "Muchos rodillos inteligentes de gama media (tanto de rueda trasera como de transmisión directa con correa) no llevan un potenciómetro físico directo en el eje, sino que calculan los vatios midiendo la potencia electromagnética aplicada y restando la fricción mecánica propia del rodillo.",
+        "Durante una prueba de spindown, el rodillo cronometra exactamente cuánto tarda el volante de inercia en frenarse por sí solo desde 36 km/h hasta 0 km/h sin que tú pedalees. Ese tiempo de deceleración le indica cuánta resistencia interna están generando hoy la correa, los rodamientos o el contacto con tu cubierta."
+      ],
+      "table": {
+        "caption": "Frecuencia de calibración spindown recomendada según tipo de rodillo",
+        "headers": [
+          "Tipo de rodillo",
+          "Cada cuánto calibrar",
+          "Factores que alteran los vatios"
+        ],
+        "rows": [
+          [
+            "Wheel-On Smart (a la rueda)",
+            "Cada salida (o cada semana mínimo)",
+            "Presión del neumático, apriete del rulo, temperatura"
+          ],
+          [
+            "Direct Drive clásico (con correa)",
+            "Cada 2–4 semanas o tras moverlo",
+            "Temperatura ambiente y tensión de la correa"
+          ],
+          [
+            "Direct Drive moderno (Auto-Spindown)",
+            "Solo al estrenar o cambiar firmware",
+            "Se ajusta solo al dejar de pedalear en ruta"
+          ],
+          [
+            "Tacx Neo (motor directo sin correa)",
+            "Nunca (no requiere calibración)",
+            "Inmune a fricción de correa o cubierta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-calibracion-perfecta",
+      "heading": "Paso a paso para una calibración perfecta sin errores de Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden exacto para evitar que la calibración se quede colgada o arroje lecturas erróneas: 1) En rodillos a la rueda (Wheel-On), infla siempre la cubierta trasera a la misma presión exacta (normalmente 7–8 bar) y aprieta el pomo de contacto las mismas vueltas cada vez. 2) Cierra Zwift, MyWhoosh o Rouvy por completo antes de abrir la app del fabricante (Wahoo, Tacx Utility, Elite MyETraining), porque el Bluetooth solo permite una conexión de control a la vez.",
+        "3) Pedalea 10 minutos suaves para calentar el rodillo. 4) Pulsa 'Calibrar / Spindown', acelera progresivamente hasta el umbral que te marque la pantalla (suele ser 36 km/h o 22 mph) y, en cuanto suene el pitido, deja las bielas totalmente quietas sin rozar los frenos hasta que el volante pare por completo."
+      ],
+      "callout": {
+        "label": "Calibra desde la app oficial",
+        "text": "Aunque Zwift tiene un pequeño icono de llave inglesa para calibrar en pantalla, los fabricantes recomiendan hacer el spindown desde su propia aplicación oficial porque guarda el valor de compensación directamente en la memoria interna del rodillo."
+      }
+    },
+    {
+      "id": "errores-tipicos-vatios-irreales",
+      "heading": "Errores típicos que disparan o hunden tus vatios en Zwift",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que de un día para otro tu pulso está en 165 ppm moviendo apenas 170 W cuando normalmente mueves 220 W (o al revés, bates récords imposibles sin sudar), la causa casi siempre está en una mala calibración.",
+        "En rodillos a la rueda, rodar con la cubierta medio desinflada aumenta la huella de contacto y hace que el rodillo sobreestime o subestime la potencia en 30–50 vatios. En transmisión directa, mover el rodillo de una terraza fría a 8 °C a un salón a 22 °C cambia la elasticidad de la correa y exige un nuevo spindown."
+      ],
+      "bullets": [
+        "Calienta siempre 10 minutos antes de pulsar 'Calibrar'.",
+        "No toques los pedales ni muevas la bici mientras el volante decelera.",
+        "Si tienes potenciómetro en los pedales o bielas, activa la función PowerMatch para usar siempre los mismos vatios dentro y fuera de casa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué falla la calibración spindown dentro de Zwift y nunca termina?",
+      "answer": "Suele ocurrir por interferencias Bluetooth o porque la rueda tarda demasiado o demasiado poco en frenarse (en rodillos Wheel-On indica que el rulo está demasiado apretado o demasiado suelto contra la cubierta). Cierra Zwift y realiza el spindown desde la app nativa del fabricante."
+    },
+    {
+      "question": "¿Tengo que calibrar el rodillo si entreno en modo ERG?",
+      "answer": "Sí, especialmente si quieres que los 200 vatios que marca el modo ERG en tu pantalla correspondan realmente a 200 vatios fisiológicos y sean comparables con tu FTP de carretera."
+    },
+    {
+      "question": "¿Qué valor de tiempo de spindown es normal en un rodillo?",
+      "answer": "Cada modelo tiene su propio rango óptimo (por ejemplo, en muchos rodillos Wheel-On de Tacx o Wahoo suele situarse entre 8 y 15 segundos de deceleración libre). La propia app te confirmará en verde si la calibración ha sido válida o si debes apretar/aflojar el rulo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-bicicleta-inteligentes-entrenamiento-casa",
+    "wahoo-kickr-core-rodillo-transmision-directa-analisis",
+    "tipos-rodillos-bicicleta-direct-drive-rueda-rulos",
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio"
+  ],
+  "wordCount": 1108,
+  "readTime": "6 min de lectura"
+}

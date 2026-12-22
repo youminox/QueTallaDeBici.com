@@ -1,0 +1,202 @@
+{
+  "id": 95,
+  "slug": "cadencia-ideal-ciclismo-carretera-mtb-rpm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "Cuál es la Cadencia Ideal en Ciclismo (RPM) en Llano, Subida y MTB",
+  "metaDescription": "Por qué pedalear atrancado a 60 rpm fatiga tus rodillas y cómo entrenar una cadencia eficiente de 80–95 rpm con sensor dedicado.",
+  "primaryKeyword": "cadencia ideal ciclismo carretera mtb rpm",
+  "secondaryKeywords": [
+    "cadencia ideal ciclismo carretera mtb rpm espana",
+    "cadencia ideal ciclismo carretera mtb rpm latinoamerica",
+    "guia practica cadencia ideal ciclismo carretera mtb rpm"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Speed & Cadence 2",
+    "Magene S3+"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Rodillo",
+    "sizingStandard": "Llano: 85–95 rpm / Subida: 75–85 rpm / MTB técnico: 70–80 rpm",
+    "compatibility": "Sensores ANT+ & BLE en biela izquierda (170–175 mm)",
+    "keyAlert": "Mantener cadencias por debajo de 65 rpm con desarrollo duro dispara la compresión rotuliana y agota el glucógeno muscular."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cadencia ideal en ciclismo de carretera sobre terreno llano se sitúa entre 85 y 95 revoluciones por minuto (rpm), bajando a 75–85 rpm en puertos largos y 70–80 rpm en senderos técnicos de MTB. Pedalear dentro de este rango equilibra la carga entre el sistema cardiovascular y los cuádriceps, evitando la sobrecarga de rodillas que provoca ir atrancado por debajo de 65 rpm.",
+  "products": [
+    {
+      "name": "Garmin Speed & Cadence 2",
+      "badge": "Precisión sin imanes",
+      "bestFor": "Ciclistas que entrenan por zonas de cadencia con Garmin, Wahoo o Zwift",
+      "priceRange": "60 – 75 € / $",
+      "keySpecs": [
+        "Acelerómetro interno en biela sin imán en el cuadro",
+        "Protocolo dual ANT+ y Bluetooth Low Energy",
+        "Batería CR2032 con autonomía aproximada de 12 meses",
+        "Bandas elásticas de 3 tamaños para cualquier biela"
+      ],
+      "pros": [
+        "Lectura estable de rpm sin saltos al ponerse de pie",
+        "Instalación en menos de un minuto sin bridas",
+        "Resistencia al agua IPX7 para MTB con barro"
+      ],
+      "cons": [
+        "Precio más alto que sensores de marcas chinas",
+        "Si cambias mucho de bici requiere mover las gomas"
+      ],
+      "analysis": "Medir la cadencia a ojo casi siempre engaña: la mayoría de ciclistas principiantes creen ir a 80 rpm cuando en realidad pedalean a 65 rpm. El sensor Garmin Speed & Cadence 2 aporta una lectura en tiempo real limpia y sin retardos en la pantalla del ciclocomputador, permitiéndote corregir marchas antes de sobrecargar la articulación femoropatelar.",
+      "queryES": "garmin sensor velocidad cadencia 2",
+      "queryUS": "garmin speed cadence sensor 2"
+    },
+    {
+      "name": "Magene S3+",
+      "badge": "Opción económica dual",
+      "bestFor": "Ciclistas que solo necesitan medir cadencia en bici de ruta o rodillo",
+      "priceRange": "18 – 26 € / $",
+      "keySpecs": [
+        "Sensor único conmutable a modo cadencia mediante pila",
+        "Transmisión simultánea ANT+ y Bluetooth 4.0",
+        "Peso pluma de 9 gramos y grosor fino para vainas estrechas",
+        "Compatible con iGPSPORT, Bryton, Garmin, Wahoo y Zwift"
+      ],
+      "pros": [
+        "Excelente relación precio-rendimiento por menos de 25 €",
+        "Perfil muy delgado que no roza con zapatillas anchas",
+        "Autonomía de unas 400 horas por pila"
+      ],
+      "cons": [
+        "Un solo sensor mide cadencia o velocidad, no ambas a la vez",
+        "Gomas tóricas algo finas frente a golpes de ramas en MTB"
+      ],
+      "analysis": "Si tu bicicleta ya calcula la velocidad por GPS y solo quieres empezar a controlar tus rpm en llano y subida, el Magene S3+ colocado en el interior de la biela izquierda cumple exactamente la misma función que un sensor de gama alta por una fracción del precio.",
+      "queryES": "magene s3+ sensor cadencia",
+      "queryUS": "magene s3+ cadence sensor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisiologia-de-la-cadencia-fuerza-vs-corazon",
+      "heading": "Fisiología de la cadencia: por qué 90 rpm cansan menos que 60 rpm",
+      "level": 2,
+      "paragraphs": [
+        "La potencia mecánica que mueve tu bicicleta responde a una fórmula sencilla: Potencia (W) = Fuerza aplicada al pedal × Velocidad angular (Cadencia). Para mantener exactamente 200 vatios en llano puedes mover un desarrollo muy duro a 60 rpm aplicando mucha fuerza en cada pedalada, o usar un piñón dos dientes más grande a 90 rpm aplicando un 33 % menos de tensión muscular en cada giro.",
+        "Cuando pedaleas atrancado por debajo de 65 rpm reclutas un porcentaje elevado de fibras musculares rápidas (tipo II), que consumen glucógeno rápidamente y acumulan lactato local en los cuádriceps. Al subir la cadencia hacia 85–95 rpm trasladas parte del trabajo hacia el sistema cardiorrespiratorio y las fibras lentas (tipo I), mucho más resistentes a la fatiga en rutas de más de dos horas."
+      ],
+      "bullets": [
+        "Cadencia baja (<65 rpm): mayor torque en cada pedalada, más estrés en rótula y tendón rotuliano.",
+        "Cadencia media-alta (85–95 rpm): menor fuerza pico por ciclo, mejor retorno venoso y menor desgaste articular.",
+        "Cadencia muy alta (>105 rpm): dispara el pulso sin ganancia mecánica si pierdes estabilidad sobre el sillín."
+      ]
+    },
+    {
+      "id": "tabla-cadencia-ideal-por-terreno",
+      "heading": "Tabla de cadencia recomendada según modalidad y pendiente",
+      "level": 2,
+      "paragraphs": [
+        "No existe una única cifra mágica válida para todo el recorrido. La cadencia óptima varía según la inercia de la bicicleta, la pendiente de la carretera o el agarre del neumático trasero en tierra."
+      ],
+      "table": {
+        "caption": "Rangos óptimos de cadencia (RPM) por disciplina y terreno",
+        "headers": [
+          "Escenario / Modalidad",
+          "Cadencia ideal (RPM)",
+          "Objetivo biomecánico"
+        ],
+        "rows": [
+          [
+            "Carretera en llano o falso llano",
+            "85 – 95 rpm",
+            "Máxima eficiencia aeróbica y fluidez circular"
+          ],
+          [
+            "Carretera en puerto largo (6–10 %)",
+            "75 – 85 rpm",
+            "Evitar colapso muscular sin disparar pulsaciones"
+          ],
+          [
+            "Subida de pie / Sprint corto",
+            "65 – 75 rpm (subida) / 100+ (sprint)",
+            "Aprovechar peso corporal o potencia pico"
+          ],
+          [
+            "MTB pista rodadora y Gravel",
+            "80 – 90 rpm",
+            "Mantener ritmo constante sin rebotes"
+          ],
+          [
+            "MTB sendero técnico / raíz / barro",
+            "70 – 80 rpm",
+            "Evitar pérdida de tracción en rueda trasera"
+          ],
+          [
+            "Rodillo indoor (Zwift / ERG)",
+            "85 – 95 rpm",
+            "Reducir sensación de dureza sin inercia real"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-en-subida-y-mtb-baja-la-cadencia",
+      "heading": "Por qué en puertos de montaña y en MTB la cadencia natural es más baja",
+      "level": 2,
+      "paragraphs": [
+        "En llano a 32 km/h la bicicleta posee mucha energía cinética y los puntos muertos del pedaleo (arriba y abajo del ciclo) pasan casi desapercibidos. En cambio, subiendo una rampa del 10 % a 11 km/h la gravedad frena la bici al instante entre pedalada y pedalada, lo que obliga a aplicar torque de forma más continua y hace natural bajar a 75–80 rpm.",
+        "En ciclismo de montaña sobre terreno suelto o escalones de piedra ocurre otro fenómeno: girar las bielas demasiado rápido con poca resistencia provoca que la cubierta trasera patine al pasar por raíces húmedas o gravilla. Una cadencia controlada de 70–80 rpm con un piñón intermedio entrega par motor constante al neumático y mejora la tracción sin rebotar sobre el sillín."
+      ],
+      "callout": {
+        "label": "Regla del desarrollo correcto",
+        "text": "Si en una subida dura tu cadencia cae por debajo de 65 rpm y ya llevas el piñón más grande engranado, necesitas montar un cassette con más dientes (por ejemplo, pasar de 11-28T a 11-34T en carretera) o un plato más pequeño."
+      }
+    },
+    {
+      "id": "como-entrenar-cadencia-sin-botar-en-el-sillin",
+      "heading": "Cómo subir tu cadencia de 70 a 90 rpm en cuatro semanas",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de pedalear atrancado a girar alegre no se consigue de un día para otro: si intentas ir a 95 rpm de golpe notarás que tus caderas botan sobre el sillín y que el pulso sube 10 latidos por minuto por falta de coordinación neuromuscular. La transición debe ser progresiva aumentando 5 rpm cada semana.",
+        "Una sesión muy efectiva consiste en rodar en llano durante 60 minutos intercalando bloques de 5 minutos a 95–100 rpm con un desarrollo suave (sin hacer fuerza) seguidos de 5 minutos a tu cadencia habitual. En pocas semanas tu sistema nervioso automatizará el pedaleo redondo y podrás mantener 88–92 rpm de crucero sin esfuerzo cardiovascular extra."
+      ]
+    },
+    {
+      "id": "relacion-longitud-biela-y-altura-sillin",
+      "heading": "Cómo influyen la altura del sillín y la longitud de biela en tus rpm",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces la incapacidad para superar las 85 rpm tiene un origen puramente biomecánico. Un sillín colocado 1 centímetro demasiado alto provoca que la pelvis bascule en cada giro y hace que el ciclista bote en cuanto intenta acelerar las piernas. Bajar el sillín unos milímetros suele desbloquear de inmediato una cadencia más fluida.",
+        "La longitud de biela también juega un papel clave: bielas largas de 175 mm dibujan una circunferencia mayor y favorecen el torque a bajas vueltas, mientras que bielas ligeramente más cortas (165 mm o 170 mm) facilitan mantener cadencias altas de 90–95 rpm con menor flexión de cadera y rodilla en la parte superior del ciclo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la cadencia mínima saludable para no dañar las rodillas?",
+      "answer": "Evita rodar de forma prolongada por debajo de 65–70 rpm aplicando mucha fuerza. Si una pendiente te obliga a bajar de 65 rpm durante más de un par de minutos, cambia a un piñón más grande para aliviar la presión sobre el tendón rotuliano."
+    },
+    {
+      "question": "¿Necesito un potenciómetro para medir la cadencia?",
+      "answer": "No. Aunque los potenciómetros modernos ya incluyen sensor de cadencia integrado, un sensor dedicado como el Garmin Speed & Cadence 2 o el Magene S3+ cuesta entre 20 y 70 euros y ofrece exactamente la misma precisión en rpm."
+    },
+    {
+      "question": "¿Es normal tener menor cadencia en rodillo que en carretera?",
+      "answer": "Sí, al principio suele bajar entre 5 y 8 rpm porque el rodillo tiene menos inercia que la carretera real y no hay pausas de descenso. Conviene prestar atención al dato en pantalla para mantenerte entre 85 y 92 rpm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "dolor-rodilla-bicicleta-causas-ajuste-sillin-calas"
+  ],
+  "wordCount": 1314,
+  "readTime": "7 min de lectura"
+}

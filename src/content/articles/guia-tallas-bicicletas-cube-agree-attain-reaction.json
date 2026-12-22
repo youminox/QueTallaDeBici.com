@@ -1,0 +1,242 @@
+{
+  "id": 242,
+  "slug": "guia-tallas-bicicletas-cube-agree-attain-reaction",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas Cube: Por Qué Talla Corto en Carretera y MTB (50 a 62)",
+  "metaDescription": "Explicamos las medidas reales de Cube Agree, Attain, Reaction y Aim para evitar quedarte corto de cuadro al comprar online.",
+  "primaryKeyword": "guia tallas bicicletas cube agree attain reaction",
+  "secondaryKeywords": [
+    "guia tallas bicicletas cube agree attain reaction espana",
+    "guia tallas bicicletas cube agree attain reaction latinoamerica",
+    "guia practica guia tallas bicicletas cube agree attain reaction"
+  ],
+  "amazonBrandsModels": [
+    "Ritchey Comp 4-Axis",
+    "Pro Bike Tool 2-20 Nm"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Cube Carretera (Attain/Agree/Litening) & MTB (Aim/Attention/Reaction)",
+    "sizingStandard": "Talla 50–62 cm (Ruta) · 14\"–23\" / S–XXL (MTB)",
+    "compatibility": "Cube suele tallar ~1 talla más corto en Reach/Tubo horizontal que la media",
+    "keyAlert": "Una Cube talla 56 de carretera equivale en longitud real a una talla 54 (M) de muchas otras marcas: revisa el Reach antes de pedir."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bicicletas alemanas Cube tallan ligeramente más cortas y altas que la media del mercado tanto en carretera (Attain, Agree) como en montaña rígida (Aim, Attention, Reaction). Por ejemplo, una Cube talla 56 de carretera tiene un tubo horizontal efectivo de unos 560 mm pero un Reach compacto (~386 mm en Agree / ~382 mm en Attain), por lo que ciclistas de 1,75–1,81 m suelen encajar mejor en la 56 que en la 54.",
+  "products": [
+    {
+      "name": "Ritchey Comp 4-Axis",
+      "badge": "Ajuste fino de alcance en Cube",
+      "bestFor": "Alargar o acortar 10–20 mm si estás entre dos tallas de Cube Agree o Reaction",
+      "priceRange": "32 – 45 € / $",
+      "keySpecs": [
+        "Aluminio 6061 forjado disponible en 60 a 130 mm (pasos de 10 mm)",
+        "Ángulo reversible ±6° para manillares estándar de 31,8 mm",
+        "Tubo de dirección compatible 1-1/8\" (28,6 mm)",
+        "Peso ligero cercano a 128 g"
+      ],
+      "pros": [
+        "Permite compensar si compraste una Cube algo corta de Reach",
+        "Gran rigidez y tolerancia exacta de placa frontal",
+        "Precio económico frente a potencias integradas"
+      ],
+      "cons": [
+        "No compatible con manillares integrados aero de cableado interno total (ej. Litening)",
+        "Requiere llave dinamométrica para el apriete correcto"
+      ],
+      "analysis": "Dado que modelos populares como la Cube Attain, Agree o Reaction tienen un alcance relativamente compacto, es frecuente que quienes dudan entre dos tallas y eligen la inferior necesiten ganar 10 o 20 mm hacia delante con una potencia de 100 o 110 mm. La Ritchey Comp 4-Axis es la solución más limpia y fiable para ajustar ese alcance en manillares redondos de 31,8 mm sin alterar el manejo de la bicicleta.",
+      "queryES": "Ritchey Comp 4-Axis potencia 31.8",
+      "queryUS": "Ritchey Comp 4-Axis bike stem"
+    },
+    {
+      "name": "Pro Bike Tool 2-20 Nm",
+      "badge": "Llave dinamométrica esencial para cuadros Cube",
+      "bestFor": "Apretar tija, potencia y sillín al montar tu bicicleta Cube comprada online",
+      "priceRange": "45 – 60 € / $",
+      "keySpecs": [
+        "Rango calibrado de 2 a 20 Nm con incrementos precisos de 0,1 Nm",
+        "Cabezal de carraca reversible de 1/4\" con puntas Allen (H3–H10) y Torx (T10–T30)",
+        "Clic audible y táctil al alcanzar el par exacto",
+        "Incluye extensión de 100 mm y estuche rígido"
+      ],
+      "pros": [
+        "Evita fisurar tijas o manillares de carbono en Cube Agree y Reaction C:62",
+        "Cubre todos los tornillos habituales desde 4 Nm hasta 16 Nm",
+        "Calibración certificada de fábrica"
+      ],
+      "cons": [
+        "No sirve para pares altos de eje de pedalier o cassette (40 Nm)",
+        "Conviene devolverla al par mínimo tras cada uso para cuidar el muelle"
+      ],
+      "analysis": "Muchas bicicletas Cube se compran online y llegan semimontadas en caja, teniendo que apretar el manillar en la potencia y ajustar la tija de sillín según tu entrepierna. En modelos de carbono como la Cube Agree C:62 o la Reaction C:62, pasarse de 5 o 6 Nm en la abrazadera del sillín puede marcar el tubo para siempre. La Pro Bike Tool 2-20 Nm garantiza que cada tornillo quede en su par exacto.",
+      "queryES": "Pro Bike Tool llave dinamometrica 2-20 Nm",
+      "queryUS": "Pro Bike Tool torque wrench 2-20 Nm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cube-talla-mas-corto-que-otras-marcas",
+      "heading": "Por qué Cube talla más corto que otras marcas en carretera y MTB",
+      "level": 2,
+      "paragraphs": [
+        "Si vienes de una marca estadounidense como Trek, Specialized o Cannondale y miras la tabla de Cube, te llamará la atención que sus tallas numéricas en carretera (50, 53, 56, 58, 60, 62) o sus pulgadas en MTB (16\", 18\", 20\", 22\" en S, M, L, XL) se sientan algo más compactas al subirte. En carretera, Cube suele tener una pipa de dirección algo más alta (Stack generoso) y un Reach ligeramente más contenido, pensando en el cicloturismo europeo cómodo.",
+        "En montaña rígida (Aim, Analog, Attention, Acid y Reaction), Cube utiliza tallas pares en pulgadas (16\" = S, 18\" = M, 20\" = L, 22\" = XL) y aplica su sistema SizeSplit: las tallas XS y S montan ruedas de 27,5 pulgadas, mientras que de la M (18\") en adelante todas equipan ruedas de 29 pulgadas."
+      ],
+      "callout": {
+        "label": "Equivalencia rápida Cube Ruta",
+        "text": "En Cube Attain y Agree, la talla 53 equivale aproximadamente a una 52/S de otras marcas; la 56 a una 54/M; y la 58 a una 56/L."
+      }
+    },
+    {
+      "id": "tabla-tallas-cube-carretera-attain-agree",
+      "heading": "Tabla de tallas Cube Carretera (Attain, Agree C:62 y Litening)",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la gama de ruta de Cube hay diferencias posturales claras: la Cube Attain (Gran Fondo) es la más erguida y corta de Reach, la Cube Agree C:62 equilibra aerodinámica y comodidad para tiradas largas, y la Litening es pura competición con una pipa mucho más baja.",
+        "Usa esta tabla orientativa basada en las medidas oficiales de Cube para elegir tu talla numérica:"
+      ],
+      "table": {
+        "caption": "Guía de tallas Cube Carretera (Attain / Agree)",
+        "headers": [
+          "Talla Cube",
+          "Estatura recomendada",
+          "Entrepierna aprox.",
+          "Reach aprox. (Agree / Attain)"
+        ],
+        "rows": [
+          [
+            "50 cm",
+            "160 – 167 cm",
+            "72 – 77 cm",
+            "378 / 374 mm"
+          ],
+          [
+            "53 cm",
+            "167 – 174 cm",
+            "77 – 81 cm",
+            "384 / 379 mm"
+          ],
+          [
+            "56 cm",
+            "174 – 181 cm",
+            "81 – 85 cm",
+            "390 / 385 mm"
+          ],
+          [
+            "58 cm",
+            "181 – 187 cm",
+            "85 – 89 cm",
+            "397 / 391 mm"
+          ],
+          [
+            "60 cm",
+            "187 – 193 cm",
+            "89 – 92 cm",
+            "404 / 397 mm"
+          ],
+          [
+            "62 cm",
+            "193 – 200 cm",
+            "92 – 96 cm",
+            "410 / 403 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tabla-tallas-cube-mtb-aim-attention-reaction",
+      "heading": "Tabla de tallas Cube MTB (Aim, Attention, Acid y Reaction)",
+      "level": 2,
+      "paragraphs": [
+        "En bicicletas de montaña rígidas, Cube nombra sus tallas combinando letras y pulgadas. Un error habitual al comprar una Cube Reaction o Attention online es fijarse solo en que una 18\" es M y pedirla midiendo 1,80 m: en Cube la talla M (18\") se queda corta a partir de 1,78 m con piernas largas, donde conviene pasar a la L (20\")."
+      ],
+      "table": {
+        "caption": "Guía de tallas Cube MTB rígidas (SizeSplit)",
+        "headers": [
+          "Talla Cube",
+          "Pulgadas",
+          "Tamaño de rueda",
+          "Estatura recomendada",
+          "Entrepierna aprox."
+        ],
+        "rows": [
+          [
+            "XS",
+            "14\"",
+            "27,5\"",
+            "150 – 160 cm",
+            "68 – 73 cm"
+          ],
+          [
+            "S",
+            "16\"",
+            "27,5\"",
+            "160 – 170 cm",
+            "73 – 78 cm"
+          ],
+          [
+            "M",
+            "18\"",
+            "29\"",
+            "170 – 178 cm",
+            "78 – 83 cm"
+          ],
+          [
+            "L",
+            "20\"",
+            "29\"",
+            "178 – 186 cm",
+            "83 – 88 cm"
+          ],
+          [
+            "XL",
+            "22\"",
+            "29\"",
+            "186 – 194 cm",
+            "88 – 92 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-dudas-entre-dos-tallas-cube",
+      "heading": "Qué hacer si estás entre dos tallas Cube al comprar por internet",
+      "level": 2,
+      "paragraphs": [
+        "Como los cuadros Cube ya tienden a ser ligeramente cortos en alcance horizontal (Reach), cuando dudas exactamente en el límite entre dos tallas (por ejemplo, midiendo 1,74 m en carretera entre 53 y 56, o 1,78 m en MTB entre M y L), la recomendación varía respecto a otras marcas: si tienes brazos largos o poca flexibilidad lumbar, la talla superior te dará un puesto de conducción más natural sin obligarte a montar potencias larguísimas de 120–130 mm.",
+        "Únicamente elige la talla inferior en el límite si tienes el tronco corto, buscas una bicicleta muy reactiva para puertos o senderos revirados y confirmas que la tija del sillín no superará su límite máximo de extracción con tu entrepierna."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué talla de Cube Agree o Attain necesito si mido 1,75 m?",
+      "answer": "Con 1,75 m de estatura y una entrepierna estándar de 81–83 cm, tu talla ideal en Cube carretera es la 56 (que equivale en alcance a una 54 de otras marcas). La talla 53 suele quedar corta salvo que tengas piernas y brazos cortos."
+    },
+    {
+      "question": "¿Qué talla de Cube Reaction o Attention corresponde a 1,80 m?",
+      "answer": "Con 1,80 m entras en la talla L (20 pulgadas) con ruedas de 29 pulgadas. La talla M (18\") de Cube tiene un tubo horizontal corto que obliga a sacar mucho la tija y llevar una postura encogida a partir de 1,78 m."
+    },
+    {
+      "question": "¿Todas las Cube MTB llevan ruedas de 29 pulgadas?",
+      "answer": "No. Cube aplica el sistema SizeSplit en gamas como Aim, Attention y Reaction: las tallas XS (14\") y S (16\") equipan ruedas de 27,5 pulgadas para mantener una buena altura libre, y desde la talla M (18\") en adelante todas montan ruedas de 29 pulgadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "magicshine-evo-1700-luz-delantera-antideslumbrante-analisis"
+  ],
+  "wordCount": 1243,
+  "readTime": "6 min de lectura"
+}

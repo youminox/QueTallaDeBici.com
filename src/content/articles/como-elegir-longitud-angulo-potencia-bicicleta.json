@@ -1,0 +1,192 @@
+{
+  "id": 67,
+  "slug": "como-elegir-longitud-angulo-potencia-bicicleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillines-potencias-biomecanica",
+  "title": "Cómo Elegir Longitud y Ángulo de Potencia para Corregir tu Talla de Bici",
+  "metaDescription": "Cuánto puedes acortar o alargar la potencia en carretera (80–120 mm) y MTB (35–70 mm) sin arruinar la estabilidad de la dirección.",
+  "primaryKeyword": "como elegir longitud angulo potencia bicicleta",
+  "secondaryKeywords": [
+    "como elegir longitud angulo potencia bicicleta espana",
+    "como elegir longitud angulo potencia bicicleta latinoamerica",
+    "guia practica como elegir longitud angulo potencia bicicleta"
+  ],
+  "amazonBrandsModels": [
+    "Satori UP2+ Regulable",
+    "Ritchey Comp 4-Axis"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Urbana",
+    "sizingStandard": "Tubo horquilla 1-1/8\" (28,6 mm) | Manillar 31,8 mm o 35 mm",
+    "compatibility": "Longitudes 35–130 mm | Ángulos ±6°, ±17°, ±35°",
+    "keyAlert": "Nunca superes el par máximo de 4–6 Nm en los tornillos de la tapa de potencia, especialmente con manillares o tubos de dirección de carbono."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La potencia permite ajustar el alcance (reach) y la altura del manillar cuando tu cuadro te queda ligeramente largo o corto. En bicicleta de carretera lo ideal es moverse entre 80 y 120 mm (evitando bajar de 70 mm para no volver la dirección nerviosa), mientras que en MTB moderno se usan potencias cortas de 35 a 70 mm. Cambiar el ángulo de -6° a +6° (invirtiendo la potencia) eleva el manillar unos 15–20 mm sin gastar dinero.",
+  "products": [
+    {
+      "name": "Ritchey Comp 4-Axis",
+      "badge": "Estándar Carretera / Gravel",
+      "bestFor": "Ajustar con precisión el alcance en carretera, gravel o XC sin añadir peso",
+      "priceRange": "28 – 38 € / $",
+      "keySpecs": [
+        "Aluminio 6061 forjado en 3D con tapa de 4 tornillos",
+        "Disponible desde 60 mm hasta 130 mm en saltos de 10 mm",
+        "Ángulos disponibles de ±6° o ±17° para tubo de 1-1/8\" y manillar 31,8 mm",
+        "Peso ligero aproximado de 128 g en versión 100 mm"
+      ],
+      "pros": [
+        "Tapa ancha de 4 tornillos que reparte la presión sin marcar manillares de carbono",
+        "Gran variedad real de longitudes y ángulos para afinar el bikefitting",
+        "Excelente relación rigidez-precio para mejorar cualquier bici de serie"
+      ],
+      "cons": [
+        "No es compatible con manillares MTB gruesos de 35 mm ni cableado interno integrado",
+        "Los tornillos Torx/Hex requieren llave dinamométrica al montar"
+      ],
+      "analysis": "La Ritchey Comp 4-Axis es la potencia de referencia cuando un estudio biomecánico te recomienda acortar 10 o 20 mm el alcance o elevar ligeramente el manillar con un ángulo de +17 grados. Su diseño de tapa en cuatro puntos sujeta el manillar con gran estabilidad torsional al esprintar de pie, y su disponibilidad en incrementos de 10 mm desde 60 hasta 130 mm facilita encontrar exactamente la medida que necesitas sin arruinarte.",
+      "queryES": "Ritchey Comp 4-Axis potencia bicicleta 31.8",
+      "queryUS": "Ritchey Comp 4-Axis stem 31.8"
+    },
+    {
+      "name": "Satori UP2+ Regulable",
+      "badge": "Mejor Potencia Regulable",
+      "bestFor": "Ciclistas urbanos, trekking o con molestias cervicales que buscan postura erguida",
+      "priceRange": "26 – 35 € / $",
+      "keySpecs": [
+        "Ángulo regulable manualmente de 0° a +90° mediante escala graduada",
+        "Fabricada en aluminio forjado 3D para manillares de 31,8 mm",
+        "Longitudes habituales de 90 mm o 110 mm",
+        "Sistema de doble bloqueo lateral anti-holgura"
+      ],
+      "pros": [
+        "Permite probar diferentes alturas de manillar hasta eliminar dolores de cuello o manos",
+        "Ideal para adaptar bicicletas híbridas o eléctricas de paseo",
+        "Construcción sólida certificada para uso urbano y trekking"
+      ],
+      "cons": [
+        "Más pesada (unos 320 g) que una potencia fija deportiva",
+        "No recomendada para MTB agresivo con saltos ni descenso"
+      ],
+      "analysis": "Si sufres adormecimiento en las manos o tensión en los hombros y no sabes exactamente cuántos grados necesitas subir el manillar, la Satori UP2+ Regulable te permite experimentar desde una posición neutra hasta una postura casi totalmente erguida a +60° o +90°. Su doble tornillo de fijación en la articulación evita los chasquidos molestos típicos de las potencias regulables baratas.",
+      "queryES": "Satori UP2+ potencia regulable bicicleta 31.8",
+      "queryUS": "Satori UP2+ adjustable bike stem 31.8"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-afecta-longitud-potencia-talla",
+      "heading": "Cuánto puedes corregir una talla equivocada cambiando la potencia",
+      "level": 2,
+      "paragraphs": [
+        "La potencia es el puente entre el tubo de dirección de la horquilla y el manillar. Cuando compras una bicicleta y notas que vas demasiado estirado —cargando peso excesivo en las muñecas y mirando hacia arriba con el cuello forzado—, acortar la potencia 10 o 20 mm acerca los mandos hacia tu cuerpo de forma inmediata.",
+        "Sin embargo, la potencia no hace milagros si el cuadro es dos tallas más grande o más pequeño. Modificar la longitud altera el brazo de palanca sobre la rueda delantera: si pones una potencia demasiado corta en una bici de carretera diseñada para 100 mm (por ejemplo, bajar a 50 mm), la dirección se vuelve excesivamente rápida e inestable en descensos a 50 km/h. Por el contrario, alargar por encima de 130 mm vuelve la bici lenta de reacciones y carga demasiado peso sobre el eje delantero."
+      ]
+    },
+    {
+      "id": "rangos-recomendados-carretera-gravel-mtb",
+      "heading": "Longitudes habituales según disciplina: carretera, gravel y MTB",
+      "level": 2,
+      "paragraphs": [
+        "Cada modalidad parte de una geometría distinta en el ángulo de dirección y el avance del cuadro (reach). Mientras que las bicicletas de carretera modernas montan potencias de 90 a 110 mm de serie, el MTB actual utiliza cuadros más largos combinados con manillares anchos y potencias muy cortas para ganar control en bajadas técnicas."
+      ],
+      "table": {
+        "caption": "Rangos óptimos y límites seguros de longitud de potencia por modalidad",
+        "headers": [
+          "Modalidad",
+          "Longitud habitual",
+          "Límite corto seguro",
+          "Límite largo seguro"
+        ],
+        "rows": [
+          [
+            "Carretera",
+            "90 – 110 mm",
+            "75 – 80 mm",
+            "120 – 130 mm"
+          ],
+          [
+            "Gravel",
+            "70 – 90 mm",
+            "60 mm",
+            "100 – 110 mm"
+          ],
+          [
+            "MTB XC / Maratón",
+            "60 – 80 mm",
+            "50 mm",
+            "90 mm"
+          ],
+          [
+            "MTB Trail / Enduro",
+            "35 – 50 mm",
+            "32 mm",
+            "60 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-truco-gratuito-invertir-potencia",
+      "heading": "Cómo cambia la altura al invertir la potencia (ángulo ±6° y ±17°)",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las potencias de serie tienen una inclinación de 6° o 7° y son reversibles. Por estética deportiva suelen montarse apuntando hacia abajo (-6°), lo que en una potencia de 100 mm sitúa el manillar prácticamente horizontal respecto al suelo porque el ángulo de dirección del cuadro suele ser de unos 73°.",
+        "Si sientes molestias lumbares o cervicales y ya no te quedan arandelas espaciadoras debajo de la potencia, prueba a darle la vuelta (+6°) antes de comprar nada. En una potencia de 100 mm, pasar de -6° a +6° eleva el manillar unos 20 mm (2 centímetros) y reduce ligeramente el alcance efectivo en unos 5 mm. Si necesitas subir aún más, una potencia de +17° aporta otros 18 mm extra de altura."
+      ],
+      "bullets": [
+        "Potencia de 100 mm a -6° vs +6°: ganas aproximadamente +20 mm de altura vertical.",
+        "Potencia de 100 mm a +17°: eleva el manillar cerca de +38 mm respecto a la posición -6°.",
+        "Recuerda que al elevar la potencia también acortas ligeramente la distancia horizontal al sillín."
+      ]
+    },
+    {
+      "id": "diametros-compatibilidad-antes-comprar",
+      "heading": "Medidas de compatibilidad que debes comprobar antes de pedir",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una potencia nueva en Amazon, verifica tres diámetros para no encontrarte con piezas incompatibles al desmontar el manillar. En bicicletas modernas prácticamente todo está estandarizado, pero existen excepciones importantes en modelos de gama alta o bicis antiguas."
+      ],
+      "bullets": [
+        "Diámetro del manillar: 31,8 mm es el estándar en el 90 % de bicis de carretera, gravel y XC; el MTB Trail/Enduro usa a menudo 35 mm; las bicis clásicas antiguas usaban 25,4 mm o 26,0 mm.",
+        "Diámetro del tubo de dirección (horquilla): el estándar actual es 1-1/8\" (28,6 mm), aunque marcas como Canyon o Giant OverDrive 2 utilizan 1-1/4\" (31,8 mm) en algunos modelos de carretera.",
+        "Altura de apriete (Stack Height): la mayoría de potencias miden 40 mm de alto; si la nueva mide 45 mm, asegúrate de que el tubo de la horquilla no quede demasiado corto."
+      ],
+      "callout": {
+        "label": "Precaución al cambiar la potencia",
+        "text": "Nunca muevas la posición del sillín hacia delante para compensar una potencia larga. El retroceso del sillín se ajusta respecto al eje del pedalier para proteger tus rodillas; la distancia al manillar se corrige únicamente con la potencia y el manillar."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierde estabilidad si pongo una potencia de 60 mm en mi bicicleta de carretera?",
+      "answer": "En la mayoría de cuadros de carretera con ángulo de dirección vertical (72°–73,5°), bajar de 80 mm hace que la dirección reaccione de forma muy brusca al soltar una mano para beber o en bajadas rápidas. Si necesitas acortar tanto, suele indicar que la talla del cuadro te queda grande o conviene usar un manillar compact con menos alcance (reach de 70 mm)."
+    },
+    {
+      "question": "¿Puedo montar una potencia regulable en una bicicleta eléctrica de montaña?",
+      "answer": "Para pistas verdes o paseos urbanos suaves sí, pero no en senderos técnicos con baches o escalones. Las potencias regulables tienen una articulación mecánica con dientes que puede coger holgura bajo impactos fuertes de MTB."
+    },
+    {
+      "question": "¿Cómo mido la longitud exacta de mi potencia actual?",
+      "answer": "Mide con un metro en línea recta desde el centro exacto del tornillo superior de la tapa de dirección (araña) hasta el centro del tubo del manillar. Las medidas estándar van de 10 en 10 mm (80, 90, 100, 110 mm)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillines-bicicleta-antiprostaticos-comodos",
+    "suntour-sp12-ncx-tija-suspension-analisis",
+    "como-calcular-altura-sillin-bicicleta-formula-0885",
+    "mejores-zapatillas-ciclismo-mtb-carretera-amazon"
+  ],
+  "wordCount": 1285,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,256 @@
+{
+  "id": 205,
+  "slug": "lumos-ultra-casco-inteligente-intermitentes-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Lumos Ultra: Análisis del Casco Inteligente con Intermitentes y App",
+  "metaDescription": "Review del casco urbano Lumos Ultra con mando de intermitentes en manillar y versión MIPS: autonomía real, visibilidad nocturna y tallas.",
+  "primaryKeyword": "lumos ultra casco inteligente intermitentes analisis",
+  "secondaryKeywords": [
+    "lumos ultra casco inteligente intermitentes analisis espana",
+    "lumos ultra casco inteligente intermitentes analisis latinoamerica",
+    "comparativa lumos ultra casco inteligente intermitentes analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Lumos Ultra",
+    "Lumos Ultra MIPS",
+    "Abus HUD-Y Ace"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Ciclismo Urbano / E-Bike / Patinete y Commuting Nocturno",
+    "sizingStandard": "Talla M-L (54–61 cm) + Talla S (51–55 cm) y XL (61–65 cm)",
+    "compatibility": "Mando inalámbrico en manillar + App Lumos iOS/Android + Apple Watch",
+    "keyAlert": "La versión estándar NO incluye MIPS ni luz de freno automática por defecto en el mando; si circulas a diario entre tráfico, elige la variante Lumos Ultra MIPS."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Lumos Ultra es el casco inteligente urbano con mejor relación calidad-precio en Amazon: integra 30 LEDs blancos frontales y 64 LEDs traseros rojos/ámbar con intermitentes activables desde un mando en el manillar, carga USB-C y certificación IPX6. Recomendamos optar por la versión Lumos Ultra MIPS por unos 20–30 € adicionales para sumar protección contra impactos rotacionales frente a alternativas como el Abus HUD-Y Ace.",
+  "comparisonTable": {
+    "caption": "Lumos Ultra frente a Lumos Ultra MIPS y Abus HUD-Y Ace",
+    "headers": [
+      "Característica",
+      "Lumos Ultra",
+      "Lumos Ultra MIPS",
+      "Abus HUD-Y Ace"
+    ],
+    "rows": [
+      [
+        "Sistema rotacional MIPS",
+        "No",
+        "Sí (MIPS Evolve)",
+        "No (Multi-Shell In-Mold)"
+      ],
+      [
+        "Intermitentes inalámbricos",
+        "Sí (mando manillar incluido)",
+        "Sí (mando manillar incluido)",
+        "No (solo luz trasera fija/flash)"
+      ],
+      [
+        "Visibilidad frontal LED",
+        "Sí (barra LED blanca)",
+        "Sí (barra LED blanca)",
+        "No (solo trasera)"
+      ],
+      [
+        "Autonomía LED aproximada",
+        "4 – 10 horas según modo",
+        "4 – 10 horas según modo",
+        "10 – 15 horas"
+      ],
+      [
+        "Puerto de carga",
+        "USB-C",
+        "USB-C",
+        "Micro-USB"
+      ],
+      [
+        "Peso aproximado (Talla M-L)",
+        "370 g",
+        "395 g",
+        "330 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lumos Ultra",
+      "badge": "Modelo analizado",
+      "bestFor": "Ciclistas urbanos y usuarios de e-bike que circulan de noche y quieren señalizar giros sin soltar el manillar",
+      "priceRange": "95 – 115 € / $",
+      "keySpecs": [
+        "30 LEDs blancos delanteros + 64 LEDs traseros rojos/naranjas de alta intensidad",
+        "Mando inalámbrico incluido para el manillar con confirmación por pitido",
+        "Batería de 1.100 mAh con carga USB-C (3 horas de carga completa)",
+        "Resistencia al agua IPX6 y compatibilidad con app móvil Lumos"
+      ],
+      "pros": [
+        "Aumenta radicalmente la visibilidad a 360° a la altura de los ojos de los conductores",
+        "Permite indicar giros con claridad sin tener que soltar una mano del manillar en adoquines o lluvia",
+        "Excelente ventilación urbana con 9 canales de aire y ajuste trasero cómodo",
+        "Precio muy competitivo frente a cascos inteligentes de generaciones anteriores"
+      ],
+      "cons": [
+        "Sin sistema MIPS en la edición base (requiere comprar la versión MIPS aparte)",
+        "Con 370 g se nota algo más pesado que un casco de carretera convencional"
+      ],
+      "analysis": "El Lumos Ultra democratizó los cascos con iluminación integrada al bajar la barrera de los cien euros y adoptar por fin la carga USB-C estándar. Lo que lo distingue de cualquier casco con una simple luz trasera acoplada es su arquitectura de señalización activa: el módulo trasero en forma de chevrones naranjas se ilumina de forma secuencial cuando pulsas el botón izquierdo o derecho del mando inalámbrico fijado junto al puño. Para quienes se mueven en bici eléctrica o patinete entre tráfico denso al caer la tarde, evitar soltar la mano del freno en plena rotonda para indicar un giro aporta un plus de seguridad real. Desde la app de Lumos puedes personalizar la cadencia de parpadeo para estirar la batería hasta las 10 horas en modo eco o mantener un brillo continuo intenso de 4 horas, además de vincular un Apple Watch para activar los intermitentes mediante gestos del brazo.",
+      "queryES": "Lumos Ultra casco bicicleta inteligente",
+      "queryUS": "Lumos Ultra smart bike helmet"
+    },
+    {
+      "name": "Lumos Ultra MIPS",
+      "badge": "Versión recomendada por seguridad",
+      "bestFor": "Quienes buscan todas las funciones del Lumos Ultra añadiendo protección rotacional MIPS",
+      "priceRange": "120 – 145 € / $",
+      "keySpecs": [
+        "Capa interna de baja fricción MIPS para reducir fuerzas rotacionales en caídas oblicuas",
+        "Misma matriz LED frontal y trasera con intermitentes inalámbricos",
+        "Ajuste occipital en rueda compatible con pelo largo o coleta",
+        "Homologación CE EN 1078 y CPSC"
+      ],
+      "pros": [
+        "Suma protección cerebral avanzada por una diferencia de precio moderada",
+        "Mantiene la misma estética limpia y autonomía USB-C del modelo base"
+      ],
+      "cons": [
+        "Pesa unos 25 g más (395 g) y requiere comprobar bien la talla si estás en el límite"
+      ],
+      "analysis": "El Lumos Ultra MIPS es exactamente el mismo casco inteligente que el Ultra estándar, pero incorpora en su interior la carcasa deslizante amarilla de baja fricción MIPS. En ciudad, la mayoría de caídas contra coches, bordillos o raíles de tranvía se producen en ángulo oblicuo generando torsión sobre el cerebro. Pagar los 20–30 euros extra por la versión MIPS es una inversión muy sensata si usas el casco todos los días.",
+      "queryES": "Lumos Ultra MIPS casco bicicleta",
+      "queryUS": "Lumos Ultra MIPS smart bike helmet"
+    },
+    {
+      "name": "Abus HUD-Y Ace",
+      "badge": "Alternativa sin intermitentes",
+      "bestFor": "Ciclistas urbanos que prefieren menor peso y visera frontal sin mandos en el manillar",
+      "priceRange": "95 – 125 € / $",
+      "keySpecs": [
+        "Luz LED trasera magnética desmontable (hasta 9 lúmenes en varios modos)",
+        "Construcción In-Mold de cuatro capas con refuerzo ActiCage",
+        "Cierre magnético Fidlock muy rápido con guantes",
+        "Visera multiposición integrada"
+      ],
+      "pros": [
+        "Más ligero (330 g) y con visera parasol incluida",
+        "La luz trasera se extrae magnéticamente para cargarla sin llevar el casco al escritorio"
+      ],
+      "cons": [
+        "No tiene luz delantera blanca ni intermitentes de giro",
+        "Carga todavía por Micro-USB"
+      ],
+      "analysis": "El Abus HUD-Y Ace compite en precio con el Lumos Ultra pero con un enfoque más tradicional: es un casco urbano alemán muy robusto, más ligero y con visera integrada, que añade una tira LED trasera recargable magnética. Si ya tienes una luz delantera potente en el manillar y no te interesa gestionar intermitentes con otro botón más, el Abus es más sencillo; si buscas visibilidad frontal y señalización de giro, el Lumos gana claramente.",
+      "queryES": "Abus HUD-Y Ace casco bicicleta",
+      "queryUS": "Abus HUD-Y Ace bike helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "iluminacion-intermitentes-y-autonomia-real",
+      "heading": "Visibilidad real a 360°, intermitentes y autonomía en uso diario",
+      "level": 2,
+      "paragraphs": [
+        "Una luz trasera montada en la tija del sillín suele quedar tapada por la rueda trasera, un guardabarros, una mochila larga o la carrocería de un coche alto. Al llevar las luces integradas en el casco Lumos Ultra, los LEDs quedan a casi metro y medio del suelo, exactamente en la línea visual directa de conductores de SUV, furgonetas y autobuses.",
+        "En nuestras pruebas prácticas de autonomía, si utilizas el patrón de parpadeo intermitente optimizado en la app (modo Flashing), la batería de 1.100 mAh aguanta entre 8 y 10 horas reales —suficiente para toda una semana laboral de trayectos de 45 minutos al día—. Si dejas los LEDs traseros y delanteros encendidos de forma continua al máximo brillo, la duración baja a unas 4 horas."
+      ],
+      "bullets": [
+        "Recuerda que los LEDs blancos del casco sirven para ser visto, NO sustituyen a un foco delantero para iluminar el asfalto oscuro.",
+        "El mando inalámbrico utiliza una pila CR2032 reemplazable que dura varios meses.",
+        "La resistencia IPX6 soporta lluvia intensa sin filtraciones en la electrónica."
+      ]
+    },
+    {
+      "id": "tallaje-ajuste-y-comodidad-lumos-ultra",
+      "heading": "Cómo acertar tu talla en el Lumos Ultra (y qué pasa con el invierno)",
+      "level": 2,
+      "paragraphs": [
+        "Lumos fabrica el Ultra en tres tallas claras: S (51–55 cm), M-L (54–61 cm) y XL (61–65 cm). La talla M-L cubre a la inmensa mayoría de adultos gracias a su dial occipital de ajuste vertical y horizontal con clic fino. Mide el contorno de tu cabeza dos centímetros por encima de las cejas con una cinta métrica antes de pedirlo.",
+        "Un detalle práctico si vives en zonas frías: si tu cabeza mide 59 o 60 cm y en invierno sueles llevar un gorro térmico fino debajo del casco, la talla M-L en la versión MIPS puede quedarte justa porque la cuna interna MIPS resta unos milímetros de volumen interior. En ese caso, valora saltar a la talla XL o probar un sotocasco ultradelgado."
+      ],
+      "table": {
+        "caption": "Guía de tallas oficiales del casco Lumos Ultra y Lumos Ultra MIPS",
+        "headers": [
+          "Talla Lumos",
+          "Perímetro craneal",
+          "Perfil recomendado"
+        ],
+        "rows": [
+          [
+            "S",
+            "51 – 55 cm",
+            "Cabezas pequeñas / jóvenes"
+          ],
+          [
+            "M-L",
+            "54 – 61 cm",
+            "Estándar adultos (si estás en 60–61 cm con gorro, revisa XL)"
+          ],
+          [
+            "XL",
+            "61 – 65 cm",
+            "Cabezas grandes o uso habitual con gorro grueso invernal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "app-lumos-y-luz-de-freno-automatica",
+      "heading": "Funciones de la app Lumos y compatibilidad con luz de freno",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas abrir la aplicación móvil cada vez que montas en bici: una vez configurado tu perfil de parpadeo favorito, el casco recuerda el último modo usado al encenderlo desde el botón trasero. La app sirve para actualizar el firmware, comprobar el porcentaje exacto de batería y ajustar el brillo si ruedas en grupo para no deslumbrar al compañero de atrás.",
+        "Ten en cuenta una diferencia importante en el paquete básico: el mando estándar incluido (Lumos Remote Lite) activa los intermitentes izquierdo y derecho, pero no incluye acelerómetro de frenado. Si deseas que la barra trasera del casco se ilumine como luz de freno automática al reducir la velocidad, necesitas adquirir aparte el mando superior con sensor de frenada."
+      ],
+      "callout": {
+        "label": "Consejo de seguridad",
+        "text": "Enciende siempre la luz de giro 3 o 4 segundos antes de maniobrar y, aun llevando intermitentes en el casco, echa un vistazo rápido por encima del hombro antes de cambiar de carril."
+      }
+    },
+    {
+      "id": "veredicto-lumos-ultra-para-quien",
+      "heading": "Veredicto: para quién merece la pena el Lumos Ultra",
+      "level": 2,
+      "paragraphs": [
+        "El Lumos Ultra (especialmente en su variante MIPS) es una compra excelente si te desplazas a diario por ciudad al amanecer, al anochecer o de noche en bicicleta o e-bike y quieres señalizar giros con seguridad sin soltar el manillar.",
+        "En cambio, no es el casco adecuado si haces ciclismo deportivo de carretera de más de 3 horas en verano o MTB técnico en verano caluroso: sus 370–395 gramos y su menor número de ventilaciones frente a un casco deportivo de 230 gramos se notan en puertos largos bajo el sol."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué versión del Lumos Ultra elegir en Amazon",
+    "paragraphs": [
+      "Al buscar el Lumos Ultra en Amazon verás dos versiones principales: la estándar sin MIPS y la edición MIPS. Salvo que tu presupuesto sea muy estricto, te aconsejamos elegir directamente el Lumos Ultra MIPS por la protección adicional frente a impactos en ángulo.",
+      "Comprueba también los colores disponibles: el acabado blanco perla o lima reflectante multiplica la visibilidad pasiva durante el día incluso si alguna vez olvidas cargar la batería del casco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El casco Lumos Ultra sustituye a las luces obligatorias de la bicicleta?",
+      "answer": "No legalmente. En España y la mayoría de países, las luces reglamentarias (blanca delantera y roja trasera) deben ir instaladas en la propia bicicleta. El Lumos Ultra es un complemento de visibilidad y señalización extraordinario a mayor altura, pero debes llevar también un foco delantero para ver la calzada."
+    },
+    {
+      "question": "¿Se puede usar el Lumos Ultra bajo lluvia fuerte?",
+      "answer": "Sí, cuenta con certificación IPX6 frente a chorros de agua y lluvia intensa. Solo asegúrate de cerrar correctamente la tapa de goma del puerto USB-C trasero antes de salir."
+    },
+    {
+      "question": "¿Cuánto dura la batería del mando inalámbrico del manillar?",
+      "answer": "El mando remoto funciona con una pila botón CR2032 que suele durar entre 4 y 6 meses de uso urbano diario, y se sustituye en menos de un minuto con una moneda o destornillador plano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "como-medir-entrepierna-bicicleta-paso-a-paso"
+  ],
+  "wordCount": 1648,
+  "readTime": "8 min de lectura"
+}

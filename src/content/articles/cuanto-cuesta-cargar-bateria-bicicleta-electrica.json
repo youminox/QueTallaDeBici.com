@@ -1,0 +1,193 @@
+{
+  "id": 272,
+  "slug": "cuanto-cuesta-cargar-bateria-bicicleta-electrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ebikes-plegables-movilidad",
+  "title": "Cuánto Cuesta Cargar una Bicicleta Eléctrica en Casa y Ahorro Frente al Coche",
+  "metaDescription": "Cálculo exacto en kWh de recargar una batería de 500 Wh en España y Latinoamérica y amortización real en desplazamientos urbanos.",
+  "primaryKeyword": "cuanto cuesta cargar bateria bicicleta electrica",
+  "secondaryKeywords": [
+    "cuanto cuesta cargar bateria bicicleta electrica espana",
+    "cuanto cuesta cargar bateria bicicleta electrica latinoamerica",
+    "guia practica cuanto cuesta cargar bateria bicicleta electrica"
+  ],
+  "amazonBrandsModels": [
+    "Moma Bikes E-26.2",
+    "Hitway BK5"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "E-Bikes Urbanas / Plegables / E-MTB",
+    "sizingStandard": "Batería 500 Wh = 0,5 kWh (~0,58 kWh reales de red)",
+    "compatibility": "Coste medio carga completa: 0,08 – 0,12 € / USD",
+    "keyAlert": "Desenchufa el cargador cuando alcance el 100% y evita guardar la batería vacía durante meses para duplicar sus ciclos de vida."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cargar al 100% una batería estándar de bicicleta eléctrica de 500 Wh (0,5 kWh) consume aproximadamente 0,58 kWh de la red eléctrica contando pérdidas del cargador. Con tarifas eléctricas domésticas medias en España (0,14–0,18 €/kWh) y Latinoamérica (0,10–0,20 USD/kWh), una recarga completa cuesta apenas entre 0,08 y 0,11 euros o dólares, lo que equivale a menos de 0,15 € por cada 100 kilómetros recorridos.",
+  "products": [
+    {
+      "name": "Moma Bikes E-26.2",
+      "badge": "Urbana de paseo con batería de 624 Wh",
+      "bestFor": "Desplazamientos diarios al trabajo por ciudad sustituyendo coche o transporte público",
+      "priceRange": "890 – 1.050 € / $",
+      "keySpecs": [
+        "Batería de litio extraíble de 48V 13Ah (624 Wh)",
+        "Motor trasero de 250W con asistencia hasta 25 km/h",
+        "Cuadro de aluminio de barra baja con portabultos y guardabarros",
+        "Autonomía declarada de hasta 120 km (65–90 km reales)"
+      ],
+      "pros": [
+        "Coste por carga completa de apenas 0,11–0,13 € en casa",
+        "Batería extraíble cómoda para subirla a un piso sin ascensor",
+        "Equipada de serie para ir a trabajar con ropa normal"
+      ],
+      "cons": [
+        "Peso total de unos 23 kg si tienes que subir escaleras con la bici entera",
+        "Frenos de disco hidráulicos o mecánicos según versión"
+      ],
+      "analysis": "La Moma Bikes E-26.2 es un ejemplo claro de lo rápido que se amortiza una bicicleta eléctrica urbana frente al coche o el abono de transporte. Con su batería de 624 Wh (0,624 kWh), cada recarga completa cuesta alrededor de doce céntimos de euro y rinde entre 70 y 90 km en uso urbano mixto. Si sustituyes un trayecto diario de 15 km ida y vuelta en coche de gasolina, el ahorro directo en combustible y aparcamiento supera los 800 euros al año.",
+      "queryES": "Moma Bikes E-26.2 bicicleta electrica",
+      "queryUS": "Moma Bikes E-26.2 electric bike"
+    },
+    {
+      "name": "Hitway BK5",
+      "badge": "Plegable compacta de bajo consumo",
+      "bestFor": "Trayectos mixtos metro/tren + oficina con batería ligera de 302 Wh",
+      "priceRange": "520 – 630 € / $",
+      "keySpecs": [
+        "Batería extraíble de 36V 8,4Ah (302 Wh)",
+        "Ruedas de 16 pulgadas y chasis plegable compacto",
+        "Motor de 250W con límite legal de 25 km/h",
+        "Tiempo de carga rápida de 4 a 5 horas"
+      ],
+      "pros": [
+        "Recarga completa por apenas 0,05–0,07 € en tarifa doméstica",
+        "Fácil de cargar en la oficina bajo el escritorio",
+        "Ocupa poquísimo espacio en casa o maletero"
+      ],
+      "cons": [
+        "Autonomía real contenida de 30–40 km por carga",
+        "Ruedas de 16\" menos cómodas en adoquines o baches profundos"
+      ],
+      "analysis": "Si tus desplazamientos diarios son cortos (10 a 20 km al día) y combinas bicicleta con transporte público, una plegable compacta como la Hitway BK5 reduce aún más la factura eléctrica: su batería de 302 Wh consume unos 0,35 kWh reales de red por carga completa (apenas 6 céntimos), permitiéndote recorrer casi 1.000 kilómetros mensuales por menos de dos euros de electricidad.",
+      "queryES": "Hitway BK5 bicicleta electrica plegable",
+      "queryUS": "Hitway BK5 folding electric bike"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-exacta-kwh-y-perdidas",
+      "heading": "Fórmula exacta para calcular el coste de cargar tu batería en kWh",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular cuánto dinero suma tu bicicleta eléctrica al recibo de la luz, solo necesitas multiplicar los vatios-hora (Wh) de tu batería por el precio del kilovatio-hora (kWh) de tu tarifa eléctrica, teniendo en cuenta una eficiencia media del cargador del 85% (alrededor de un 15% de la energía se disipa en forma de calor durante la transformación de corriente alterna a continua).",
+        "Por ejemplo, si tu batería es de 36V y 14Ah, su capacidad es de 504 Wh (0,504 kWh). Dividiendo entre 0,85 de eficiencia del cargador, consumirás 0,59 kWh del enchufe de pared. Con un precio medio nocturno o valle en España de 0,14 €/kWh (impuestos incluidos), cargar la batería completamente vacía hasta el 100% cuesta exactamente 0,082 euros (unos 8 céntimos)."
+      ],
+      "callout": {
+        "label": "Fórmula rápida universal",
+        "text": "(Capacidad batería en Wh ÷ 1.000) × 1,15 × Precio de tu kWh = Coste real de una carga completa de 0% a 100%."
+      }
+    },
+    {
+      "id": "tabla-coste-por-bateria-y-pais",
+      "heading": "Tabla de costes por capacidad de batería (España y Latinoamérica)",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de si usas una bicicleta plegable ligera (300 Wh), una urbana estándar (500 Wh) o una e-MTB moderna de gran autonomía (750 Wh), el coste por recarga y por cada 1.000 kilómetros sigue siendo prácticamente simbólico."
+      ],
+      "table": {
+        "caption": "Coste aproximado de recarga completa según capacidad de batería (0,16 €/kWh ref. media)",
+        "headers": [
+          "Capacidad batería",
+          "Consumo real red (kWh)",
+          "Coste por carga (España / USD)",
+          "Autonomía media real",
+          "Coste cada 100 km"
+        ],
+        "rows": [
+          [
+            "300 Wh (Plegable)",
+            "0,35 kWh",
+            "0,05 – 0,07 € / $",
+            "35 km",
+            "0,16 € / $"
+          ],
+          [
+            "500 Wh (Estándar)",
+            "0,58 kWh",
+            "0,09 – 0,11 € / $",
+            "65 km",
+            "0,15 € / $"
+          ],
+          [
+            "625 Wh (Urbana / Trek)",
+            "0,73 kWh",
+            "0,11 – 0,14 € / $",
+            "85 km",
+            "0,14 € / $"
+          ],
+          [
+            "750 Wh (E-MTB / Bosch)",
+            "0,88 kWh",
+            "0,14 – 0,17 € / $",
+            "100 km",
+            "0,15 € / $"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ahorro-real-frente-al-coche",
+      "heading": "Comparativa de ahorro anual frente al coche y transporte público",
+      "level": 2,
+      "paragraphs": [
+        "Hagamos números reales para un trayecto laboral habitual de 10 km de ida y 10 km de vuelta (20 km diarios, unos 220 días laborables al año = 4.400 km anuales). En electricidad doméstica, recorrer esos 4.400 km en bicicleta eléctrica cuesta unos 6,50 euros en todo el año.",
+        "Un coche compacto de gasolina que consuma 6,5 litros cada 100 km a 1,60 €/litro gastaría unos 458 euros solo en combustible para ese mismo recorrido (y mucho más en atascos urbanos), sin contar desgaste de neumáticos, revisiones, seguro ni zonas de aparcamiento regulado. Incluso sumando el cambio anual de cadena, pastillas de freno y una revisión básica (unos 80–100 €/año), la bicicleta eléctrica se amortiza por sí sola en menos de 12 a 15 meses de uso diario."
+      ],
+      "bullets": [
+        "Electricidad anual (4.400 km): ~6,50 €.",
+        "Gasolina anual equivalente (4.400 km urbanos): ~460 – 600 €.",
+        "Ahorro en abono transporte o parking: entre 300 y 900 € adicionales al año."
+      ]
+    },
+    {
+      "id": "como-cuidar-bateria-ahorrar-ciclos",
+      "heading": "Cómo cargar la batería para que dure 5 años sin perder capacidad",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la electricidad cuesta céntimos, el componente realmente caro de una e-bike es el reemplazo de la batería (entre 300 y 700 euros según la marca). Una batería de iones de litio soporta entre 600 y 1.000 ciclos completos antes de bajar al 70–80% de su capacidad original.",
+        "Para maximizar su vida útil, evita descargarla repetidamente hasta el 0%, cárgala a temperatura ambiente (nunca justo después de llegar helada bajo cero en invierno) y, si vas a dejar la bicicleta parada más de un mes en verano o invierno, guárdala cargada aproximadamente entre el 50% y el 60% de su capacidad, nunca al 100% ni vacía."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Gasta electricidad el cargador si lo dejo enchufado toda la noche al 100%?",
+      "answer": "Los cargadores modernos con sistema BMS cortan la carga principal al llegar al 100%, dejando un consumo residual mínimo (1 a 3 vatios). Sin embargo, mantener las celdas de litio al 100% de voltaje durante horas innecesarias acelera ligeramente su degradación química, por lo que conviene desenchufarla al terminar."
+    },
+    {
+      "question": "¿Es más barato cargar la bici eléctrica por la noche?",
+      "answer": "Si tienes tarifa eléctrica con discriminación horaria (como las horas valle de 00:00 a 08:00 en España), puedes ahorrar entre un 30% y un 50% por carga. Aunque en dinero absoluto sean apenas 4 o 5 céntimos por carga, un temporizador de enchufe de 10 euros automatiza la carga nocturna."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse una batería de 500 Wh?",
+      "answer": "Con un cargador estándar de 2 amperios (2A) tarda unas 6 a 7 horas desde vacío. Con un cargador rápido de 4 amperios (4A) como los de Bosch o Shimano Steps se completa en aproximadamente 3,5 a 4 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-electricas-plegables-calidad-precio",
+    "mejores-bicicletas-plegables-urbanas-ligeras",
+    "normativa-bicicleta-electrica-espana-epac-vs-america",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta"
+  ],
+  "wordCount": 1193,
+  "readTime": "6 min de lectura"
+}

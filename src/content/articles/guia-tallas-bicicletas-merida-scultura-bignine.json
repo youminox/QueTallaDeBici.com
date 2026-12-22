@@ -1,0 +1,190 @@
+{
+  "id": 220,
+  "slug": "guia-tallas-bicicletas-merida-scultura-bignine",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tallas-geometria-fabricantes",
+  "title": "Tabla de Tallas Merida: Scultura, Reacto, Big.Nine y Silex",
+  "metaDescription": "Cómo acertar con el tallaje de Merida (XXS a XL y S/M de carretera) según tu medida de entrepierna y modalidad.",
+  "primaryKeyword": "guia tallas bicicletas merida scultura bignine",
+  "secondaryKeywords": [
+    "guia tallas bicicletas merida scultura bignine espana",
+    "guia tallas bicicletas merida scultura bignine latinoamerica",
+    "guia practica guia tallas bicicletas merida scultura bignine"
+  ],
+  "amazonBrandsModels": [
+    "Shimano PD-M520",
+    "Giro Agilis MIPS"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera (Scultura/Reacto) | MTB (Big.Nine) | Gravel (Silex)",
+    "sizingStandard": "Carretera: XXS–XL (incluye S/M) | MTB: S–XXL",
+    "compatibility": "Comparar Reach y Stack según modelo antes de elegir entre dos tallas",
+    "keyAlert": "La Merida Scultura y la Reacto suelen tallar un poco más largas que otras marcas: la talla S de Merida equivale a una 52 cm tradicional y la M a una 54 cm."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bicicletas Merida utilizan un tallaje propio que conviene traducir con cuidado: en carretera (Scultura y Reacto) existen tallas XXS, XS, S, M, L y XL donde una S de Merida equivale a una 52 cm clásica y una M a una 54 cm (en generaciones anteriores existía además la talla intermedia S/M). En MTB (Big.Nine) las tallas van de S a XXL, mientras que en gravel (Silex) el cuadro es notablemente más largo de Reach con potencia corta.",
+  "products": [
+    {
+      "name": "Shimano PD-M520",
+      "badge": "Pedal Ideal Big.Nine / Silex",
+      "bestFor": "Estrenar una Merida Big.Nine o Silex con pedales automáticos fiables",
+      "priceRange": "32 – 45 € / $",
+      "keySpecs": [
+        "Sistema SPD de doble cara con eje sellado de acero cromoly",
+        "Tensión de desenganche regulable para principiantes y expertos",
+        "Incluye calas Shimano SM-SH51 en la caja",
+        "Rosca estándar 9/16\" compatible con todas las bielas Merida"
+      ],
+      "pros": [
+        "Las bicicletas Merida de gama media-alta suelen entregarse sin pedales de serie",
+        "Indestructibles frente a barro y piedras en salidas de MTB",
+        "Excelente relación calidad-precio"
+      ],
+      "cons": [
+        "Requiere zapatillas con anclaje SPD de 2 tornillos",
+        "Sin plataforma ancha para usar con calzado normal"
+      ],
+      "analysis": "Al comprar una Merida Big.Nine o Silex nueva —especialmente de carbono o aluminio gama alta— es habitual que la caja no incluya pedales. Los Shimano PD-M520 son el complemento más fiable y económico para estrenarla con calas SPD desde el primer kilómetro.",
+      "queryES": "Shimano PD-M520 pedales automaticos MTB",
+      "queryUS": "Shimano PD-M520 SPD pedals"
+    },
+    {
+      "name": "Giro Agilis MIPS",
+      "badge": "Casco Polivalente Ruta/Gravel",
+      "bestFor": "Acompañar salidas en Merida Scultura, Reacto o Silex con protección MIPS",
+      "priceRange": "75 – 95 € / $",
+      "keySpecs": [
+        "Sistema MIPS integrado contra impactos rotacionales",
+        "Disponible en tallas S (51–55 cm), M (55–59 cm) y L (59–63 cm)",
+        "32 canales de ventilación con ajuste trasero Roc Loc 5.5",
+        "Diseño limpio válido para carretera, gravel y XC"
+      ],
+      "pros": [
+        "Ajuste muy cómodo para cabezas pequeñas y grandes",
+        "Estética afilada que encaja con bicicletas de carretera y gravel",
+        "Ligero y muy ventilado en puertos de verano"
+      ],
+      "cons": [
+        "Sin visera frontal desmontable para enduro",
+        "El precio varía según el color"
+      ],
+      "analysis": "El Giro Agilis MIPS es uno de los cascos más equilibrados si buscas un único modelo ventilado y seguro para estrenar tu Merida de carretera o gravel sin pagar precios de tope de gama.",
+      "queryES": "Giro Agilis MIPS casco ciclismo",
+      "queryUS": "Giro Agilis MIPS road cycling helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equivalencias-tallas-merida-scultura-reacto",
+      "heading": "Tabla de tallas Merida en carretera: Scultura y Reacto",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al mirar una Merida Scultura o Reacto de segunda mano o en oferta online es asumir que la talla 'M' de Merida equivale a una M pequeña de otras marcas. En realidad, los cuadros de carretera de Merida suelen ser ligeramente más largos de tubo horizontal efectivo y Reach.",
+        "Por ejemplo, una talla S de Scultura tiene un tubo superior efectivo de unos 535 mm (equivalente a una 52–53 cm tradicional) y sirve normalmente de 1,68 m a 1,77 m, mientras que la talla M sube a unos 555–560 mm (equivalente a una 54–55 cm). Si mides 1,75 m y estás entre S y M, la talla S suele ofrecer un ajuste mucho más manejable."
+      ],
+      "table": {
+        "caption": "Equivalencias orientativas de tallas Merida por estatura y modelo",
+        "headers": [
+          "Talla Merida",
+          "Scultura / Reacto (Carretera)",
+          "Big.Nine (MTB 29\")",
+          "Silex (Gravel)"
+        ],
+        "rows": [
+          [
+            "XXS / XS",
+            "155 – 169 cm (47–50 cm)",
+            "—",
+            "158 – 170 cm"
+          ],
+          [
+            "S",
+            "168 – 177 cm (52 cm)",
+            "160 – 172 cm (15\"–16\")",
+            "168 – 178 cm"
+          ],
+          [
+            "M",
+            "175 – 183 cm (54 cm)",
+            "170 – 182 cm (17\"–18\")",
+            "176 – 185 cm"
+          ],
+          [
+            "L",
+            "182 – 190 cm (56 cm)",
+            "180 – 190 cm (19\"–20\")",
+            "184 – 193 cm"
+          ],
+          [
+            "XL / XXL",
+            "189 – 198 cm (59 cm)",
+            "188 – 202 cm (21\"–23\")",
+            "192 – 202 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "particularidad-geometria-merida-silex",
+      "heading": "El caso especial de la Merida Silex: cuadro largo y potencia corta",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a comprar una Merida Silex de gravel, no te asustes al ver las cifras de Reach de su tabla de geometría. Merida diseñó la Silex inspirándose en las bicicletas de montaña modernas: tiene un tubo horizontal muy largo combinado de serie con una potencia corta de 80 mm y una pipa de dirección alta (Stack elevado).",
+        "Esa combinación logra una postura sorprendentemente erguida y cómoda para rutas largas con alforjas, con mucha estabilidad en bajadas de tierra sin que la rueda delantera roce los pies. Aun así, si estás justo en el límite inferior de una talla (por ejemplo 1,76 m entre S y M), elige la S."
+      ]
+    },
+    {
+      "id": "tallaje-merida-bignine-mtb",
+      "heading": "Cómo acertar en la Merida Big.Nine de montaña (29\")",
+      "level": 2,
+      "paragraphs": [
+        "La Merida Big.Nine es una de las rígidas de XC más populares por su ligereza y eficiencia subiendo. Sus cuadros modernos han alargado el Reach respecto a generaciones antiguas, por lo que para una estatura de 1,73 m la talla M (17\" / 43 cm de tubo vertical) encaja muy bien, mientras que a partir de 1,81 m conviene pasar a la talla L (18,5\"–19\").",
+        "Comprueba siempre la altura de tu entrepierna multiplicada por 0,885 para confirmar dónde quedará el sillín y verifica que el cierre rápido de la tija permite mantener al menos 10 cm de inserción dentro del cuadro.",
+        "Ten en cuenta también que la Big.Nine en talla S y M viene equipada de fábrica con potencias de 70 a 80 mm y manillares de 720–740 mm, mientras que las tallas L y XL montan potencias algo más largas (90 mm) que puedes acortar fácilmente a 60–70 mm si buscas un manejo más ágil en senderos revirados."
+      ],
+      "callout": {
+        "label": "Regla de oro ante duda entre dos tallas Merida",
+        "text": "Si tu estatura cae justo en la frontera entre dos tallas (por ejemplo 1,76 m en Scultura o 1,80 m en Big.Nine), mide tu entrepierna: con piernas cortas elige la talla inferior para tener margen de tija y potencia; con piernas muy largas elige la talla superior para no llevar el manillar demasiado bajo."
+      }
+    },
+    {
+      "id": "como-medir-entrepierna-antes-elegir-merida",
+      "heading": "Cómo medir tu entrepierna y comprobar el Standover en Merida",
+      "level": 2,
+      "paragraphs": [
+        "Para no equivocarte al pedir una Merida online, colócate descalzo con la espalda apoyada en la pared, sujeta un libro rígido entre las piernas presionando suavemente hacia arriba (simulando el apoyo del sillín) y mide la distancia exacta desde el lomo del libro hasta el suelo. Multiplica esa cifra por 0,885 para saber la altura exacta a la que irá tu sillín respecto al eje pedalier y compárala con el rango mínimo y máximo de tija de la ficha técnica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué algunas Merida Scultura antiguas ponen talla S/M en el cuadro?",
+      "answer": "En generaciones anteriores de Scultura y Reacto, Merida añadía una talla intermedia llamada S/M (52 cm reales de tubo vertical y 54,5 cm de horizontal) pensada específicamente para ciclistas de entre 1,72 y 1,79 m que quedaban entre la S y la M tradicional."
+    },
+    {
+      "question": "¿Puedo montar cubiertas de 30 o 32 mm en una Merida Scultura moderna?",
+      "answer": "Sí. Las versiones modernas de la Scultura con frenos de disco admiten cubiertas de hasta 30 mm (e incluso 32 mm en los cuadros de quinta generación), aumentando muchísimo la comodidad en carreteras rotas."
+    },
+    {
+      "question": "¿Qué diámetro de tija llevan la Big.Nine y la Scultura?",
+      "answer": "La Scultura moderna utiliza tija de 27,2 mm para ganar flexión y comodidad vertical (mientras la Reacto usa tija aero propietaria). La Big.Nine utiliza habitualmente 30,9 mm en cuadros modernos compatibles con tija telescópica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bicicletas-montana-mtb-calidad-precio-amazon",
+    "mejores-bicicletas-infantiles-por-edad-talla",
+    "como-calcular-talla-bicicleta-altura-entrepierna",
+    "que-es-normativa-stvzo-luces-bicicleta"
+  ],
+  "wordCount": 1171,
+  "readTime": "6 min de lectura"
+}

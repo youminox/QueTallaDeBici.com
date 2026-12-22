@@ -1,0 +1,249 @@
+{
+  "id": 226,
+  "slug": "igpsport-bsc200-ciclocomputador-gps-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ciclocomputadores-gps-sensores",
+  "title": "iGPSPORT BSC200: Análisis del GPS Calidad-Precio Superventas en Amazon",
+  "metaDescription": "Review honesta del iGPSPORT BSC200: seguimiento de rutas GPX, 30 horas de batería, compatibilidad con radar Varia/SR30 y sensores ANT+.",
+  "primaryKeyword": "igpsport bsc200 ciclocomputador gps analisis",
+  "secondaryKeywords": [
+    "igpsport bsc200 ciclocomputador gps analisis espana",
+    "igpsport bsc200 ciclocomputador gps analisis latinoamerica",
+    "comparativa igpsport bsc200 ciclocomputador gps analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "iGPSPORT BSC200",
+    "iGPSPORT BSC300",
+    "CooSpo BC200"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / Gravel / MTB / Urbana",
+    "sizingStandard": "Pantalla 2,5\" monocromo / Peso 67 g / USB-C",
+    "compatibility": "ANT+ & BLE (Radar, Potenciómetro, Di2/eTap)",
+    "keyAlert": "El BSC200 muestra línea de ruta (migas de pan) sin mapas de calles de fondo; si necesitas mapas a color, da el salto al BSC300."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El iGPSPORT BSC200 es el ciclocomputador GPS más completo por debajo de 75 €/$ en Amazon gracias a su pantalla nítida de 2,5 pulgadas, carga USB-C, 30 horas de autonomía real, compatibilidad total con radares traseros (Garmin Varia, iGPSPORT SR30) y potenciómetros ANT+. Su única limitación es que navega mediante línea de ruta (breadcrumb) sin cartografía de calles; si necesitas mapas a color, conviene el iGPSPORT BSC300.",
+  "comparisonTable": {
+    "caption": "iGPSPORT BSC200 frente a sus principales rivales económicos en Amazon",
+    "headers": [
+      "Modelo",
+      "Pantalla",
+      "Navegación",
+      "Autonomía",
+      "Sensores / Radar"
+    ],
+    "rows": [
+      [
+        "iGPSPORT BSC200",
+        "2,5\" Monocromo",
+        "Línea GPX (sin mapa base)",
+        "30 h (USB-C)",
+        "ANT+/BLE + Radar + Di2"
+      ],
+      [
+        "iGPSPORT BSC300",
+        "2,4\" Color",
+        "Mapas offline a color",
+        "20 h (USB-C)",
+        "ANT+/BLE + Radar + Di2"
+      ],
+      [
+        "CooSpo BC200",
+        "2,6\" Monocromo",
+        "No (solo graba track)",
+        "36 h (micro-USB)",
+        "ANT+/BLE (sin radar)"
+      ],
+      [
+        "Garmin Edge 130 Plus",
+        "1,8\" Monocromo",
+        "Línea GPX + ClimbPro",
+        "12 h (micro-USB)",
+        "ANT+/BLE + Radar Varia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "iGPSPORT BSC200",
+      "badge": "Modelo analizado",
+      "bestFor": "Ciclistas que buscan un GPS completo con sensores, radar y seguimiento GPX básico por unos 60–70 €",
+      "priceRange": "59 – 75 € / $",
+      "keySpecs": [
+        "Pantalla antirreflejos de 2,5 pulgadas y 67 gramos de peso",
+        "Chip GNSS de 5 constelaciones (GPS, BeiDou, GLONASS, Galileo, QZSS)",
+        "Autonomía real de hasta 30 horas con carga rápida USB-C",
+        "Compatible con radares traseros ANT+, potenciómetros y cambios electrónicos"
+      ],
+      "pros": [
+        "Relación funciones-precio difícil de igualar en Amazon",
+        "Sincronización rápida con Strava y Komoot desde la app iGPSPORT",
+        "Soporta radar trasero con alertas visuales y acústicas en pantalla"
+      ],
+      "cons": [
+        "No tiene mapas base de calles ni carreteras debajo de la línea GPX",
+        "Botones físicos algo duros en unidades recién estrenadas"
+      ],
+      "analysis": "El iGPSPORT BSC200 ha redefinido lo que se puede esperar de un ciclocomputador de entrada en Amazon. Frente a modelos básicos de hace unos años que solo mostraban velocidad y distancia, el BSC200 incluye conectividad USB-C, 5 sistemas satelitales para fijar señal en segundos y soporte completo para sensores ANT+ avanzados, incluyendo potenciómetros bilaterales, cambios electrónicos Shimano Di2/SRAM eTap y radares traseros como el Garmin Varia RTL515 o el propio iGPSPORT SR30. La configuración de hasta 8 campos por página se realiza de forma comodísima desde el teléfono móvil, sin pelearse con menús engorrosos en el aparato. Su único compromiso real está en la navegación: permite cargar archivos GPX y ver el trazo negro con giros indicados, pero no dibuja carreteras alrededor, algo suficiente en puertos de carretera aunque justo en cruces complejos de ciudad o senderos de MTB.",
+      "queryES": "iGPSPORT BSC200 ciclocomputador GPS",
+      "queryUS": "iGPSPORT BSC200 bike computer"
+    },
+    {
+      "name": "iGPSPORT BSC300",
+      "badge": "Alternativa con mapas a color",
+      "bestFor": "Quienes exploran rutas desconocidas en gravel o MTB y necesitan ver calles y senderos",
+      "priceRange": "110 – 139 € / $",
+      "keySpecs": [
+        "Pantalla a color de 2,4 pulgadas (no táctil, 6 botones)",
+        "Mapas offline preinstalados con navegación giro a giro",
+        "Autonomía de 20 horas con USB-C",
+        "Misma compatibilidad ANT+/BLE y radar que el BSC200"
+      ],
+      "pros": [
+        "Cartografía real a color por poco más de 110 €",
+        "Interfaz gráfica mucho más visual para zonas de pulso y potencia",
+        "Mismo anclaje estándar tipo Garmin de cuarto de vuelta"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el BSC200",
+        "20 horas de batería frente a las 30 h del modelo monocromo"
+      ],
+      "analysis": "El iGPSPORT BSC300 es la evolución natural del BSC200 para quienes hacen rutas fuera de su zona habitual. Mantiene el tamaño compacto y la compatibilidad total con sensores y radares, pero sustituye la pantalla monocroma por un panel a color con mapas offline descargables por países.",
+      "queryES": "iGPSPORT BSC300 GPS mapas",
+      "queryUS": "iGPSPORT BSC300 bike GPS"
+    },
+    {
+      "name": "CooSpo BC200",
+      "badge": "Alternativa más barata",
+      "bestFor": "Ciclistas que solo quieren grabar entrenamientos con banda de pulso y subirlos a Strava",
+      "priceRange": "45 – 58 € / $",
+      "keySpecs": [
+        "Pantalla grande de 2,6 pulgadas monocromo",
+        "Autonomía de hasta 36 horas",
+        "Compatible con sensores de pulso, velocidad, cadencia y potenciómetro",
+        "Puerto de carga micro-USB"
+      ],
+      "pros": [
+        "Números grandes muy fáciles de leer en pantalla de 2,6\"",
+        "Batería muy duradera de 36 horas",
+        "Precio muy bajo en ofertas flash de Amazon"
+      ],
+      "cons": [
+        "No admite seguimiento de rutas GPX ni navegación",
+        "No es compatible con radares traseros ANT+"
+      ],
+      "analysis": "El CooSpo BC200 es un cuentakilómetros GPS honesto y con números enormes para entrenar por zonas sin seguir rutas. Sin embargo, al carecer de carga de tracks GPX, soporte de radar y puerto USB-C, el iGPSPORT BSC200 resulta mucho más completo por apenas 10–15 euros de diferencia.",
+      "queryES": "CooSpo BC200 ciclocomputador",
+      "queryUS": "CooSpo BC200 bike computer"
+    },
+    {
+      "name": "Garmin Edge 130 Plus",
+      "badge": "Alternativa ecosistema Garmin",
+      "bestFor": "Usuarios que ya tienen reloj Garmin y quieren unificar métricas en Garmin Connect",
+      "priceRange": "145 – 175 € / $",
+      "keySpecs": [
+        "Pantalla monocroma nítida de 1,8 pulgadas (33 g)",
+        "Incluye ClimbPro en rutas cargadas y detección de incidentes",
+        "Autonomía de 12 horas",
+        "Ecosistema completo Garmin Connect y LiveTrack"
+      ],
+      "pros": [
+        "Integración perfecta con relojes Garmin Forerunner/Fenix",
+        "Funciones de seguridad LiveTrack y aviso de caídas",
+        "Ultraligero (33 gramos)"
+      ],
+      "cons": [
+        "Batería justa de 12 horas y carga micro-USB",
+        "Pantalla bastante más pequeña que la del BSC200 a más del doble de precio"
+      ],
+      "analysis": "El Garmin Edge 130 Plus compite en formato minimalista con el BSC200 aportando el ecosistema Garmin Connect y ClimbPro, aunque su pantalla de 1,8 pulgadas y sus 12 horas de batería se quedan cortas frente a las 2,5 pulgadas y 30 horas del iGPSPORT.",
+      "queryES": "Garmin Edge 130 Plus",
+      "queryUS": "Garmin Edge 130 Plus"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pantalla-visibilidad-botones",
+      "heading": "Pantalla de 2,5 pulgadas, visibilidad solar y manejo con botones",
+      "level": 2,
+      "paragraphs": [
+        "La pantalla monocroma FSTN de 2,5 pulgadas del iGPSPORT BSC200 es uno de sus puntos más sólidos. Al no ser retroiluminada por OLED ni depender de colores complejos, ofrece un contraste altísimo bajo sol directo de mediodía sin activar la luz de fondo, y resulta perfectamente legible con gafas oscuras Categoría 3.",
+        "Se maneja íntegramente mediante seis botones físicos distribuidos en los bordes y la parte inferior, una ventaja real frente a pantallas táctiles baratas cuando llueve o llevas guantes largos en invierno. Desde la aplicación móvil iGPSPORT puedes personalizar hasta 5 páginas de datos con hasta 8 métricas simultáneas (velocidad, distancia, desnivel acumulado, pendiente %, potencia 3s/10s, cadencia, pulso y temperatura)."
+      ],
+      "bullets": [
+        "Retroiluminación automática: se enciende sola al anochecer según la hora solar de tu ubicación GPS.",
+        "Anclaje universal: utiliza la pestaña estándar de cuarto de vuelta compatible con soportes Garmin.",
+        "Resistencia IPX7: soporta lluvia intensa continua sin filtraciones."
+      ]
+    },
+    {
+      "id": "navegacion-gpx-y-sensores",
+      "heading": "Cómo funciona su navegación GPX y la compatibilidad con radar Varia",
+      "level": 2,
+      "paragraphs": [
+        "Conviene tener expectativas claras sobre la navegación del BSC200: permite importar rutas GPX/TCX directamente desde Komoot, Strava o archivos del móvil en segundos, mostrando en pantalla la línea del recorrido y flechas de giro cuando se aproxima un desvío. En carretera abierta funciona muy bien, pero en ciudades con glorietas múltiples o cruces de cuatro caminos de MTB sin mapa de fondo puede costar un segundo saber qué pista tomar.",
+        "Donde el BSC200 sorprende por completo en su rango de precio es en la conectividad de sensores. Detecta al instante bandas de frecuencia cardíaca, potenciómetros (mostrando vatios, balance y calibración cero), cambios electrónicos Di2/eTap y radares traseros como el Garmin Varia RTL515, Bryton Gardia R300L o Magene L508, dibujando la barra lateral de vehículos aproximándose."
+      ],
+      "callout": {
+        "label": "Nota sobre soporte adelantado",
+        "text": "La caja básica del BSC200 incluye el soporte redondo de gomas para potencia/manillar, pero no el soporte adelantado frontal. Como usa el estándar Garmin, puedes añadir un soporte adelantado genérico de 10 € en Amazon."
+      }
+    },
+    {
+      "id": "bateria-30-horas-app-igpsport",
+      "heading": "Batería real de 30 horas y experiencia con la app iGPSPORT",
+      "level": 2,
+      "paragraphs": [
+        "En uso real con dos sensores ANT+ conectados y grabación GPS cada segundo, el BSC200 alcanza entre 26 y 30 horas reales antes de pedir carga, lo que significa salir dos o tres semanas sin buscar el cable USB-C. La aplicación iGPSPORT ha mejorado notablemente en fluidez: al terminar la ruta, sincroniza por Bluetooth en unos 15–20 segundos y sube automáticamente la actividad a Strava o TrainingPeaks."
+      ]
+    },
+    {
+      "id": "veredicto-igpsport-bsc200",
+      "heading": "Veredicto final: para quién es el iGPSPORT BSC200",
+      "level": 2,
+      "paragraphs": [
+        "El iGPSPORT BSC200 es la compra maestra por menos de 75 € para ciclistas de carretera y entrenamiento diario que quieren datos fiables, compatibilidad con potenciómetro y radar trasero, batería larga y subida automática a Strava sin pagar el sobreprecio de Garmin o Wahoo.",
+        "Si haces rutas de aventura por senderos desconocidos donde necesitas ver un mapa detallado de caminos y curvas de nivel, estira el presupuesto hasta el iGPSPORT BSC300 o un Garmin Edge 540."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el iGPSPORT BSC200 en Amazon",
+    "paragraphs": [
+      "Asegúrate de que necesitas un ciclocomputador de entrenamiento con línea GPX y no cartografía a color. Si ya conoces tus carreteras habituales o solo cargas tracks sencillos de carretera, el BSC200 te sobra y ahorras unos 50 € frente al BSC300.",
+      "Recuerda que el aparato viene sin sensores externos en el paquete estándar. Si quieres medir frecuencia cardíaca o cadencia, busca un pack con banda pectoral ANT+/BLE o añade un sensor de pecho Magene/CooSpo de 20 € al carrito."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El iGPSPORT BSC200 funciona con el radar Garmin Varia RTL515?",
+      "answer": "Sí, es totalmente compatible mediante el protocolo estándar ANT+ Radar. Muestra en el lateral de la pantalla los puntos de los vehículos que se acercan por detrás y emite pitidos de alerta."
+    },
+    {
+      "question": "¿Necesita llevar el teléfono móvil encima para grabar la ruta?",
+      "answer": "No. El BSC200 tiene su propio receptor GPS integrado. Puedes salir sin el móvil en el maillot, grabar toda la salida en su memoria interna y sincronizarla con Strava cuando llegues a casa."
+    },
+    {
+      "question": "¿Sirve el soporte de Garmin que ya tengo montado en mi bicicleta?",
+      "answer": "Sí, utiliza exactamente el mismo sistema de anclaje de cuarto de vuelta que Garmin, por lo que encaja en cualquier soporte adelantado o de potencia compatible con Garmin Edge."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ciclocomputadores-gps-ciclismo-calidad-precio",
+    "garmin-varia-rtl515-radar-luz-trasera-analisis",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas",
+    "tabla-presion-ruedas-bicicleta-carretera-mtb-psi-bar"
+  ],
+  "wordCount": 1519,
+  "readTime": "8 min de lectura"
+}

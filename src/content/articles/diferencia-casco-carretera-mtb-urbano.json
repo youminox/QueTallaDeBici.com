@@ -1,0 +1,190 @@
+{
+  "id": 214,
+  "slug": "diferencia-casco-carretera-mtb-urbano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-gafas-proteccion",
+  "title": "Diferencias Reales Entre Casco de Carretera, MTB y Urbano: ¿Sirve Uno para Todo?",
+  "metaDescription": "Comparamos cobertura en la nuca, ventilación a baja velocidad, visera solar, peso y estética para elegir un casco polivalente.",
+  "primaryKeyword": "diferencia casco carretera mtb urbano",
+  "secondaryKeywords": [
+    "diferencia casco carretera mtb urbano espana",
+    "diferencia casco carretera mtb urbano latinoamerica",
+    "guia practica diferencia casco carretera mtb urbano"
+  ],
+  "amazonBrandsModels": [
+    "POC Omne Air MIPS",
+    "Giro Fixture MIPS II"
+  ],
+  "cyclingSpecsBadge": {
+    "discipline": "Carretera / MTB / Gravel / Ciclismo Urbano",
+    "sizingStandard": "Homologación CE EN 1078 (UE) y CPSC (USA) + MIPS opcional",
+    "compatibility": "Tallas S (51–55 cm), M (55–59 cm) y L (59–62 cm)",
+    "keyAlert": "Todos los cascos homologados EN 1078 superan los mismos test básicos de impacto vertical, pero los de MTB protegen más la nuca y sienes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque cualquier casco homologado (EN 1078) protege eficazmente, existen diferencias reales de diseño: el casco de carretera prioriza ligereza (220–270 g), ventilación a alta velocidad y ausencia de visera para ver bien al ir agachado; el de MTB añade mayor cobertura trasera en la nuca y visera contra sol y ramas; y el urbano apuesta por carcasa rígida resistente a golpes cotidianos, luces integradas y menor ventilación. Un casco de XC/gravel sin visera (o con visera desmontable) es el mejor «todo en uno».",
+  "products": [
+    {
+      "name": "POC Omne Air MIPS",
+      "badge": "Mejor casco polivalente (todo uso)",
+      "bestFor": "Quienes buscan un único casco elegante para carretera, gravel, ciudad y XC ligero",
+      "priceRange": "125 – 155 € / $",
+      "keySpecs": [
+        "Sistema rotacional MIPS Integra invisible integrado en las almohadillas",
+        "Perfil estilizado de cobertura media válido para carretera, gravel y ciudad",
+        "Puerto específico (Eye Garage) para sujetar gafas de sol con seguridad",
+        "Peso contenido (~290 g en talla M) con buena ventilación frontal"
+      ],
+      "pros": [
+        "Estética limpia que no desentona ni con maillot de carretera ni con ropa de calle",
+        "Cobertura trasera algo mayor que un casco de ruta puro de competición"
+      ],
+      "cons": [
+        "No incluye visera solar ni luz LED trasera integrada"
+      ],
+      "analysis": "Si solo quieres comprar un casco de alta calidad para usar entre semana y los domingos en carretera o gravel, el POC Omne Air MIPS acierta en el punto medio exacto. Tiene suficiente ventilación y ligereza para no pasar calor subiendo puertos, pero baja un poco más por las sienes y la nuca que un casco aero radical y mantiene un diseño sobrio que queda perfecto en desplazamientos urbanos.",
+      "queryES": "POC Omne Air MIPS casco bicicleta",
+      "queryUS": "POC Omne Air MIPS bike helmet"
+    },
+    {
+      "name": "Giro Fixture MIPS II",
+      "badge": "MTB económico con visera desmontable",
+      "bestFor": "Rutas de montaña, vías verdes y uso mixto con gran relación calidad-precio",
+      "priceRange": "55 – 75 € / $",
+      "keySpecs": [
+        "Carcasa In-Mold con cobertura occipital profunda de MTB y sistema MIPS",
+        "Visera Snap-Fit 2 fácilmente desmontable sin herramientas",
+        "16 ventilaciones con canales internos profundos para baja velocidad",
+        "Talla Universal Adult (54–61 cm) y versión XL disponible"
+      ],
+      "pros": [
+        "Protección MIPS real y gran cobertura trasera por menos de 70 €",
+        "Si quitas la visera en un segundo, sirve perfectamente para gravel o ciudad"
+      ],
+      "cons": [
+        "Algo más voluminoso y menos aerodinámico que un casco puro de carretera"
+      ],
+      "analysis": "El Giro Fixture MIPS II es un ejemplo perfecto de cómo un buen casco de MTB de entrada puede servir para casi todo. Su visera desmontable protege los ojos del sol bajo y ramas en senderos, y si algún día sales en carretera o gravel puedes retirarla en dos segundos para no forzar el cuello al mirar hacia delante.",
+      "queryES": "Giro Fixture MIPS II casco mtb",
+      "queryUS": "Giro Fixture MIPS II bike helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cobertura-craneal-ventilacion-y-visera",
+      "heading": "Las 4 diferencias técnicas reales: cobertura, ventilación, visera y peso",
+      "level": 2,
+      "paragraphs": [
+        "La primera diferencia física está en la cobertura trasera. En carretera las caídas suelen ser hacia delante o laterales sobre asfalto liso, por lo que el casco termina más arriba en la nuca para no chocar con el cuello cuando llevas la cabeza levantada mirando hacia delante en posición acoplada. En MTB, las caídas hacia atrás sobre piedras o raíces son más frecuentes, por lo que la carcasa baja bastante más protegiendo la zona occipital y las sienes.",
+        "La segunda diferencia es la visera: en carretera estorba porque al ir agachado sobre el manillar te tapa la visión lejana y obliga a forzar las cervicales. En MTB y ciudad protege del sol bajo, la lluvia ligera y las ramas. Por último, los cascos urbanos sacrifican grandes agujeros de ventilación para tener una carcasa exterior más gruesa que aguante pequeños golpes al guardarlos en mochilas o candarlos."
+      ],
+      "table": {
+        "caption": "Comparativa de características entre casco de Carretera, MTB y Urbano",
+        "headers": [
+          "Característica",
+          "Casco de Carretera",
+          "Casco de MTB (Trail/XC)",
+          "Casco Urbano / Commuter"
+        ],
+        "rows": [
+          [
+            "Cobertura en nuca y sienes",
+            "Media-baja (libertad cervical)",
+            "Alta / Profunda",
+            "Media-alta"
+          ],
+          [
+            "Visera frontal",
+            "No (excepto visera corta en gravel)",
+            "Sí (fija o desmontable)",
+            "A menudo corta o de tela"
+          ],
+          [
+            "Ventilación",
+            "Máxima (pensada para >25 km/h)",
+            "Alta (grandes canales a 12–20 km/h)",
+            "Baja-media (protege de lluvia/frío)"
+          ],
+          [
+            "Peso habitual (talla M)",
+            "220 – 275 g",
+            "290 – 360 g",
+            "320 – 450 g (con luces)"
+          ],
+          [
+            "Extras frecuentes",
+            "Puerto para gafas",
+            "Anclaje cámara/foco y rejilla insectos",
+            "Luz LED trasera y cierre magnético"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sirve-un-solo-casco-para-todo",
+      "heading": "¿Sirve un único casco para carretera, MTB y ciudad?",
+      "level": 2,
+      "paragraphs": [
+        "Sí, siempre que elijas el formato adecuado y aceptes un pequeño compromiso estético o funcional. Si haces principalmente carretera y ciudad, un casco de carretera/gravel polivalente (como el POC Omne Air MIPS) funciona de maravilla en ambos mundos y también te servirá en pistas fáciles de MTB XC.",
+        "Si haces principalmente MTB y usas la bici en ciudad o gravel ocasional, un casco de MTB XC/Trail ligero con visera desmontable (como el Giro Fixture MIPS II) te da la cobertura extra en montaña y se vuelve mucho más cómodo en asfalto en cuanto le quitas la visera."
+      ],
+      "bullets": [
+        "Evita usar cascos urbanos cerrados (tipo skate) en rutas deportivas de verano: sufrirás exceso de calor.",
+        "Evita usar cascos de MTB con visera grande fija si ruedas acoplado en bicicleta de carretera."
+      ]
+    },
+    {
+      "id": "seguridad-en-1078-y-sistema-mips",
+      "heading": "Seguridad real: por qué todos cumplen EN 1078 pero el MIPS marca la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "Todo casco vendido legalmente en Europa (norma CE EN 1078) o Estados Unidos (CPSC) supera exactamente las mismas pruebas de absorción de impacto lineal, independientemente de si cuesta 40 € o 280 € o de si es de carretera, MTB o urbano. La diferencia de precio paga menos peso, mejor ventilación y mejores acabados.",
+        "Donde sí hay un salto real de seguridad en cualquier disciplina es en los sistemas de protección rotacional como MIPS (o tecnologías equivalentes como SPIN, WaveCel o KinetiCore), que permiten un deslizamiento milimétrico de la cabeza respecto a la carcasa en impactos en ángulo."
+      ],
+      "callout": {
+        "label": "Caducidad del casco",
+        "text": "Sea de carretera, MTB o urbano, sustituye tu casco inmediatamente tras cualquier golpe fuerte (aunque no veas grietas por fuera) o cada 4–5 años de uso intenso por degradación del poliestireno EPS con el sudor y el sol."
+      }
+    },
+    {
+      "id": "como-ajustar-bien-correas-y-talla-del-casco",
+      "heading": "Cómo ajustar correctamente la talla y las correas en cualquier tipo de casco",
+      "level": 2,
+      "paragraphs": [
+        "De poco sirve elegir el mejor casco de carretera, MTB o urbano si lo llevas demasiado grande o echado hacia atrás dejando la frente al descubierto. El borde frontal del casco debe quedar horizontal, a unos dos dedos (2–3 cm) por encima de las cejas.",
+        "Ajusta primero la rueda occipital trasera hasta que el casco no se mueva al agitar la cabeza con la hebilla abierta, y después coloca los divisores laterales en forma de Y justo debajo de los lóbulos de las orejas dejando espacio para un dedo bajo la barbilla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es más seguro un casco de MTB que uno de carretera en la ciudad?",
+      "answer": "En términos de área cubierta, sí: un casco de MTB protege ligeramente más la parte baja de la nuca y las sienes. Sin embargo, para ciudad un casco urbano con luz trasera integrada a la altura de los ojos aporta un extra de visibilidad activa muy valioso entre el tráfico."
+    },
+    {
+      "question": "¿Puedo usar un casco de bicicleta normal en una bicicleta eléctrica (e-bike)?",
+      "answer": "En bicicletas eléctricas EPAC legales de hasta 25 km/h puedes usar cualquier casco de ciclismo estándar EN 1078. Únicamente si conduces una Speed Pedelec homologada hasta 45 km/h necesitarás un casco con certificación específica NTA 8776."
+    },
+    {
+      "question": "¿Por qué algunos cascos de carretera y MTB llevan rejilla anti-insectos?",
+      "answer": "Las entradas de aire frontales grandes pueden dejar entrar abejas o avispas en bajadas rápidas. Algunos modelos urbanos y de trekking/MTB añaden una malla fina interior para evitar picaduras, aunque reduce ligeramente el flujo de aire directo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-bicicleta-mips-carretera-mtb",
+    "mejores-gafas-ciclismo-fotocromaticas-calidad-precio",
+    "como-medir-cabeza-elegir-talla-casco-bicicleta",
+    "ciclocomputador-gps-vs-movil-manillar-ventajas"
+  ],
+  "wordCount": 1231,
+  "readTime": "6 min de lectura"
+}
