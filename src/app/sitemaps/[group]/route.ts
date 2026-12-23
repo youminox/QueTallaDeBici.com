@@ -19,6 +19,7 @@ export async function GET(
       { loc: `${SITE_URL}/calculadora-talla/`, lastmod: LAUNCH_DATE_ISO, priority: "0.95" },
       { loc: `${SITE_URL}/guias/`, lastmod: LAUNCH_DATE_ISO, priority: "0.85" },
       { loc: `${SITE_URL}/sobre-nosotros/`, lastmod: LAUNCH_DATE_ISO, priority: "0.5" },
+      { loc: `${SITE_URL}/carlos-eden-lingan-borja/`, lastmod: LAUNCH_DATE_ISO, priority: "0.6" },
       ...CLUSTERS.map((c) => ({
         loc: `${SITE_URL}/${c.id}/`,
         lastmod: LAUNCH_DATE_ISO,

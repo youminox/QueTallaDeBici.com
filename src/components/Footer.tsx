@@ -99,8 +99,18 @@ export default function Footer() {
           <p>
             En calidad de Afiliado de Amazon, {SITE_DOMAIN} obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables, sin coste adicional para el comprador.
           </p>
-          <p className="mt-2 font-mono text-[11px] text-slate-500">
-            © {new Date().getFullYear()} {SITE_DOMAIN} · Titular: {LEGAL_OWNER.name} ({LEGAL_OWNER.address}) · Contacto: {LEGAL_OWNER.email}
+          <p className="mt-2 font-mono text-[11px] text-slate-400">
+            © {new Date().getFullYear()} {SITE_DOMAIN} · Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#fbbf24] underline decoration-[#fbbf24]/60 underline-offset-2 transition-colors hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . Contacto:{" "}
+            <a href={`mailto:${LEGAL_OWNER.email}`} className="text-slate-300 underline hover:text-white">
+              {LEGAL_OWNER.email}
+            </a>
           </p>
         </div>
       </div>
